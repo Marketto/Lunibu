@@ -1,0 +1,41 @@
+name: Geocode fill
+
+# Riempie la cache degli indirizzi (Nominatim/OSM). Policy Nominatim: max 1 richiesta/s, un solo thread e una sola macchina
+# → UN SOLO job, nessuna matrice, nessun job parallelo. Nessun commit da Actions: scarica l'artefatto geocode-cache.json
+# e fondilo a mano in scripts/data-raw/geocode-cache.json (poi commit).
+on:
+  workflow_dispatch:
+  push:
+    branches: [geocode-fill]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: geocode-fill
+  cancel-in-progress: false
+
+jobs:
+  geocode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - uses: actions/cache@v4
+        with:
+          path: .cache/places
+          key: places-${{ github.run_id }}
+          restore-keys: places-
+      - run: GEOCODE_FILL=1 GEOCODE_MAX_MIN=330 node scripts/build-places.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: geocode
+          path: |
+            scripts/data-raw/geocode-cache.json
+            .cache/places/report.json

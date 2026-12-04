@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { pickPdfLink, parseLazioPages, splitMunicipio, buildLazioNidi, region as lazRegion, nidiNote as lazNote } from '../scripts/places/nidi/lazio.mjs';
 import { parseMilanoCsv, pickCkanCsv, titleCase, region as milRegion, nidiNote as milNote } from '../scripts/places/nidi/milano.mjs';
+import { pickPiemonteLink, parsePiemontePages, buildPiemonteNidi, mapTipo, region as pieRegion, nidiNote as pieNote, source as pieSource } from '../scripts/places/nidi/piemonte.mjs';
 import { nameKey } from '../scripts/places/lib.mjs';
 
 const comuni = [
@@ -99,5 +100,59 @@ describe('nidi Milano', () => {
       { format: 'CSV', name: 'altro.csv', url: 'https://x/altro.csv', last_modified: '2027-01-01' }] }] } };
     expect(pickCkanCsv(json).url).toBe('https://x/new.csv');
     expect(pickCkanCsv({ result: { results: [] } })).toBeNull();
+  });
+});
+
+describe('nidi Piemonte', () => {
+  const pc = [
+    { istat: '006001', name: 'Acqui Terme', prov: 'AL', regCode: '01', lat: 44.68, lon: 8.47 },
+    { istat: '001272', name: 'Torino', prov: 'TO', regCode: '01', lat: 45.07, lon: 7.69 },
+    { istat: '058091', name: 'Roma', prov: 'RM', regCode: '12', lat: 41.89, lon: 12.49 },
+  ];
+  const pctx = { comuni: pc, comuneByIstat: new Map(pc.map((c) => [c.istat, c])), nameKey, log: { log() {}, warn() {} } };
+  const PX = [82, 110, 192, 224, 351, 406, 508, 622, 685, 755, 858, 927, 1028];
+  const prow = (y, cells) => cells.flatMap((t, i) => (t === null ? [] : [{ s: t, x: PX[i], y }]));
+  const page = [
+    { s: 'REGIONE PIEMONTE - SERVIZI PRIMA INFANZIA AL 31/12/2025', x: 468, y: 777 },
+    { s: 'PROVINCIA', x: 69, y: 737 }, { s: 'ISTAT', x: 194, y: 734 }, { s: 'CAP', x: 624, y: 737 }, { s: 'Pagina 1 di 2', x: 570, y: 58 },
+    ...prow(722, ['AL', 'ACQUI TERME', '006001', 'NIDO D\'INFANZIA -EX ASILO NIDO-', 'COMUNALE', 'IL GIARDINO DI PETER PAN', 'VIA ALDO MORO 7', '15011', '24', 'Z0060011000', 'AL1N001001', null, 'COMUNE DI ACQUI TERME']),
+    // celle su più righe, centrate attorno alla riga dell'ISTAT
+    ...prow(700, ['AL', 'ACQUI TERME', '006001', 'SPAZIO GIOCO -EX BABY PARKING', 'PRIVATO', 'FANTASIA', 'VIA ROMA 18/A', '15011', '25', 'Z006001Z555', null, 'D.D.1830 del 21.12.2015', 'FANTASIA S.N.C. DI COSTAMAGNA']),
+    { s: '- C.C.O.-', x: 224, y: 693 }, { s: 'MARIA TERESA & C.', x: 1028, y: 693 },
+    ...prow(670, ['TO', 'TORINO', '001272', 'SP c/o SC. INF. PARIT.', 'PRIVATO', 'Piccoli Passi', 'via Po 1', '10100', '20', 'Z001272Z001', null, null, null]),
+    ...prow(650, ['TO', 'TORINO', '001272', 'MICRO NIDO', 'PUBBLICO', 'DUE', null, '10100', '12', 'Z001272Z001', null, null, null]), // geoloc duplicato
+    ...prow(630, ['RM', 'ROMA', '058091', 'NIDO IN FAMIGLIA', 'PRIVATO', 'X', 'Via Y', '00100', '4', 'Z058091Z001', null, null, null]), // fuori regione
+  ];
+  it('sceglie dalla pagina l\'allegato più recente "Servizi prima infanzia al 31 dicembre"', () => {
+    const html = `<a href="https://www.regione.piemonte.it/web/media/59443/download" target="_blank">Allegato A BIS</a>
+      <a href="/web/media/11111/download">Servizi prima infanzia al 31 dicembre 2024</a>
+      <a href="/web/media/24892/download">Servizi prima infanzia al 31 dicembre 2025</a>`;
+    expect(pickPiemonteLink(html)).toEqual({ url: 'https://www.regione.piemonte.it/web/media/24892/download', iso: '2025-12-31' });
+    expect(pickPiemonteLink('<a href="/web/media/1/download">Altro</a>')).toBeNull();
+  });
+  it('ricostruisce le colonne dalla posizione del testo', () => {
+    const rows = parsePiemontePages([page]);
+    expect(rows).toHaveLength(5);
+    expect(rows[0]).toMatchObject({ prov: 'AL', comune: 'ACQUI TERME', istat: '006001', tipo: 'Nido d\'infanzia', natura: 'pubblico', gestione: 'Comunale', name: 'Il Giardino di Peter Pan', address: 'Via Aldo Moro 7', cap: '15011', posti: 24, geoloc: 'Z0060011000', rcerp: 'AL1N001001', titolare: 'COMUNE DI ACQUI TERME' });
+    expect(rows[1]).toMatchObject({ tipo: 'Spazio gioco', natura: 'privato', titolare: 'FANTASIA S.N.C. DI COSTAMAGNA MARIA TERESA & C.', autorizzazione: 'D.D.1830 del 21.12.2015' });
+    expect(rows[2]).toMatchObject({ tipo: 'Sezione primavera', name: 'Piccoli Passi', address: 'via Po 1' });
+  });
+  it('mappa le tipologie', () => {
+    expect(mapTipo('MICRO NIDO')).toBe('Micro nido');
+    expect(mapTipo('NIDO IN FAMIGLIA')).toBe('Nido in famiglia');
+    expect(mapTipo('SP c/o NIDO COM.')).toBe('Sezione primavera');
+    expect(mapTipo('')).toBeNull();
+  });
+  it('nidi con id PIE-, centroide del comune, id unici, comuni fuori regione scartati', () => {
+    const { nidi, unmatched } = buildPiemonteNidi(parsePiemontePages([page]), pctx);
+    expect(unmatched).toEqual(['ROMA (058091)']);
+    expect(nidi).toHaveLength(4);
+    expect(new Set(nidi.map((n) => n.id)).size).toBe(4);
+    expect(nidi[0]).toMatchObject({ id: 'PIE-Z0060011000', name: 'Il Giardino di Peter Pan', tipo: 'Nido d\'infanzia', natura: 'pubblico', posti: 24, istat: '006001', comune: 'Acqui Terme', address: 'Via Aldo Moro 7', cap: '15011', lat: 44.68, lon: 8.47, geo: 'comune', src: 'PIEMONTE-SPI' });
+  });
+  it('regione, fonte e nota in tre lingue', () => {
+    expect(pieRegion).toBe('01');
+    expect(pieSource).toMatchObject({ id: 'PIEMONTE-SPI', ente: 'Regione Piemonte', aggiornamento: '2025-12-31' });
+    expect(Object.keys(pieNote)).toEqual(['it', 'ru', 'en']);
   });
 });

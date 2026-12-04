@@ -11,6 +11,7 @@ import { ShareCard, VersionLine } from './Share.jsx';
 import { TERMS } from '../lib/terms.js';
 import { BIRTH_TEXT } from './birthText.js';
 import { localDate } from '../lib/util.js';
+import { THEMES, loadTheme, saveTheme } from '../lib/theme.js';
 import ErrorBoundary from './ErrorBoundary.jsx';
 const SyncCard = lazy(() => import('./SyncCard.jsx'));
 const KidSections = lazy(() => import('./KidSections.jsx'));
@@ -21,6 +22,7 @@ export default function Settings({ lang, setLang, kids, setKids, onReset, syncSt
   const audio = useAudio();
   const [draft, setDraft] = useState(kids);
   const [saved, setSaved] = useState(false);
+  const [theme, setTheme] = useState(loadTheme);
   const [confirmReset, setConfirmReset] = useState(false);
   const [rmIdx, setRmIdx] = useState(null); // bimbo già salvato di cui si chiede conferma di eliminazione
   const today = localDate();
@@ -78,6 +80,17 @@ export default function Settings({ lang, setLang, kids, setKids, onReset, syncSt
 
       <h2 style={{ marginTop: 30 }}>{s.language}</h2>
       <div style={{ marginTop: 10 }} data-tour="lang"><LangSwitch lang={lang} setLang={setLang} /></div>
+
+      <h2 style={{ marginTop: 30 }}>{s.appearance}</h2>
+      <div data-tour="theme" className="lang-switch theme-switch" role="group" aria-label={s.appearance} style={{ marginTop: 10, flexWrap: 'wrap' }}>
+        {THEMES.map((k) => (
+          <button key={k} aria-pressed={theme === k} className={theme === k ? 'on' : ''} onClick={() => { setTheme(k); saveTheme(k); }}>
+            <i className="ls-bg" style={{ display: theme === k ? 'block' : 'none' }} />
+            <span>{theme === k ? '✓ ' : ''}{s[{ auto: 'themeAuto', light: 'themeLight', dark: 'themeDark', hc: 'themeHc' }[k]]}</span>
+          </button>
+        ))}
+      </div>
+      <p className="muted small" style={{ marginTop: 6 }}>{s.themeHint}</p>
 
       <button className="toggle-row" style={{ width: '100%', textAlign: 'left', marginTop: 24 }} onClick={audio.toggleAmbient} role="switch" aria-checked={audio.ambient}>
         <span>

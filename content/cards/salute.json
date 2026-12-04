@@ -535,7 +535,7 @@
     ],
     "it": {
       "title": "Rigurgito e reflusso",
-      "summary": "Il rigurgito è molto comune nei lattanti sani e di solito migliora da solo nel corso del primo anno. Se il bimbo cresce bene e sta bene, non servono farmaci.",
+      "summary": "Il rigurgito è frequente nei lattanti. Senza segnali d'allarme, e se non ci sono effetti su alimentazione, crescita e sviluppo, Rosen 2018 indica che non servono esami né antiacidi.",
       "keywords": [
         "rigurgito",
         "reflusso",
@@ -549,7 +549,7 @@
       ],
       "research": [
         "Le linee guida NASPGHAN/ESPGHAN (Rosen 2018) sconsigliano i farmaci antiacidi per il solo pianto o il rigurgito visibile in lattanti altrimenti sani.",
-        "Tra i segnali che richiedono una valutazione: vomito verde (biliare), sangue, vomito sempre violento, inizio dopo i 6 mesi e scarsa crescita.",
+        "Tra i segnali d'allarme (Rosen 2018): vomito biliare (verde), sangue nel vomito o nelle feci, vomito violento persistente (nei lattanti fino a 2 mesi indica una stenosi ipertrofica del piloro), vomito iniziato dopo i 6 mesi, calo di peso.",
         "Nei lattanti con reflusso Rosen 2018 suggerisce pasti addensati e di adattare volume e frequenza dei pasti a età e peso per evitare di sovralimentarli."
       ],
       "tips": [
@@ -557,21 +557,21 @@
       ],
       "redFlags": [
         "Calo di peso, letargia, febbre, irritabilità o dolore eccessivi (segnali d'allarme, Rosen 2018).",
-        "Il rigurgito inizia dopo i 6 mesi o peggiora dopo i 12–18 mesi."
+        "Il vomito inizia dopo i 6 mesi oppure aumenta o persiste oltre i 12–18 mesi.",
+        "Pancia gonfia (segnale d'allarme, Rosen 2018)."
       ],
       "urgent": [
-        "Vomito verde o con sangue (rosso o color fondo di caffè).",
+        "Vomito biliare (verde) o con sangue (Rosen 2018).",
         {
           "t": "Vomito a getto persistente nei primi 2 mesi.",
           "from": 0,
           "to": 2
-        },
-        "Pancia gonfia o bimbo letargico."
+        }
       ]
     },
     "ru": {
       "title": "Срыгивание и рефлюкс",
-      "summary": "Срыгивание очень часто встречается у здоровых младенцев и обычно проходит само в течение первого года. Если малыш хорошо растёт и чувствует себя хорошо, лекарства не нужны.",
+      "summary": "Срыгивание часто встречается у младенцев. При отсутствии тревожных признаков и влияния на питание, рост и развитие Rosen (2018) указывает, что обследования и кислотоподавляющие препараты не нужны.",
       "keywords": [
         "срыгивание",
         "рефлюкс",
@@ -584,7 +584,7 @@
       ],
       "research": [
         "Рекомендации NASPGHAN/ESPGHAN (Rosen, 2018) не советуют кислотоподавляющие препараты только из-за плача или видимых срыгиваний у в остальном здоровых младенцев.",
-        "Признаки, требующие осмотра: зелёная (желчная) рвота, кровь, постоянно сильная рвота, начало после 6 месяцев и плохая прибавка веса.",
+        "Среди тревожных признаков (Rosen, 2018): желчная (зелёная) рвота, кровь в рвоте или в стуле, постоянная сильная рвота (у младенцев до 2 месяцев указывает на гипертрофический пилоростеноз), рвота, начавшаяся после 6 месяцев, потеря веса.",
         "Для младенцев с рефлюксом Rosen (2018) предлагает загущённое питание и подбор объёма и частоты кормлений по возрасту и весу, чтобы не перекармливать."
       ],
       "tips": [
@@ -592,21 +592,21 @@
       ],
       "redFlags": [
         "Потеря веса, вялость, температура, чрезмерные раздражительность или боль (тревожные признаки, Rosen, 2018).",
-        "Срыгивания начались после 6 месяцев или усиливаются после 12–18 месяцев."
+        "Рвота началась после 6 месяцев или усиливается либо сохраняется после 12–18 месяцев.",
+        "Вздутие живота (тревожный признак, Rosen, 2018)."
       ],
       "urgent": [
-        "Рвота зелёного цвета или с кровью (красная или цвета кофейной гущи).",
+        "Желчная (зелёная) рвота или рвота с кровью (Rosen, 2018).",
         {
           "t": "Постоянная рвота фонтаном в первые 2 месяца.",
           "from": 0,
           "to": 2
-        },
-        "Вздутый живот или вялый ребёнок."
+        }
       ]
     },
     "en": {
       "title": "Spit-up and reflux",
-      "summary": "Spit-up is very common in healthy infants and usually improves on its own during the first year. If your baby is growing well and seems otherwise well, no medicines are needed.",
+      "summary": "Spit-up is frequent in infants. Without warning signs, and if feeding, growth and development are not affected, Rosen 2018 indicates that tests and acid suppression are not needed.",
       "keywords": [
         "spit-up",
         "reflux",
@@ -620,7 +620,7 @@
       ],
       "research": [
         "The NASPGHAN/ESPGHAN guideline (Rosen 2018) advises against acid-suppressing medicines for crying alone or visible spit-up in otherwise healthy infants.",
-        "Signs that call for evaluation include: green (bilious) vomit, blood, consistently forceful vomiting, onset after 6 months and poor growth.",
+        "Warning signs (Rosen 2018) include: bilious (green) vomiting, blood in vomit or stool, persistent forceful vomiting (in infants up to 2 months it indicates hypertrophic pyloric stenosis), vomiting starting after 6 months, weight loss.",
         "In infants with reflux, Rosen 2018 suggests thickened feeds and adapting the volume and frequency of feeds to age and weight to avoid overfeeding."
       ],
       "tips": [
@@ -628,16 +628,16 @@
       ],
       "redFlags": [
         "Weight loss, lethargy, fever, excessive irritability or pain (alarm signs, Rosen 2018).",
-        "The spit-up starts after 6 months or gets worse after 12–18 months."
+        "Vomiting starts after 6 months or increases or persists beyond 12–18 months.",
+        "Abdominal distension (warning sign, Rosen 2018)."
       ],
       "urgent": [
-        "Green vomit or vomit with blood (red or coffee-ground colored).",
+        "Bilious (green) vomiting or vomiting blood (Rosen 2018).",
         {
           "t": "Persistent projectile vomiting in the first 2 months.",
           "from": 0,
           "to": 2
-        },
-        "Swollen belly or a lethargic baby."
+        }
       ]
     }
   },
@@ -792,7 +792,7 @@
     ],
     "it": {
       "title": "Diarrea e vomito: evitare la disidratazione",
-      "summary": "Nella gastroenterite la cosa più importante è reidratare con la soluzione reidratante orale, poco e spesso, e continuare ad allattare e mangiare appena possibile.",
+      "summary": "Nella gastroenterite il trattamento principale è la reidratazione per bocca con soluzione ipo-osmolare, da iniziare il prima possibile; l'allattamento al seno non va interrotto e l'alimentazione abituale va continuata.",
       "keywords": [
         "diarrea",
         "scariche",
@@ -808,30 +808,39 @@
       ],
       "research": [
         "Le linee guida ESPGHAN/ESPID (Guarino 2014) indicano la soluzione reidratante orale a ridotta osmolarità come primo trattamento.",
-        "L'allattamento al seno va continuato, e l'alimentazione abituale va ripresa presto, senza diete di digiuno.",
-        "Bevande zuccherate, succhi e bibite non sono adatti per reidratare."
+        "L'allattamento al seno non va interrotto e l'alimentazione abituale va continuata senza cambiare la dieta, latte compreso (Guarino 2014).",
+        "Guarino 2014: non esistono criteri di ricovero stabiliti per la gastroenterite; le indicazioni al ricovero si basano sul consenso."
       ],
-      "tips": [
-        "Dai la soluzione reidratante a piccoli sorsi o con il cucchiaino ogni pochi minuti, soprattutto se vomita."
-      ],
+      "tips": [],
       "redFlags": [
         {
-          "t": "Bimbo sotto i 6 mesi con diarrea o vomito ripetuto.",
+          "t": "Età sotto i 2 mesi: invio a una valutazione medica (Guarino 2014).",
           "from": 0,
-          "to": 6
+          "to": 2
         },
-        "Diarrea con febbre alta o che dura più di una settimana.",
-        "Non riesce a tenere giù i liquidi."
+        {
+          "t": "Guarino 2014: i lattanti di 2–3 mesi, pur a rischio relativamente basso di diarrea, possono essere a rischio più alto di disidratazione e complicanze e possono aver bisogno di una visita medica.",
+          "from": 2,
+          "to": 3
+        },
+        "Grave malattia di base (per esempio diabete o insufficienza renale): invio a una valutazione medica (Guarino 2014).",
+        "Vomito persistente: invio a una valutazione medica (Guarino 2014).",
+        "Diarrea abbondante, con più di 8 scariche al giorno: invio a una valutazione medica (Guarino 2014).",
+        "Segni di disidratazione grave notati dalla famiglia: invio a una valutazione medica (Guarino 2014)."
       ],
       "urgent": [
-        "Segni di disidratazione: niente pipì per molte ore, bocca e lingua secche, pianto senza lacrime, occhi o fontanella infossati.",
-        "Bimbo molto sonnolento, difficile da svegliare o molto irritabile.",
-        "Vomito verde, sangue nelle feci o forte dolore alla pancia."
+        "Shock: indicazione al ricovero (Guarino 2014).",
+        "Disidratazione grave (oltre il 9% del peso corporeo): indicazione al ricovero (Guarino 2014).",
+        "Anomalie neurologiche come letargia o convulsioni: indicazione al ricovero (Guarino 2014).",
+        "Vomito incoercibile o biliare: indicazione al ricovero (Guarino 2014).",
+        "La reidratazione per bocca non funziona: indicazione al ricovero (Guarino 2014).",
+        "Sospetta condizione chirurgica: indicazione al ricovero (Guarino 2014).",
+        "Mancano le condizioni per un controllo sicuro e per la gestione a casa: indicazione al ricovero (Guarino 2014)."
       ]
     },
     "ru": {
       "title": "Понос и рвота: не допустить обезвоживания",
-      "summary": "При гастроэнтерите главное — восполнять жидкость раствором для пероральной регидратации маленькими порциями и часто, продолжать кормить грудью и есть, как только возможно.",
+      "summary": "При гастроэнтерите основное лечение — пероральная регидратация гипоосмолярным раствором, которую начинают как можно раньше; грудное вскармливание не прерывают, обычное питание продолжают.",
       "keywords": [
         "понос",
         "диарея",
@@ -847,30 +856,39 @@
       ],
       "research": [
         "Рекомендации ESPGHAN/ESPID (Guarino, 2014): первое лечение — раствор для пероральной регидратации со сниженной осмолярностью.",
-        "Грудное вскармливание продолжают, а обычное питание возвращают рано, без голодных пауз.",
-        "Сладкие напитки, соки и газировка не подходят для восполнения жидкости."
+        "Грудное вскармливание не прерывают, обычное питание продолжают без изменения рациона, включая молоко (Guarino, 2014).",
+        "Guarino (2014): установленных критериев госпитализации при гастроэнтерите нет; показания к госпитализации основаны на консенсусе."
       ],
-      "tips": [
-        "Давайте раствор маленькими глотками или с ложечки каждые несколько минут, особенно при рвоте."
-      ],
+      "tips": [],
       "redFlags": [
         {
-          "t": "Малыш младше 6 месяцев с поносом или повторной рвотой.",
+          "t": "Возраст младше 2 месяцев: направление на врачебную оценку (Guarino, 2014).",
           "from": 0,
-          "to": 6
+          "to": 2
         },
-        "Понос с высокой температурой или дольше недели.",
-        "Не удерживает жидкость."
+        {
+          "t": "Guarino (2014): младенцы 2–3 месяцев, хотя у них относительно низкий риск диареи, могут иметь более высокий риск обезвоживания и осложнений и могут нуждаться в осмотре врача.",
+          "from": 2,
+          "to": 3
+        },
+        "Тяжёлое основное заболевание (например, диабет или почечная недостаточность): направление на врачебную оценку (Guarino, 2014).",
+        "Постоянная рвота: направление на врачебную оценку (Guarino, 2014).",
+        "Обильный понос, более 8 эпизодов в день: направление на врачебную оценку (Guarino, 2014).",
+        "Признаки тяжёлого обезвоживания, замеченные семьёй: направление на врачебную оценку (Guarino, 2014)."
       ],
       "urgent": [
-        "Признаки обезвоживания: нет мочи много часов, сухие рот и язык, плач без слёз, запавшие глаза или родничок.",
-        "Ребёнок очень сонный, его трудно разбудить, или он очень раздражителен.",
-        "Зелёная рвота, кровь в стуле или сильная боль в животе."
+        "Шок: показание к госпитализации (Guarino, 2014).",
+        "Тяжёлое обезвоживание (более 9% массы тела): показание к госпитализации (Guarino, 2014).",
+        "Неврологические нарушения, например вялость (летаргия) или судороги: показание к госпитализации (Guarino, 2014).",
+        "Неукротимая или желчная рвота: показание к госпитализации (Guarino, 2014).",
+        "Пероральная регидратация не помогает: показание к госпитализации (Guarino, 2014).",
+        "Подозрение на хирургическое состояние: показание к госпитализации (Guarino, 2014).",
+        "Нет условий для безопасного наблюдения и лечения дома: показание к госпитализации (Guarino, 2014)."
       ]
     },
     "en": {
       "title": "Diarrhea and vomiting: avoiding dehydration",
-      "summary": "In gastroenteritis the most important thing is to rehydrate with oral rehydration solution, little and often, and to keep breastfeeding and eating as soon as possible.",
+      "summary": "In gastroenteritis the main treatment is oral rehydration with a hypo-osmolar solution, started as soon as possible; breastfeeding should not be interrupted and regular feeding should continue.",
       "keywords": [
         "diarrhea",
         "loose stools",
@@ -886,25 +904,34 @@
       ],
       "research": [
         "The ESPGHAN/ESPID guideline (Guarino 2014) indicates reduced-osmolarity oral rehydration solution as the first treatment.",
-        "Breastfeeding should continue, and the usual diet should be resumed early, with no fasting diets.",
-        "Sugary drinks, juices and sodas are not suitable for rehydration."
+        "Breastfeeding should not be interrupted and regular feeding should continue with no dietary changes, including milk (Guarino 2014).",
+        "Guarino 2014: there are no established admission criteria for gastroenteritis; the indications for admission are based on consensus."
       ],
-      "tips": [
-        "Give the rehydration solution in small sips or by teaspoon every few minutes, especially if your child is vomiting."
-      ],
+      "tips": [],
       "redFlags": [
         {
-          "t": "Child under 6 months with diarrhea or repeated vomiting.",
+          "t": "Age under 2 months: referral for medical evaluation (Guarino 2014).",
           "from": 0,
-          "to": 6
+          "to": 2
         },
-        "Diarrhea with high fever or lasting more than a week.",
-        "Cannot keep fluids down."
+        {
+          "t": "Guarino 2014: infants aged 2–3 months, although at relatively low risk of diarrhea, may be at higher risk of dehydration and complications and may need a medical visit.",
+          "from": 2,
+          "to": 3
+        },
+        "Severe underlying disease (for example diabetes or kidney failure): referral for medical evaluation (Guarino 2014).",
+        "Persistent vomiting: referral for medical evaluation (Guarino 2014).",
+        "High-output diarrhea, more than 8 episodes a day: referral for medical evaluation (Guarino 2014).",
+        "Signs of severe dehydration reported by the family: referral for medical evaluation (Guarino 2014)."
       ],
       "urgent": [
-        "Signs of dehydration: no pee for many hours, dry mouth and tongue, crying without tears, sunken eyes or fontanelle.",
-        "Child who is very sleepy, hard to wake or very irritable.",
-        "Green vomit, blood in the stool or severe belly pain."
+        "Shock: indication for hospital admission (Guarino 2014).",
+        "Severe dehydration (more than 9% of body weight): indication for hospital admission (Guarino 2014).",
+        "Neurological abnormalities such as lethargy or seizures: indication for hospital admission (Guarino 2014).",
+        "Intractable or bilious vomiting: indication for hospital admission (Guarino 2014).",
+        "Oral rehydration has failed: indication for hospital admission (Guarino 2014).",
+        "Suspected surgical condition: indication for hospital admission (Guarino 2014).",
+        "Conditions for safe follow-up and home management are not met: indication for hospital admission (Guarino 2014)."
       ]
     }
   },
@@ -1264,20 +1291,10 @@
       ],
       "research": [
         "Una meta-analisi (Massignan 2016) ha trovato che l'eruzione dei denti si associa a irritazione delle gengive, irritabilità e salivazione, e a un lieve rialzo della temperatura che non arriva a febbre.",
-        {
-          "t": "Linee guida europee (EAPD, Toumba 2019): dal primo dente ai 2 anni dentifricio a 1000 ppm di fluoro, in quantità pari a un chicco di riso.",
-          "from": 0,
-          "to": 24
-        },
-        {
-          "t": "Linee guida europee (EAPD, Toumba 2019): da 2 a 6 anni dentifricio a 1000 ppm, in quantità pari a un pisello.",
-          "from": 24,
-          "to": 72
-        },
         "La FDA mette in guardia dalle collane e dai braccialetti per la dentizione, comprese quelle d'ambra, per il rischio di strangolamento e soffocamento."
       ],
       "tips": [
-        "Lava i denti due volte al giorno, l'ultima volta dopo l'ultimo pasto prima della nanna.",
+        "Lava i denti due volte al giorno con dentifricio al fluoro (EAPD, Toumba 2019).",
         "Massaggia le gengive con un dito pulito o offri un massaggiagengive in gomma rigida, non riempito di liquido e non congelato, sotto sorveglianza (FDA)."
       ],
       "redFlags": []
@@ -1301,20 +1318,10 @@
       ],
       "research": [
         "Метаанализ (Massignan, 2016): прорезывание связано с раздражением дёсен, капризностью и слюнотечением, а также с небольшим подъёмом температуры, не достигающим лихорадки.",
-        {
-          "t": "Европейские рекомендации (EAPD, Toumba, 2019): от первого зуба до 2 лет — паста с 1000 ppm фтора размером с рисовое зёрнышко.",
-          "from": 0,
-          "to": 24
-        },
-        {
-          "t": "Европейские рекомендации (EAPD, Toumba, 2019): с 2 до 6 лет — паста с 1000 ppm размером с горошину.",
-          "from": 24,
-          "to": 72
-        },
         "FDA предупреждает об опасности бус и браслетов для прорезывания, включая янтарные: риск удушения и аспирации."
       ],
       "tips": [
-        "Чистите зубы два раза в день, второй раз — после последней еды перед сном.",
+        "Чистите зубы два раза в день пастой с фтором (EAPD, Toumba, 2019).",
         "Массируйте дёсны чистым пальцем или предложите прорезыватель из жёсткой резины, не наполненный жидкостью и не замороженный, под присмотром (FDA)."
       ],
       "redFlags": []
@@ -1338,20 +1345,10 @@
       ],
       "research": [
         "A meta-analysis (Massignan 2016) found that tooth eruption is associated with gum irritation, irritability and drooling, and with a slight rise in temperature that does not reach fever.",
-        {
-          "t": "European guideline (EAPD, Toumba 2019): from the first tooth to 2 years, toothpaste with 1000 ppm fluoride, in an amount equal to a grain of rice.",
-          "from": 0,
-          "to": 24
-        },
-        {
-          "t": "European guideline (EAPD, Toumba 2019): from 2 to 6 years, toothpaste with 1000 ppm, in an amount equal to a pea.",
-          "from": 24,
-          "to": 72
-        },
         "The FDA warns against teething necklaces and bracelets, including amber ones, because of the risk of strangulation and choking."
       ],
       "tips": [
-        "Brush teeth twice a day, the last time after the last meal before bed.",
+        "Brush teeth twice a day with fluoride toothpaste (EAPD, Toumba 2019).",
         "Massage the gums with a clean finger or offer a teether made of firm rubber, not filled with liquid and not frozen, under supervision (FDA)."
       ],
       "redFlags": []
@@ -1366,12 +1363,11 @@
     "evidence": "alta",
     "sources": [
       "B37",
-      "B38",
-      "B39"
+      "B38"
     ],
     "it": {
       "title": "Vaccinazioni: dubbi frequenti",
-      "summary": "I vaccini proteggono da malattie gravi. In Italia 10 vaccinazioni sono obbligatorie da 0 a 16 anni, altre sono raccomandate e gratuite. Una meta-analisi (Taylor 2014) non ha trovato associazione tra vaccini e autismo.",
+      "summary": "In Italia la Legge 119/2017 rende obbligatorie 10 vaccinazioni da 0 a 16 anni e prevede l'offerta attiva e gratuita, senza obbligo, di altre 4 (anti-meningococcica B e C, anti-pneumococcica, anti-rotavirus). Una meta-analisi (Taylor 2014) non ha trovato associazione tra vaccini e autismo.",
       "keywords": [
         "vaccini",
         "vaccinazioni",
@@ -1389,14 +1385,14 @@
       "research": [
         "Una meta-analisi su oltre 1,2 milioni di bambini (Taylor 2014) non ha trovato alcuna associazione tra vaccini e autismo.",
         "La Legge 119/2017 rende obbligatorie 10 vaccinazioni da 0 a 16 anni: polio, difterite, tetano, epatite B, pertosse, Haemophilus influenzae b, morbillo, parotite, rosolia e varicella.",
-        "Il Piano Nazionale di Prevenzione Vaccinale raccomanda e offre gratuitamente anche altri vaccini, come pneumococco, meningococchi e rotavirus."
+        "La Legge 119/2017 prevede inoltre l'offerta attiva e gratuita, non obbligatoria, delle vaccinazioni anti-meningococcica B e C, anti-pneumococcica e anti-rotavirus."
       ],
       "tips": [],
       "redFlags": []
     },
     "ru": {
       "title": "Прививки: частые вопросы",
-      "summary": "Вакцины защищают от тяжёлых болезней. В Италии 10 прививок обязательны с 0 до 16 лет, другие рекомендованы и бесплатны. Метаанализ (Taylor, 2014) не выявил связи между вакцинами и аутизмом.",
+      "summary": "В Италии Закон 119/2017 делает обязательными 10 прививок с 0 до 16 лет и предусматривает активное и бесплатное, но не обязательное предложение ещё 4 (против менингококка B и C, пневмококка и ротавируса). Метаанализ (Taylor, 2014) не выявил связи между вакцинами и аутизмом.",
       "keywords": [
         "прививки",
         "вакцинация",
@@ -1414,14 +1410,14 @@
       "research": [
         "Метаанализ данных более 1,2 миллиона детей (Taylor, 2014) не выявил никакой связи между вакцинами и аутизмом.",
         "Закон 119/2017 делает обязательными 10 прививок с 0 до 16 лет: полиомиелит, дифтерия, столбняк, гепатит B, коклюш, гемофильная инфекция типа b, корь, паротит, краснуха и ветряная оспа.",
-        "Национальный план вакцинопрофилактики также рекомендует и бесплатно предлагает другие вакцины, например против пневмококка, менингококков и ротавируса."
+        "Закон 119/2017 также предусматривает активное и бесплатное, но не обязательное предложение прививок против менингококка B и C, пневмококка и ротавируса."
       ],
       "tips": [],
       "redFlags": []
     },
     "en": {
       "title": "Vaccinations: common questions",
-      "summary": "Vaccines protect against serious diseases. In Italy 10 vaccinations are mandatory from 0 to 16 years; others are recommended and free of charge. A meta-analysis (Taylor 2014) found no association between vaccines and autism.",
+      "summary": "In Italy, Law 119/2017 makes 10 vaccinations mandatory from 0 to 16 years and provides for an active, free-of-charge but not mandatory offer of 4 others (meningococcus B and C, pneumococcus, rotavirus). A meta-analysis (Taylor 2014) found no association between vaccines and autism.",
       "keywords": [
         "vaccines",
         "vaccinations",
@@ -1439,7 +1435,7 @@
       "research": [
         "A meta-analysis of over 1.2 million children (Taylor 2014) found no association between vaccines and autism.",
         "Law 119/2017 makes 10 vaccinations mandatory from 0 to 16 years in Italy: polio, diphtheria, tetanus, hepatitis B, pertussis, Haemophilus influenzae b, measles, mumps, rubella and chickenpox.",
-        "The National Vaccine Prevention Plan (Piano Nazionale di Prevenzione Vaccinale) in Italy also recommends and offers free of charge other vaccines, such as those against pneumococcus, meningococci and rotavirus."
+        "Law 119/2017 also provides for an active, free-of-charge but not mandatory offer of vaccines against meningococcus B and C, pneumococcus and rotavirus."
       ],
       "tips": [],
       "redFlags": []
@@ -1568,7 +1564,7 @@
     ],
     "it": {
       "title": "Pidocchi: cosa dicono le linee guida",
-      "summary": "I pidocchi sono frequenti a scuola e non sono un segno di scarsa igiene. L'AAP raccomanda di non escludere i bambini dalla scuola. Sul trattamento scegli con pediatra o farmacista.",
+      "summary": "I pidocchi sono relativamente frequenti nei bambini in età scolare e non sono un segno di scarsa igiene. L'AAP raccomanda di non escludere i bambini dalla scuola.",
       "keywords": [
         "pidocchi",
         "lendini",
@@ -1584,22 +1580,21 @@
       ],
       "research": [
         "L'AAP (Nolt 2022) raccomanda di abbandonare le politiche «no-nit», che escludono dalla scuola chi ha lendini, e di non limitare la frequenza scolastica per i pidocchi.",
-        "L'AAP (Nolt 2022) segnala che lo screening dei pidocchi a scuola non è conveniente in termini di costo-efficacia.",
+        "L'AAP (Nolt 2022) segnala che lo screening dei pidocchi a scuola non si è dimostrato costo-efficace e invita a scoraggiare gli screening di routine in classe o in tutta la scuola.",
         "Un'indagine statunitense citata dall'AAP (Nolt 2022) ha trovato pidocchi nell'1,6% dei bambini e lendini nel 3,6%.",
         "Secondo l'AAP (Nolt 2022) è improbabile che le lendini a più di 1 cm dal cuoio capelluto siano vitali.",
-        "L'AAP (Nolt 2022) indica che esistono diversi trattamenti approvati, da scegliere con pediatra o farmacista perché le età d'uso dei prodotti sono diverse; per alcuni è necessario ripetere solo se si vedono ancora pidocchi vivi. Il pettinino a umido è un'opzione con prove limitate. L'AAP sconsiglia i prodotti non approvati."
+        "L'AAP (Nolt 2022) elenca diversi trattamenti approvati, con età minime d'uso diverse a seconda del prodotto; per la permetrina indica di ripetere al 9°–10° giorno se si vedono ancora pidocchi vivi. Sui benefici della rimozione manuale di pidocchi e lendini la letteratura scientifica offre poche informazioni. I prodotti non approvati vanno evitati per mancanza di prove di efficacia."
       ],
       "tips": [
-        "Controlla i capelli con luce buona e un pettinino fitto, soprattutto se il bambino si gratta.",
-        "Se trovi pidocchi vivi, parlane con il pediatra o il farmacista prima di scegliere un trattamento.",
-        "Evita prodotti non approvati o rimedi improvvisati.",
-        "Se informi la scuola o altre famiglie, fallo con discrezione: l'AAP sottolinea la riservatezza per evitare lo stigma.",
+        "Per la diagnosi l'AAP indica che il pettine apposito è più rapido ed efficiente di un pettine normale; l'identificazione a occhio nudo può essere aiutata da una lente d'ingrandimento. Alcuni esperti suggeriscono un lubrificante (acqua, olio o balsamo) per rallentare i pidocchi.",
+        "Evita i prodotti senza approvazione per i pidocchi e non usare mai sulle persone prodotti per animali (AAP).",
+        "L'AAP sottolinea che la riservatezza è importante per ridurre lo stigma sociale.",
         "I pidocchi non sono un segno di scarsa igiene (AAP)."
       ]
     },
     "ru": {
       "title": "Вши: что говорят рекомендации",
-      "summary": "Вши часто встречаются в школе и не признак плохой гигиены. AAP рекомендует не отстранять детей от школы. Способ лечения выбирайте вместе с педиатром или фармацевтом.",
+      "summary": "Вши относительно часто встречаются у детей школьного возраста и не являются признаком плохой гигиены. AAP рекомендует не отстранять детей от школы.",
       "keywords": [
         "вши",
         "гниды",
@@ -1614,22 +1609,21 @@
       ],
       "research": [
         "AAP (Nolt, 2022) рекомендует отказаться от политики «no-nit», при которой детей с гнидами не допускают в школу, и не ограничивать посещение школы из-за вшей.",
-        "AAP (Nolt, 2022) отмечает, что школьный скрининг на вшей неэффективен с точки зрения затрат и результата.",
+        "AAP (Nolt, 2022) отмечает, что школьный скрининг на вшей не доказал экономической эффективности, и призывает отказаться от планового скрининга в классах и школах.",
         "Опрос в США, приведённый AAP (Nolt, 2022), нашёл вшей у 1,6% детей и гниды у 3,6%.",
         "По данным AAP (Nolt, 2022), гниды дальше 1 см от кожи головы вряд ли жизнеспособны.",
-        "AAP (Nolt, 2022) указывает, что существует несколько одобренных средств, которые выбирают вместе с педиатром или фармацевтом, так как возрастные ограничения у продуктов разные; после некоторых повторная обработка нужна, только если снова видны живые вши. Влажное вычёсывание — вариант с ограниченными доказательствами. AAP не рекомендует неодобренные средства."
+        "AAP (Nolt, 2022) перечисляет несколько одобренных средств с разным минимальным возрастом применения; для перметрина указывает повторить обработку на 9–10-й день, если снова видны живые вши. О пользе ручного удаления вшей и гнид в научной литературе мало данных. Неодобренных средств следует избегать из-за отсутствия доказательств эффективности."
       ],
       "tips": [
-        "Осмотрите волосы при хорошем свете частым гребнем, особенно если ребёнок чешется.",
-        "Если нашли живых вшей, обсудите это с педиатром или фармацевтом, прежде чем выбирать средство.",
-        "Избегайте неодобренных средств и самодельных рецептов.",
-        "Если сообщаете школе или другим семьям, делайте это деликатно: AAP подчёркивает важность конфиденциальности, чтобы избежать стигмы.",
+        "Для диагностики AAP указывает, что специальный гребень быстрее и эффективнее обычной расчёски; осмотру невооружённым глазом может помочь лупа. Некоторые эксперты предлагают смазывающее средство (вода, масло или кондиционер), чтобы замедлить движение вшей.",
+        "Избегайте средств, не одобренных для лечения вшей, и никогда не используйте на людях средства для животных (AAP).",
+        "AAP подчёркивает, что конфиденциальность важна, чтобы уменьшить социальную стигму.",
         "Вши не признак плохой гигиены (AAP)."
       ]
     },
     "en": {
       "title": "Head lice: what the guidelines say",
-      "summary": "Head lice are common at school and are not a sign of poor hygiene. The AAP recommends not excluding children from school. For treatment, choose with your pediatrician or pharmacist.",
+      "summary": "Head lice are relatively common in school-aged children and are not a sign of poor hygiene. The AAP recommends not excluding children from school.",
       "keywords": [
         "lice",
         "nits",
@@ -1645,16 +1639,15 @@
       ],
       "research": [
         "The AAP (Nolt 2022) recommends abandoning \"no-nit\" policies, which exclude children with nits from school, and not restricting school attendance because of lice.",
-        "The AAP (Nolt 2022) notes that screening for lice at school is not cost-effective.",
+        "The AAP (Nolt 2022) notes that school lice screening has not been shown to be cost-effective and recommends discouraging routine classroom or schoolwide screening.",
         "A US survey cited by the AAP (Nolt 2022) found lice in 1.6% of children and nits in 3.6%.",
         "According to the AAP (Nolt 2022), nits more than 1 cm from the scalp are unlikely to be viable.",
-        "The AAP (Nolt 2022) indicates that several approved treatments exist, to be chosen with your pediatrician or pharmacist because the ages of use of the products differ; for some, repeating is needed only if live lice are still seen. Wet combing is an option with limited evidence. The AAP advises against unapproved products."
+        "The AAP (Nolt 2022) lists several approved treatments, with different minimum ages depending on the product; for permethrin it advises repeating on day 9–10 if live lice are still seen. There is little peer-reviewed information in the literature on the benefits of manual removal of lice and nits. Unapproved products should be avoided because of lack of evidence of efficacy."
       ],
       "tips": [
-        "Check the hair in good light with a fine-toothed comb, especially if your child is scratching.",
-        "If you find live lice, talk to your pediatrician or pharmacist before choosing a treatment.",
-        "Avoid unapproved products or improvised remedies.",
-        "If you inform the school or other families, do it discreetly: the AAP stresses confidentiality to avoid stigma.",
+        "For diagnosis, the AAP notes that a louse comb is quicker and more efficient than a standard comb; identification with the naked eye can be assisted by handheld magnification. Some experts suggest a lubricant (water, oil or conditioner) to slow the lice down.",
+        "Avoid products not approved for head lice and never use products for animals on people (AAP).",
+        "The AAP stresses that confidentiality is important to minimize social stigma.",
         "Head lice are not a sign of poor hygiene (AAP)."
       ]
     }
@@ -1671,7 +1664,7 @@
     ],
     "it": {
       "title": "Vista: controlli e segnali da non trascurare",
-      "summary": "Il controllo della vista rientra nelle visite pediatriche di routine. Se un controllo non è superato o c'è un'anomalia, il pediatra indirizza allo specialista.",
+      "summary": "Il controllo della vista rientra nelle visite pediatriche di routine. Se un controllo non è superato o c'è un'anomalia, va indicato l'invio allo specialista.",
       "keywords": [
         "vista",
         "occhi",
@@ -1690,28 +1683,28 @@
       "research": [
         "Le società pediatriche e oculistiche statunitensi (AAP, AAPOS, AACO, AAO 2016) raccomandano controlli della vista nelle visite pediatriche di routine.",
         {
-          "t": "Secondo le stesse società (AAP, AAPOS, AACO, AAO 2016) la misura dell'acuità visiva con optotipi è lo standard dai 4 anni ed è più affidabile dai 6.",
+          "t": "Secondo le stesse società (AAP, AAPOS, AACO, AAO 2016) la misura diretta dell'acuità visiva con optotipi adatti all'età può spesso iniziare entro i 4 anni e diventa più affidabile ed efficiente dai 6.",
           "from": 72,
           "to": 144
         },
-        "Le stesse società (AAP, AAPOS, AACO, AAO 2016) indicano di inviare allo specialista se un controllo non è superato o se si trova un'anomalia, e di considerare familiari di primo grado con ambliopia o strabismo."
+        "Le stesse società (AAP, AAPOS, AACO, AAO 2016) indicano di inviare allo specialista se un controllo non è superato o se si trova un'anomalia, e di considerare l'invio dei bambini con familiari di primo grado con ambliopia o strabismo."
       ],
       "tips": [
         "Secondo AAP e società oculistiche, la vista va valutata durante le visite pediatriche di routine.",
-        "Se un controllo non è superato, fissa la visita con lo specialista.",
-        "Segnala al pediatra se in famiglia ci sono casi di strabismo o occhio pigro."
+        "Se un controllo non è superato, le società indicano l'invio a un oculista pediatrico o a un altro specialista della vista adeguatamente formato.",
+        "Avere parenti di primo grado con ambliopia o strabismo è un importante fattore di rischio (AAP 2016)."
       ],
       "redFlags": [
-        "Lacrimazione con fastidio alla luce o cornea opaca o ingrandita: valutazione specialistica tempestiva.",
-        "Palpebra cadente con pupille di dimensioni diverse.",
+        "Lacrimazione con fastidio alla luce, o cornea opaca o ingrandita: invio tempestivo per escludere il glaucoma.",
+        "Palpebra cadente con pupille di dimensioni diverse: invio per possibile malattia neuro-oftalmologica.",
         "Riflesso rosso anomalo.",
-        "Parenti di primo grado con ambliopia o strabismo: parlane con il pediatra.",
+        "Parenti di primo grado con ambliopia o strabismo: le società indicano di considerare l'invio allo specialista, tempestivo se ci sono sintomi o segni.",
         "Un controllo della vista non superato o un'anomalia riscontrata: visita dallo specialista."
       ]
     },
     "ru": {
       "title": "Зрение: проверки и признаки, которые нельзя пропускать",
-      "summary": "Проверка зрения входит в плановые визиты к педиатру. Если проверка не пройдена или найдена аномалия, педиатр направляет к специалисту.",
+      "summary": "Проверка зрения входит в плановые визиты к педиатру. Если проверка не пройдена или найдена аномалия, рекомендуется направление к специалисту.",
       "keywords": [
         "зрение",
         "глаза",
@@ -1730,28 +1723,28 @@
       "research": [
         "Американские педиатрические и офтальмологические общества (AAP, AAPOS, AACO, AAO, 2016) рекомендуют проверять зрение во время плановых визитов к педиатру.",
         {
-          "t": "По данным тех же обществ (AAP, AAPOS, AACO, AAO, 2016), измерение остроты зрения по оптотипам — стандарт с 4 лет и надёжнее с 6.",
+          "t": "По данным тех же обществ (AAP, AAPOS, AACO, AAO, 2016), прямую проверку остроты зрения по оптотипам, подходящим по возрасту, часто можно начинать к 4 годам, а с 6 лет она становится надёжнее и эффективнее.",
           "from": 72,
           "to": 144
         },
-        "Те же общества (AAP, AAPOS, AACO, AAO, 2016) указывают направлять к специалисту, если проверка не пройдена или найдена аномалия, и учитывать родственников первой степени с амблиопией или косоглазием."
+        "Те же общества (AAP, AAPOS, AACO, AAO, 2016) указывают направлять к специалисту, если проверка не пройдена или найдена аномалия, и рассматривать направление детей, у которых есть родственники первой степени с амблиопией или косоглазием."
       ],
       "tips": [
         "По данным AAP и офтальмологических обществ, зрение следует оценивать во время плановых педиатрических осмотров.",
-        "Если проверка не пройдена, назначьте визит к специалисту.",
-        "Сообщите педиатру, если в семье были случаи косоглазия или ленивого глаза."
+        "Если проверка не пройдена, общества указывают направление к детскому офтальмологу или другому специалисту по зрению с соответствующей подготовкой.",
+        "Наличие амблиопии или косоглазия у родственников первой степени — важный фактор риска (AAP, 2016)."
       ],
       "redFlags": [
-        "Слезотечение со светобоязнью или мутная либо увеличенная роговица: своевременная консультация специалиста.",
-        "Опущенное веко и зрачки разного размера.",
+        "Слезотечение со светобоязнью или мутная либо увеличенная роговица: своевременное направление, чтобы исключить глаукому.",
+        "Опущенное веко и зрачки разного размера: направление из-за возможного нейроофтальмологического заболевания.",
         "Изменённый красный рефлекс.",
-        "Родственники первой степени с амблиопией или косоглазием: поговорите с педиатром.",
+        "Родственники первой степени с амблиопией или косоглазием: общества советуют рассмотреть направление к специалисту, срочно — при наличии симптомов или признаков.",
         "Непройденная проверка зрения или найденная аномалия: визит к специалисту."
       ]
     },
     "en": {
       "title": "Vision: checks and signs not to overlook",
-      "summary": "Vision screening is part of routine pediatric visits. If a screening is not passed or an abnormality is found, the pediatrician refers you to a specialist.",
+      "summary": "Vision screening is part of routine pediatric visits. If a screening is not passed or an abnormality is found, referral to a specialist is indicated.",
       "keywords": [
         "vision",
         "eyes",
@@ -1770,22 +1763,22 @@
       "research": [
         "The US pediatric and ophthalmology societies (AAP, AAPOS, AACO, AAO 2016) recommend vision checks at routine pediatric visits.",
         {
-          "t": "According to the same societies (AAP, AAPOS, AACO, AAO 2016), measuring visual acuity with optotypes is the standard from age 4 and is more reliable from age 6.",
+          "t": "According to the same societies (AAP, AAPOS, AACO, AAO 2016), direct visual acuity testing with age-appropriate optotypes can often begin by age 4 and becomes more reliable and efficient from age 6.",
           "from": 72,
           "to": 144
         },
-        "The same societies (AAP, AAPOS, AACO, AAO 2016) indicate referring to a specialist if a screening is not passed or an abnormality is found, and considering first-degree relatives with amblyopia or strabismus."
+        "The same societies (AAP, AAPOS, AACO, AAO 2016) indicate referring to a specialist if a screening is not passed or an abnormality is found, and considering referral of children with first-degree relatives with amblyopia or strabismus."
       ],
       "tips": [
         "According to the AAP and eye-care societies, vision should be assessed during routine pediatric visits.",
-        "If a screening is not passed, schedule the visit with the specialist.",
-        "Tell your pediatrician if there are cases of strabismus or lazy eye in the family."
+        "If a screening is failed, the societies indicate referral to a pediatric ophthalmologist or another appropriately trained eye care specialist.",
+        "Having first-degree relatives with amblyopia or strabismus is an important risk factor (AAP 2016)."
       ],
       "redFlags": [
-        "Tearing with sensitivity to light, or a cloudy or enlarged cornea: prompt specialist evaluation.",
-        "Drooping eyelid with pupils of different sizes.",
+        "Tearing with light sensitivity, or a cloudy or enlarged cornea: timely referral to rule out glaucoma.",
+        "Drooping eyelid with unequal pupils: referral for possible neuro-ophthalmologic disease.",
         "Abnormal red reflex.",
-        "First-degree relatives with amblyopia or strabismus: talk to your pediatrician.",
+        "First-degree relatives with amblyopia or strabismus: the societies advise considering specialist referral, promptly if symptoms or signs are present.",
         "Failed vision screening or an abnormality found: see the specialist."
       ]
     }
@@ -1803,7 +1796,7 @@
     ],
     "it": {
       "title": "Mal di testa nei bambini: segnali da non trascurare",
-      "summary": "Il mal di testa è comune nei bambini. Le linee guida NICE elencano però alcuni segnali per cui chiedere subito una valutazione medica. Parlane con il pediatra.",
+      "summary": "Lo standard di qualità NICE QS198 elenca i segnali per cui un bambino sotto i 12 anni con mal di testa va inviato subito a una valutazione neurologica.",
       "keywords": [
         "mal di testa",
         "cefalea",
@@ -1819,31 +1812,28 @@
         "trauma cranico"
       ],
       "research": [
-        "Il NICE (QS198) elenca i segnali per cui un bambino sotto i 12 anni con mal di testa va inviato subito a valutazione: cefalea che lo sveglia dal sonno, presente al risveglio, che peggiora progressivamente, scatenata o peggiorata da tosse, starnuto o dal chinarsi, con febbre e segni di meningismo, con vomito, difficoltà di equilibrio, di coordinazione o nel parlare (atassia), alterazione della coscienza o letargia, entro 5 giorni da un trauma cranico, con strabismo o mancata deviazione dello sguardo verso l'alto.",
-        "Le linee guida AAN/AHS sul trattamento dell'emicrania in bambini e adolescenti (Oskoui 2019) indicano che i comuni antidolorifici hanno prove di efficacia nei bambini, che conviene trattare presto durante l'attacco e che servono indicazioni sui fattori scatenanti e sull'evitare l'uso eccessivo di farmaci."
+        "Il NICE (QS198) indica che un bambino sotto i 12 anni con mal di testa e segnali d'allarme va inviato subito a una valutazione neurologica: cefalea che lo sveglia di notte, presente al risveglio del mattino, che peggiora progressivamente, scatenata o peggiorata da tosse, starnuto o dal chinarsi, con febbre e segni di meningismo, con vomito, con atassia (disturbi di coordinazione, equilibrio e linguaggio), con alterazione della coscienza o letargia persistente, entro 5 giorni da un trauma cranico, con strabismo o mancata deviazione dello sguardo verso l'alto.",
+        "Le linee guida AAN/AHS sul trattamento acuto dell'emicrania in bambini e adolescenti (Oskoui 2019) riportano prove di efficacia per ibuprofene e paracetamolo, sottolineano l'importanza del trattamento precoce e indicano di dare consigli sui fattori di stile di vita che peggiorano l'emicrania, compreso evitare i fattori scatenanti, e sull'uso eccessivo di farmaci."
       ],
-      "tips": [
-        "Per i farmaci chiedi al pediatra quale usare e come: qui non diamo indicazioni.",
-        "Evita di ricorrere ai farmaci troppo spesso: parlane con il pediatra se servono di frequente."
-      ],
+      "tips": [],
       "redFlags": [
-        "Bisogno di antidolorifici molto spesso: parlane con il pediatra."
+        "Mal di testa con segnali d'allarme (NICE QS198): invio immediato a una valutazione neurologica."
       ],
       "urgent": [
-        "Il mal di testa lo sveglia dal sonno o è presente al risveglio.",
+        "Il mal di testa lo sveglia di notte o è presente al risveglio del mattino.",
         "Il mal di testa peggiora progressivamente.",
         "Compare o peggiora con tosse, starnuto o quando si china.",
-        "Febbre con rigidità del collo o altri segni di meningismo.",
+        "Febbre con segni di meningismo.",
         "Vomito insieme al mal di testa.",
         "Difficoltà di equilibrio, di coordinazione o nel parlare (atassia).",
-        "Alterazione della coscienza o insolita sonnolenza (letargia).",
+        "Alterazione della coscienza o letargia persistente.",
         "Mal di testa entro 5 giorni da un colpo alla testa.",
         "Strabismo o incapacità di guardare verso l'alto."
       ]
     },
     "ru": {
       "title": "Головная боль у детей: признаки, которые нельзя пропускать",
-      "summary": "Головная боль у детей встречается часто. Однако рекомендации NICE перечисляют признаки, при которых нужно сразу обратиться к врачу. Поговорите с педиатром.",
+      "summary": "Стандарт качества NICE QS198 перечисляет признаки, при которых ребёнка младше 12 лет с головной болью нужно сразу направить на неврологическую оценку.",
       "keywords": [
         "головная боль",
         "мигрень",
@@ -1858,31 +1848,28 @@
         "травма головы"
       ],
       "research": [
-        "NICE (QS198) перечисляет признаки, при которых ребёнка младше 12 лет с головной болью нужно сразу направить на оценку: боль будит ребёнка ото сна, присутствует при пробуждении, постепенно усиливается, возникает или усиливается от кашля, чихания или наклона, сопровождается температурой и признаками менингизма, рвотой, нарушением равновесия, координации или речи (атаксией), нарушением сознания или вялостью, появилась в течение 5 дней после травмы головы, сопровождается косоглазием или невозможностью взгляда вверх.",
-        "Рекомендации AAN/AHS по лечению мигрени у детей и подростков (Oskoui, 2019) указывают, что у распространённых обезболивающих есть доказательства эффективности у детей, что лечить лучше рано, во время приступа, и что нужны рекомендации по провоцирующим факторам и по недопущению чрезмерного применения лекарств."
+        "NICE (QS198): ребёнка младше 12 лет с головной болью и тревожными признаками нужно сразу направить на неврологическую оценку: боль будит его ночью, есть при утреннем пробуждении, постепенно усиливается, возникает или усиливается от кашля, чихания или наклона, сопровождается температурой и признаками менингизма, рвотой, атаксией (нарушения координации, равновесия и речи), нарушением сознания или стойкой вялостью, появилась в течение 5 дней после травмы головы, сопровождается косоглазием или невозможностью взгляда вверх.",
+        "Рекомендации AAN/AHS по неотложному лечению мигрени у детей и подростков (Oskoui, 2019) приводят доказательства эффективности ибупрофена и парацетамола, подчёркивают важность раннего лечения и указывают на необходимость консультировать по факторам образа жизни, усиливающим мигрень, включая избегание провоцирующих факторов, и по чрезмерному применению лекарств."
       ],
-      "tips": [
-        "По поводу лекарств спросите педиатра, что и как использовать: здесь мы не даём указаний.",
-        "Не прибегайте к лекарствам слишком часто: поговорите с педиатром, если они нужны часто."
-      ],
+      "tips": [],
       "redFlags": [
-        "Очень частая потребность в обезболивающих: поговорите с педиатром."
+        "Головная боль с тревожными признаками (NICE QS198): немедленное направление на неврологическую оценку."
       ],
       "urgent": [
-        "Головная боль будит ребёнка ото сна или есть при пробуждении.",
+        "Головная боль будит ребёнка ночью или есть при утреннем пробуждении.",
         "Головная боль постепенно усиливается.",
         "Появляется или усиливается от кашля, чихания или наклона.",
-        "Температура с ригидностью шеи или другими признаками менингизма.",
+        "Температура с признаками менингизма.",
         "Рвота вместе с головной болью.",
         "Нарушение равновесия, координации или речи (атаксия).",
-        "Нарушение сознания или необычная сонливость (вялость).",
+        "Нарушение сознания или стойкая вялость.",
         "Головная боль в течение 5 дней после удара по голове.",
         "Косоглазие или невозможность смотреть вверх."
       ]
     },
     "en": {
       "title": "Headache in children: signs not to overlook",
-      "summary": "Headache is common in children. The NICE guideline, however, lists some signs for which you should seek medical evaluation right away. Talk to your pediatrician.",
+      "summary": "The NICE quality standard QS198 lists the signs for which a child under 12 with a headache should be referred immediately for neurological assessment.",
       "keywords": [
         "headache",
         "head pain",
@@ -1898,24 +1885,21 @@
         "head injury"
       ],
       "research": [
-        "NICE (QS198) lists the signs for which a child under 12 with a headache should be referred for immediate evaluation: headache that wakes them from sleep, present on waking, progressively worsening, triggered or worsened by coughing, sneezing or bending over, with fever and signs of meningism, with vomiting, difficulty with balance, coordination or speech (ataxia), altered consciousness or lethargy, within 5 days of a head injury, with strabismus or failure of upward gaze.",
-        "The AAN/AHS guidelines on migraine treatment in children and adolescents (Oskoui 2019) indicate that common pain relievers have evidence of effectiveness in children, that it is best to treat early during the attack, and that guidance is needed on triggers and on avoiding medication overuse."
+        "NICE (QS198): a child under 12 with headache and red flag symptoms should be referred immediately for neurological assessment: headache that wakes them at night, present on waking in the morning, progressively worsening, triggered or aggravated by coughing, sneezing or bending down, with fever and features of meningism, with vomiting, with ataxia (problems with coordination, balance and speech), with change in conscious level or pervasive lethargy, within 5 days of a head injury, with squint or failure of upward gaze.",
+        "The AAN/AHS guideline on acute treatment of migraine in children and adolescents (Oskoui 2019) reports evidence of efficacy for ibuprofen and acetaminophen, stresses the importance of early treatment, and calls for counseling on lifestyle factors that can worsen migraine, including trigger avoidance, and on medication overuse."
       ],
-      "tips": [
-        "For medicines ask your pediatrician which to use and how: we give no guidance here.",
-        "Avoid turning to medicines too often: talk to your pediatrician if they are needed frequently."
-      ],
+      "tips": [],
       "redFlags": [
-        "Needing pain relievers very often: talk to your pediatrician."
+        "Headache with red flag symptoms (NICE QS198): immediate referral for neurological assessment."
       ],
       "urgent": [
-        "The headache wakes your child from sleep or is present on waking.",
+        "The headache wakes your child at night or is present on waking in the morning.",
         "The headache gets progressively worse.",
         "It appears or gets worse with coughing, sneezing or bending over.",
-        "Fever with a stiff neck or other signs of meningism.",
+        "Fever with features of meningism.",
         "Vomiting together with the headache.",
         "Difficulty with balance, coordination or speech (ataxia).",
-        "Altered consciousness or unusual sleepiness (lethargy).",
+        "Change in conscious level or pervasive lethargy.",
         "Headache within 5 days of a blow to the head.",
         "Strabismus or inability to look upward."
       ]
@@ -1953,21 +1937,15 @@
         "Una revisione Cochrane (Ahovuo-Saloranta 2017) su bambini di 5-10 anni: i sigillanti in resina sui primi molari permanenti, rispetto a nessun sigillante, riducono la carie a 24 mesi (OR 0,12; IC 0,08-0,19; 7 studi; certezza moderata).",
         "Nella stessa revisione (Ahovuo-Saloranta 2017) a 48-54 mesi l'OR è 0,21 (IC 0,16-0,28).",
         {
-          "t": "Le linee guida EAPD (Toumba 2019) per chi ha più di 6 anni indicano dentifricio con 1450 ppm di fluoro, due volte al giorno, in quantità di 0,5-1 g (fino a coprire tutta la testina dello spazzolino).",
-          "from": 72,
-          "to": 144
-        },
-        {
-          "t": "Le stesse linee guida EAPD (Toumba 2019) indicano di aiutare o supervisionare il lavaggio fino ad almeno 7 anni e di evitare di sciacquare con molta acqua dopo il lavaggio.",
+          "t": "Le linee guida EAPD (Toumba 2019) indicano di aiutare o supervisionare il lavaggio fino ad almeno 7 anni e di evitare di sciacquare con molta acqua dopo il lavaggio.",
           "from": 72,
           "to": 144
         }
       ],
       "tips": [
         "Lava i denti due volte al giorno con dentifricio al fluoro.",
-        "Controlla il lavaggio finché non ha almeno 7 anni.",
+        "Aiuta o supervisiona il lavaggio almeno fino ai 7 anni.",
         "Dopo il lavaggio, niente risciacqui abbondanti con acqua.",
-        "Chiedi al dentista se i primi molari permanenti possono essere sigillati.",
         "Per approfondire consulta la revisione Cochrane e le linee guida EAPD."
       ]
     },
@@ -1992,21 +1970,15 @@
         "Кокрейновский обзор (Ahovuo-Saloranta, 2017) на детях 5-10 лет: герметики на основе смолы на первых постоянных молярах по сравнению с их отсутствием снижают кариес через 24 месяца (OR 0,12; ДИ 0,08-0,19; 7 исследований; умеренная достоверность).",
         "В том же обзоре (Ahovuo-Saloranta, 2017) через 48-54 месяца OR равен 0,21 (ДИ 0,16-0,28).",
         {
-          "t": "Руководство EAPD (Toumba, 2019) для детей старше 6 лет указывает зубную пасту с 1450 ppm фтора два раза в день в количестве 0,5-1 г (вплоть до всей длины щетинок).",
-          "from": 72,
-          "to": 144
-        },
-        {
-          "t": "То же руководство EAPD (Toumba, 2019) советует помогать ребёнку чистить зубы или присматривать за чисткой как минимум до 7 лет и не полоскать рот большим количеством воды после чистки.",
+          "t": "Руководство EAPD (Toumba, 2019) советует помогать ребёнку чистить зубы или присматривать за чисткой как минимум до 7 лет и не полоскать рот большим количеством воды после чистки.",
           "from": 72,
           "to": 144
         }
       ],
       "tips": [
         "Чистите зубы два раза в день зубной пастой с фтором.",
-        "Следите за чисткой, пока ребёнку не исполнится хотя бы 7 лет.",
+        "Помогайте чистить зубы или присматривайте за чисткой как минимум до 7 лет.",
         "После чистки пусть ребёнок не полощет рот большим количеством воды.",
-        "Спросите стоматолога, можно ли загерметизировать первые постоянные моляры.",
         "Чтобы узнать больше, прочитайте обзор Cochrane и руководство EAPD."
       ]
     },
@@ -2031,21 +2003,15 @@
         "A Cochrane review (Ahovuo-Saloranta 2017) in children aged 5–10: resin sealants on the first permanent molars, compared with no sealant, reduce cavities at 24 months (OR 0.12; 95% CI 0.08–0.19; 7 studies; moderate certainty).",
         "In the same review (Ahovuo-Saloranta 2017), at 48–54 months the OR is 0.21 (95% CI 0.16–0.28).",
         {
-          "t": "The EAPD guideline (Toumba 2019) for those over 6 years indicates toothpaste with 1450 ppm fluoride, twice a day, in an amount of 0.5–1 g (enough to cover the whole head of the toothbrush).",
-          "from": 72,
-          "to": 144
-        },
-        {
-          "t": "The same EAPD guideline (Toumba 2019) indicates helping or supervising brushing until at least age 7 and avoiding rinsing with lots of water after brushing.",
+          "t": "The EAPD guideline (Toumba 2019) indicates helping or supervising brushing until at least age 7 and avoiding rinsing with lots of water after brushing.",
           "from": 72,
           "to": 144
         }
       ],
       "tips": [
         "Brush teeth twice a day with fluoride toothpaste.",
-        "Supervise brushing until your child is at least 7.",
+        "Assist or supervise brushing until at least age 7.",
         "After brushing, avoid rinsing with lots of water.",
-        "Ask the dentist whether the first permanent molars can be sealed.",
         "To learn more, consult the Cochrane review and the EAPD guideline."
       ]
     }

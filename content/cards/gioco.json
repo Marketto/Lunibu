@@ -239,7 +239,8 @@
       "B27",
       "A3",
       "D3",
-      "D4"
+      "D4",
+      "B27b"
     ],
     "it": {
       "title": "Il potere del gioco",
@@ -258,7 +259,7 @@
         "attività fisica"
       ],
       "research": [
-        "Il report AAP \"The Power of Play\" (Yogman 2018) descrive il gioco come essenziale per lo sviluppo delle funzioni esecutive, del linguaggio e delle abilità sociali, e per ridurre lo stress.",
+        "Il report AAP \"The Power of Play\" (Yogman 2018) afferma che il gioco non è frivolo: migliora la struttura e la funzione del cervello e promuove le funzioni esecutive.",
         {
           "t": "L'OMS (2019) raccomanda per i bimbi di 1–2 anni almeno 180 minuti al giorno di attività fisica di qualsiasi intensità.",
           "from": 12,
@@ -276,11 +277,15 @@
         }
       ],
       "tips": [
-        "Oggetti semplici ed economici: blocchi, contenitori vuoti, cucchiai di legno, incastri e puzzle (AAP).",
+        {
+          "t": "1–3 anni: blocchi, contenitori vuoti, cucchiai di legno, incastri e puzzle; oggetti semplici ed economici sono tra i modi migliori per sostenere la creatività (AAP).",
+          "from": 12,
+          "to": 36
+        },
         {
           "t": "1–3 anni: offri occasioni di gioco del far finta (AAP).",
           "from": 12,
-          "to": 48
+          "to": 36
         }
       ]
     },
@@ -301,7 +306,7 @@
         "физическая активность"
       ],
       "research": [
-        "Отчёт AAP «The Power of Play» (Yogman, 2018) называет игру необходимой для развития исполнительных функций, речи и социальных навыков, а также для снижения стресса.",
+        "Отчёт AAP «The Power of Play» (Yogman, 2018) утверждает, что игра — не пустое занятие: она улучшает структуру и функции мозга и способствует развитию исполнительных функций.",
         {
           "t": "ВОЗ (2019) рекомендует детям 1–2 лет не меньше 180 минут физической активности любой интенсивности в день.",
           "from": 12,
@@ -319,11 +324,15 @@
         }
       ],
       "tips": [
-        "Простые недорогие предметы: кубики, пустые ёмкости, деревянные ложки, сортеры и пазлы (AAP).",
+        {
+          "t": "1–3 года: кубики, пустые ёмкости, деревянные ложки, сортеры и пазлы; простые недорогие предметы — одни из лучших способов поддержать творчество (AAP).",
+          "from": 12,
+          "to": 36
+        },
         {
           "t": "1–3 года: предоставляйте возможности для игры «понарошку» (AAP).",
           "from": 12,
-          "to": 48
+          "to": 36
         }
       ]
     },
@@ -344,7 +353,7 @@
         "physical activity"
       ],
       "research": [
-        "The AAP report \"The Power of Play\" (Yogman 2018) describes play as essential for the development of executive functions, language and social skills, and for reducing stress.",
+        "The AAP report \"The Power of Play\" (Yogman 2018) states that play is not frivolous: it enhances brain structure and function and promotes executive function.",
         {
           "t": "The WHO (2019) recommends at least 180 minutes a day of physical activity of any intensity for 1–2-year-olds.",
           "from": 12,
@@ -362,11 +371,15 @@
         }
       ],
       "tips": [
-        "Simple, inexpensive objects: blocks, empty containers, wooden spoons, shape sorters and puzzles (AAP).",
+        {
+          "t": "Ages 1–3: blocks, empty containers, wooden spoons, shape sorters and puzzles; simple, inexpensive objects are among the best ways to support creativity (AAP).",
+          "from": 12,
+          "to": 36
+        },
         {
           "t": "Ages 1–3 years: offer opportunities for pretend play (AAP).",
           "from": 12,
-          "to": 48
+          "to": 36
         }
       ]
     }
@@ -493,11 +506,12 @@
       "T6",
       "T6b",
       "T6c",
-      "T8",
       "T12",
       "A3",
       "T3",
-      "T4"
+      "T4",
+      "B27b",
+      "T8b"
     ],
     "it": {
       "title": "Giochi sì e giochi no: 0–12 mesi",
@@ -514,7 +528,7 @@
         "giochi primo anno"
       ],
       "research": [
-        "L'AAP indica per il primo anno sorrisi, cucù e un ambiente sicuro per esplorare.",
+        "L'AAP suggerisce nei primi 6 mesi di rispondere ai sorrisi e imitare i versi del bambino, e tra 7 e 12 mesi di giocare a cucù.",
         "L'AAP (Healey 2019) ricorda che i giocattoli servono soprattutto a giocare insieme: quelli elettronici da soli non danno l'interazione di cui il bambino ha bisogno."
       ],
       "tips": [
@@ -552,10 +566,10 @@
           "src": "T6"
         },
         {
-          "t": "Giostrine e palestrine tese sul lettino, dopo i 5 mesi",
+          "t": "Giostrine e palestrine tese sul lettino: da 5 mesi, o prima se si spinge su mani e ginocchia",
           "v": "no",
-          "why": "Rischio di strangolamento: vanno tolte quando il bimbo si spinge su mani e ginocchia o a 5 mesi.",
-          "src": "T8",
+          "why": "Rischio di strangolamento con le palestrine tese sul lettino: la CPSC indica di togliere palestrine e giostrine a 5 mesi o quando il bimbo inizia a spingersi su mani e ginocchia, se avviene prima.",
+          "src": "T8b",
           "from": 4,
           "to": 12
         },
@@ -594,7 +608,7 @@
         "игрушки первого года"
       ],
       "research": [
-        "Для первого года AAP указывает улыбки, «ку-ку» и безопасную среду для исследования.",
+        "AAP советует в первые 6 месяцев отвечать на улыбки и повторять звуки малыша, а в 7–12 месяцев играть в «ку-ку».",
         "AAP (Healey, 2019): игрушки нужны прежде всего для совместной игры; электронные сами по себе не дают нужного ребёнку общения."
       ],
       "tips": [
@@ -632,10 +646,10 @@
           "src": "T6"
         },
         {
-          "t": "Мобили и растяжки над кроваткой после 5 месяцев",
+          "t": "Мобили и растяжки над кроваткой: с 5 месяцев или раньше, если малыш приподнимается на руках и коленях",
           "v": "no",
-          "why": "Риск удушения: убрать, когда малыш встаёт на четвереньки, или в 5 месяцев.",
-          "src": "T8",
+          "why": "Риск удушения растяжками над кроваткой: CPSC советует убрать растяжки и мобили в 5 месяцев или когда малыш начинает приподниматься на руках и коленях, если это происходит раньше.",
+          "src": "T8b",
           "from": 4,
           "to": 12
         },
@@ -674,7 +688,7 @@
         "first year toys"
       ],
       "research": [
-        "For the first year, the AAP indicates smiles, peekaboo and a safe environment to explore.",
+        "The AAP suggests responding to smiles and imitating your baby's sounds in the first 6 months, and playing peekaboo at 7–12 months.",
         "The AAP (Healey 2019) reminds us that toys are mainly for playing together: electronic toys alone don't give the interaction a child needs."
       ],
       "tips": [
@@ -712,10 +726,10 @@
           "src": "T6"
         },
         {
-          "t": "Mobiles and crib gyms strung over the crib, after 5 months",
+          "t": "Mobiles and crib gyms strung over the crib: from 5 months, or earlier if baby pushes up on hands and knees",
           "v": "no",
-          "why": "Strangulation risk: they should be removed when the baby pushes up on hands and knees, or at 5 months.",
-          "src": "T8",
+          "why": "Strangulation risk from crib gyms strung across the crib: the CPSC advises removing crib gyms and mobiles at 5 months or when the baby starts to push up on hands and knees, whichever comes first.",
+          "src": "T8b",
           "from": 4,
           "to": 12
         },
@@ -754,10 +768,10 @@
       "T3",
       "T3b",
       "T4",
-      "T7",
       "T10",
       "T12",
-      "B25"
+      "B25",
+      "B27b"
     ],
     "it": {
       "title": "Giochi sì e giochi no: 1–3 anni",
@@ -771,11 +785,10 @@
         "far finta",
         "tablet",
         "giochi da evitare",
-        "perline",
         "calamite"
       ],
       "research": [
-        "L'AAP (Yogman 2018) consiglia per 1–3 anni cubi, contenitori, cucchiai di legno, puzzle e occasioni di far finta.",
+        "L'AAP (HealthyChildren, Yogman 2023) consiglia per 1–3 anni cubi, contenitori, cucchiai di legno, puzzle e occasioni di far finta.",
         "In uno studio (Dauch 2018) bimbi di 18–30 mesi con 4 giochi giocavano più a lungo con ciascuno e in modi più vari che con 16."
       ],
       "tips": [
@@ -789,16 +802,16 @@
           "src": "B27"
         },
         {
-          "t": "Giochi di finzione: cucina, bambole, telefono finto",
+          "t": "Giochi di finzione",
           "v": "si",
-          "why": "Il gioco simbolico (una banana diventa un telefono) sviluppa linguaggio e immaginazione.",
-          "src": "B27"
+          "why": "L'AAP consiglia a 1–3 anni occasioni di gioco del far finta, per esempio fingere di bere da una tazza vuota, o giocattoli che permettono di fare finta.",
+          "src": "B27b"
         },
         {
-          "t": "Palla, spingere e tirare, giochi di movimento",
+          "t": "Giochi di movimento: camminare, saltare, stare su una gamba",
           "v": "si",
-          "why": "Correre, arrampicarsi e la lotta per gioco crescono con il camminare.",
-          "src": "B27"
+          "why": "L'AAP suggerisce a 1–3 anni di aiutarlo a esplorare il corpo con movimenti diversi, per esempio camminare, saltare e stare su una gamba sola.",
+          "src": "B27b"
         },
         {
           "t": "Libri da sfogliare insieme",
@@ -834,16 +847,10 @@
           "src": "T2"
         },
         {
-          "t": "Calamite piccole e potenti, giochi magnetici con pezzi staccabili",
+          "t": "Calamite potenti",
           "v": "no",
-          "why": "Se ne ingerisce più di una possono attrarsi attraverso l'intestino e causare lesioni gravi.",
+          "why": "L'ingestione di calamite è associata a malattia grave e morte, soprattutto se il bambino ne ingoia più di una in momenti diversi o insieme ad altri oggetti metallici, in particolare batterie a bottone; le calamite 'terre rare', più potenti, possono avere esiti peggiori (ESPGHAN 2023).",
           "src": "T3b"
-        },
-        {
-          "t": "Perline d'acqua (water beads)",
-          "v": "no",
-          "why": "Se ingerite si gonfiano e possono bloccare l'intestino.",
-          "src": "T7"
         },
         {
           "t": "Palloncini sgonfi o scoppiati",
@@ -865,11 +872,10 @@
         "игра понарошку",
         "планшет",
         "опасные игрушки",
-        "бусины",
         "магниты"
       ],
       "research": [
-        "AAP (Yogman, 2018) советует в 1–3 года кубики, контейнеры, деревянные ложки, пазлы и возможность играть понарошку.",
+        "AAP (HealthyChildren, Yogman, 2023) советует в 1–3 года кубики, контейнеры, деревянные ложки, пазлы и возможность играть понарошку.",
         "В одном исследовании (Dauch, 2018) дети 18–30 месяцев с 4 игрушками играли с каждой дольше и более разнообразно, чем с 16."
       ],
       "tips": [
@@ -883,16 +889,16 @@
           "src": "B27"
         },
         {
-          "t": "Игры понарошку: кухня, куклы, игрушечный телефон",
+          "t": "Игры понарошку",
           "v": "si",
-          "why": "Символическая игра (банан становится телефоном) развивает речь и воображение.",
-          "src": "B27"
+          "why": "AAP советует в 1–3 года давать возможность играть понарошку, например делать вид, что пьёшь из пустой чашки, или предлагать игрушки для игры понарошку.",
+          "src": "B27b"
         },
         {
-          "t": "Мяч, каталки, подвижные игры",
+          "t": "Подвижные игры: ходить, прыгать, стоять на одной ноге",
           "v": "si",
-          "why": "Бег, лазание и игровая возня развиваются вместе с ходьбой.",
-          "src": "B27"
+          "why": "AAP советует в 1–3 года помогать ребёнку исследовать своё тело через разные движения, например ходить, прыгать и стоять на одной ноге.",
+          "src": "B27b"
         },
         {
           "t": "Книжки, чтобы листать вместе",
@@ -928,16 +934,10 @@
           "src": "T2"
         },
         {
-          "t": "Маленькие сильные магниты, магнитные игрушки со съёмными деталями",
+          "t": "Сильные магниты",
           "v": "no",
-          "why": "Если проглотить несколько, они могут притягиваться через стенки кишечника и вызвать тяжёлые повреждения.",
+          "why": "Проглатывание магнитов связано с тяжёлыми осложнениями и смертью, особенно если ребёнок проглатывает несколько магнитов в разное время или вместе с другими металлическими предметами, особенно батарейками-таблетками; более сильные редкоземельные магниты могут приводить к худшим исходам (ESPGHAN, 2023).",
           "src": "T3b"
-        },
-        {
-          "t": "Гидрогелевые шарики (орбизы)",
-          "v": "no",
-          "why": "При проглатывании набухают и могут закупорить кишечник.",
-          "src": "T7"
         },
         {
           "t": "Ненадутые или лопнувшие шарики",
@@ -959,11 +959,10 @@
         "pretend play",
         "tablet",
         "toys to avoid",
-        "beads",
         "magnets"
       ],
       "research": [
-        "The AAP (Yogman 2018) suggests for 1–3 years blocks, containers, wooden spoons, puzzles and chances to pretend.",
+        "The AAP (HealthyChildren, Yogman 2023) suggests for 1–3 years blocks, containers, wooden spoons, puzzles and chances to pretend.",
         "In one study (Dauch 2018), children aged 18–30 months with 4 toys played longer with each one and in more varied ways than with 16."
       ],
       "tips": [
@@ -977,16 +976,16 @@
           "src": "B27"
         },
         {
-          "t": "Pretend play: kitchen, dolls, toy phone",
+          "t": "Pretend play",
           "v": "si",
-          "why": "Symbolic play (a banana becomes a phone) develops language and imagination.",
-          "src": "B27"
+          "why": "The AAP suggests offering chances for make-believe play at ages 1–3, for example pretending to drink from an empty cup, or toys that allow pretend play.",
+          "src": "B27b"
         },
         {
-          "t": "Ball, pushing and pulling, movement games",
+          "t": "Movement games: walking, jumping, standing on one leg",
           "v": "si",
-          "why": "Running, climbing and rough-and-tumble play grow with walking.",
-          "src": "B27"
+          "why": "The AAP suggests helping children aged 1–3 explore their body through different movements, such as walking, jumping and standing on one leg.",
+          "src": "B27b"
         },
         {
           "t": "Books to look through together",
@@ -1022,16 +1021,10 @@
           "src": "T2"
         },
         {
-          "t": "Small, powerful magnets, magnetic toys with detachable pieces",
+          "t": "Powerful magnets",
           "v": "no",
-          "why": "If more than one is swallowed they can attract each other through the intestine and cause serious injuries.",
+          "why": "Magnet ingestion is associated with serious illness and death, especially when several magnets are swallowed at different times or together with other metal objects, especially button batteries; stronger rare-earth magnets may have worse outcomes (ESPGHAN 2023).",
           "src": "T3b"
-        },
-        {
-          "t": "Water beads",
-          "v": "no",
-          "why": "If swallowed they swell and can block the intestine.",
-          "src": "T7"
         },
         {
           "t": "Uninflated or burst balloons",
@@ -1056,9 +1049,9 @@
       "T1",
       "T5",
       "T3b",
-      "T7",
       "T4",
-      "D12"
+      "D12",
+      "B27b"
     ],
     "it": {
       "title": "Giochi sì e giochi no: 3–6 anni",
@@ -1075,7 +1068,7 @@
         "giochi da evitare"
       ],
       "research": [
-        "L'AAP (Yogman 2018) consiglia tra 4 e 6 anni tempo e spazio per inventare scene e ruoli, giocare con gli amici e all'aperto.",
+        "L'AAP (HealthyChildren, Yogman 2023) consiglia tra 4 e 6 anni tempo e spazio per inventare scene e ruoli e per giocare con gli amici.",
         "Una revisione sistematica (Brussoni 2015, 3–12 anni) trova effetti complessivamente positivi del gioco rischioso all'aperto, soprattutto sull'attività fisica, ma anche su salute sociale e comportamento; prove da molto deboli a moderate."
       ],
       "tips": [
@@ -1085,8 +1078,10 @@
         {
           "t": "Travestimenti, pupazzi, teatrini, giochi di ruolo",
           "v": "si",
-          "why": "Il far finta permette di sperimentare ruoli sociali e imparare a cooperare; favorisce creatività, negoziazione e linguaggio (AAP).",
-          "src": "B27"
+          "why": "Il far finta permette di sperimentare ruoli sociali e imparare a cooperare; sviluppa capacità di negoziazione e di comunicazione (AAP).",
+          "src": "B27b",
+          "from": 48,
+          "to": 72
         },
         {
           "t": "Gioco all'aperto: correre, arrampicarsi, esplorare",
@@ -1115,16 +1110,10 @@
           "src": "T5"
         },
         {
-          "t": "Calamite potenti e piccole (anche nei set da costruzione per grandi)",
+          "t": "Calamite potenti",
           "v": "no",
-          "why": "L'ingestione di più calamite può causare perforazioni intestinali.",
+          "why": "L'ingestione di calamite è associata a malattia grave e morte, soprattutto se il bambino ne ingoia più di una in momenti diversi o insieme ad altri oggetti metallici, in particolare batterie a bottone; le calamite 'terre rare', più potenti, possono avere esiti peggiori (ESPGHAN 2023).",
           "src": "T3b"
-        },
-        {
-          "t": "Perline d'acqua (water beads)",
-          "v": "no",
-          "why": "Una volta ingerite si gonfiano e possono causare un'occlusione intestinale.",
-          "src": "T7"
         },
         {
           "t": "Palloncini sgonfi senza un adulto",
@@ -1149,7 +1138,7 @@
         "опасные игрушки"
       ],
       "research": [
-        "AAP (Yogman, 2018) советует в 4–6 лет время и место, чтобы придумывать сцены и роли, играть с друзьями и на улице.",
+        "AAP (HealthyChildren, Yogman, 2023) советует в 4–6 лет время и место, чтобы придумывать сцены и роли и играть с друзьями.",
         "Систематический обзор (Brussoni, 2015, 3–12 лет) выявил в целом положительное влияние рискованной игры на улице, прежде всего на физическую активность, а также на социальное здоровье и поведение; доказательства от очень низкого до умеренного качества."
       ],
       "tips": [
@@ -1159,8 +1148,10 @@
         {
           "t": "Переодевания, куклы, кукольный театр, ролевые игры",
           "v": "si",
-          "why": "Игра «понарошку» позволяет пробовать социальные роли и учиться сотрудничать; она поддерживает творчество, умение договариваться и речь (AAP).",
-          "src": "B27"
+          "why": "Игра «понарошку» позволяет пробовать социальные роли и учиться сотрудничать; развивает навыки переговоров и общения (AAP).",
+          "src": "B27b",
+          "from": 48,
+          "to": 72
         },
         {
           "t": "Игры на улице: бегать, лазать, исследовать",
@@ -1189,16 +1180,10 @@
           "src": "T5"
         },
         {
-          "t": "Сильные маленькие магниты (в том числе в конструкторах для старших)",
+          "t": "Сильные магниты",
           "v": "no",
-          "why": "Проглатывание нескольких магнитов может вызвать перфорацию кишечника.",
+          "why": "Проглатывание магнитов связано с тяжёлыми осложнениями и смертью, особенно если ребёнок проглатывает несколько магнитов в разное время или вместе с другими металлическими предметами, особенно батарейками-таблетками; более сильные редкоземельные магниты могут приводить к худшим исходам (ESPGHAN, 2023).",
           "src": "T3b"
-        },
-        {
-          "t": "Гидрогелевые шарики (орбизы)",
-          "v": "no",
-          "why": "Проглоченные, они набухают и могут вызвать кишечную непроходимость.",
-          "src": "T7"
         },
         {
           "t": "Ненадутые шарики без взрослого",
@@ -1223,7 +1208,7 @@
         "toys to avoid"
       ],
       "research": [
-        "For ages 4–6, the AAP (Yogman 2018) suggests time and space to invent scenes and roles, play with friends and play outdoors.",
+        "For ages 4–6, the AAP (HealthyChildren, Yogman 2023) suggests time and space to invent scenes and roles and to play with friends.",
         "A systematic review (Brussoni 2015, ages 3–12) finds overall positive effects of risky outdoor play, mostly on physical activity but also on social health and behavior; very low- to moderate-quality evidence."
       ],
       "tips": [
@@ -1233,8 +1218,10 @@
         {
           "t": "Dress-up, puppets, puppet theaters, role-play",
           "v": "si",
-          "why": "Pretend play lets children try out social roles and learn to cooperate; it supports creativity, negotiation and language (AAP).",
-          "src": "B27"
+          "why": "Pretend play lets children try out social roles and learn to cooperate; it builds negotiation and communication skills (AAP).",
+          "src": "B27b",
+          "from": 48,
+          "to": 72
         },
         {
           "t": "Outdoor play: running, climbing, exploring",
@@ -1263,16 +1250,10 @@
           "src": "T5"
         },
         {
-          "t": "Small, powerful magnets (also in building sets for older children)",
+          "t": "Powerful magnets",
           "v": "no",
-          "why": "Swallowing more than one magnet can cause intestinal perforation.",
+          "why": "Magnet ingestion is associated with serious illness and death, especially when several magnets are swallowed at different times or together with other metal objects, especially button batteries; stronger rare-earth magnets may have worse outcomes (ESPGHAN 2023).",
           "src": "T3b"
-        },
-        {
-          "t": "Water beads",
-          "v": "no",
-          "why": "Once swallowed they swell and can cause an intestinal blockage.",
-          "src": "T7"
         },
         {
           "t": "Uninflated balloons without an adult",

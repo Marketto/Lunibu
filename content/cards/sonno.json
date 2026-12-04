@@ -113,12 +113,11 @@
     "alert": "none",
     "evidence": "alta",
     "sources": [
-      "A2",
-      "A3"
+      "A2"
     ],
     "it": {
       "title": "Quante ore deve dormire il mio bimbo?",
-      "summary": "Le ore di sonno consigliate cambiano molto con l'età: da 14–17 ore nei primi mesi a 10–13 ore verso i 3–4 anni, riposini compresi.",
+      "summary": "Le ore di sonno consigliate dall'AASM cambiano con l'età: 12–16 ore da 4 a 12 mesi, 10–13 ore da 3 a 5 anni, riposini compresi.",
       "keywords": [
         "ore di sonno",
         "quanto dorme",
@@ -132,33 +131,33 @@
       ],
       "research": [
         {
-          "t": "OMS (2019): da 0 a 3 mesi servono 14–17 ore di sonno nelle 24 ore, riposini compresi.",
+          "t": "AASM (Paruthi 2016): per i lattanti sotto i 4 mesi non dà raccomandazioni, per l'ampia variabilità normale di durata e ritmi del sonno e per prove insufficienti di associazione con la salute.",
           "from": 0,
           "to": 4
         },
         {
-          "t": "OMS (2019): da 4 a 11 mesi 12–16 ore nelle 24 ore, riposini compresi.",
+          "t": "American Academy of Sleep Medicine (Paruthi 2016): da 4 a 12 mesi 12–16 ore nelle 24 ore, riposini compresi.",
           "from": 4,
           "to": 12
         },
         {
-          "t": "OMS e American Academy of Sleep Medicine concordano: da 1 a 2 anni 11–14 ore nelle 24 ore.",
+          "t": "AASM (Paruthi 2016): da 1 a 2 anni 11–14 ore nelle 24 ore, riposini compresi.",
           "from": 12,
           "to": 36
         },
         {
-          "t": "OMS (2019): 3–4 anni 10–13 ore; AASM: 3–5 anni 10–13 ore nelle 24 ore, riposini compresi.",
+          "t": "AASM (Paruthi 2016): da 3 a 5 anni 10–13 ore nelle 24 ore, riposini compresi.",
           "from": 36,
           "to": 72
         }
       ],
       "tips": [
-        "Le ore indicate da OMS e AASM si contano nelle 24 ore, riposini compresi."
+        "Le ore indicate dall'AASM si contano nelle 24 ore, riposini compresi."
       ]
     },
     "ru": {
       "title": "Сколько должен спать малыш?",
-      "summary": "Рекомендуемая продолжительность сна сильно меняется с возрастом: от 14–17 часов в первые месяцы до 10–13 часов к 3–4 годам, включая дневной сон.",
+      "summary": "Рекомендуемая AASM продолжительность сна меняется с возрастом: 12–16 часов с 4 до 12 месяцев, 10–13 часов с 3 до 5 лет, включая дневной сон.",
       "keywords": [
         "часы сна",
         "сколько спит",
@@ -170,33 +169,33 @@
       ],
       "research": [
         {
-          "t": "ВОЗ (2019): с 0 до 3 месяцев нужно 14–17 часов сна в сутки, включая дневной.",
+          "t": "AASM (Paruthi, 2016) не даёт рекомендаций для младенцев до 4 месяцев из-за широкой нормальной вариабельности продолжительности и режима сна и недостатка доказательств связи со здоровьем.",
           "from": 0,
           "to": 4
         },
         {
-          "t": "ВОЗ (2019): с 4 до 11 месяцев — 12–16 часов в сутки, включая дневной сон.",
+          "t": "Американская академия медицины сна (Paruthi, 2016): с 4 до 12 месяцев — 12–16 часов в сутки, включая дневной сон.",
           "from": 4,
           "to": 12
         },
         {
-          "t": "ВОЗ и Американская академия медицины сна сходятся: с 1 до 2 лет — 11–14 часов в сутки.",
+          "t": "AASM (Paruthi, 2016): с 1 до 2 лет — 11–14 часов в сутки, включая дневной сон.",
           "from": 12,
           "to": 36
         },
         {
-          "t": "ВОЗ (2019): 3–4 года — 10–13 часов; AASM: 3–5 лет — 10–13 часов в сутки, включая дневной сон.",
+          "t": "AASM (Paruthi, 2016): с 3 до 5 лет — 10–13 часов в сутки, включая дневной сон.",
           "from": 36,
           "to": 72
         }
       ],
       "tips": [
-        "Часы, указанные ВОЗ и AASM, считаются в пределах суток, включая дневной сон."
+        "Часы, указанные AASM, считаются в пределах суток, включая дневной сон."
       ]
     },
     "en": {
       "title": "How many hours should my baby sleep?",
-      "summary": "Recommended hours of sleep change a lot with age: from 14–17 hours in the first months to 10–13 hours around 3–4 years, naps included.",
+      "summary": "The hours of sleep recommended by the AASM change with age: 12–16 hours from 4 to 12 months, 10–13 hours from 3 to 5 years, naps included.",
       "keywords": [
         "hours of sleep",
         "how much sleep",
@@ -210,28 +209,28 @@
       ],
       "research": [
         {
-          "t": "WHO (2019): from 0 to 3 months, 14–17 hours of sleep in 24 hours are needed, naps included.",
+          "t": "AASM (Paruthi 2016) gives no recommendations for infants under 4 months, because of the wide normal variation in sleep duration and patterns and insufficient evidence of associations with health outcomes.",
           "from": 0,
           "to": 4
         },
         {
-          "t": "WHO (2019): from 4 to 11 months, 12–16 hours in 24 hours, naps included.",
+          "t": "American Academy of Sleep Medicine (Paruthi 2016): from 4 to 12 months, 12–16 hours in 24 hours, naps included.",
           "from": 4,
           "to": 12
         },
         {
-          "t": "WHO and the American Academy of Sleep Medicine agree: from 1 to 2 years, 11–14 hours in 24 hours.",
+          "t": "AASM (Paruthi 2016): from 1 to 2 years, 11–14 hours in 24 hours, naps included.",
           "from": 12,
           "to": 36
         },
         {
-          "t": "WHO (2019): 3–4 years 10–13 hours; AASM: 3–5 years 10–13 hours in 24 hours, naps included.",
+          "t": "AASM (Paruthi 2016): from 3 to 5 years, 10–13 hours in 24 hours, naps included.",
           "from": 36,
           "to": 72
         }
       ],
       "tips": [
-        "The hours indicated by the WHO and the AASM are counted over 24 hours, naps included."
+        "The hours indicated by the AASM are counted over 24 hours, naps included."
       ]
     }
   },
@@ -451,8 +450,7 @@
     "evidence": "moderata",
     "sources": [
       "D6",
-      "D7",
-      "D7b"
+      "D7"
     ],
     "it": {
       "title": "Incubi e terrori notturni",
@@ -469,8 +467,7 @@
       ],
       "research": [
         "In una coorte canadese (Petit 2015) i terrori notturni erano frequentissimi da piccoli: 34% a 18 mesi, poi in calo con l'età; nel complesso li ha avuti più di metà dei bambini.",
-        "Una revisione (Leung 2020) spiega che i terrori avvengono nelle prime ore di sonno, dal sonno profondo: il bambino non è sveglio e non ricorda l'episodio.",
-        "Gli incubi avvengono più verso il mattino: il bambino si sveglia del tutto, ricorda il sogno e può essere consolato (Kotagal 2009)."
+        "Una revisione (Leung 2020) spiega che i terrori avvengono nelle prime ore di sonno, dal sonno profondo: il bambino non è sveglio e non ricorda l'episodio."
       ],
       "tips": [
         "Durante un terrore notturno evita di interromperlo (Leung 2020).",
@@ -496,8 +493,7 @@
       ],
       "research": [
         "В канадской когорте (Petit, 2015) ночные страхи были очень частыми в раннем возрасте: 34% в 18 месяцев, затем меньше; в целом они были у более чем половины детей.",
-        "Обзор (Leung, 2020): ночные страхи возникают в первые часы сна, из глубокого сна; ребёнок не просыпается и не помнит эпизод.",
-        "Кошмары бывают ближе к утру: ребёнок полностью просыпается, помнит сон, и его можно утешить (Kotagal, 2009)."
+        "Обзор (Leung, 2020): ночные страхи возникают в первые часы сна, из глубокого сна; ребёнок не просыпается и не помнит эпизод."
       ],
       "tips": [
         "Во время ночного страха старайтесь не прерывать его (Leung, 2020).",
@@ -523,8 +519,7 @@
       ],
       "research": [
         "In a Canadian cohort (Petit 2015) night terrors were very common in early childhood: 34% at 18 months, then declining with age; overall more than half of the children had them.",
-        "A review (Leung 2020) explains that terrors occur in the first hours of sleep, from deep sleep: the child is not awake and does not remember the episode.",
-        "Nightmares occur more toward morning: the child wakes up fully, remembers the dream and can be comforted (Kotagal 2009)."
+        "A review (Leung 2020) explains that terrors occur in the first hours of sleep, from deep sleep: the child is not awake and does not remember the episode."
       ],
       "tips": [
         "During a night terror, avoid interrupting it (Leung 2020).",
@@ -571,7 +566,7 @@
       ],
       "research": [
         "L'American Academy of Sleep Medicine (Paruthi 2016) raccomanda ai bambini di 6–12 anni 9–12 ore di sonno ogni 24 ore, regolarmente; gli studi su cui si basa sono in gran parte correlazionali.",
-        "Uno studio su 2.048 alunni statunitensi di 4ª e 7ª classe (età media 9,4 e 12,3 anni) (Falbe 2015) ha associato dormire vicino a uno schermo piccolo a 20,6 minuti di sonno in meno nelle notti di scuola e la TV in camera a 18,0 minuti in meno; lo schermo piccolo era associato a più riposo percepito come insufficiente (PR 1,39). Studio trasversale con dati riferiti dai bambini: è un'associazione e può valere in entrambe le direzioni.",
+        "Uno studio su 2.048 alunni statunitensi di 4ª e 7ª classe (età media 9,4 e 12,3 anni) (Falbe 2015) ha associato dormire vicino a uno schermo piccolo a 20,6 minuti di sonno in meno nei giorni feriali e la TV in camera a 18,0 minuti in meno; lo schermo piccolo era associato a più riposo percepito come insufficiente (PR 1,39). Studio trasversale con dati riferiti dai bambini: è un'associazione e può valere in entrambe le direzioni.",
         "Una revisione sistematica di 67 studi (Hale e Guan 2015) ha trovato nel 90% circa un'associazione sfavorevole tra tempo di schermo e sonno (letto più tardi, meno ore); la causalità non è confermata.",
         "L'AASM (comunicato 2023) suggerisce una routine rilassante prima di dormire (circa 15 minuti), dispositivi spenti 30–60 minuti prima di spegnere la luce e una camera silenziosa e fresca."
       ],
@@ -603,7 +598,7 @@
       ],
       "research": [
         "Американская академия медицины сна (Paruthi, 2016) рекомендует детям 6–12 лет 9–12 часов сна в сутки на регулярной основе; исследования, на которых это основано, в основном корреляционные.",
-        "Исследование 2048 американских школьников четвёртого (средний возраст 9,4 года) и седьмого класса (12,3 года) (Falbe, 2015) связало сон рядом с небольшим экраном с уменьшением сна на 20,6 минуты в школьные ночи, а телевизор в комнате — на 18,0 минуты; небольшой экран был связан с более частым ощущением недостаточного отдыха (PR 1,39). Это поперечное исследование с данными со слов детей: это ассоциация, и связь может идти в обе стороны.",
+        "Исследование 2048 американских школьников четвёртого (средний возраст 9,4 года) и седьмого класса (12,3 года) (Falbe, 2015) связало сон рядом с небольшим экраном с уменьшением сна на 20,6 минуты в будние дни, а телевизор в комнате — на 18,0 минуты; небольшой экран был связан с более частым ощущением недостаточного отдыха (PR 1,39). Это поперечное исследование с данными со слов детей: это ассоциация, и связь может идти в обе стороны.",
         "Систематический обзор 67 исследований (Hale, Guan, 2015) примерно в 90% нашёл неблагоприятную связь между временем перед экраном и сном (более позднее время отхода ко сну, меньше часов); причинность не подтверждена.",
         "AASM (пресс-релиз, 2023) советует спокойный ритуал перед сном (около 15 минут), выключать устройства за 30–60 минут до отбоя и поддерживать в комнате тишину и прохладу."
       ],
@@ -635,7 +630,7 @@
       ],
       "research": [
         "The American Academy of Sleep Medicine (Paruthi 2016) recommends 9–12 hours of sleep every 24 hours, regularly, for children aged 6–12 years; the studies it is based on are largely correlational.",
-        "A study of 2,048 US students in 4th and 7th grade (mean age 9.4 and 12.3 years) (Falbe 2015) associated sleeping near a small screen with 20.6 fewer minutes of sleep on school nights and a TV in the bedroom with 18.0 fewer minutes; the small screen was associated with more perceived insufficient rest (PR 1.39). A cross-sectional study with data reported by the children: it is an association and could run in either direction.",
+        "A study of 2,048 US students in 4th and 7th grade (mean age 9.4 and 12.3 years) (Falbe 2015) associated sleeping near a small screen with 20.6 fewer minutes of sleep on weekdays and a TV in the bedroom with 18.0 fewer minutes; the small screen was associated with more perceived insufficient rest (PR 1.39). A cross-sectional study with data reported by the children: it is an association and could run in either direction.",
         "A systematic review of 67 studies (Hale and Guan 2015) found an unfavorable association between screen time and sleep (later bedtime, fewer hours) in about 90%; causality is not confirmed.",
         "The AASM (2023 statement) suggests a relaxing routine before sleep (about 15 minutes), devices off 30–60 minutes before lights out, and a quiet, cool bedroom."
       ],

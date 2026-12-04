@@ -4,7 +4,7 @@ import React, { useId, useRef, useState, useEffect } from 'react';
 // Frasi di incoraggiamento generiche: nessun consiglio, nessuna affermazione di salute.
 export const LUNA_TEXT = {
   it: { label: 'Luna, la mascotte di Lunibù: tocca per salutare', phrases: ['Ciao!', 'Che bello vederti!', 'Un passo alla volta.', 'Ci sono anch’io!'] },
-  ru: { label: 'Луна, талисман Лунибу: нажмите, чтобы поздороваться', phrases: ['Привет!', 'Как хорошо тебя видеть!', 'Шаг за шагом.', 'Я тоже здесь!'] },
+  ru: { label: 'Луна, талисман «Лунибу»: нажмите, чтобы поздороваться', phrases: ['Привет!', 'Как хорошо вас видеть!', 'Шаг за шагом.', 'Я тоже здесь!'] },
   en: { label: 'Luna, the Lunibù mascot: tap to say hello', phrases: ['Hello!', 'So nice to see you!', 'One step at a time.', 'I’m here too!'] }
 };
 

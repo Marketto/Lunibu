@@ -302,7 +302,7 @@
       "research": [
         "Il rapporto OMS/UNICEF sulla prevenzione degli incidenti nei bambini (Peden 2008) individua cadute, annegamento, ustioni e avvelenamenti tra le principali cause di lesioni nell'infanzia.",
         "Il rapporto indica tra gli interventi meglio documentati le chiusure a prova di bambino per farmaci e prodotti domestici, le recinzioni sui 4 lati delle piscine e le protezioni alle finestre.",
-        "Un bambino piccolo può annegare in pochi centimetri d'acqua (secchio, vasca); l'annegamento avviene rapidamente e spesso l'adulto non si accorge che il bambino è caduto in acqua."
+        "Un bambino piccolo può annegare in pochi centimetri d'acqua (secchio, vasca); l'annegamento avviene rapidamente e spesso l'adulto non si accorge che il bambino è caduto in acqua (Peden 2008)."
       ],
       "tips": [
         "Cancelletti sulle scale e protezioni alle finestre.",
@@ -342,7 +342,7 @@
       "research": [
         "Доклад ВОЗ/ЮНИСЕФ о профилактике детского травматизма (Peden, 2008) называет падения, утопление, ожоги и отравления среди основных причин травм в детстве.",
         "Доклад называет среди наиболее хорошо документированных мер защитные от детей запоры для лекарств и бытовых продуктов, ограждения бассейнов с 4 сторон и защиту на окнах.",
-        "Маленький ребёнок может утонуть в нескольких сантиметрах воды (ведро, ванна); утопление происходит быстро, и часто взрослый не замечает, что ребёнок упал в воду."
+        "Маленький ребёнок может утонуть в нескольких сантиметрах воды (ведро, ванна); утопление происходит быстро, и часто взрослый не замечает, что ребёнок упал в воду (Peden, 2008)."
       ],
       "tips": [
         "Воротца на лестницах и защита на окнах.",
@@ -383,7 +383,7 @@
       "research": [
         "The WHO/UNICEF report on child injury prevention (Peden 2008) identifies falls, drowning, burns and poisoning among the main causes of injury in childhood.",
         "The report lists among the best-documented interventions child-resistant closures for medicines and household products, four-sided fencing around swimming pools, and window guards.",
-        "A young child can drown in a few centimeters of water (bucket, bathtub); drowning happens quickly and often the adult does not notice that the child has fallen into the water."
+        "A young child can drown in a few centimeters of water (bucket, bathtub); drowning happens quickly and often the adult does not notice that the child has fallen into the water (Peden 2008)."
       ],
       "tips": [
         "Gates on stairs and window guards.",
@@ -753,12 +753,10 @@
       "K42",
       "K43",
       "K44",
-      "K45",
       "K46",
       "K47",
       "K48",
       "K49",
-      "K50",
       "K51",
       "T11"
     ],
@@ -844,11 +842,6 @@
           "to": 144
         },
         {
-          "t": "In uno studio del 1986 bambini di 8–10 anni conoscevano poco le regole di sicurezza dei genitori, anche se i genitori pensavano di sì (Peterson 1986).",
-          "from": 96,
-          "to": 120
-        },
-        {
           "t": "L'educazione stradale può migliorare le conoscenze e cambiare il comportamento osservato nell'attraversare, ma l'effetto cala nel tempo e quello sugli incidenti non è noto: gli studi sono di qualità scarsa (Cochrane, Duperrex 2002).",
           "from": 48,
           "to": 144
@@ -863,7 +856,7 @@
           "to": 36
         },
         {
-          "t": "Sotto i 6 anni la vicinanza dell'adulto è particolarmente importante per la sicurezza (Morrongiello e McArthur). Giochi come le «statuine», in cui ci si blocca quando la musica si ferma, esercitano il controllo degli impulsi (Center on the Developing Child).",
+          "t": "Per i bambini piccoli (sotto i 6 anni) la vicinanza dell'adulto conta perché determina quanto in fretta può raggiungerli e intervenire (Morrongiello e Schell 2010). Giochi come le «statuine», in cui ci si blocca quando la musica si ferma, esercitano il controllo degli impulsi (Center on the Developing Child).",
           "from": 36,
           "to": 72
         },
@@ -968,11 +961,6 @@
           "to": 144
         },
         {
-          "t": "В исследовании 1986 года дети 8–10 лет плохо знали правила безопасности своих родителей, хотя родители думали иначе (Peterson 1986).",
-          "from": 96,
-          "to": 120
-        },
-        {
           "t": "Обучение безопасности на дороге может улучшить знания и изменить наблюдаемое поведение при переходе дороги, но эффект со временем снижается, а влияние на число несчастных случаев неизвестно: качество исследований низкое (Cochrane, Duperrex 2002).",
           "from": 48,
           "to": 144
@@ -987,7 +975,7 @@
           "to": 36
         },
         {
-          "t": "До 6 лет близость взрослого особенно важна для безопасности (Morrongiello и McArthur). Игры вроде «Музыкальных статуй», где нужно замереть, когда музыка останавливается, тренируют контроль импульсов (Center on the Developing Child).",
+          "t": "Для маленьких детей (до 6 лет) близость взрослого важна, потому что от неё зависит, как быстро он сможет добраться до ребёнка и вмешаться (Morrongiello, Schell, 2010). Игры вроде «Музыкальных статуй», где нужно замереть, когда музыка останавливается, тренируют контроль импульсов (Center on the Developing Child).",
           "from": 36,
           "to": 72
         },
@@ -1092,11 +1080,6 @@
           "to": 144
         },
         {
-          "t": "In a 1986 study, children aged 8–10 knew little about their parents' safety rules, even though the parents thought they did (Peterson 1986).",
-          "from": 96,
-          "to": 120
-        },
-        {
           "t": "Road-safety education can improve knowledge and change observed road-crossing behavior, but the effect fades over time and the effect on injuries is unknown: the studies are of poor quality (Cochrane, Duperrex 2002).",
           "from": 48,
           "to": 144
@@ -1111,7 +1094,7 @@
           "to": 36
         },
         {
-          "t": "Under age 6, having an adult close by is particularly important for safety (Morrongiello and McArthur). Games like freeze dance, where children freeze when the music stops, exercise impulse control (Center on the Developing Child).",
+          "t": "For young children (under 6), the adult's proximity matters because it determines how quickly the adult can reach the child and intervene (Morrongiello and Schell 2010). Games like freeze dance, where children freeze when the music stops, exercise impulse control (Center on the Developing Child).",
           "from": 36,
           "to": 72
         },

@@ -42,6 +42,13 @@ export function cleanNote(code, n, now) {
   return { id: noteId(code), code, text: (n.text || '').slice(0, 1000), hours: (n.hours || '').slice(0, 120), cost: (n.cost || '').slice(0, 120), ...(n.visited ? { visited: true } : {}), ...(now ? { updatedAt: now } : {}) };
 }
 
+/** Fonte della posizione: 'comune' → confini ISTAT, 'osm' → OpenStreetMap, 'indirizzo'/'via' → Nominatim, 'edificio' → fonte del record. */
+export const POS_SRC = { comune: 'istat-confini', osm: 'OSM', indirizzo: 'NOMINATIM', via: 'NOMINATIM' };
+export const posSrcInfo = (p, sources = []) => (POS_SRC[p.geo] ? srcInfo(POS_SRC[p.geo], sources) : srcInfo(p.src, sources));
+/** Chiave del testo della posizione in birthText (scPosComune, scPosOsm, scPosAddr, scPosStreet, scPosBuilding). */
+export const POS_TEXT = { comune: 'scPosComune', osm: 'scPosOsm', indirizzo: 'scPosAddr', via: 'scPosStreet' };
+export const posTextKey = (geo) => POS_TEXT[geo] || 'scPosBuilding';
+
 /** Etichetta breve della fonte di un record (da `src` e dall'elenco `sources` di index.json). */
 export function srcInfo(src, sources = []) {
   const s = sources.find((x) => x.id === src);
@@ -56,7 +63,7 @@ export function compareRows(places, sources = []) {
     field('level', (p) => p.level, ist),
     field('gestione', (p) => p.gestione, ist),
     field('address', (p) => [p.address, p.cap, p.comune].filter(Boolean).join(', '), ist),
-    field('position', (p) => p.geo || null, (p) => (p.geo === 'comune' ? srcInfo('istat-confini', sources) : srcInfo(p.src, sources))),
+    field('position', (p) => p.geo || null, (p) => posSrcInfo(p, sources)),
     field('distance', (p) => (p.km != null ? p.km : null), () => ({ label: 'app', title: '', url: null, date: null })),
     field('web', (p) => safeUrl(p.web), ist),
     field('email', (p) => p.email, ist),

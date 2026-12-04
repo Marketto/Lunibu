@@ -1,5 +1,13 @@
 # Novità di Lunibù
 
+## 1.20.0 — 5 dicembre 2026
+- Tema scuro e tema ad alto contrasto (Impostazioni in Bimbi), oppure automatico come il telefono; contrasti dei testi controllati da un test.
+- Nidi del Piemonte: elenco della Regione dei servizi per la prima infanzia al 31/12/2025 (nidi, micro nidi, nidi in famiglia, sezioni primavera, spazi gioco).
+- Posizione più precisa per una parte di scuole e nidi grazie alle coordinate di OpenStreetMap (© OpenStreetMap contributors, ODbL), solo quando nome e comune corrispondono senza ambiguità; altrimenti resta il centro del comune.
+- Posizione di scuole e nidi dall'indirizzo (geocodifica OpenStreetMap/Nominatim, ODbL) quando possibile; altrimenti la via o il centro del comune.
+- Schede, giochi e tappe: ricontrollate frase per frase le voci rimaste in sospeso; corrette quelle non fedeli alle fonti e tolte quelle che non è stato possibile verificare. La scheda sulla diarrea ha di nuovo i segnali d'allarme, presi dalle linee guida ESPGHAN/ESPID 2014.
+- Pratiche dopo la nascita: periodo di validità tradotto anche in russo e inglese; testi russi e inglesi rivisti.
+
 ## 1.19.0 — 4 dicembre 2026
 - Scuole dell'infanzia di tutta Italia (statali e paritarie, dati del Ministero dell'Istruzione e del Merito) nella scheda di ogni bimbo in Bimbi: elenco per distanza con filtri, scheda con la fonte di ogni campo, note private, link alle opinioni su Google Maps (non verificate) e confronto affiancato. I dati si aggiornano da soli a ogni pubblicazione e ogni mese.
 - Nidi: elenco ufficiale dei servizi accreditati della Regione Lazio e del Comune di Milano; per le altre regioni l'app indica che non c'è un elenco pubblico e rimanda al sito del Comune.

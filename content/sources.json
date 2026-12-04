@@ -379,11 +379,6 @@
     "url": "https://doi.org/10.1542/peds.2016-2592",
     "type": "policy statement"
   },
-  "D14": {
-    "label": "Gullone E. The development of normal fear: a century of research. Clin Psychol Rev. 2000;20(4):429-451",
-    "url": "https://doi.org/10.1016/S0272-7358(99)00034-3",
-    "type": "revisione"
-  },
   "D14b": {
     "label": "Taylor M et al. The characteristics and correlates of fantasy in school-age children: imaginary companions, impersonation, and social understanding. Dev Psychol. 2004;40(6):1173-1187",
     "url": "https://doi.org/10.1037/0012-1649.40.6.1173",
@@ -480,7 +475,7 @@
     "type": "position paper"
   },
   "T3b": {
-    "label": "ESPGHAN. Pediatric Magnet Ingestion, Diagnosis, Management, and Prevention: An ESPGHAN Position Paper. J Pediatr Gastroenterol Nutr. 2023;76(4):523-532",
+    "label": "Nugud AA et al. (ESPGHAN). Pediatric Magnet Ingestion, Diagnosis, Management, and Prevention: An ESPGHAN Position Paper. J Pediatr Gastroenterol Nutr. 2023;76(4):523-532",
     "url": "https://doi.org/10.1097/MPG.0000000000003702",
     "type": "position paper"
   },
@@ -508,16 +503,6 @@
     "label": "Siegel AC, Burton RV. Effects of Baby Walkers on Motor and Mental Development in Human Infants. J Dev Behav Pediatr. 1999;20(5):355-361",
     "url": "https://doi.org/10.1097/00004703-199910000-00010",
     "type": "studio osservazionale"
-  },
-  "T7": {
-    "label": "ANSES (Francia). Keep water beads out of the reach of children",
-    "url": "https://www.anses.fr/en/node/150327",
-    "type": "ente sanitario"
-  },
-  "T8": {
-    "label": "U.S. CPSC. CPSC Warns of Strangulation with Crib Toys (Document #5024)",
-    "url": "https://webarchive.library.unt.edu/eot2008/20080916034306/http://www.cpsc.gov/cpscpub/pubs/5024.html",
-    "type": "ente regolatorio"
   },
   "T9": {
     "label": "Zosh JM et al. Accessing the Inaccessible: Redefining Play as a Spectrum. Front Psychol. 2018;9:1124",
@@ -569,11 +554,6 @@
     "url": "https://doi.org/10.3102/0034654320914743",
     "type": "meta-analisi"
   },
-  "S7b": {
-    "label": "Datler W et al. Toddlers’ transition to out-of-home day care: Settling into a new care environment. Infant Behav Dev. 2012;35(3):439-451",
-    "url": "https://doi.org/10.1016/j.infbeh.2012.02.007",
-    "type": "studio osservazionale"
-  },
   "S8": {
     "label": "NICHD Early Child Care Research Network. Child-care effect sizes for the NICHD Study of Early Child Care and Youth Development. Am Psychol. 2006;61(2):99-116",
     "url": "https://doi.org/10.1037/0003-066X.61.2.99",
@@ -623,11 +603,6 @@
     "label": "Crane J, Temple V. A systematic review of dropout from organized sport among children and youth. Eur Phys Educ Rev. 2015;21(1):114-131",
     "url": "https://doi.org/10.1177/1356336X14555294",
     "type": "revisione sistematica"
-  },
-  "G1b": {
-    "label": "Parrott WG, Gleitman H. Infants’ expectations in play: The joy of peek-a-boo. Cognition and Emotion. 1989;3(4):291-311",
-    "url": "https://doi.org/10.1080/02699938908412710",
-    "type": "studio sperimentale"
   },
   "G2a": {
     "label": "Whitehurst GJ et al. Accelerating language development through picture book reading. Dev Psychol. 1988;24(4):552-559",
@@ -693,11 +668,6 @@
     "label": "Ehri LC et al. Phonemic awareness instruction helps children learn to read: Evidence from the National Reading Panel’s meta-analysis. Read Res Q. 2001;36(3):250-287",
     "url": "https://doi.org/10.1598/RRQ.36.3.2",
     "type": "meta-analisi"
-  },
-  "G10": {
-    "label": "Diamond A. Development of the ability to use recall to guide action, as indicated by infants’ performance on AB. Child Dev. 1985;56(4):868-883",
-    "url": "https://doi.org/10.2307/1130099",
-    "type": "studio longitudinale"
   },
   "G11": {
     "label": "Dankiw KA et al. The impacts of unstructured nature play on health in early childhood development: A systematic review. PLoS One. 2020;15(2):e0229006",
@@ -884,11 +854,6 @@
     "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
     "type": "ente sanitario"
   },
-  "TP5": {
-    "label": "NIAID. Addendum Guidelines for the Prevention of Peanut Allergy in the United States – Summary for Clinicians. 2017",
-    "url": "https://www.niaid.nih.gov/sites/default/files/peanut-allergy-prevention-guidelines-clinician-summary.pdf",
-    "type": "linea guida"
-  },
   "TP6": {
     "label": "AAP – HealthyChildren.org. Discontinuing the Bottle",
     "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Discontinuing-the-Bottle.aspx",
@@ -1034,11 +999,6 @@
     "url": "https://doi.org/10.1038/s41398-021-01663-6",
     "type": "meta-analisi"
   },
-  "E22": {
-    "label": "Paulson JF, Bazemore SD. Prenatal and postpartum depression in fathers and its association with maternal depression: a meta-analysis. JAMA. 2010;303(19):1961-1969",
-    "url": "https://doi.org/10.1001/jama.2010.605",
-    "type": "meta-analisi"
-  },
   "E23": {
     "label": "Goodman SH, et al. Maternal depression and child psychopathology: a meta-analytic review. Clin Child Fam Psychol Rev. 2011;14(1):1-27",
     "url": "https://doi.org/10.1007/s10567-010-0080-1",
@@ -1164,11 +1124,6 @@
     "url": "https://www.normattiva.it/eli/id/2010/10/18/010G0192/CONSOLIDATED/",
     "type": "norma"
   },
-  "K14": {
-    "label": "NICE. Attention deficit hyperactivity disorder: diagnosis and management (NG87), 2018, aggiornata 2019",
-    "url": "https://www.nice.org.uk/guidance/ng87",
-    "type": "linea guida"
-  },
   "K15": {
     "label": "Polanczyk GV, Salum GA, Sugaya LS, Caye A, Rohde LA. Annual Research Review: A meta-analysis of the worldwide prevalence of mental disorders in children and adolescents. J Child Psychol Psychiatry. 2015;56(3):345-365",
     "url": "https://doi.org/10.1111/jcpp.12381",
@@ -1215,7 +1170,7 @@
     "type": "norma"
   },
   "K24": {
-    "label": "SIP - Società Italiana di Pediatria. Il bambino digitale",
+    "label": "SIP - Società Italiana di Pediatria. Il bambino digitale (raccomandazioni 2025)",
     "url": "https://www.sip.it/il-bambino-digitale/",
     "type": "società scientifica"
   },
@@ -1325,7 +1280,7 @@
     "type": "sintesi"
   },
   "RB7": {
-    "label": "CDC. Signs and Symptoms of Autism Spectrum Disorder (reviewed 16 May 2024)",
+    "label": "CDC. Signs and Symptoms of Autism Spectrum Disorder (reviewed 3 Dec 2026)",
     "url": "https://www.cdc.gov/autism/signs-symptoms/index.html",
     "type": "ente sanitario"
   },
@@ -1439,11 +1394,6 @@
     "url": "https://doi.org/10.1093/jpepsy/26.2.105",
     "type": "studio osservazionale"
   },
-  "K45": {
-    "label": "Peterson L, Mori L, Scissors C. Mom or dad says I shouldn't: supervised and unsupervised children's knowledge of their parents' rules for home safety. J Pediatr Psychol. 1986;11(2):177-188",
-    "url": "https://doi.org/10.1093/jpepsy/11.2.177",
-    "type": "studio osservazionale"
-  },
   "K46": {
     "label": "Duperrex O, Roberts I, Bunn F. Safety education of pedestrians for injury prevention. Cochrane Database Syst Rev. 2002;(2):CD001531",
     "url": "https://doi.org/10.1002/14651858.CD001531",
@@ -1463,11 +1413,6 @@
     "label": "Schwebel DC, Plumert JM. Longitudinal and concurrent relations among temperament, ability estimation, and injury proneness. Child Dev. 1999;70(3):700-712",
     "url": "https://doi.org/10.1111/1467-8624.00050",
     "type": "studio longitudinale"
-  },
-  "K50": {
-    "label": "Morrongiello BA, McArthur BA. Parent supervision to prevent injuries to young children. Encyclopedia on Early Childhood Development; rev. 2018",
-    "url": "https://www.child-encyclopedia.com/pdf/expert/parenting-skills/according-experts/parent-supervision-prevent-injuries-young-children",
-    "type": "sintesi esperti"
   },
   "K51": {
     "label": "Brussoni M, Olsen LL, Pike I, Sleet DA. Risky play and children's safety: balancing priorities for optimal child development. Int J Environ Res Public Health. 2012;9(9):3134-3148",
@@ -1778,5 +1723,20 @@
     "label": "Legge 1 ottobre 2018, n. 117 (testo consolidato su Normattiva): art. 172, comma 1-bis, Codice della strada",
     "url": "https://www.normattiva.it/eli/id/2018/10/12/18G00136/CONSOLIDATED/",
     "type": "norma"
+  },
+  "B27b": {
+    "label": "AAP – HealthyChildren.org. The Power of Play: How Fun and Games Help Children Thrive (Yogman M, 2023)",
+    "url": "https://www.healthychildren.org/English/family-life/power-of-play/Pages/The-Power-of-Play-How-Fun-and-Games-Help-Children-Thrive.aspx",
+    "type": "ente sanitario"
+  },
+  "T8b": {
+    "label": "U.S. Consumer Product Safety Commission. The Safe Nursery: A Booklet to Help Avoid Injuries from Nursery Furniture and Equipment (Pub. #202) (copia d'archivio govdocs1)",
+    "url": "https://corpora.tika.apache.org/base/docs/govdocs1/558/558108.html",
+    "type": "ente regolatorio"
+  },
+  "TP5b": {
+    "label": "Togias A et al. Addendum guidelines for the prevention of peanut allergy in the United States: Report of the NIAID-sponsored expert panel. J Allergy Clin Immunol. 2017;139(1):29-44 (testo integrale)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5226648/",
+    "type": "linea guida"
   }
 }

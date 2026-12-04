@@ -163,6 +163,11 @@ for (const m of miles) {
       for (const r of it.regions || []) if (!/^\d{2}$/.test(r)) errors.push(`${w} regione non valida ${r}`);
       for (const c of it.comuni || []) if (!/^\d{6}$/.test(c)) errors.push(`${w} comune non valido ${c}`);
       srcOk(w, it.sources);
+      if (it.validFor !== undefined) { // stringa (it) oppure {it, ru, en}; ru/en mancanti: solo avviso finché non arrivano i traduttori
+        if (typeof it.validFor === 'string') warnings.push(`${w} validFor è una stringa: usare {it, ru, en}`);
+        else if (!it.validFor?.it) errors.push(`${w} validFor.it mancante`);
+        else for (const l of ['ru', 'en']) if (!it.validFor[l]) warnings.push(`${w} validFor.${l} mancante (ripiega su it)`);
+      }
       langs(w, it, ['t', 'n']);
       for (const [k, v] of Object.entries(it.region || {})) {
         if (!/^\d{2}$/.test(k)) errors.push(`${w} region ${k} non valida`);

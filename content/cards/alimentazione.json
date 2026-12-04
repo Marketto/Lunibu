@@ -32,7 +32,7 @@
           "from": 0,
           "to": 12
         },
-        "La serie del Lancet (Victora 2016) associa l'allattamento a meno infezioni e ricoveri nei bambini e a benefici di salute anche per la mamma."
+        "La serie del Lancet (Victora 2016) associa l'allattamento a una protezione dalle infezioni nei bambini e, per la mamma, dal tumore al seno, oltre a un maggiore intervallo tra le nascite."
       ],
       "tips": [
         "L'OMS raccomanda l'allattamento esclusivo per i primi 6 mesi e poi, insieme ad altri cibi, fino a 2 anni o oltre."
@@ -58,7 +58,7 @@
           "from": 0,
           "to": 12
         },
-        "Серия статей в Lancet (Victora, 2016) связывает грудное вскармливание с меньшим числом инфекций и госпитализаций у детей и с пользой для здоровья мамы."
+        "Серия Lancet (Victora, 2016) связывает грудное вскармливание с защитой от инфекций у детей, а у матери — с защитой от рака груди и увеличением интервала между родами."
       ],
       "tips": [
         "ВОЗ рекомендует исключительно грудное вскармливание первые 6 месяцев, а затем — вместе с другой едой — до 2 лет и дольше."
@@ -84,7 +84,7 @@
           "from": 0,
           "to": 12
         },
-        "The Lancet series (Victora 2016) links breastfeeding to fewer infections and hospital admissions in children, and to health benefits for the mother as well."
+        "The Lancet series (Victora 2016) links breastfeeding to protection against infections in children and, for the mother, against breast cancer, as well as improved birth spacing."
       ],
       "tips": [
         "The WHO recommends exclusive breastfeeding for the first 6 months and then, alongside other foods, up to 2 years or beyond."
@@ -407,17 +407,14 @@
     "category": "alimentazione",
     "ageFrom": 12,
     "ageTo": 72,
-    "alert": "pediatra",
+    "alert": "none",
     "evidence": "moderata",
     "sources": [
-      "A20",
-      "A21",
-      "D15",
       "D15b"
     ],
     "it": {
       "title": "Non mangia niente o solo poche cose",
-      "summary": "Nella coorte ALSPAC la selettività riguardava il 10% dei bambini a 2 anni e il 15% verso i 3 anni. Assaggi ripetuti aumentano gradimento e consumo.",
+      "summary": "Nella coorte ALSPAC la selettività riguardava il 10% dei bambini a 2 anni e il 15% verso i 3 anni.",
       "keywords": [
         "non mangia",
         "inappetenza",
@@ -431,22 +428,16 @@
         "pappa"
       ],
       "research": [
-        "Una revisione (Taylor 2015) descrive la selettività alimentare come frequente nella prima infanzia; nella maggior parte dei casi non influisce sulla crescita.",
-        "La paura dei cibi nuovi (neofobia) compare verso i 2 anni, è più marcata in età prescolare (circa 2–6 anni) e poi tende a ridursi (Dovey 2008).",
-        "Una revisione (Cooke 2007) mostra che assaggiare ripetutamente un cibo aumenta il gradimento e il consumo; spesso servono 8–10 assaggi o più.",
-        "Nella coorte ALSPAC la pressione a mangiare a 4 anni era associata alla selettività a 6 anni, e viceversa (Taylor ed Emmett 2019).",
+        "Nella coorte Generation R, citata da Taylor ed Emmett 2019, la pressione a mangiare a 4 anni era associata alla selettività a 6 anni, e la selettività a 4 anni alla pressione successiva (associazione bidirezionale).",
         "Nella coorte inglese ALSPAC i bambini \"schizzinosi\" erano il 10% a 2 anni, il 15% verso i 3 anni, e poi diminuivano (Taylor ed Emmett 2019)."
       ],
       "tips": [
         "Limitare spuntini e bevande caloriche (latte, succhi, bibite) tra un pasto e l'altro (Taylor ed Emmett 2019)."
-      ],
-      "redFlags": [
-        "Perde peso o non cresce come previsto dalle curve del pediatra."
       ]
     },
     "ru": {
       "title": "Ничего не ест или ест только пару продуктов",
-      "summary": "В когорте ALSPAC избирательность в еде отмечалась у 10% детей в 2 года и у 15% около 3 лет. Повторные пробы повышают симпатию к продукту и потребление.",
+      "summary": "В когорте ALSPAC избирательность в еде отмечалась у 10% детей в 2 года и у 15% около 3 лет.",
       "keywords": [
         "не ест",
         "плохой аппетит",
@@ -459,22 +450,16 @@
         "питание"
       ],
       "research": [
-        "Обзор (Taylor, 2015) описывает избирательность в еде как частое явление в раннем детстве; в большинстве случаев она не влияет на рост.",
-        "Страх новой еды (неофобия) появляется около 2 лет, сильнее всего выражен в дошкольном возрасте (примерно 2–6 лет) и затем ослабевает (Dovey, 2008).",
-        "Обзор (Cooke, 2007): повторные пробы продукта повышают симпатию к нему и потребление; часто нужно 8–10 проб и больше.",
-        "В когорте ALSPAC давление с целью заставить есть в 4 года было связано с избирательностью в 6 лет, и наоборот (Taylor, Emmett, 2019).",
+        "В когорте Generation R, которую приводят Taylor и Emmett (2019), давление с целью заставить есть в 4 года было связано с избирательностью в 6 лет, а избирательность в 4 года — с последующим давлением (двунаправленная связь).",
         "В английской когорте ALSPAC «привередливых» детей было 10% в 2 года, 15% около 3 лет, затем их становилось меньше (Taylor, Emmett, 2019)."
       ],
       "tips": [
         "Ограничивать перекусы и калорийные напитки (молоко, соки, газировки) между приёмами пищи (Taylor, Emmett, 2019)."
-      ],
-      "redFlags": [
-        "Теряет вес или растёт хуже, чем ожидается по кривым роста."
       ]
     },
     "en": {
       "title": "Won't eat anything, or only a few things",
-      "summary": "In the ALSPAC cohort, picky eating affected 10% of children at 2 years and 15% around 3 years. Repeated tastes increase liking and intake.",
+      "summary": "In the ALSPAC cohort, picky eating affected 10% of children at 2 years and 15% around 3 years.",
       "keywords": [
         "won't eat",
         "loss of appetite",
@@ -488,17 +473,11 @@
         "puree"
       ],
       "research": [
-        "A review (Taylor 2015) describes picky eating as frequent in early childhood; in most cases it does not affect growth.",
-        "Fear of new foods (neophobia) appears around 2 years, is stronger in the preschool years (about 2–6 years) and then tends to fade (Dovey 2008).",
-        "A review (Cooke 2007) shows that repeatedly tasting a food increases liking and intake; often 8–10 tastes or more are needed.",
-        "In the ALSPAC cohort, pressure to eat at 4 years was associated with picky eating at 6 years, and vice versa (Taylor and Emmett 2019).",
+        "In the Generation R cohort, cited by Taylor and Emmett 2019, pressure to eat at 4 years was associated with picky eating at 6 years, and picky eating at 4 years with later pressure (a bidirectional association).",
         "In the English ALSPAC cohort, 10% of children were \"picky\" at 2 years and 15% around 3 years, with fewer after that (Taylor and Emmett 2019)."
       ],
       "tips": [
         "Limit snacks and caloric drinks (milk, juices, soft drinks) between meals (Taylor and Emmett 2019)."
-      ],
-      "redFlags": [
-        "Is losing weight or not growing as expected on the pediatrician's growth charts."
       ]
     }
   },
@@ -1011,12 +990,6 @@
           "src": "F5"
         },
         {
-          "t": "Acqua come bevanda abituale",
-          "v": "si",
-          "why": "È la bevanda di riferimento delle linee guida CREA.",
-          "src": "F14"
-        },
-        {
           "t": "Succo di frutta 100%",
           "v": "limita",
           "why": "Al massimo circa 120 ml al giorno (AAP), mai nel biberon o nella tazza da sorseggiare tutto il giorno.",
@@ -1065,9 +1038,9 @@
           "src": "F4"
         },
         {
-          "t": "Bevande vegetali al posto del latte (mandorla, avena, cocco…)",
+          "t": "Bevande di mandorla, riso, cocco, canapa, lino o anacardi al posto del latte vaccino",
           "v": "no",
-          "why": "Poche proteine e nutrienti: non sono un sostituto adatto.",
+          "why": "NASPGHAN (2020): non sono sostituti adatti del latte vaccino nei bambini piccoli per cui il latte è una parte importante della dieta; mandorla, riso, cocco, canapa, lino e anacardi hanno profili nutrizionali inadeguati per proteine, calcio e vitamina D.",
           "src": "F7"
         },
         {
@@ -1131,12 +1104,6 @@
           "src": "F5"
         },
         {
-          "t": "Вода как обычный напиток",
-          "v": "si",
-          "why": "Это основной напиток по рекомендациям CREA.",
-          "src": "F14"
-        },
-        {
           "t": "100% фруктовый сок",
           "v": "limita",
           "why": "Не больше примерно 120 мл в день (AAP), никогда в бутылочке или поильнике на весь день.",
@@ -1185,9 +1152,9 @@
           "src": "F4"
         },
         {
-          "t": "Растительные напитки вместо молока (миндальный, овсяный, кокосовый…)",
+          "t": "Миндальный, рисовый, кокосовый, конопляный, льняной или кешью-напиток вместо коровьего молока",
           "v": "no",
-          "why": "Мало белка и питательных веществ: не подходят в качестве замены.",
+          "why": "NASPGHAN (2020): не подходят как замена коровьего молока маленьким детям, для которых молоко остаётся важной частью рациона; миндальный, рисовый, кокосовый, конопляный, льняной и кешью-напитки имеют недостаточный состав по белку, кальцию и витамину D.",
           "src": "F7"
         },
         {
@@ -1251,12 +1218,6 @@
           "src": "F5"
         },
         {
-          "t": "Water as the everyday drink",
-          "v": "si",
-          "why": "It is the reference drink in the CREA guidelines.",
-          "src": "F14"
-        },
-        {
           "t": "100% fruit juice",
           "v": "limita",
           "why": "At most about 120 ml (4 oz) a day (AAP), never in a bottle or in a sippy cup to sip all day.",
@@ -1305,9 +1266,9 @@
           "src": "F4"
         },
         {
-          "t": "Plant-based drinks instead of milk (almond, oat, coconut…)",
+          "t": "Almond, rice, coconut, hemp, flax or cashew drinks instead of cow's milk",
           "v": "no",
-          "why": "Little protein and few nutrients: they are not a suitable substitute.",
+          "why": "NASPGHAN (2020): they are inappropriate replacements for cow's milk in young children for whom milk remains an important part of the diet; almond, rice, coconut, hemp, flax and cashew milks have inadequate nutrient profiles for protein, calcium and vitamin D.",
           "src": "F7"
         },
         {
@@ -1365,23 +1326,15 @@
         "frutta secca"
       ],
       "research": [
-        "Le linee guida CREA (2018) consigliano per tutti più frutta, verdura, legumi e cereali integrali, acqua in abbondanza, e meno zuccheri e sale.",
+        "Le linee guida CREA (2018) consigliano per tutti più frutta, verdura, legumi e cereali integrali, e meno zuccheri e sale.",
         "OMS e ESPGHAN: zuccheri liberi il più bassi possibile, idealmente sotto il 5% delle calorie."
       ],
-      "tips": [
-        "Le linee guida CREA (2018) consigliano per tutti più frutta, verdura, legumi e cereali integrali e acqua in abbondanza."
-      ],
+      "tips": [],
       "guide": [
         {
           "t": "Frutta e verdura a ogni pasto, legumi più volte a settimana",
           "v": "si",
           "why": "Base di una dieta sana secondo le linee guida CREA.",
-          "src": "F14"
-        },
-        {
-          "t": "Acqua",
-          "v": "si",
-          "why": "L'acqua è la bevanda di riferimento delle linee guida CREA.",
           "src": "F14"
         },
         {
@@ -1467,23 +1420,15 @@
         "орехи"
       ],
       "research": [
-        "Рекомендации CREA (2018): всем больше фруктов, овощей, бобовых и цельных злаков, много воды, меньше сахара и соли.",
+        "Рекомендации CREA (2018): всем больше фруктов, овощей, бобовых и цельных злаков, меньше сахара и соли.",
         "ВОЗ и ESPGHAN: свободных сахаров как можно меньше, в идеале меньше 5% калорий."
       ],
-      "tips": [
-        "Рекомендации CREA (2018) советуют всем больше фруктов, овощей, бобовых и цельных злаков и много воды."
-      ],
+      "tips": [],
       "guide": [
         {
           "t": "Фрукты и овощи при каждом приёме пищи, бобовые несколько раз в неделю",
           "v": "si",
           "why": "Основа здорового питания по рекомендациям CREA.",
-          "src": "F14"
-        },
-        {
-          "t": "Вода",
-          "v": "si",
-          "why": "Вода — основной напиток по рекомендациям CREA.",
           "src": "F14"
         },
         {
@@ -1569,23 +1514,15 @@
         "nuts"
       ],
       "research": [
-        "The Italian CREA guidelines (2018) recommend for everyone more fruit, vegetables, legumes and whole grains, plenty of water, and less sugar and salt.",
+        "The Italian CREA guidelines (2018) recommend for everyone more fruit, vegetables, legumes and whole grains, and less sugar and salt.",
         "WHO and ESPGHAN: free sugars as low as possible, ideally under 5% of calories."
       ],
-      "tips": [
-        "The CREA guidelines (2018) recommend, for everyone, more fruit, vegetables, legumes and whole grains, and plenty of water."
-      ],
+      "tips": [],
       "guide": [
         {
           "t": "Fruit and vegetables at every meal, legumes several times a week",
           "v": "si",
           "why": "The basis of a healthy diet according to the CREA guidelines.",
-          "src": "F14"
-        },
-        {
-          "t": "Water",
-          "v": "si",
-          "why": "Water is the reference drink in the CREA guidelines.",
           "src": "F14"
         },
         {

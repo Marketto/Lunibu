@@ -125,8 +125,7 @@
     "scene": "peekaboo",
     "evidence": "raccomandato",
     "sources": [
-      "B27",
-      "G1b"
+      "B27b"
     ],
     "it": {
       "title": "Cucù… settete!",
@@ -140,7 +139,7 @@
         "Ricompari dicendo \"Cucù!\" con un grande sorriso.",
         "Ripeti, cambiando un po' i tempi: l'attesa è il bello."
       ],
-      "why": "L'AAP (Yogman 2018) consiglia il cucù tra 7 e 12 mesi. Uno studio (Parrott e Gleitman 1989) mostra che i lattanti si aspettano la ricomparsa della stessa persona. È un gioco consigliato e piacevole, non un \"allenamento\" con benefici dimostrati."
+      "why": "L'AAP (HealthyChildren, Yogman 2023) consiglia il cucù tra 7 e 12 mesi."
     },
     "ru": {
       "title": "Ку-ку!",
@@ -154,7 +153,7 @@
         "Появитесь со словами «Ку-ку!» и широкой улыбкой.",
         "Повторяйте, немного меняя паузы: всё удовольствие — в ожидании."
       ],
-      "why": "AAP (Yogman, 2018) советует «ку-ку» в возрасте 7–12 месяцев. Исследование (Parrott, Gleitman, 1989) показывает, что младенцы ожидают повторного появления того же человека. Это рекомендуемая приятная игра, а не «тренировка» с доказанной пользой."
+      "why": "AAP (HealthyChildren, Yogman, 2023) советует «ку-ку» в возрасте 7–12 месяцев."
     },
     "en": {
       "title": "Peekaboo!",
@@ -168,7 +167,7 @@
         "Reappear saying \"Peekaboo!\" with a big smile.",
         "Repeat, changing the timing a little: the wait is the fun part."
       ],
-      "why": "The AAP (Yogman 2018) recommends peekaboo between 7 and 12 months. A study (Parrott and Gleitman 1989) shows that infants expect the same person to reappear. It is a recommended and enjoyable game, not \"training\" with proven benefits."
+      "why": "The AAP (HealthyChildren, Yogman 2023) recommends peekaboo between 7 and 12 months."
     }
   },
   {
@@ -180,8 +179,7 @@
     "scene": "hide",
     "evidence": "tappa",
     "sources": [
-      "G10",
-      "B27"
+      "TP2"
     ],
     "it": {
       "title": "Dov'è finito il pupazzo?",
@@ -196,7 +194,7 @@
         "Lascia che lo scopra da solo e festeggia.",
         "Quando ci riesce, coprilo del tutto; poi prova con due panni."
       ],
-      "why": "In questi mesi i bambini scoprono che le cose esistono anche quando non si vedono: uno studio longitudinale (Diamond 1985) mostra che la capacità di ricordare dove è nascosto un oggetto cresce mese dopo mese. Il gioco segue questa tappa; non ci sono prove che la acceleri."
+      "why": "Secondo la checklist CDC, a 9 mesi cerca gli oggetti caduti fuori dalla sua vista e a 1 anno cerca le cose che ti vede nascondere, come un giocattolo sotto una coperta. Le fonti citate non indicano che il gioco acceleri questa tappa."
     },
     "ru": {
       "title": "Куда делась игрушка?",
@@ -211,7 +209,7 @@
         "Дайте ему самому её найти и порадуйтесь вместе.",
         "Когда получится, накройте полностью; потом попробуйте с двумя платками."
       ],
-      "why": "В эти месяцы дети открывают, что предметы существуют, даже когда их не видно: лонгитюдное исследование (Diamond, 1985) показывает, что способность помнить, где спрятан предмет, растёт с каждым месяцем. Игра следует за этим этапом; доказательств, что она его ускоряет, нет."
+      "why": "По контрольному списку CDC, в 9 месяцев ребёнок ищет предметы, упавшие из поля зрения, а в 1 год ищет то, что вы при нём спрятали, например игрушку под одеялом. Приведённые источники не указывают, что игра ускоряет этот этап."
     },
     "en": {
       "title": "Where did the stuffed toy go?",
@@ -226,7 +224,7 @@
         "Let them discover it on their own and celebrate.",
         "When they manage it, cover it completely; then try with two cloths."
       ],
-      "why": "In these months babies discover that things exist even when they can't be seen: a longitudinal study (Diamond 1985) shows that the ability to remember where an object is hidden grows month by month. The game follows this milestone; there is no evidence that it speeds it up."
+      "why": "According to the CDC checklist, at 9 months babies look for objects dropped out of sight, and at 1 year they look for things they see you hide, like a toy under a blanket. The cited sources do not indicate that the game speeds up this milestone."
     }
   },
   {
@@ -580,46 +578,40 @@
       "G6b"
     ],
     "it": {
-      "title": "Semaforo e \"testa–piedi\"",
-      "intro": "Giochi in cui bisogna fare il contrario di ciò che viene naturale.",
+      "title": "Semaforo",
+      "intro": "Un gioco in cui le regole dei colori cambiano.",
       "materials": [
         "Due fogli colorati (rosso e verde, poi altri colori)"
       ],
       "steps": [
         "Semaforo: con il verde si cammina, con il rosso ci si ferma.",
-        "Cambia le regole: ora il viola vuol dire fermarsi e il rosso camminare.",
-        "Testa–piedi: quando dici \"tocca la testa\" deve toccarsi i piedi, e viceversa.",
-        "Aggiungi ginocchia e spalle quando diventa facile."
+        "Cambia le regole: ora il viola vuol dire fermarsi e il rosso camminare."
       ],
-      "why": "In uno studio controllato su 276 bambini di famiglie a basso reddito (Head Start) (Schmitt 2015) 8 settimane di giochi come questi in classe hanno migliorato l'autoregolazione rispetto al gruppo di controllo. Nello studio pilota (Tominey e McClelland 2011, 65 bambini) non c'era effetto nel complesso; in analisi post hoc i miglioramenti si vedevano nei bambini che all'inizio ne avevano meno."
+      "why": "In uno studio controllato su 276 bambini di Head Start (Schmitt 2015), dopo 8 settimane di giochi di gruppo in classe l'autoregolazione era più forte che nel gruppo di controllo. Nello studio pilota (Tominey e McClelland 2011, 65 bambini) non c'era effetto nel complesso; in analisi post hoc i miglioramenti si vedevano nei bambini che all'inizio ne avevano meno. Negli studi il gioco testa-piedi-ginocchia-spalle (Head-Toes-Knees-Shoulders) era la prova usata per misurare l'autoregolazione, non uno dei giochi del programma."
     },
     "ru": {
-      "title": "Светофор и «голова — ноги»",
-      "intro": "Игры, в которых надо делать наоборот.",
+      "title": "Светофор",
+      "intro": "Игра, в которой правила цветов меняются.",
       "materials": [
         "Два цветных листа (красный и зелёный, потом другие цвета)"
       ],
       "steps": [
         "Светофор: на зелёный идём, на красный стоим.",
-        "Поменяйте правила: теперь фиолетовый — стоп, а красный — идём.",
-        "«Голова — ноги»: когда вы говорите «дотронься до головы», он трогает ноги, и наоборот.",
-        "Добавьте колени и плечи, когда станет легко."
+        "Поменяйте правила: теперь фиолетовый — стоп, а красный — идём."
       ],
-      "why": "В контролируемом исследовании 276 детей из семей с низким доходом (Head Start) (Schmitt, 2015) 8 недель подобных игр в группе улучшили саморегуляцию по сравнению с контрольной группой. В пилотном исследовании (Tominey, McClelland, 2011, 65 детей) в целом эффекта не было; в post hoc анализе улучшения наблюдались у детей, у которых саморегуляция изначально была ниже."
+      "why": "В контролируемом исследовании 276 детей из программы Head Start (Schmitt, 2015) после 8 недель групповых игр саморегуляция была сильнее, чем в контрольной группе. В пилотном исследовании (Tominey, McClelland, 2011, 65 детей) в целом эффекта не было; в post hoc анализе улучшения наблюдались у детей, у которых саморегуляция изначально была ниже. В исследованиях задание «голова-пальцы ног-колени-плечи» (Head-Toes-Knees-Shoulders) было тестом для измерения саморегуляции, а не одной из игр программы."
     },
     "en": {
-      "title": "Traffic light and \"head–toes\"",
-      "intro": "Games in which you have to do the opposite of what comes naturally.",
+      "title": "Traffic light",
+      "intro": "A game in which the color rules change.",
       "materials": [
         "Two sheets of colored paper (red and green, then other colors)"
       ],
       "steps": [
         "Traffic light: on green you walk, on red you stop.",
-        "Change the rules: now purple means stop and red means walk.",
-        "Head–toes: when you say \"touch your head\" your child has to touch their toes, and vice versa.",
-        "Add knees and shoulders when it gets easy."
+        "Change the rules: now purple means stop and red means walk."
       ],
-      "why": "In a controlled study of 276 children from low-income families (Head Start) (Schmitt 2015), 8 weeks of games like these in the classroom improved self-regulation compared with the control group. In the pilot study (Tominey and McClelland 2011, 65 children) there was no overall effect; in post hoc analyses, improvements were seen in children who had less of it at the start."
+      "why": "In a controlled study of 276 Head Start children (Schmitt 2015), after 8 weeks of classroom group games self-regulation was stronger than in the control group. In the pilot study (Tominey and McClelland 2011, 65 children) there was no overall effect; in post hoc analyses, improvements were seen in children who had less of it at the start. In the studies, Head-Toes-Knees-Shoulders was the test used to measure self-regulation, not one of the program's games."
     }
   },
   {

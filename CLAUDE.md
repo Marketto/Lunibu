@@ -81,12 +81,14 @@ npm run test:e2e       # dopo il build: apre ogni sezione IT/RU/EN nel browser, 
 - `src/data/growth.json` generato da `scripts/build-growth.mjs` (tabelle LMS OMS in `scripts/data-raw`)
 - `src/lib/` età, ricerca, i18n, audio (`audio/engine.js`, `audio/realistic.js`, `audio/meter.js`, loop in `public/audio/`),
   sincronizzazione (`sync.js`, `drive*.js`, chiave cifrata `keystore.js`), crescita (`growth.js`), medicine (`meds.js`), temperatura (`fever*.js`),
-  tappe (`milestones.js`), vaccini (`vaccines.js`, calendari in `src/data/vaccines/` con fonti verificate), import CSV (`csv.js`), date locali e id (`util.js`: mai `toISOString()` per date locali)
+  tappe (`milestones.js`), vaccini (`vaccines.js`, calendari in `src/data/vaccines/` con fonti verificate), import CSV (`csv.js`), temi chiaro/scuro/alto contrasto (`theme.js`, contrasti in `tests/contrast.test.js`), date locali e id (`util.js`: mai `toISOString()` per date locali)
 - `src/data/tour.js` slide del giro delle funzioni (logica in `src/lib/tour.js`, stato `lunibu:tour` non sincronizzato)
 - `src/components/` UI (Paper, Characters, Scenes, Views, Sounds, Games, Diary, Fever, Milestones, SyncCard, ImportCsv,
   Onboarding, Tour, VolumeCheck, Terms, Common, KidForm, MiniPlayer, ErrorBoundary, Luna, Checklist, Schools, ComunePicker, KidSections; diario in `diary/`); viste pesanti caricate con `React.lazy`
 - `content/checklist.json` pratiche dopo la nascita (voci nazionali + note `region`/`local` per codice ISTAT, fonti CK*)
-- `scripts/build-places.mjs` (+ `scripts/places/`, adattatori nidi in `scripts/places/nidi/`): dati pubblici ISTAT, IndicePA,
+- `scripts/build-places.mjs` (+ `scripts/places/`, adattatori nidi in `scripts/places/nidi/`: Lazio, Milano, Piemonte; coordinate OSM
+  via Overpass in `scripts/places/osm.mjs`, solo abbinamenti univoci; geocodifica indirizzi Nominatim con cache committata in
+  `scripts/data-raw/geocode-cache.json` in `scripts/places/geocode.mjs`, policy: 1 req/s, un solo job, 4/min in CI ricorrente): dati pubblici ISTAT, IndicePA,
   MIM, Regioni/Comuni scaricati in GitHub Actions (deploy e cron mensile) → `public/data/places/<regione>.json`, non
   committati, caricati a richiesta (`src/lib/places.js`); nessun commit automatico
 - `scripts/` build contenuti, controlli, hook

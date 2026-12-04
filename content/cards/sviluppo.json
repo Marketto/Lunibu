@@ -29,7 +29,7 @@
       ],
       "research": [
         "Lo studio multicentrico dell'OMS (2006) ha misurato le finestre di acquisizione (1°–99° percentile): seduto senza appoggio 3,8–9,2 mesi; gattonare 5,2–13,5; in piedi con aiuto 4,8–11,4; cammina con aiuto 5,9–13,7; in piedi da solo 6,9–16,9; cammina da solo 8,2–17,6 mesi.",
-        "Nello studio OMS il 4,3% dei bambini sani non ha mai gattonato su mani e ginocchia.",
+        "Nello studio OMS il 4,3% dei bambini sani non ha mostrato il gattonamento su mani e ginocchia.",
         {
           "t": "Le tappe CDC/AAP (Zubler 2022) indicano a 18 mesi il camminare senza appoggio: se non succede, va valutato.",
           "from": 12,
@@ -66,7 +66,7 @@
       ],
       "research": [
         "Многоцентровое исследование ВОЗ (2006) определило окна освоения навыков (1–99-й перцентиль): сидит без опоры 3,8–9,2 мес.; ползает на четвереньках 5,2–13,5; стоит с поддержкой 4,8–11,4; ходит с поддержкой 5,9–13,7; стоит сам 6,9–16,9; ходит сам 8,2–17,6 мес.",
-        "В исследовании ВОЗ 4,3% здоровых детей никогда не ползали на четвереньках.",
+        "В исследовании ВОЗ у 4,3% здоровых детей не наблюдалось ползания на четвереньках.",
         {
           "t": "Этапы CDC/AAP (Zubler, 2022): к 18 месяцам ребёнок ходит без опоры; если нет — нужна оценка.",
           "from": 12,
@@ -103,7 +103,7 @@
       ],
       "research": [
         "The WHO multicenter study (2006) measured the windows for acquiring each skill (1st–99th percentile): sitting without support 3.8–9.2 months; hands-and-knees crawling 5.2–13.5; standing with assistance 4.8–11.4; walking with assistance 5.9–13.7; standing alone 6.9–16.9; walking alone 8.2–17.6 months.",
-        "In the WHO study, 4.3% of healthy children never crawled on hands and knees.",
+        "In the WHO study, 4.3% of healthy children did not show hands-and-knees crawling.",
         {
           "t": "The CDC/AAP milestones (Zubler 2022) list walking without support at 18 months: if this has not happened, it should be evaluated.",
           "from": 12,
@@ -233,7 +233,7 @@
       "research": [
         "Il report clinico AAP (Hyman 2020) raccomanda la sorveglianza dello sviluppo a ogni visita e lo screening specifico per l'autismo a 18 e 24 mesi.",
         "Il questionario M-CHAT-R/F, validato (Robins 2014) tra 16 e 30 mesi, aiuta a identificare i bambini da approfondire.",
-        "Un risultato positivo allo screening non è una diagnosi: indica che serve una valutazione specialistica."
+        "Un risultato positivo allo screening non è una diagnosi: secondo l'AAP (Hyman 2020) il bambino va inviato sia a una valutazione diagnostica sia ai servizi di intervento."
       ],
       "tips": [
         "Segnali descritti dall'AAP: risposta al nome, indicare per mostrare interesse, gioco di finzione.",
@@ -245,7 +245,7 @@
           "from": 12,
           "to": 24
         },
-        "Movimenti ripetitivi molto frequenti, interessi molto ristretti, forte disagio per piccoli cambiamenti (Hyman 2020).",
+        "Movimenti ripetitivi (per esempio sbattere le mani, dondolarsi, girare su se stesso), interessi molto ristretti, forte disagio per piccoli cambiamenti (Hyman 2020).",
         "La perdita di tappe già raggiunte va valutata dal medico (Hyman 2020)."
       ]
     },
@@ -268,7 +268,7 @@
       "research": [
         "Клинический отчёт AAP (Hyman, 2020): наблюдение за развитием на каждом осмотре и специальный скрининг на аутизм в 18 и 24 месяца.",
         "Опросник M-CHAT-R/F, валидированный (Robins, 2014) для возраста 16–30 месяцев, помогает выявить детей, которым нужно дополнительное обследование.",
-        "Положительный результат скрининга — не диагноз: он означает, что нужна оценка специалиста."
+        "Положительный результат скрининга — не диагноз: по данным AAP (Hyman, 2020), ребёнка следует направить и на диагностическую оценку, и в службы раннего вмешательства."
       ],
       "tips": [
         "Признаки, описанные AAP: отклик на имя, указывание, чтобы показать интерес, игра «понарошку».",
@@ -280,7 +280,7 @@
           "from": 12,
           "to": 24
         },
-        "Очень частые повторяющиеся движения, очень узкие интересы, сильный дискомфорт от мелких перемен (Hyman 2020).",
+        "Повторяющиеся движения (например, взмахи руками, раскачивание, кружение), очень узкие интересы, сильный дискомфорт от мелких перемен (Hyman, 2020).",
         "Утрату уже достигнутых этапов развития должен оценить врач (Hyman, 2020)."
       ]
     },
@@ -303,7 +303,7 @@
       "research": [
         "The AAP clinical report (Hyman 2020) recommends developmental surveillance at every visit and autism-specific screening at 18 and 24 months.",
         "The M-CHAT-R/F questionnaire, validated (Robins 2014) between 16 and 30 months, helps identify children who need a closer look.",
-        "A positive screening result is not a diagnosis: it means a specialist evaluation is needed."
+        "A positive screening result is not a diagnosis: according to the AAP (Hyman 2020), the child should be referred for both diagnostic assessment and intervention services."
       ],
       "tips": [
         "Signs described by the AAP: response to name, pointing to show interest, pretend play.",
@@ -315,7 +315,7 @@
           "from": 12,
           "to": 24
         },
-        "Very frequent repetitive movements, very narrow interests, strong distress at small changes (Hyman 2020).",
+        "Repetitive movements (such as hand flapping, rocking or spinning), highly restricted interests, strong distress at small changes (Hyman 2020).",
         "Loss of milestones already reached should be evaluated by the doctor (Hyman 2020)."
       ]
     }
@@ -328,7 +328,8 @@
     "alert": "pediatra",
     "evidence": "alta",
     "sources": [
-      "A24"
+      "A24",
+      "TP2"
     ],
     "it": {
       "title": "Cosa sa fare a 4 e 5 anni",
@@ -346,7 +347,7 @@
       ],
       "research": [
         {
-          "t": "A 4 anni (movimento): prende al volo una palla grande quasi sempre, si serve da solo il cibo o versa l'acqua con un adulto vicino, slaccia qualche bottone, tiene la matita tra le dita e non nel pugno.",
+          "t": "A 4 anni (movimento): prende al volo una palla grande quasi sempre, si serve da solo il cibo o versa l'acqua con la supervisione di un adulto, slaccia qualche bottone, tiene la matita tra le dita e non nel pugno.",
           "from": 42,
           "to": 60
         },
@@ -371,7 +372,7 @@
         "Le tappe CDC/AAP sono uno strumento di sorveglianza: una tappa mancata porta a un approfondimento con il pediatra (Zubler 2022)."
       ],
       "redFlags": [
-        "Perde abilità che aveva già."
+        "Perde abilità che aveva già: non aspettare, parlane con il pediatra (CDC)."
       ]
     },
     "ru": {
@@ -390,7 +391,7 @@
       ],
       "research": [
         {
-          "t": "В 4 года (движение): почти всегда ловит большой мяч, сам накладывает еду или наливает воду при взрослом, расстёгивает некоторые пуговицы, держит карандаш пальцами, а не в кулаке.",
+          "t": "В 4 года (движение): почти всегда ловит большой мяч, сам накладывает еду или наливает воду под присмотром взрослого, расстёгивает некоторые пуговицы, держит карандаш пальцами, а не в кулаке.",
           "from": 42,
           "to": 60
         },
@@ -415,7 +416,7 @@
         "Этапы CDC/AAP — инструмент наблюдения: недостигнутый этап ведёт к более подробному рассмотрению с педиатром (Zubler, 2022)."
       ],
       "redFlags": [
-        "Теряет уже освоенные навыки."
+        "Теряет уже освоенные навыки: не ждите, поговорите с педиатром (CDC)."
       ]
     },
     "en": {
@@ -434,7 +435,7 @@
       ],
       "research": [
         {
-          "t": "At 4 years (movement): catches a large ball most of the time, serves themselves food or pours water with an adult nearby, unbuttons some buttons, holds a pencil between the fingers and not in a fist.",
+          "t": "At 4 years (movement): catches a large ball most of the time, serves themselves food or pours water with adult supervision, unbuttons some buttons, holds a pencil between the fingers and not in a fist.",
           "from": 42,
           "to": 60
         },
@@ -459,7 +460,7 @@
         "The CDC/AAP milestones are a surveillance tool: a missed milestone leads to a closer look with the pediatrician (Zubler 2022)."
       ],
       "redFlags": [
-        "Loses skills they already had."
+        "Loses skills they once had: don't wait, talk with your pediatrician (CDC)."
       ]
     }
   },
@@ -468,15 +469,14 @@
     "category": "sviluppo",
     "ageFrom": 72,
     "ageTo": 144,
-    "alert": "pediatra",
+    "alert": "none",
     "evidence": "moderata",
     "sources": [
-      "K14",
       "K15"
     ],
     "it": {
       "title": "ADHD: attenzione e iperattività",
-      "summary": "Il NICE spiega come procede la valutazione dell'ADHD, che può essere diagnosticato solo da uno specialista. Parlane col pediatra se i problemi pesano su scuola e casa.",
+      "summary": "Una meta-analisi (Polanczyk 2015) stima la prevalenza dell'ADHD in bambini e adolescenti al 3,4%.",
       "keywords": [
         "ADHD",
         "iperattività",
@@ -493,30 +493,13 @@
         "specialista"
       ],
       "research": [
-        "Una meta-analisi sulla prevalenza dei disturbi mentali in bambini e adolescenti (41 studi in 27 paesi; Polanczyk 2015) ha stimato l'ADHD al 3,4% (2,6–4,5).",
-        "Il NICE (NG87, 2018, aggiornata 2019) indica che la diagnosi di ADHD spetta solo a uno specialista (1.3.1).",
-        "Il NICE (NG87) indica che si può considerare un'attesa vigile fino a 10 settimane, con invio allo specialista se le difficoltà persistono con compromissione almeno moderata (1.2.7); se la compromissione è grave, invio diretto (1.2.8).",
-        {
-          "t": "Per i bambini di 5 anni e più il NICE (NG87) indica un sostegno ai genitori mirato all'ADHD (1.5.10).",
-          "from": 72,
-          "to": 144
-        },
-        "Il NICE (NG87) indica di valutare i farmaci solo se una compromissione significativa persiste dopo i cambiamenti dell'ambiente (1.5.13)."
+        "Una meta-analisi sulla prevalenza dei disturbi mentali in bambini e adolescenti (41 studi in 27 paesi; Polanczyk 2015) ha stimato l'ADHD al 3,4% (2,6–4,5)."
       ],
-      "tips": [
-        "NICE: chi valuta considera quanto sono gravi le difficoltà, che impatto hanno e in quanti contesti compaiono (1.2.6).",
-        "Parlane col pediatra, che può indirizzarti a uno specialista: la diagnosi non si fa da soli.",
-        "NICE consiglia ai genitori di dare struttura alla giornata, con regole e gestione coerenti (1.4.9).",
-        "NICE raccomanda di offrire ai genitori di bambini con ADHD dai 5 anni un sostegno centrato sull'ADHD, anche di gruppo e anche di 1–2 sessioni (1.5.10)."
-      ],
-      "redFlags": [
-        "Le difficoltà di attenzione o l'irrequietezza durano da tempo e pesano su scuola, amicizie o vita familiare.",
-        "Insegnanti e famiglia notano le stesse difficoltà in più contesti."
-      ]
+      "tips": []
     },
     "ru": {
       "title": "СДВГ: внимание и гиперактивность",
-      "summary": "NICE объясняет, как проходит оценка СДВГ, который может быть диагностирован только специалистом. Поговорите с педиатром, если трудности отражаются на школе и доме.",
+      "summary": "Метаанализ (Polanczyk, 2015) оценивает распространённость СДВГ у детей и подростков в 3,4%.",
       "keywords": [
         "СДВГ",
         "гиперактивность",
@@ -533,30 +516,13 @@
         "специалист"
       ],
       "research": [
-        "Метаанализ распространённости психических расстройств у детей и подростков (41 исследование в 27 странах; Polanczyk, 2015) оценил распространённость СДВГ в 3,4% (2,6–4,5).",
-        "NICE (NG87, 2018, обновлено в 2019) указывает, что диагноз СДВГ ставит только специалист (1.3.1).",
-        "NICE (NG87) указывает, что можно рассмотреть наблюдение до 10 недель с направлением к специалисту, если трудности сохраняются и нарушения как минимум умеренные (1.2.7); при тяжёлых нарушениях — сразу направлять к специалисту (1.2.8).",
-        {
-          "t": "Для детей от 5 лет NICE (NG87) указывает поддержку родителей, направленную на СДВГ (1.5.10).",
-          "from": 72,
-          "to": 144
-        },
-        "NICE (NG87) указывает рассматривать лекарства, только если значительные нарушения сохраняются после изменений в окружении (1.5.13)."
+        "Метаанализ распространённости психических расстройств у детей и подростков (41 исследование в 27 странах; Polanczyk, 2015) оценил распространённость СДВГ в 3,4% (2,6–4,5)."
       ],
-      "tips": [
-        "NICE: оценивающий специалист учитывает, насколько тяжелы трудности, какое влияние они оказывают и в скольких обстановках проявляются (1.2.6).",
-        "Обсудите это с педиатром, который может направить к специалисту: диагноз самостоятельно не ставится.",
-        "NICE советует родителям придавать дню структуру, с последовательными правилами и подходом (1.4.9).",
-        "NICE рекомендует предлагать родителям детей с СДВГ от 5 лет поддержку, ориентированную на СДВГ, в том числе групповую и в том числе из 1–2 занятий (1.5.10)."
-      ],
-      "redFlags": [
-        "Трудности с вниманием или непоседливость длятся давно и мешают школе, дружбе или жизни семьи.",
-        "Учителя и семья замечают одни и те же трудности в разных обстановках."
-      ]
+      "tips": []
     },
     "en": {
       "title": "ADHD: attention and hyperactivity",
-      "summary": "NICE (the UK's National Institute for Health and Care Excellence) explains how an ADHD assessment works; only a specialist can diagnose ADHD. Talk to the pediatrician if the difficulties weigh on school and home.",
+      "summary": "A meta-analysis (Polanczyk 2015) estimates the prevalence of ADHD in children and adolescents at 3.4%.",
       "keywords": [
         "ADHD",
         "hyperactivity",
@@ -573,26 +539,9 @@
         "specialist"
       ],
       "research": [
-        "A meta-analysis of the prevalence of mental disorders in children and adolescents (41 studies in 27 countries; Polanczyk 2015) estimated ADHD at 3.4% (2.6–4.5).",
-        "NICE (NG87, 2018, updated 2019) states that only a specialist can diagnose ADHD (1.3.1).",
-        "NICE (NG87) states that watchful waiting for up to 10 weeks can be considered, with referral to a specialist if the difficulties persist with at least moderate impairment (1.2.7); if the impairment is severe, direct referral (1.2.8).",
-        {
-          "t": "For children aged 5 and over, NICE (NG87) indicates ADHD-focused support for parents (1.5.10).",
-          "from": 72,
-          "to": 144
-        },
-        "NICE (NG87) states that medication should be considered only if significant impairment persists after changes to the environment (1.5.13)."
+        "A meta-analysis of the prevalence of mental disorders in children and adolescents (41 studies in 27 countries; Polanczyk 2015) estimated ADHD at 3.4% (2.6–4.5)."
       ],
-      "tips": [
-        "NICE: the assessor considers how severe the difficulties are, what impact they have and in how many settings they appear (1.2.6).",
-        "Talk to the pediatrician, who can refer you to a specialist: the diagnosis is not something to make on your own.",
-        "NICE advises parents to give the day structure, with consistent rules and management (1.4.9).",
-        "NICE recommends offering parents of children with ADHD aged 5 and over ADHD-focused support, including in a group and including 1–2 sessions (1.5.10)."
-      ],
-      "redFlags": [
-        "Attention difficulties or restlessness have lasted a while and weigh on school, friendships or family life.",
-        "Teachers and family notice the same difficulties in more than one setting."
-      ]
+      "tips": []
     }
   },
   {
@@ -616,8 +565,8 @@
       "RB13"
     ],
     "it": {
-      "title": "Domande ripetute, rituali e \"non ascolta\": quando è normale",
-      "summary": "Volere le cose sempre nello stesso ordine è più frequente tra 2 e 4 anni; i bambini piccoli hanno una capacità di attenzione molto breve; quando la risposta non è informativa, continuano a chiedere. Qui trovi cosa dice la ricerca e quando vale la pena parlarne col pediatra.",
+      "title": "Domande ripetute, rituali e \"non ascolta\": cosa dice la ricerca",
+      "summary": "I comportamenti simili a rituali (per esempio volere le cose in un certo ordine) sono più frequenti a 2, 3 e 4 anni che prima di 1 anno o dopo i 4; secondo il CDC, i bambini piccoli e in età prescolare hanno una capacità di attenzione molto breve; quando la risposta non è informativa, continuano a chiedere. Qui trovi cosa dicono le fonti citate e i segnali per cui le linee guida indicano una valutazione.",
       "keywords": [
         "domande ripetute",
         "perché",
@@ -632,7 +581,6 @@
         "manie",
         "ordine",
         "vuole tutto uguale",
-        "capricci",
         "ossessioni",
         "DOC",
         "attenzione"
@@ -644,9 +592,9 @@
           "to": 60
         },
         {
-          "t": "In un piccolo studio sperimentale (Horst 2011; 16 bambini di 3 anni, 8 per gruppo), chi aveva sentito la stessa storia più volte ricordava le parole nuove; chi aveva sentito storie diverse no. Essendo piccolo, va preso come indizio, non come prova definitiva.",
-          "from": 24,
-          "to": 60
+          "t": "In un piccolo studio sperimentale (Horst 2011; 16 bambini di 3 anni, 8 per gruppo), chi aveva sentito la stessa storia 3 volte ricordava le parole nuove; chi aveva sentito storie diverse no. Essendo piccolo, va preso come indizio, non come prova definitiva.",
+          "from": 36,
+          "to": 48
         },
         {
           "t": "Osservando le conversazioni, Chouinard (2007) riporta che quando la risposta non è informativa i bambini continuano a chiedere: cercano informazioni, non solo attenzione.",
@@ -658,26 +606,26 @@
           "from": 24,
           "to": 60
         },
-        "Il Center on the Developing Child di Harvard (2012) osserva che autocontrollo e flessibilità mentale non sono innati e si sviluppano fino all'adolescenza e all'inizio dell'età adulta. Non dimostra che sia questa la causa del \"non ascolta\"."
+        "Il Center on the Developing Child di Harvard (2012) osserva che autocontrollo e flessibilità mentale non sono innati e si sviluppano fino all'adolescenza e all'inizio dell'età adulta. La fonte non parla dell'ascolto né dell'obbedienza."
       ],
       "tips": [
         {
-          "t": "Per dare un'istruzione (CDC): avvicinati, cerca il contatto visivo, chiamalo per nome e mettiti alla sua altezza; una richiesta alla volta, in forma di affermazione e non di domanda; di' cosa fare invece di cosa non fare; usa una voce calma e ferma.",
+          "t": "Per dare un'istruzione (CDC): avvicinati, cerca il contatto visivo, se serve chiamalo per nome e, a volte, mettiti alla sua altezza; una richiesta alla volta, in forma di affermazione e non di domanda; di' cosa fare invece di cosa non fare; usa una voce calma e ferma.",
           "from": 24,
           "to": 60
         },
         {
-          "t": "Se serve, ripeti con calma e controlla che abbia capito; poi riconosci con una lode quando lo fa.",
+          "t": "Se serve, ripeti con calma e controlla che abbia capito; poi riconosci con una lode quando lo fa (CDC).",
           "from": 24,
           "to": 60
         },
         {
           "t": "Routine stabili permettono ai piccoli di prevedere cosa succederà; alcuni genitori usano un timer o un avviso di 5 minuti prima di un cambio di attività (ZERO TO THREE 2010, divulgativo).",
           "from": 12,
-          "to": 60
+          "to": 36
         },
         {
-          "t": "Solo se sospetti un DOC: l'AACAP indica che è importante rivolgersi a un neuropsichiatra infantile. In bambini con DOC l'accomodamento familiare (adattarsi ai sintomi, per esempio partecipando ai rituali) è fortemente associato a sintomi più gravi (revisione di studi clinici, Lebowitz 2012); in alcune terapie cognitivo-comportamentali con la famiglia i genitori venivano addestrati a ridurlo. Questi dati riguardano solo bambini con DOC.",
+          "t": "Solo se sospetti un DOC: l'AACAP indica che è importante rivolgersi a un neuropsichiatra infantile. In bambini con DOC l'accomodamento familiare (adattarsi ai sintomi, per esempio partecipando ai rituali) è fortemente associato a sintomi più gravi (revisione narrativa, Lebowitz 2012); in alcune terapie cognitivo-comportamentali con la famiglia i genitori venivano addestrati a ridurlo. Questi dati riguardano solo bambini con DOC.",
           "from": 60,
           "to": 144
         }
@@ -685,20 +633,20 @@
       "redFlags": [
         "Perde parole, abilità sociali o motorie che aveva già: le linee guida NICE indicano l'invio a una valutazione specialistica (sotto i 3 anni, perdita di linguaggio o abilità sociali: team per l'autismo; dopo i 3 anni perdita di linguaggio, o perdita di abilità motorie a ogni età: pediatra o neurologo pediatrico).",
         {
-          "t": "Movimenti o giochi ripetitivi e forte disagio per piccoli cambiamenti, insieme a difficoltà a comunicare e a relazionarsi: vedi la scheda \"Segnali precoci di autismo\" (segnali-autismo). Alcune di queste caratteristiche possono comparire anche senza autismo: conta l'insieme, non il singolo segno.",
+          "t": "Movimenti o giochi ripetitivi e agitazione per piccoli cambiamenti, insieme a difficoltà di comunicazione e di relazione: vedi la scheda \"Segnali precoci di autismo\" (segnali-autismo). Il CDC precisa che anche alcune persone senza autismo possono avere alcuni di questi sintomi.",
           "from": 12,
           "to": 144
         },
         {
-          "t": "Rituali o pensieri ripetuti che gli fanno perdere molto tempo, lo angosciano o ostacolano scuola, amici o famiglia (nel DOC, secondo il NIMH, di solito più di 1 ora al giorno: è una caratteristica tipica, non una soglia).",
+          "t": "Rituali o pensieri ripetuti che fanno perdere molto tempo, causano forte disagio o ostacolano la vita quotidiana (secondo il NIMH, le persone con DOC in genere vi dedicano più di 1 ora al giorno).",
           "from": 60,
           "to": 144
         }
       ]
     },
     "ru": {
-      "title": "Повторяющиеся вопросы, ритуалы и «не слушает»: когда это нормально",
-      "summary": "Желание, чтобы всё было в одном и том же порядке, чаще встречается в 2–4 года; у малышей внимание удерживается очень недолго; если ответ неинформативен, дети продолжают спрашивать. Здесь вы найдёте, что говорят исследования и когда стоит обсудить это с педиатром.",
+      "title": "Повторяющиеся вопросы, ритуалы и «не слушает»: что говорят исследования",
+      "summary": "Ритуалоподобное поведение (например, желание, чтобы всё делалось в определённом порядке) чаще встречается в 2, 3 и 4 года, чем до 1 года или после 4 лет; по данным CDC, у малышей и дошкольников внимание удерживается очень недолго; если ответ неинформативен, дети продолжают спрашивать. Здесь вы найдёте, что говорят указанные источники, и признаки, при которых рекомендации советуют обследование.",
       "keywords": [
         "повторяющиеся вопросы",
         "почему",
@@ -714,7 +662,6 @@
         "странности",
         "порядок",
         "хочет, чтобы всё было одинаково",
-        "капризы",
         "навязчивости",
         "ОКР",
         "внимание"
@@ -726,9 +673,9 @@
           "to": 60
         },
         {
-          "t": "В небольшом экспериментальном исследовании (Horst, 2011; 16 детей 3 лет, по 8 в группе) дети, которые слышали одну и ту же историю несколько раз, запоминали новые слова; те, кто слышал разные истории, — нет. Поскольку исследование небольшое, его следует воспринимать как предварительное указание, а не как окончательное доказательство.",
-          "from": 24,
-          "to": 60
+          "t": "В небольшом экспериментальном исследовании (Horst, 2011; 16 детей 3 лет, по 8 в группе) дети, которые слышали одну и ту же историю три раза, запоминали новые слова; те, кто слышал разные истории, — нет. Поскольку исследование небольшое, его следует воспринимать как предварительное указание, а не как окончательное доказательство.",
+          "from": 36,
+          "to": 48
         },
         {
           "t": "Наблюдая за разговорами, Chouinard (2007) сообщает, что когда ответ неинформативен, дети продолжают спрашивать: они ищут информацию, а не только внимание.",
@@ -740,26 +687,26 @@
           "from": 24,
           "to": 60
         },
-        "Центр развития ребёнка Гарвардского университета (Center on the Developing Child, 2012) отмечает, что самоконтроль и гибкость мышления не врождённые и развиваются до подросткового возраста и начала взрослой жизни. Это не доказывает, что именно в этом причина того, что ребёнок «не слушает»."
+        "Центр развития ребёнка Гарвардского университета (Center on the Developing Child, 2012) отмечает, что самоконтроль и гибкость мышления не врождённые и развиваются до подросткового возраста и начала взрослой жизни. В источнике не говорится ни о том, слушает ли ребёнок, ни о послушании."
       ],
       "tips": [
         {
-          "t": "Как давать инструкцию (CDC): подойдите ближе, встретьтесь с ребёнком взглядом, назовите его по имени и опуститесь на его уровень; одна просьба за раз, в форме утверждения, а не вопроса; говорите, что делать, а не чего не делать; используйте спокойный и твёрдый голос.",
+          "t": "Как давать инструкцию (CDC): подойдите ближе, встретьтесь взглядом, при необходимости назовите по имени и иногда опуститесь на его уровень; одна просьба за раз, в форме утверждения, а не вопроса; говорите, что делать, а не чего не делать; используйте спокойный и твёрдый голос.",
           "from": 24,
           "to": 60
         },
         {
-          "t": "При необходимости спокойно повторите и проверьте, понял ли ребёнок; затем похвалой отметьте, когда он это делает.",
+          "t": "При необходимости спокойно повторите и проверьте, понял ли ребёнок; затем похвалой отметьте, когда он это делает (CDC).",
           "from": 24,
           "to": 60
         },
         {
           "t": "Стабильный распорядок позволяет малышам предвидеть, что будет дальше; некоторые родители используют таймер или предупреждение за 5 минут перед сменой занятия (ZERO TO THREE, 2010, научно-популярный материал).",
           "from": 12,
-          "to": 60
+          "to": 36
         },
         {
-          "t": "Только если вы подозреваете ОКР: AACAP указывает, что важно обратиться к детскому психиатру. У детей с ОКР семейная аккомодация (подстройка под симптомы, например участие в ритуалах) тесно связана с более тяжёлыми симптомами (обзор клинических исследований, Lebowitz, 2012); в некоторых вариантах семейной когнитивно-поведенческой терапии родителей обучали её уменьшать. Эти данные касаются только детей с ОКР.",
+          "t": "Только если вы подозреваете ОКР: AACAP указывает, что важно обратиться к детскому психиатру. У детей с ОКР семейная аккомодация (подстройка под симптомы, например участие в ритуалах) тесно связана с более тяжёлыми симптомами (описательный обзор, Lebowitz, 2012); в некоторых вариантах семейной когнитивно-поведенческой терапии родителей обучали её уменьшать. Эти данные касаются только детей с ОКР.",
           "from": 60,
           "to": 144
         }
@@ -767,20 +714,20 @@
       "redFlags": [
         "Теряет слова, социальные или двигательные навыки, которые у него уже были: по рекомендациям NICE нужно направление к специалистам (до 3 лет при потере речи или социальных навыков — в команду по аутизму; после 3 лет при потере речи, а также при потере двигательных навыков в любом возрасте — к педиатру или детскому неврологу).",
         {
-          "t": "Повторяющиеся движения или игры и сильное расстройство из-за небольших перемен, вместе с трудностями в общении и во взаимодействии с людьми: смотрите карточку «Ранние признаки аутизма» (segnali-autismo). Некоторые из этих особенностей могут встречаться и без аутизма: важна совокупность, а не отдельный признак.",
+          "t": "Повторяющиеся движения или игры и расстройство из-за мелких перемен вместе с трудностями в общении и взаимодействии: см. карточку «Ранние признаки аутизма» (segnali-autismo). CDC уточняет, что некоторые люди без аутизма тоже могут иметь некоторые из этих симптомов.",
           "from": 12,
           "to": 144
         },
         {
-          "t": "Ритуалы или повторяющиеся мысли, которые отнимают много времени, вызывают у него сильную тревогу или мешают школе, друзьям или семье (при ОКР, по данным NIMH, обычно более 1 часа в день: это типичная характеристика, а не порог).",
+          "t": "Ритуалы или навязчивые мысли, которые отнимают много времени, вызывают сильный дистресс или мешают повседневной жизни (по данным NIMH, люди с ОКР обычно тратят на них больше 1 часа в день).",
           "from": 60,
           "to": 144
         }
       ]
     },
     "en": {
-      "title": "Repeated questions, rituals and \"not listening\": when it's normal",
-      "summary": "Wanting things in the same order is more frequent at ages 2 to 4; young children have a very short attention span; when an answer is not informative, children keep asking. Here you'll find what research says and when it's worth talking to your pediatrician.",
+      "title": "Repeated questions, rituals and \"not listening\": what research says",
+      "summary": "Ritual-like behaviors (for example wanting things done in a particular order) are more frequent at ages 2, 3 and 4 than before age 1 or after age 4; according to the CDC, toddlers and preschoolers have a very short attention span; when an answer is not informative, children keep asking. Here you'll find what the cited sources say and the signs for which guidelines recommend an evaluation.",
       "keywords": [
         "repeated questions",
         "why",
@@ -796,7 +743,6 @@
         "quirks",
         "order",
         "wants everything the same",
-        "tantrums",
         "obsessions",
         "OCD",
         "attention"
@@ -808,9 +754,9 @@
           "to": 60
         },
         {
-          "t": "In a small experimental study (Horst 2011; 16 three-year-olds, 8 per group), children who had heard the same story several times remembered the new words; those who had heard different stories did not. Because it is small, take it as a hint, not as definitive proof.",
-          "from": 24,
-          "to": 60
+          "t": "In a small experimental study (Horst 2011; 16 three-year-olds, 8 per group), children who had heard the same story three times remembered the new words; those who had heard different stories did not. Because it is small, take it as a hint, not as definitive proof.",
+          "from": 36,
+          "to": 48
         },
         {
           "t": "By observing conversations, Chouinard (2007) reports that when the answer is not informative, children keep asking: they are seeking information, not just attention.",
@@ -822,26 +768,26 @@
           "from": 24,
           "to": 60
         },
-        "The Center on the Developing Child at Harvard (2012) notes that self-control and mental flexibility are not innate and keep developing through adolescence and into early adulthood. It does not show that this is the cause of \"not listening\"."
+        "The Center on the Developing Child at Harvard (2012) notes that self-control and mental flexibility are not innate and keep developing through adolescence and into early adulthood. The source does not discuss listening or obeying."
       ],
       "tips": [
         {
-          "t": "To give an instruction (CDC): move close, make eye contact, call them by name and get down to their level; one request at a time, phrased as a statement rather than a question; say what to do instead of what not to do; use a calm, firm voice.",
+          "t": "To give an instruction (CDC): move close, make eye contact, call them by name if needed and sometimes get down to their level; one request at a time, phrased as a statement rather than a question; say what to do instead of what not to do; use a calm, firm voice.",
           "from": 24,
           "to": 60
         },
         {
-          "t": "If needed, repeat calmly and check that they understood; then acknowledge it with praise when they do it.",
+          "t": "If needed, repeat calmly and check that they understood; then acknowledge it with praise when they do it (CDC).",
           "from": 24,
           "to": 60
         },
         {
           "t": "Stable routines let young children anticipate what will happen next; some parents use a timer or a 5-minute warning before a change of activity (ZERO TO THREE 2010, popular expert resource).",
           "from": 12,
-          "to": 60
+          "to": 36
         },
         {
-          "t": "Only if you suspect OCD: the AACAP says it is important to seek help from a child and adolescent psychiatrist. In children with OCD, family accommodation (giving in to symptoms, for example taking part in rituals) is strongly associated with more severe symptoms (review of clinical studies, Lebowitz 2012); in some family-based cognitive behavioral therapy studies, parents were trained to reduce it. These data apply only to children with OCD.",
+          "t": "Only if you suspect OCD: the AACAP says it is important to seek help from a child and adolescent psychiatrist. In children with OCD, family accommodation (giving in to symptoms, for example taking part in rituals) is strongly associated with more severe symptoms (narrative review, Lebowitz 2012); in some family-based cognitive behavioral therapy studies, parents were trained to reduce it. These data apply only to children with OCD.",
           "from": 60,
           "to": 144
         }
@@ -849,12 +795,12 @@
       "redFlags": [
         "They lose words, social skills or motor skills they already had: NICE guidance calls for referral (under 3, loss of language or social skills: autism team; over 3, loss of language, or loss of motor skills at any age: pediatrician or pediatric neurologist).",
         {
-          "t": "Repetitive movements or play and strong distress at small changes, together with difficulty communicating and relating to others: see the card \"Early signs of autism\" (segnali-autismo). Some of these features can also appear without autism: it is the whole picture that counts, not a single sign.",
+          "t": "Repetitive movements or play and getting upset by minor changes, together with difficulty communicating and relating to others: see the card \"Early signs of autism\" (segnali-autismo). The CDC notes that some people without autism may also have some of these symptoms.",
           "from": 12,
           "to": 144
         },
         {
-          "t": "Repeated rituals or thoughts that take up a lot of their time, distress them, or get in the way of school, friends or family (in OCD, according to the NIMH, usually more than 1 hour a day: this is a typical feature, not a threshold).",
+          "t": "Rituals or repeated thoughts that take up a lot of time, cause significant distress or interfere with daily life (according to the NIMH, people with OCD generally spend more than 1 hour a day on them).",
           "from": 60,
           "to": 144
         }

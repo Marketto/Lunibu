@@ -160,8 +160,7 @@
           "t": "A 4 anni non dice frasi di 4 o più parole o non racconta almeno una cosa della sua giornata.",
           "from": 48,
           "to": 72
-        },
-        "Perdita di parole già acquisite, o dubbi sull'udito: parlane subito."
+        }
       ]
     },
     "ru": {
@@ -242,8 +241,7 @@
           "t": "В 4 года не говорит предложениями из 4 и более слов или не рассказывает хотя бы об одном событии своего дня.",
           "from": 48,
           "to": 72
-        },
-        "Потеря уже освоенных слов или сомнения в слухе: обсудите сразу."
+        }
       ]
     },
     "en": {
@@ -324,8 +322,7 @@
           "t": "At 4 years does not say sentences of 4 or more words or does not tell at least one thing about their day.",
           "from": 48,
           "to": 72
-        },
-        "Loss of words already acquired, or doubts about hearing: talk to the pediatrician right away."
+        }
       ]
     }
   },
@@ -492,7 +489,7 @@
     ],
     "it": {
       "title": "Balbetta: è normale?",
-      "summary": "La balbuzie era iniziata nell'11% dei bambini entro i 4 anni in uno studio australiano; solo il 6% aveva smesso entro 12 mesi dall'inizio. Alcuni segnali vanno valutati.",
+      "summary": "La balbuzie era iniziata nell'11% dei bambini entro i 4 anni in uno studio australiano; solo il 6% aveva smesso entro 12 mesi dall'inizio.",
       "keywords": [
         "balbuzie",
         "balbetta",
@@ -503,22 +500,19 @@
         "logopedista"
       ],
       "research": [
-        "In uno studio australiano che ha seguito i bambini dalla nascita (Reilly 2013) l'11% aveva iniziato a balbettare entro i 4 anni, per lo più tra i 2 e i 3 anni e mezzo.",
+        "In uno studio prospettico di comunità australiano (Reilly 2013) l'11% dei bambini aveva iniziato a balbettare entro i 4 anni; i nuovi casi rallentavano nettamente dopo circa 3 anni e mezzo.",
         "Nello stesso studio solo il 6% aveva smesso entro 12 mesi dall'inizio.",
-        "I bambini che balbettavano non avevano un linguaggio, un temperamento o una qualità di vita peggiori degli altri.",
-        "Secondo l'ASHA il rischio che persista è maggiore nei maschi, con familiari che balbettano, se dura più di 6–12 mesi o se inizia dopo i 3 anni e mezzo."
+        "Nello stesso studio i bambini che balbettavano non avevano temperamento o qualità di vita peggiori degli altri, e a 4 anni avevano punteggi di linguaggio più alti.",
+        "Secondo l'ASHA il rischio che la balbuzie persista è maggiore nei maschi (circa 1,5 volte) e in chi ha familiari che balbettano (circa 1,9 volte)."
       ],
       "tips": [],
       "redFlags": [
-        "Tensione evidente nel parlare: smorfie, occhi che sbattono, movimenti della testa.",
-        "Il bambino è frustrato, evita di parlare o tu sei preoccupato.",
-        "Familiari che balbettano, o balbuzie che dura da più di 6–12 mesi senza migliorare.",
-        "Altri dubbi sul linguaggio o sulla pronuncia."
+        "Familiari che balbettano: secondo l'ASHA il rischio che la balbuzie persista è circa 1,9 volte più alto."
       ]
     },
     "ru": {
       "title": "Заикается: это нормально?",
-      "summary": "В австралийском исследовании заикание началось у 11% детей к 4 годам; лишь 6% перестали заикаться в течение 12 месяцев после начала. Некоторые признаки нужно оценить.",
+      "summary": "В австралийском исследовании заикание началось у 11% детей к 4 годам; лишь 6% перестали заикаться в течение 12 месяцев после начала.",
       "keywords": [
         "заикание",
         "заикается",
@@ -529,22 +523,19 @@
         "логопед"
       ],
       "research": [
-        "В австралийском исследовании, наблюдавшем детей с рождения (Reilly, 2013), у 11% заикание началось до 4 лет, в основном между 2 и 3,5 годами.",
+        "В австралийском проспективном популяционном исследовании (Reilly, 2013) у 11% детей заикание началось к 4 годам; после примерно 3,5 лет новых случаев становилось заметно меньше.",
         "В том же исследовании лишь 6% перестали заикаться в течение 12 месяцев после начала.",
-        "У заикающихся детей речь, темперамент и качество жизни были не хуже, чем у остальных.",
-        "По данным ASHA, риск сохранения выше у мальчиков, при заикании у родственников, если оно длится больше 6–12 месяцев или началось после 3,5 лет."
+        "В том же исследовании у заикающихся детей темперамент и качество жизни были не хуже, чем у остальных, а в 4 года их речевые показатели были выше.",
+        "По данным ASHA, риск сохранения заикания выше у мальчиков (примерно в 1,5 раза) и при заикании у родственников (примерно в 1,9 раза)."
       ],
       "tips": [],
       "redFlags": [
-        "Заметное напряжение при речи: гримасы, моргание, движения головой.",
-        "Ребёнок расстраивается, избегает говорить, или вы обеспокоены.",
-        "Заикание у родственников или длится больше 6–12 месяцев без улучшения.",
-        "Другие сомнения в речи или произношении."
+        "Родственники, которые заикаются: по данным ASHA, риск сохранения заикания примерно в 1,9 раза выше."
       ]
     },
     "en": {
       "title": "Stutters: is it normal?",
-      "summary": "Stuttering had started in 11% of children by age 4 in an Australian study; only 6% had stopped within 12 months of onset. Some signs should be assessed.",
+      "summary": "Stuttering had started in 11% of children by age 4 in an Australian study; only 6% had stopped within 12 months of onset.",
       "keywords": [
         "stuttering",
         "stutters",
@@ -555,17 +546,14 @@
         "speech therapist"
       ],
       "research": [
-        "In an Australian study that followed children from birth (Reilly 2013), 11% had started to stutter by age 4, mostly between ages 2 and 3½.",
+        "In an Australian prospective community-based study (Reilly 2013), 11% of children had started to stutter by age 4; new cases slowed markedly after about age 3½.",
         "In the same study only 6% had stopped within 12 months of onset.",
-        "Children who stuttered did not have worse language, temperament or quality of life than the others.",
-        "According to ASHA, the risk that it persists is higher in boys, with relatives who stutter, if it lasts more than 6–12 months or if it starts after age 3½."
+        "In the same study, children who stuttered did not have worse temperament or quality of life than the others, and at age 4 they had higher language scores.",
+        "According to ASHA, the risk that stuttering persists is higher in boys (about 1.5 times) and in children with relatives who stutter (about 1.9 times)."
       ],
       "tips": [],
       "redFlags": [
-        "Obvious tension when speaking: grimaces, blinking eyes, head movements.",
-        "The child is frustrated, avoids speaking or you are worried.",
-        "Relatives who stutter, or stuttering that has lasted more than 6–12 months without improving.",
-        "Other doubts about language or pronunciation."
+        "Relatives who stutter: according to ASHA, the risk that stuttering persists is about 1.9 times higher."
       ]
     }
   },
@@ -602,15 +590,14 @@
         "legge 170"
       ],
       "research": [
-        "La legge 170 (2010) riconosce dislessia, disgrafia, disortografia e discalculia come disturbi specifici dell'apprendimento e non fissa un'età per la diagnosi.",
-        "Nelle certificazioni dell'anno scolastico 2018/19 (dati citati nella linea guida ISS-SNLG 2022) i DSA riguardano il 4,9% degli alunni dalla terza primaria alle superiori e il 3,1% degli alunni di terza, quarta e quinta primaria.",
-        "La linea guida ISS-SNLG (2022) raccomanda cautela nel diagnosticare la discalculia usando solo prove di rappresentazione di quantità non simboliche (per esempio stimare quantità di punti), e indica come buona pratica diagnosticarla dalla terza primaria.",
+        "La legge 170 (2010) riconosce dislessia, disgrafia, disortografia e discalculia come disturbi specifici dell'apprendimento.",
+        "Nell'anno scolastico 2018/19 le certificazioni ai sensi della legge 170 (dati citati nella linea guida ISS-SNLG 2022) hanno interessato il 4,9% della popolazione scolastica, con ampia variabilità per ordine di scuola (3,1% nella scuola primaria) e per area geografica.",
+        "La linea guida ISS-SNLG (2022) raccomanda cautela (raccomandazione forte) nel diagnosticare la discalculia usando solo prove di rappresentazione di quantità non simboliche (per esempio stimare quantità di punti), e indica come buona pratica diagnosticarla dalla terza primaria.",
         "Per la disgrafia la linea guida ISS-SNLG (2022) indica di segnalare le difficoltà dalla fine della seconda primaria e di diagnosticarla solo alla fine della terza (raccomandazione forte).",
-        "Per i bambini bilingui la linea guida ISS-SNLG (2022) indica almeno 2 anni di scolarizzazione regolare in italiano prima della diagnosi."
+        "Per i bambini bilingui con almeno 2 anni di regolare frequenza scolastica in italiano e prestazioni carenti, la linea guida ISS-SNLG (2022) indica, come buona pratica clinica, una seconda osservazione dopo almeno 6 mesi e la diagnosi solo se non ci sono miglioramenti significativi."
       ],
       "tips": [
         "Per la legge 170 i DSA si manifestano in presenza di capacità cognitive adeguate.",
-        "Se tuo figlio è bilingue, ricorda che servono almeno 2 anni di scuola regolare in italiano prima della diagnosi.",
         "Per approfondire consulta la linea guida ISS-SNLG e il testo della legge 170."
       ],
       "redFlags": [
@@ -640,15 +627,14 @@
         "закон 170"
       ],
       "research": [
-        "Закон № 170 (2010) признаёт дислексию, дисграфию, дизорфографию и дискалькулию специфическими расстройствами обучения и не устанавливает возраст для диагноза.",
-        "По справкам 2018/19 учебного года (данные, приведённые в рекомендациях ISS-SNLG 2022) DSA затрагивают 4,9% учеников с третьего класса начальной школы до старшей школы и 3,1% учеников 3–5 классов начальной школы.",
-        "Рекомендации ISS-SNLG (2022) советуют осторожность при диагностике дискалькулии только по заданиям на несимволическое представление количества (например, оценка числа точек) и указывают как хорошую практику ставить этот диагноз с третьего класса начальной школы.",
+        "Закон № 170 (2010) признаёт дислексию, дисграфию, дизорфографию и дискалькулию специфическими расстройствами обучения.",
+        "В 2018/19 учебном году справки по закону № 170 (данные, приведённые в рекомендациях ISS-SNLG 2022) получили 4,9% всех учащихся, с большой разницей между ступенями обучения (3,1% в начальной школе) и регионами.",
+        "Рекомендации ISS-SNLG (2022) советуют осторожность (сильная рекомендация) при диагностике дискалькулии только по заданиям на несимволическое представление количества (например, оценка числа точек) и указывают как хорошую практику ставить этот диагноз с третьего класса начальной школы.",
         "Для дисграфии рекомендации ISS-SNLG (2022) предписывают обращать внимание на трудности с конца второго класса начальной школы, а диагноз ставить только в конце третьего (сильная рекомендация).",
-        "Для двуязычных детей рекомендации ISS-SNLG (2022) указывают минимум 2 года регулярного обучения в итальянской школе до постановки диагноза."
+        "Для двуязычных детей, проучившихся не менее 2 лет в итальянской школе и показывающих низкие результаты, рекомендации ISS-SNLG (2022) как хорошая клиническая практика предусматривают повторное обследование не ранее чем через 6 месяцев и постановку диагноза, только если нет значимого улучшения."
       ],
       "tips": [
         "Согласно закону № 170, DSA проявляются при наличии адекватных когнитивных способностей.",
-        "Если ваш ребёнок двуязычный, помните: до диагноза нужно минимум 2 года регулярного обучения в итальянской школе.",
         "Для углубления изучите рекомендации ISS-SNLG и текст закона № 170."
       ],
       "redFlags": [
@@ -680,15 +666,14 @@
         "legge 170"
       ],
       "research": [
-        "Law 170 (2010) in Italy recognizes dyslexia, dysgraphia, dysorthography and dyscalculia as specific learning disorders and does not set an age for diagnosis.",
-        "In Italy, in the certifications for the 2018/19 school year (data cited in the ISS-SNLG 2022 guideline), DSA affected 4.9% of students from 3rd grade of primary school through high school and 3.1% of students in grades 3–5 of primary school.",
-        "The ISS-SNLG guideline (2022) recommends caution in diagnosing dyscalculia using only tests of non-symbolic quantity representation (for example estimating quantities of dots), and indicates as good practice diagnosing it from 3rd grade of primary school.",
+        "Law 170 (2010) in Italy recognizes dyslexia, dysgraphia, dysorthography and dyscalculia as specific learning disorders.",
+        "In the 2018/19 school year, certifications under Law 170 (data cited in the ISS-SNLG 2022 guideline) covered 4.9% of the school population, with wide variation by school level (3.1% in primary school) and by geographic area.",
+        "The ISS-SNLG guideline (2022) recommends caution (strong recommendation) in diagnosing dyscalculia using only tests of non-symbolic quantity representation (for example estimating quantities of dots), and indicates as good practice diagnosing it from 3rd grade of primary school.",
         "For dysgraphia the ISS-SNLG guideline (2022) indicates reporting difficulties from the end of 2nd grade of primary school and diagnosing it only at the end of 3rd grade (strong recommendation).",
-        "For bilingual children the ISS-SNLG guideline (2022) indicates at least 2 years of regular schooling in Italian before diagnosis."
+        "For bilingual children with at least 2 years of regular schooling in Italian and poor performance, the ISS-SNLG guideline (2022) indicates, as good clinical practice, a second assessment after at least 6 months and a diagnosis only if there is no significant improvement."
       ],
       "tips": [
         "Under Law 170, DSA occur in the presence of adequate cognitive abilities.",
-        "If your child is bilingual, remember that at least 2 years of regular school in Italian are needed before diagnosis.",
         "To learn more, consult the ISS-SNLG guideline and the text of Law 170."
       ],
       "redFlags": [
@@ -703,13 +688,13 @@
     "ageFrom": 72,
     "ageTo": 144,
     "alert": "none",
-    "evidence": "bassa",
+    "evidence": "moderata",
     "sources": [
       "K22"
     ],
     "it": {
       "title": "Compiti a casa: cosa dice la ricerca",
-      "summary": "Le prove sui compiti nella scuola primaria sono deboli: negli studi correlazionali il legame con il rendimento è più debole che nelle classi successive.",
+      "summary": "Una sintesi delle ricerche (Cooper 2006) trova prove in genere coerenti di un'influenza positiva dei compiti sul rendimento, con studi tutti imperfetti; negli studi correlazionali il legame era più debole nelle classi K-6 che nelle classi 7-12.",
       "keywords": [
         "compiti",
         "compiti a casa",
@@ -724,16 +709,15 @@
       ],
       "research": [
         "Una sintesi di ricerche del 1987-2003 (Cooper 2006) rileva che negli studi correlazionali l'associazione tra compiti e rendimento scolastico è più forte nelle classi 7-12 (circa dalla seconda media alla fine delle superiori) che in quelle K-6 (dall'ultimo anno dell'infanzia fino circa alla prima media).",
-        "Gli autori (Cooper 2006) segnalano che tutti i disegni di studio avevano limiti: sono associazioni, non prove che i compiti migliorino o non migliorino il rendimento."
+        "Gli autori (Cooper 2006) segnalano che tutti gli studi, di qualunque tipo, avevano difetti di disegno; nonostante ciò, all'interno dei diversi tipi di studio e tra di essi le prove indicavano in modo generalmente coerente un'influenza positiva dei compiti sul rendimento."
       ],
       "tips": [
-        "Se leggere o scrivere resta molto difficile nonostante l'impegno, vedi la scheda sui DSA.",
         "Per approfondire consulta la sintesi di Cooper e colleghi (2006)."
       ]
     },
     "ru": {
       "title": "Домашние задания: что говорят исследования",
-      "summary": "Доказательства о домашних заданиях в начальной школе слабые: в корреляционных исследованиях связь с успеваемостью слабее, чем в последующих классах.",
+      "summary": "Обзор исследований (Cooper, 2006) находит в целом последовательные данные о положительном влиянии домашних заданий на успеваемость, хотя у всех исследований были недостатки; в корреляционных исследованиях связь была слабее в классах K-6, чем в 7-12.",
       "keywords": [
         "домашние задания",
         "уроки",
@@ -747,17 +731,16 @@
         "чтение"
       ],
       "research": [
-        "Обзор исследований 1987-2003 годов (Cooper, 2006) показывает: в корреляционных исследованиях связь между домашними заданиями и успеваемостью сильнее в 7-12 классах, чем в классах K-6 (от подготовительного примерно до 6-го класса).",
-        "Авторы (Cooper, 2006) отмечают, что у всех типов исследований были ограничения: это связи, а не доказательство того, что задания улучшают или не улучшают успеваемость."
+        "Обзор исследований 1987-2003 годов (Cooper, 2006) показывает: в корреляционных исследованиях связь между домашними заданиями и успеваемостью сильнее в 7-12 классах (примерно со второго класса средней школы до конца старшей школы в Италии), чем в классах K-6 (от подготовительного примерно до 6-го класса).",
+        "Авторы (Cooper, 2006) отмечают, что у всех исследований, независимо от типа, были недостатки дизайна; тем не менее как внутри разных типов исследований, так и между ними данные в целом последовательно указывали на положительное влияние домашних заданий на успеваемость."
       ],
       "tips": [
-        "Если читать или писать по-прежнему очень трудно, несмотря на старания, посмотрите карточку про DSA.",
         "Чтобы узнать больше, прочитайте обзор Cooper и коллег (2006)."
       ]
     },
     "en": {
       "title": "Homework: what the research says",
-      "summary": "The evidence on homework in primary school is weak: in correlational studies the link with achievement is weaker than in later grades.",
+      "summary": "A research synthesis (Cooper 2006) finds generally consistent evidence for a positive influence of homework on achievement, although all studies had flaws; in correlational studies the link was weaker in grades K-6 than in grades 7-12.",
       "keywords": [
         "homework",
         "homework at home",
@@ -772,10 +755,9 @@
       ],
       "research": [
         "A synthesis of research from 1987-2003 (Cooper 2006) finds that in correlational studies the association between homework and school achievement is stronger in grades 7-12 (roughly from the 2nd year of middle school in Italy to the end of high school) than in grades K-6 (from the last year of kindergarten to roughly the 1st year of middle school in Italy).",
-        "The authors (Cooper 2006) point out that all the study designs had limitations: these are associations, not proof that homework improves or does not improve achievement."
+        "The authors (Cooper 2006) note that all studies, regardless of type, had design flaws; even so, within and across design types there was generally consistent evidence for a positive influence of homework on achievement."
       ],
       "tips": [
-        "If reading or writing remains very difficult despite effort, see the card on DSA.",
         "To learn more, consult the synthesis by Cooper and colleagues (2006)."
       ]
     }

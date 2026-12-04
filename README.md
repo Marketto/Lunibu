@@ -141,8 +141,9 @@ ricerca; il livello di evidenza è dichiarato (forte / media / raccomandato da l
   della Giustizia, ANPR, Regioni, ASL, Comuni), scadenze calcolate dalla data di nascita, note locali solo dove c'è una fonte.
 - **Nidi e scuole dell'infanzia**: dati pubblici per tutta Italia generati in CI (`npm run places` / `scripts/build-places.mjs`):
   comuni ISTAT con centroide, siti dei Comuni e delle aziende sanitarie da IndicePA (CC BY 4.0), scuole dell'infanzia statali e
-  paritarie dal MIM (IODL 2.0), nidi accreditati della Regione Lazio e nidi del Comune di Milano (CC BY 4.0). La distanza è
-  calcolata sul telefono; per le scuole la posizione è il centro del comune. Campi non pubblicati dalle fonti (orari, costi…)
+  paritarie dal MIM (IODL 2.0), nidi accreditati della Regione Lazio, nidi del Comune di Milano (CC BY 4.0) e servizi prima infanzia della Regione
+  Piemonte. La distanza è calcolata sul telefono; la posizione è quella dell'edificio da OpenStreetMap (ODbL, `geo:'osm'`) solo
+  quando nome e comune corrispondono in modo univoco; altrimenti, quando possibile, l'indirizzo geocodificato con Nominatim (OSM, ODbL, `geo:'indirizzo'|'via'`, cache in `scripts/data-raw/geocode-cache.json`, rispetta la policy: 1 richiesta/s, un solo job, 4/min nel build ricorrente; `npm run geocode:fill` o il workflow `geocode-fill` per riempirla), infine il centro del comune. Campi non pubblicati dalle fonti (orari, costi…)
   restano «non pubblicato»; le opinioni sono solo un link esterno a Google Maps.
 
 ## Diario: crescita, medicine, temperatura e vaccini

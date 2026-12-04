@@ -34,8 +34,9 @@ describe('dati del giro', () => {
     expect(v.since).toBe('1.18.0');
     expect(v.target).toBe('diary-vax');
   });
-  it('i passi di pratiche e scuole appaiono dalla 1.19.0', () => {
-    for (const id of ['pratiche', 'scuole']) expect(TOUR.find((x) => x.id === id).since).toBe('1.19.0');
+  it('il passo di pratiche e scuole appare dalla 1.19.0, il tema dalla 1.20.0', () => {
+    expect(TOUR.find((x) => x.id === 'scuole').since).toBe('1.19.0');
+    expect(TOUR.find((x) => x.id === 'tema').since).toBe('1.20.0');
   });
   it('target valido', () => { for (const s of TOUR) expect(TOUR_TARGETS).toContain(s.target); });
   it('since è semver valido e non oltre la versione del pacchetto', () => {

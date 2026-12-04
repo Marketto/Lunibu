@@ -45,13 +45,13 @@ export const VAX_TEXT = {
     calendar: 'Добавить в календарь (.ics)', inApp: 'Уведомление в приложении', cancelRem: 'Отменить напоминание', close: 'Закрыть',
     today: 'сегодня', inDays: (n) => (n === 1 ? 'завтра' : `через ${n} дн.`), past: 'дата прошла',
     notifOn: 'Уведомление включено: придёт, если приложение открыто или в фоне и телефон это позволяет.', notifDenied: 'Уведомления не включены: остаётся файл для календаря.', notifUnsupported: 'Это устройство не поддерживает уведомления приложения: используйте календарь.',
-    notifBody: 'Lunibù: напоминание о прививке', notifDue: 'На сегодня есть напоминание о прививке.',
+    notifBody: '«Лунибу»: напоминание о прививке', notifDue: 'На сегодня есть напоминание о прививке.',
     reminderDisclaimer: 'Это лишь удобство: дата рассчитана по указанному календарю или выбрана вами. Не заменяет ваше суждение и совет врача или центра вакцинации. Приложение не гарантирует, что уведомление придёт вовремя.',
     sources: 'Источник', del2: (n) => `Удалить «${n}»?`, confirmDel: 'Да, удалить'
   },
   en: {
     tab: 'Vaccines', title: 'Vaccine log',
-    lead: 'Note the vaccines given. If you choose the child\'s country (in Kids) and the schedule is available, you see the dates calculated from the official schedule.',
+    lead: 'Log the vaccines given. If you choose the child\'s country (in Kids) and the schedule is available, you will see the dates calculated from the official schedule.',
     fixed: 'Dates calculated from the official schedule indicated; always check with your vaccination center.',
     emptyCal: 'Schedule in preparation: for now you can use the log.',
     noCountry: 'To see the schedule dates, choose the child\'s country in Kids. The log works without it.',
@@ -70,7 +70,7 @@ export const VAX_TEXT = {
     today: 'today', inDays: (n) => (n === 1 ? 'tomorrow' : `in ${n} days`), past: 'date passed',
     notifOn: 'Alert on: it will arrive if the app is open or in the background and the phone allows it.', notifDenied: 'Notifications are off: the calendar file remains.', notifUnsupported: 'This device does not support app notifications: use the calendar.',
     notifBody: 'Lunibù: vaccine reminder', notifDue: 'There is a vaccine reminder for today.',
-    reminderDisclaimer: 'Just a convenience: the date is calculated from the schedule indicated or chosen by you. It does not replace your judgement or the advice of your doctor or vaccination center. The app does not guarantee that the alert will arrive at the planned time.',
+    reminderDisclaimer: 'Just a convenience: the date is calculated from the schedule indicated or chosen by you. It does not replace your judgment or the advice of your doctor or vaccination center. The app does not guarantee that the alert will arrive at the planned time.',
     sources: 'Source', del2: (n) => `Delete "${n}"?`, confirmDel: 'Yes, delete'
   }
 };

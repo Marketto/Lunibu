@@ -1,4 +1,4 @@
-// Adattatori regionali per i nidi (0-3 anni). Nessun adattatore per ora.
+// Adattatori regionali per i nidi (0-3 anni): Lazio, Milano, Piemonte.
 //
 // Ogni adattatore è un file <nome>.mjs in questa cartella (i file che iniziano con "_" e index.mjs sono ignorati) con:
 //   export const region = '09';                       // codice ISTAT regione (2 cifre) a cui appartengono i nidi

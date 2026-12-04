@@ -1,7 +1,7 @@
 // Giro delle funzioni (coach-mark sull'interfaccia reale). Nuova funzionalità visibile → aggiungi un passo con since = versione.
 // target: valore di data-tour="…" sull'elemento reale da evidenziare. Testi brevi (≤ 60 caratteri).
 // Gli id della 1.13.0 restano invariati: chi li ha già visti non li rivede.
-export const TOUR_TARGETS = ['search', 'nav-giochi', 'nav-suoni', 'nav-diario', 'nav-bimbi', 'footer', 'recall', 'lang', 'diary-temp', 'diary-vax', 'sync'];
+export const TOUR_TARGETS = ['search', 'nav-giochi', 'nav-suoni', 'nav-diario', 'nav-bimbi', 'footer', 'recall', 'lang', 'diary-temp', 'diary-vax', 'sync', 'theme'];
 export const TOUR = [
   { id: 'domande', since: '1.13.0', target: 'search', icon: '🔎',
     it: { text: 'Cerca una domanda: risposte per età, con fonti' },
@@ -47,12 +47,12 @@ export const TOUR = [
     it: { text: 'Abbina con un QR; chiave cifrata, sblocco biometrico' },
     ru: { text: 'Связь по QR; ключ зашифрован, биометрия' },
     en: { text: 'Pair with a QR; key encrypted, biometric unlock' } },
-  { id: 'pratiche', since: '1.19.0', target: 'nav-bimbi', icon: '📋',
-    it: { text: 'Nuovo: pratiche dopo la nascita, in ogni profilo' },
-    ru: { text: 'Новое: дела после рождения в каждом профиле' },
-    en: { text: 'New: after-birth paperwork in each profile' } },
   { id: 'scuole', since: '1.19.0', target: 'nav-bimbi', icon: '🏫',
-    it: { text: 'Nuovo: nidi e scuole dell\'infanzia vicino a te' },
-    ru: { text: 'Новое: ясли и детские сады поблизости' },
-    en: { text: 'New: nurseries and preschools near you' } }
+    it: { text: 'Nuovo: pratiche, nidi e scuole in ogni profilo' },
+    ru: { text: 'Новое: дела, ясли и сады в каждом профиле' },
+    en: { text: 'New: paperwork, nurseries, preschools per profile' } },
+  { id: 'tema', since: '1.20.0', target: 'theme', icon: '🌙',
+    it: { text: 'Nuovo: tema scuro e ad alto contrasto' },
+    ru: { text: 'Новое: тёмная и контрастная темы' },
+    en: { text: 'New: dark and high-contrast themes' } }
 ];

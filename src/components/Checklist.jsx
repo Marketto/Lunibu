@@ -48,7 +48,7 @@ function Item({ it, kid, lang, s, today, onPatch, onOpenVax }) {
               const past = n < 0 && !done;
               return <span key={d.label} className={`chip ${past ? 'care' : ''}`}>{s.ckDue[d.label]} {fmt(d.date, lang)}{!done && (past ? ` · ${s.ckPast}` : n === 0 ? ` · ${s.ckToday}` : n <= 30 ? ` · ${s.ckIn(n)}` : '')}</span>;
             })}
-            {it.validFor && <span className="chip muted">{s.ckValid}: {it.validFor}</span>}
+            {it.validFor && <span className="chip muted">{s.ckValid}: {typeof it.validFor === 'string' ? it.validFor : it.validFor[lang] || it.validFor.it}</span>}
           </div>
         </div>
         <button type="button" className="btn small ghost" aria-expanded={more} onClick={() => setMore(!more)}>{more ? s.ckHideDetails : s.ckDetails}</button>

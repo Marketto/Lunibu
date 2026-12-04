@@ -1,6 +1,6 @@
 {
   "name": "lunibu",
-  "version": "1.19.0",
+  "version": "1.20.0",
   "description": "Utility offline per cercare rapidamente cosa dice la ricerca, per genitori 0-12 anni (IT/RU/EN)",
   "scripts": {
     "content": "node scripts/build-growth.mjs && node scripts/build-content.mjs",
@@ -13,7 +13,9 @@
     "check:secrets": "node scripts/check-secrets.mjs",
     "pretest": "node scripts/build-content.mjs",
     "test:e2e": "node scripts/e2e-smoke.mjs",
-    "places": "node scripts/build-places.mjs"
+    "places": "node scripts/build-places.mjs",
+    "geocode:fill": "GEOCODE_FILL=1 node scripts/build-places.mjs",
+    "geocode:merge": "node scripts/geocode-merge.mjs"
   },
   "dependencies": {
     "@fontsource-variable/literata": "^5.3.0",

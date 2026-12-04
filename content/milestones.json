@@ -103,15 +103,15 @@
       "verified": true,
       "it": {
         "title": "Gattona (mani e ginocchia)",
-        "info": "Nello studio OMS la finestra va da 5,2 a 13,5 mesi, ma non tutti i bambini gattonano (il 4,3% non l'ha mai fatto): per questo non ci sono avvisi."
+        "info": "Nello studio OMS la finestra va da 5,2 a 13,5 mesi, ma non tutti i bambini gattonano (il 4,3% non l'ha mostrato): per questo non ci sono avvisi."
       },
       "ru": {
         "title": "Ползает (на руках и коленях)",
-        "info": "В исследовании ВОЗ окно составляет от 5,2 до 13,5 месяца, но не все дети ползают (4,3% не ползали никогда): поэтому предупреждений нет."
+        "info": "В исследовании ВОЗ окно составляет от 5,2 до 13,5 месяца, но не все дети ползают (у 4,3% ползания не наблюдалось): поэтому предупреждений нет."
       },
       "en": {
         "title": "Crawls (hands and knees)",
-        "info": "In the WHO study the window runs from 5.2 to 13.5 months, but not all children crawl (4.3% never did): that is why there are no warnings."
+        "info": "In the WHO study the window runs from 5.2 to 13.5 months, but not all children crawl (4.3% did not show it): that is why there are no warnings."
       }
     },
     {
@@ -448,21 +448,21 @@
       "warn": false,
       "src": [
         "A10",
-        "TP5",
+        "TP5b",
         "A16"
       ],
       "verified": true,
       "it": {
         "title": "Alimenti allergizzanti (uovo, arachidi in forma sicura) dai 4 mesi, senza ritardarli",
-        "info": "ESPGHAN: non ci sono prove che ritardare gli alimenti allergizzanti oltre i 4 mesi riduca il rischio di allergia. Con eczema grave o allergia all'uovo l'introduzione precoce delle arachidi va valutata con il pediatra o l'allergologo (NIAID). Mai arachidi intere prima dei 5 anni: rischio di soffocamento."
+        "info": "ESPGHAN: non ci sono prove che ritardare gli alimenti allergizzanti oltre i 4 mesi riduca il rischio di allergia. NIAID (2017): ai lattanti con eczema grave, allergia all'uovo o entrambi si raccomanda di introdurre alimenti con arachidi adatti all'età già a 4–6 mesi; prima va considerato con decisione un test (IgE specifiche o prick test) con il medico, e l'invio allo specialista può essere un'opzione. Mai arachidi intere prima dei 5 anni: rischio di soffocamento."
       },
       "ru": {
         "title": "Аллергенные продукты (яйцо, арахис в безопасной форме) с 4 месяцев, без отсрочки",
-        "info": "ESPGHAN: нет доказательств того, что откладывание аллергенных продуктов позже 4 месяцев снижает риск аллергии. При тяжёлой экземе или аллергии на яйцо раннее введение арахиса следует обсудить с педиатром или аллергологом (NIAID). Никогда не давайте цельный арахис до 5 лет: риск удушья."
+        "info": "ESPGHAN: нет доказательств того, что откладывание аллергенных продуктов позже 4 месяцев снижает риск аллергии. NIAID (2017): младенцам с тяжёлой экземой, аллергией на яйцо или и тем и другим рекомендуется вводить подходящие по возрасту продукты с арахисом уже в 4–6 месяцев; перед этим следует серьёзно рассмотреть анализ (специфические IgE или кожная проба) вместе с врачом, направление к специалисту может быть одним из вариантов. Никогда не давайте цельный арахис до 5 лет: риск удушья."
       },
       "en": {
         "title": "Allergenic foods (egg, peanuts in a safe form) from 4 months, without delaying them",
-        "info": "ESPGHAN: there is no evidence that delaying allergenic foods beyond 4 months reduces the risk of allergy. With severe eczema or egg allergy, early introduction of peanuts should be evaluated with the pediatrician or allergist (NIAID). Never whole peanuts before age 5: choking risk."
+        "info": "ESPGHAN: there is no evidence that delaying allergenic foods beyond 4 months reduces the risk of allergy. NIAID (2017): for infants with severe eczema, egg allergy or both, age-appropriate peanut-containing foods are recommended as early as 4–6 months; testing (peanut-specific IgE or skin prick test) should be strongly considered first with the clinician, and referral to a specialist may be an option. Never whole peanuts before age 5: choking risk."
       }
     },
     {
@@ -511,9 +511,9 @@
       "note": {
         "at": 18,
         "level": "tip",
-        "it": "L'AAP consiglia di lasciare il biberon tra 12 e 18 mesi.",
-        "ru": "AAP советует отказаться от бутылочки между 12 и 18 месяцами.",
-        "en": "The AAP advises giving up the bottle between 12 and 18 months."
+        "it": "HealthyChildren (AAP): completare il passaggio dal biberon tra 12 e 18 mesi.",
+        "ru": "HealthyChildren (AAP): завершить отказ от бутылочки между 12 и 18 месяцами.",
+        "en": "HealthyChildren (AAP): complete the move off the bottle between 12 and 18 months."
       }
     },
     {

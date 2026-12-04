@@ -408,8 +408,7 @@
     "alert": "none",
     "evidence": "moderata",
     "sources": [
-      "B34",
-      "B9"
+      "B34"
     ],
     "it": {
       "title": "Togliere il pannolino: quando è pronto?",
@@ -428,7 +427,7 @@
         "controllo sfinterico"
       ],
       "research": [
-        "Una revisione (Kaerts 2012) elenca i segnali di prontezza più usati: stare asciutto per un paio d'ore, interesse per il bagno, capacità di comunicare il bisogno e di seguire semplici istruzioni.",
+        "La revisione (Kaerts 2012) ha confrontato ogni segnale con lo sviluppo normale del bambino, per capire a che età compaiono le abilità che richiede.",
         "La stessa revisione nota che non c'è un accordo unico su quali segnali siano decisivi."
       ],
       "tips": []
@@ -449,7 +448,7 @@
         "ночной энурез"
       ],
       "research": [
-        "Обзор (Kaerts, 2012) перечисляет самые используемые признаки готовности: остаётся сухим пару часов, интересуется туалетом, может сообщить о потребности и выполнять простые просьбы.",
+        "Обзор (Kaerts, 2012) сопоставил каждый признак с нормальным развитием ребёнка, чтобы понять, в каком возрасте появляются нужные для него навыки.",
         "Тот же обзор отмечает, что нет единого согласия о том, какие признаки являются решающими."
       ],
       "tips": []
@@ -471,7 +470,7 @@
         "bladder control"
       ],
       "research": [
-        "A review (Kaerts 2012) lists the most commonly used signs of readiness: staying dry for a couple of hours, interest in the bathroom, the ability to communicate the need and to follow simple instructions.",
+        "The review (Kaerts 2012) compared each sign with normal child development to see at what age the skills it requires appear.",
         "The same review notes that there is no single agreement on which signs are decisive."
       ],
       "tips": []
@@ -485,14 +484,13 @@
     "alert": "pediatra",
     "evidence": "moderata",
     "sources": [
-      "D14",
       "D14b",
       "SF14",
       "SF15"
     ],
     "it": {
       "title": "Paure del buio, dei mostri e amici immaginari",
-      "summary": "Paura del buio, dei mostri, degli animali o di separarsi sono tipiche dell'età prescolare e di solito si attenuano crescendo. L'amico immaginario è frequente.",
+      "summary": "L'amico immaginario è frequente: in uno studio il 65% dei bambini fino a 7 anni ne aveva avuto uno (Taylor 2004).",
       "keywords": [
         "paura del buio",
         "paura dei mostri",
@@ -505,7 +503,6 @@
         "non vuole dormire da solo"
       ],
       "research": [
-        "Una revisione di un secolo di studi (Gullone 2000) descrive le paure del buio, delle creature immaginarie, degli animali e della separazione come comuni e normali in età prescolare, in calo con l'età.",
         "In uno studio (Taylor 2004) il 65% dei bambini fino a 7 anni aveva avuto un amico immaginario."
       ],
       "tips": [],
@@ -524,7 +521,7 @@
     },
     "ru": {
       "title": "Страх темноты, монстров и воображаемые друзья",
-      "summary": "Страх темноты, монстров, животных или расставания типичен для дошкольного возраста и обычно ослабевает с возрастом. Воображаемый друг — частое явление.",
+      "summary": "Воображаемый друг встречается часто: в одном исследовании он был у 65% детей до 7 лет (Taylor, 2004).",
       "keywords": [
         "страх темноты",
         "боится монстров",
@@ -537,7 +534,6 @@
         "не хочет спать один"
       ],
       "research": [
-        "Обзор исследований за целый век (Gullone, 2000) описывает страхи темноты, воображаемых существ, животных и разлуки как частые и нормальные у дошкольников, с возрастом они ослабевают.",
         "В одном исследовании (Taylor, 2004) воображаемый друг был у 65% детей до 7 лет."
       ],
       "tips": [],
@@ -556,7 +552,7 @@
     },
     "en": {
       "title": "Fear of the dark, monsters and imaginary friends",
-      "summary": "Fear of the dark, monsters, animals or separation is typical of the preschool years and usually fades with age. An imaginary friend is common.",
+      "summary": "Imaginary companions are common: in one study 65% of children up to age 7 had had one (Taylor 2004).",
       "keywords": [
         "fear of the dark",
         "fear of monsters",
@@ -569,7 +565,6 @@
         "won't sleep alone"
       ],
       "research": [
-        "A review of a century of studies (Gullone 2000) describes fears of the dark, imaginary creatures, animals and separation as common and normal in the preschool years, declining with age.",
         "In one study (Taylor 2004), 65% of children up to age 7 had had an imaginary friend."
       ],
       "tips": [],
@@ -600,7 +595,6 @@
       "S3",
       "S4",
       "S2",
-      "S7b",
       "B32"
     ],
     "it": {
@@ -632,8 +626,7 @@
       "tips": [
         "Conta soprattutto la qualità del servizio (NICHD 2006; Ulferts 2019).",
         "Nello studio NICHD più ore di nido si associavano a un po' più di problemi di comportamento segnalati dalle educatrici; gli effetti erano piccoli.",
-        "Nello studio di Ahnert (2004) la presenza della madre nelle prime fasi era associata a meno stress nei bimbi con attaccamento sicuro.",
-        "Non pensare che \"non piange più\" voglia dire per forza che si è ambientato: conta che esplori, sorrida e interagisca (Datler 2012)."
+        "Nello studio di Ahnert (2004) la presenza della madre nelle prime fasi era associata a meno stress nei bimbi con attaccamento sicuro."
       ]
     },
     "ru": {
@@ -664,8 +657,7 @@
       "tips": [
         "Больше всего значит качество услуги (NICHD, 2006; Ulferts, 2019).",
         "В исследовании NICHD больше часов в яслях было связано с несколько большим числом проблем поведения, о которых сообщали воспитатели; эффекты были небольшими.",
-        "В исследовании Ahnert (2004) присутствие матери на начальных этапах было связано с меньшим стрессом у детей с надёжной привязанностью.",
-        "«Перестал плакать» не всегда значит «привык»: важно, что ребёнок исследует, улыбается и общается (Datler, 2012)."
+        "В исследовании Ahnert (2004) присутствие матери на начальных этапах было связано с меньшим стрессом у детей с надёжной привязанностью."
       ]
     },
     "en": {
@@ -697,8 +689,7 @@
       "tips": [
         "Service quality is what matters most (NICHD 2006; Ulferts 2019).",
         "In the NICHD study, more hours in child care were associated with slightly more behavior problems reported by caregivers; the effects were small.",
-        "In Ahnert's study (2004), the mother's presence in the early phase was associated with less stress in children with a secure attachment.",
-        "Don't assume that \"no longer cries\" necessarily means they have settled in: what matters is that they explore, smile and interact (Datler 2012)."
+        "In Ahnert's study (2004), the mother's presence in the early phase was associated with less stress in children with a secure attachment."
       ]
     }
   },
@@ -707,12 +698,11 @@
     "category": "emozioni",
     "ageFrom": 18,
     "ageTo": 72,
-    "alert": "pediatra",
+    "alert": "none",
     "evidence": "alta",
     "sources": [
       "A24",
-      "S5",
-      "B27"
+      "S5"
     ],
     "it": {
       "title": "Amici e socialità: come cresce",
@@ -746,7 +736,7 @@
           "to": 48
         },
         {
-          "t": "CDC/AAP, 4 anni: fa finta di essere qualcun altro, chiede di giocare con gli amici, consola chi è triste e gli piace aiutare.",
+          "t": "CDC/AAP, 4 anni: fa finta di essere qualcos'altro mentre gioca, chiede di giocare con altri bambini se non ce ne sono intorno, consola chi si è fatto male o è triste e gli piace aiutare.",
           "from": 42,
           "to": 60
         },
@@ -757,10 +747,7 @@
         },
         "Una meta-analisi di 48 studi (Murano 2020) mostra che i programmi di educazione socio-emotiva nella scuola dell'infanzia migliorano le competenze sociali e riducono i comportamenti problematici, con effetti da piccoli a medi."
       ],
-      "tips": [],
-      "redFlags": [
-        "Perde abilità sociali o di linguaggio che aveva."
-      ]
+      "tips": []
     },
     "ru": {
       "title": "Друзья и общение: как это развивается",
@@ -794,7 +781,7 @@
           "to": 48
         },
         {
-          "t": "CDC/AAP, 4 года: изображает кого-то другого, просится поиграть с друзьями, утешает того, кому грустно, любит помогать.",
+          "t": "CDC/AAP, 4 года: в игре изображает кого-то или что-то другое, просит поиграть с другими детьми, если рядом их нет, утешает того, кому больно или грустно, любит помогать.",
           "from": 42,
           "to": 60
         },
@@ -805,10 +792,7 @@
         },
         "Метаанализ 48 исследований (Murano, 2020): программы социально-эмоционального обучения в детском саду улучшают социальные навыки и уменьшают проблемное поведение, эффекты от малых до средних."
       ],
-      "tips": [],
-      "redFlags": [
-        "Теряет уже освоенные социальные или речевые навыки."
-      ]
+      "tips": []
     },
     "en": {
       "title": "Friends and social skills: how they grow",
@@ -842,7 +826,7 @@
           "to": 48
         },
         {
-          "t": "CDC/AAP, 4 years: pretends to be someone else, asks to play with friends, comforts someone who is sad and likes to help.",
+          "t": "CDC/AAP, 4 years: pretends to be something else during play, asks to play with other children if none are around, comforts others who are hurt or sad, and likes to help.",
           "from": 42,
           "to": 60
         },
@@ -853,10 +837,7 @@
         },
         "A meta-analysis of 48 studies (Murano 2020) shows that social-emotional learning programs in preschool improve social skills and reduce problem behaviors, with small to medium effects."
       ],
-      "tips": [],
-      "redFlags": [
-        "Loses social or language skills they had."
-      ]
+      "tips": []
     }
   },
   {
@@ -1558,7 +1539,7 @@
     ],
     "it": {
       "title": "Calmare con telefono o tablet",
-      "summary": "Un solo studio, con prove deboli, associa l'uso dello schermo per calmare bambini di 3–5 anni a più reattività emotiva dopo alcuni mesi: è un'associazione e non dimostra che sia la causa. Sotto i 2 anni valgono le regole sugli schermi.",
+      "summary": "Un solo studio, con prove deboli, associa l'uso dello schermo per calmare bambini di 3–5 anni a più reattività emotiva dopo alcuni mesi nei maschi e nei bambini con alta \"surgency\": è un'associazione e non dimostra che sia la causa.",
       "keywords": [
         "calmare",
         "telefono",
@@ -1574,19 +1555,18 @@
       ],
       "research": [
         {
-          "t": "Uno studio su 422 coppie genitore-bambino di 3–5 anni (Radesky 2023) ha trovato che usare i dispositivi per calmare, all'inizio e a 3 mesi, era associato a maggiore reattività emotiva a 6 mesi (associazione piccola, r circa 0,20). Il percorso inverso non era significativo. L'associazione era più forte nei maschi e nei bambini con più \"surgency\" (un tratto del temperamento). I dati sono riferiti dai genitori; prove deboli.",
+          "t": "Uno studio su 422 coppie genitore-bambino di 3–5 anni (Radesky 2023), con dati riferiti dai genitori all'inizio, a 3 e a 6 mesi, ha trovato che nei maschi l'uso dei dispositivi per calmare a 3 mesi era associato a maggiore reattività emotiva a 6 mesi (r=0,20), mentre il percorso inverso non era significativo; nei bambini con alta \"surgency\" (un tratto del temperamento) le associazioni erano piccole e in entrambe le direzioni (r=0,11 e 0,13).",
           "from": 36,
           "to": 72
         }
       ],
       "tips": [
-        "Gli autori suggeriscono di incoraggiare modi alternativi per calmare il bambino (Radesky 2023).",
-        "Sotto i 2 anni valgono le regole della scheda sugli schermi."
+        "Gli autori suggeriscono ai pediatri di consigliare altri modi per calmare il bambino (Radesky 2023)."
       ]
     },
     "ru": {
       "title": "Успокаивать с помощью телефона или планшета",
-      "summary": "Одно-единственное исследование, со слабыми доказательствами, связывает использование экрана для успокоения детей 3–5 лет с большей эмоциональной реактивностью через несколько месяцев: это связь, а не доказательство того, что она является причиной. До 2 лет действуют правила об экранах.",
+      "summary": "Одно-единственное исследование, со слабыми доказательствами, связывает использование экрана для успокоения детей 3–5 лет с большей эмоциональной реактивностью через несколько месяцев у мальчиков и у детей с высоким «surgency»: это связь, а не доказательство того, что она является причиной.",
       "keywords": [
         "успокоить",
         "телефон",
@@ -1602,19 +1582,18 @@
       ],
       "research": [
         {
-          "t": "Исследование 422 пар родитель–ребёнок 3–5 лет (Radesky, 2023) показало, что использование устройств для успокоения в начале и через 3 месяца было связано с большей эмоциональной реактивностью через 6 месяцев (небольшая связь, r около 0,20). Обратный путь не был значимым. Связь была сильнее у мальчиков и у детей с более высоким «surgency» (чертой темперамента). Данные получены от родителей; доказательства слабые.",
+          "t": "Исследование 422 пар родитель–ребёнок 3–5 лет (Radesky, 2023) с данными от родителей в начале, через 3 и через 6 месяцев показало, что у мальчиков использование устройств для успокоения в 3 месяца было связано с большей эмоциональной реактивностью в 6 месяцев (r=0,20), тогда как обратная связь не была значимой; у детей с высоким «surgency» (черта темперамента) связи были небольшими и в обоих направлениях (r=0,11 и 0,13).",
           "from": 36,
           "to": 72
         }
       ],
       "tips": [
-        "Авторы предлагают поощрять альтернативные способы успокоить ребёнка (Radesky, 2023).",
-        "До 2 лет действуют правила из карточки об экранах."
+        "Авторы предлагают педиатрам советовать другие способы успокоить ребёнка (Radesky, 2023)."
       ]
     },
     "en": {
       "title": "Calming with a phone or tablet",
-      "summary": "A single study, with weak evidence, associates using a screen to calm 3- to 5-year-olds with more emotional reactivity a few months later: it is an association and does not show that it is the cause. Under age 2 the screen rules apply.",
+      "summary": "A single study, with weak evidence, associates using a screen to calm 3- to 5-year-olds with more emotional reactivity a few months later in boys and in children high in \"surgency\": it is an association and does not show that it is the cause.",
       "keywords": [
         "calming",
         "phone",
@@ -1630,14 +1609,13 @@
       ],
       "research": [
         {
-          "t": "A study of 422 parent-child pairs with children aged 3–5 (Radesky 2023) found that using devices to calm, at baseline and at 3 months, was associated with greater emotional reactivity at 6 months (small association, r about 0.20). The reverse path was not significant. The association was stronger in boys and in children with more \"surgency\" (a temperament trait). The data are parent-reported; weak evidence.",
+          "t": "A study of 422 parent-child pairs with children aged 3–5 (Radesky 2023), with parent-reported data at baseline, 3 and 6 months, found that in boys, using devices for calming at 3 months was associated with greater emotional reactivity at 6 months (r=0.20), while the reverse path was not significant; in children high in \"surgency\" (a temperament trait) the associations were small and went in both directions (r=0.11 and 0.13).",
           "from": 36,
           "to": 72
         }
       ],
       "tips": [
-        "The authors suggest encouraging alternative ways of calming the child (Radesky 2023).",
-        "Under age 2, the rules on the screens card apply."
+        "The authors suggest that pediatricians recommend other ways to calm the child (Radesky 2023)."
       ]
     }
   },
@@ -1671,7 +1649,7 @@
       ],
       "research": [
         "L'AAP descrive almeno 9 tratti di temperamento, come livello di attività, intensità, adattabilità, avvicinamento o ritiro, umore, capacità di attenzione, distraibilità, regolarità e soglia sensoriale; sono in gran parte innati ma possono essere modificati. Prove deboli e descrittive.",
-        "Una revisione teorica (Belsky e Pluess 2009) propone che alcuni bambini, per esempio quelli con temperamenti più reattivi, siano più sensibili sia alla genitorialità negativa sia a quella positiva; le prove sono correlazionali e quindi deboli."
+        "Una revisione (Belsky e Pluess 2009) propone che alcuni bambini, per esempio quelli con più emotività negativa, siano più sensibili sia alla genitorialità negativa sia a quella positiva."
       ],
       "tips": [
         "Conoscere i tratti del suo temperamento può aiutarti a essere più paziente e a proporre compiti realistici (AAP).",
@@ -1697,7 +1675,7 @@
       ],
       "research": [
         "AAP описывает не менее 9 черт темперамента, например уровень активности, интенсивность, адаптивность, приближение или избегание, настроение, продолжительность внимания, отвлекаемость, регулярность и сенсорный порог; они в значительной мере врождённые, но могут изменяться. Доказательства слабые и описательные.",
-        "Теоретический обзор (Belsky, Pluess, 2009) предполагает, что некоторые дети, например с более реактивным темпераментом, могут быть более чувствительны как к негативному, так и к позитивному родительству; данные корреляционные, а потому слабые."
+        "Обзор (Belsky, Pluess, 2009) предполагает, что некоторые дети, например с более выраженной негативной эмоциональностью, более чувствительны как к негативному, так и к позитивному родительству."
       ],
       "tips": [
         "Знание особенностей темперамента ребёнка может помочь вам быть терпеливее и ставить реалистичные задачи (AAP).",
@@ -1723,7 +1701,7 @@
       ],
       "research": [
         "The AAP describes at least 9 temperament traits, such as activity level, intensity, adaptability, approach or withdrawal, mood, attention span, distractibility, regularity and sensory threshold; they are largely inborn but can be modified. Weak, descriptive evidence.",
-        "A theoretical review (Belsky and Pluess 2009) proposes that some children, for example those with more reactive temperaments, are more sensitive to both negative and positive parenting; the evidence is correlational and therefore weak."
+        "A review (Belsky and Pluess 2009) proposes that some children, for example those higher in negative emotionality, are more sensitive to both negative and positive parenting."
       ],
       "tips": [
         "Knowing the traits of your child's temperament can help you be more patient and set realistic tasks (AAP).",
@@ -1741,7 +1719,6 @@
     "sources": [
       "E20",
       "E21",
-      "E22",
       "E23",
       "E24",
       "E25",
@@ -1751,14 +1728,13 @@
     ],
     "it": {
       "title": "Il benessere dei genitori",
-      "summary": "Sintomi depressivi dopo il parto riguardano l'11–18% delle donne (AAP) e anche i padri (Paulson 2010). Esistono strumenti di screening e linee guida italiane (ISS 2023). Prove forti, ma lo screening non è una diagnosi.",
+      "summary": "Sintomi depressivi dopo il parto riguardano l'11–18% delle donne (AAP). Esistono strumenti di screening e linee guida italiane (ISS 2023). Prove forti, ma lo screening non è una diagnosi.",
       "keywords": [
         "depressione post partum",
         "baby blues",
         "tristezza",
         "ansia",
         "stanchezza",
-        "papà",
         "genitori",
         "benessere",
         "edinburgh",
@@ -1780,18 +1756,15 @@
           "to": 2
         },
         "Una meta-analisi mondiale (Wang 2021, 565 studi) stima il 17,2% di depressione post partum, più bassa nei paesi ad alto reddito.",
-        "Una meta-analisi (Paulson e Bazemore 2010) stima nei padri, tra gravidanza e primo anno, il 10,4% (8,5–12,7), con il picco a 3–6 mesi dopo il parto (25,6%); la correlazione con la depressione materna è moderata (r=0,31).",
         "Una meta-analisi (Goodman 2011) trova associazioni piccole ma significative tra depressione materna e problemi nei figli: è un'associazione, non una prova di causa.",
         "L'Edinburgh Postnatal Depression Scale (Cox 1987) ha 10 domande e richiede circa 5 minuti.",
         "La task force USPSTF (Curry 2019) assegna grado B al counselling per chi ha un rischio aumentato di depressione perinatale.",
         "Le linee guida dell'ISS RISEUP-PPD (dicembre 2023) contengono 48 raccomandazioni su prevenzione, screening e trattamento; l'ISS stima che circa 1 donna su 5 abbia problemi di salute mentale perinatali."
       ],
       "tips": [
-        "L'AAP raccomanda che il pediatra faccia lo screening della depressione materna alle visite di 1, 2, 4 e 6 mesi (Earls 2019).",
-        "Anche i papà possono avere sintomi: vale per entrambi i genitori."
+        "L'AAP raccomanda che il pediatra faccia lo screening della depressione materna alle visite di 1, 2, 4 e 6 mesi (Earls 2019)."
       ],
       "redFlags": [
-        "Tristezza, ansia o perdita di interesse che durano e interferiscono con la vita quotidiana o con la cura del bambino: parlane con un medico.",
         "Un punteggio EPDS di 10 o più: parlane con un medico. Se alla domanda sul farti del male (domanda 10) rispondi qualcosa di diverso da «Mai», è urgente anche con punteggio basso: vedi sotto."
       ],
       "urgent": [
@@ -1801,14 +1774,13 @@
     },
     "ru": {
       "title": "Благополучие родителей",
-      "summary": "Депрессивные симптомы после родов затрагивают 11–18% женщин (AAP), а также отцов (Paulson, 2010). Существуют инструменты скрининга и итальянские рекомендации (ISS, 2023). Доказательства убедительные, но скрининг — не диагноз.",
+      "summary": "Депрессивные симптомы после родов затрагивают 11–18% женщин (AAP). Существуют инструменты скрининга и итальянские рекомендации (ISS, 2023). Доказательства убедительные, но скрининг — не диагноз.",
       "keywords": [
         "послеродовая депрессия",
         "бэби-блюз",
         "грусть",
         "тревога",
         "усталость",
-        "папа",
         "родители",
         "благополучие",
         "эдинбургская шкала",
@@ -1830,18 +1802,15 @@
           "to": 2
         },
         "Мировой метаанализ (Wang, 2021, 565 исследований) оценивает послеродовую депрессию в 17,2%, ниже в странах с высоким доходом.",
-        "Метаанализ (Paulson, Bazemore, 2010) оценивает депрессию у отцов в период беременности и первого года в 10,4% (8,5–12,7) с пиком через 3–6 месяцев после родов (25,6%); корреляция с депрессией матери умеренная (r=0,31).",
         "Метаанализ (Goodman, 2011) выявляет небольшие, но значимые связи между депрессией матери и проблемами у детей: это связь, а не доказательство причины.",
         "Эдинбургская шкала послеродовой депрессии (Cox, 1987) содержит 10 вопросов, заполнение занимает около 5 минут.",
         "Рабочая группа USPSTF (Curry, 2019) присваивает степень B консультированию для тех, у кого повышен риск перинатальной депрессии.",
         "Рекомендации ISS RISEUP-PPD (декабрь 2023) содержат 48 рекомендаций по профилактике, скринингу и лечению; по оценке ISS, около 1 женщины из 5 имеет перинатальные проблемы с психическим здоровьем."
       ],
       "tips": [
-        "AAP рекомендует, чтобы педиатр проводил скрининг материнской депрессии на осмотрах в 1, 2, 4 и 6 месяцев (Earls, 2019).",
-        "Симптомы могут быть и у пап: это касается обоих родителей."
+        "AAP рекомендует, чтобы педиатр проводил скрининг материнской депрессии на осмотрах в 1, 2, 4 и 6 месяцев (Earls, 2019)."
       ],
       "redFlags": [
-        "Грусть, тревога или потеря интереса, которые не проходят и мешают повседневной жизни или уходу за ребёнком: обсудите это с врачом.",
         "Балл EPDS 10 или выше: обсудите это с врачом. Если на вопрос о причинении себе вреда (вопрос 10) вы ответили что-либо, кроме «Никогда», это срочно даже при низком балле: см. ниже."
       ],
       "urgent": [
@@ -1851,14 +1820,13 @@
     },
     "en": {
       "title": "Parents' well-being",
-      "summary": "Depressive symptoms after childbirth affect 11–18% of women (AAP) and also fathers (Paulson 2010). Screening tools and Italian guidelines (ISS 2023) exist. Strong evidence, but screening is not a diagnosis.",
+      "summary": "Depressive symptoms after childbirth affect 11–18% of women (AAP). Screening tools and Italian guidelines (ISS 2023) exist. Strong evidence, but screening is not a diagnosis.",
       "keywords": [
         "postpartum depression",
         "baby blues",
         "sadness",
         "anxiety",
         "tiredness",
-        "dads",
         "parents",
         "well-being",
         "edinburgh",
@@ -1880,18 +1848,15 @@
           "to": 2
         },
         "A worldwide meta-analysis (Wang 2021, 565 studies) estimates 17.2% postpartum depression, lower in high-income countries.",
-        "A meta-analysis (Paulson and Bazemore 2010) estimates in fathers, between pregnancy and the first year, 10.4% (8.5–12.7), with a peak at 3–6 months after birth (25.6%); the correlation with maternal depression is moderate (r=0.31).",
         "A meta-analysis (Goodman 2011) finds small but significant associations between maternal depression and problems in children: it is an association, not proof of cause.",
         "The Edinburgh Postnatal Depression Scale (Cox 1987) has 10 questions and takes about 5 minutes.",
         "The USPSTF task force (Curry 2019) gives a grade B to counseling for people at increased risk of perinatal depression.",
         "The Italian National Institute of Health (ISS) RISEUP-PPD guidelines (December 2023) contain 48 recommendations on prevention, screening and treatment; the ISS estimates that about 1 in 5 women has perinatal mental health problems."
       ],
       "tips": [
-        "The AAP recommends that the pediatrician screen for maternal depression at the 1-, 2-, 4- and 6-month visits (Earls 2019).",
-        "Fathers can have symptoms too: this applies to both parents."
+        "The AAP recommends that the pediatrician screen for maternal depression at the 1-, 2-, 4- and 6-month visits (Earls 2019)."
       ],
       "redFlags": [
-        "Sadness, anxiety or loss of interest that last and interfere with daily life or with caring for the baby: talk to a doctor.",
         "An EPDS score of 10 or more: talk to a doctor. If you give any answer other than \"Never\" to the question about harming yourself (question 10), it is urgent even with a low score: see below."
       ],
       "urgent": [
@@ -1932,7 +1897,7 @@
         "genitori"
       ],
       "research": [
-        "Una linea guida dell'AACAP (Walter 2020), per bambini e adolescenti di 6-18 anni, raccomanda la terapia cognitivo-comportamentale (CBT) per diversi disturbi d'ansia (1C: raccomandazione con prove di forza bassa). Raccomanda anche alcuni farmaci (1B, prove moderate) e suggerisce che si possa preferire il trattamento combinato (2C).",
+        "Una linea guida dell'AACAP (Walter 2020), per bambini e ragazzi di 6–18 anni, raccomanda di offrire la terapia cognitivo-comportamentale (CBT) per ansia sociale, ansia generalizzata, ansia da separazione, fobia specifica o disturbo di panico; raccomanda anche gli SSRI per ansia sociale, generalizzata, da separazione o disturbo di panico, e suggerisce (indicazione più debole) che per gli stessi disturbi il trattamento combinato CBT + SSRI possa essere offerto rispetto a uno solo dei due.",
         {
           "t": "Uno studio randomizzato su 124 bambini di 7-14 anni (Lebowitz 2020) ha rilevato che SPACE, un trattamento rivolto solo ai genitori (il terapeuta non vede il bambino), non è risultato inferiore alla CBT del bambino sugli esiti dell'ansia.",
           "from": 84,
@@ -1973,7 +1938,7 @@
         "родители"
       ],
       "research": [
-        "Руководство AACAP (Walter, 2020) для детей и подростков 6–18 лет рекомендует когнитивно-поведенческую терапию (КПТ) при ряде тревожных расстройств (1C: рекомендация с доказательствами низкой силы). Оно рекомендует также некоторые лекарства (1B, умеренные доказательства) и предполагает, что можно отдавать предпочтение комбинированному лечению (2C).",
+        "Руководство AACAP (Walter, 2020) для детей и подростков 6–18 лет рекомендует предлагать КПТ при социальной тревожности, генерализованной тревожности, тревоге разлуки, специфической фобии или паническом расстройстве; рекомендует также СИОЗС при социальной, генерализованной тревожности, тревоге разлуки или паническом расстройстве и предлагает (более слабая рекомендация), что при тех же расстройствах комбинированное лечение КПТ + СИОЗС может предлагаться вместо одного из методов.",
         {
           "t": "Рандомизированное исследование на 124 детях 7-14 лет (Lebowitz, 2020) показало, что SPACE — лечение, направленное только на родителей (терапевт не встречается с ребёнком), — не уступило КПТ, проводимой с ребёнком, по показателям тревоги.",
           "from": 84,
@@ -2014,7 +1979,7 @@
         "parents"
       ],
       "research": [
-        "An AACAP guideline (Walter 2020), for children and adolescents aged 6–18, recommends cognitive behavioral therapy (CBT) for several anxiety disorders (1C: recommendation with low-strength evidence). It also recommends some medications (1B, moderate evidence) and suggests that combined treatment may be preferred (2C).",
+        "An AACAP guideline (Walter 2020), for ages 6–18, recommends offering CBT for social anxiety, generalized anxiety, separation anxiety, specific phobia or panic disorder; it also recommends SSRIs for social, generalized or separation anxiety or panic disorder, and suggests (a weaker statement) that for the same disorders combined CBT + SSRI could be offered over either one alone.",
         {
           "t": "A randomized study of 124 children aged 7-14 (Lebowitz 2020) found that SPACE, a treatment aimed only at parents (the therapist does not see the child), was not inferior to the child's CBT on anxiety outcomes.",
           "from": 84,

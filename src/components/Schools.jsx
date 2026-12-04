@@ -2,7 +2,7 @@
 // note private del genitore (placeNotes, sincronizzate) e confronto affiancato. Dati statici: src/lib/places.js.
 import React, { useEffect, useMemo, useState } from 'react';
 import { loadIndex, loadRegion } from '../lib/places.js';
-import { levelsForAge, listPlaces, mapsUrl, safeUrl, noteId, noteEmpty, cleanNote, srcInfo, compareRows } from '../lib/schools.js';
+import { levelsForAge, listPlaces, mapsUrl, safeUrl, noteId, noteEmpty, cleanNote, srcInfo, compareRows, posSrcInfo, posTextKey } from '../lib/schools.js';
 import { BIRTH_TEXT } from './birthText.js';
 import { LOCALE } from '../lib/i18n.js';
 import { monthsAt } from '../lib/growth.js';
@@ -59,7 +59,7 @@ function Card({ p, lang, s, sources, note, setNotes, comuneSite }) {
     ['code', p.id, o], ['level', s.scLevelName[p.level], o],
     p.gestione && ['gestione', s.scGestName[p.gestione] || p.gestione, o],
     p.address && ['address', [p.address, p.cap, p.comune].filter(Boolean).join(', '), o],
-    ['position', p.geo === 'comune' ? s.scPosComune : s.scPosBuilding, p.geo === 'comune' ? srcInfo('istat-confini', sources) : o],
+    ['position', s[posTextKey(p.geo)], posSrcInfo(p, sources)],
     p.km != null && ['distance', s.scKm(p.km), app],
     web && ['web', <a key="w" href={web} target="_blank" rel="noreferrer">{web.replace(/^https?:\/\//, '')}</a>, o],
     p.email && ['email', <a key="e" href={`mailto:${p.email}`}>{p.email}</a>, o],
@@ -97,7 +97,7 @@ function Compare({ places, s, lang, sources, notes }) {
     if (v == null || v === '') return <span className="muted">{s.scNotPublished}</span>;
     if (k === 'level') return s.scLevelName[v];
     if (k === 'gestione') return s.scGestName[v] || v;
-    if (k === 'position') return v === 'comune' ? s.scPosComune : s.scPosBuilding;
+    if (k === 'position') return s[posTextKey(v)];
     if (k === 'distance') return s.scKm(v);
     if (k === 'web') return <a href={v} target="_blank" rel="noreferrer">{v.replace(/^https?:\/\//, '')}</a>;
     return v;
@@ -204,7 +204,7 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
         {geoMsg && <p className="small" role="status">{geoMsg}</p>}
       </div>
 
-      <p className="note care sc-warn" style={{ margin: '12px 0' }}><span className="small">{s.scApprox} {mode === 'me' && s.scApproxMe}</span></p>
+      <p className="note care sc-warn" style={{ margin: '12px 0' }}><span className="small">{s.scApprox}</span></p>
 
       <div className="sc-filters">
         {sel(s.scLevel, level, setLevel, [['all', s.scLevels.all], ['nido', s.scLevels.nido], ['infanzia', s.scLevels.infanzia]])}
