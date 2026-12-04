@@ -37,8 +37,8 @@
         "Metti sempre il bimbo a dormire a pancia in su, anche se poi impara a girarsi da solo.",
         "Nel lettino solo un materasso rigido e un lenzuolo con angoli: niente cuscini, paracolpi, peluche o coperte morbide.",
         "Evita di addormentarti con il bimbo sul divano o sulla poltrona: è una delle situazioni più rischiose.",
-        "Non coprirlo troppo: niente cappellino in casa e temperatura della stanza confortevole.",
-        "Se usi un sacco nanna, sceglilo della taglia giusta e senza cappuccio."
+        "Non coprirlo troppo e non coprirgli viso e testa; niente cappellino in casa, salvo le prime ore di vita.",
+        "Al posto delle coperte puoi usare strati di vestiti o un sacco nanna indossabile (AAP 2022)."
       ]
     },
     "ru": {
@@ -65,11 +65,11 @@
         "Грудное вскармливание, отказ от курения во время беременности и после родов и плановая вакцинация — защитные факторы."
       ],
       "tips": [
-        "Всегда укладывайте малыша на спину, даже если он уже умеет переворачиваться сам.",
+        "Всегда укладывайте малыша на спину, даже если потом он научится переворачиваться сам.",
         "В кроватке — только твёрдый матрас и простыня на резинке: без подушек, бортиков, игрушек и мягких одеял.",
         "Не засыпайте с малышом на диване или в кресле — это одна из самых опасных ситуаций.",
-        "Не перегревайте: без шапочки дома и с комфортной температурой в комнате.",
-        "Если используете спальный мешок, выбирайте его по размеру и без капюшона."
+        "Не укутывайте ребёнка слишком сильно и не закрывайте ему лицо и голову; дома без шапочки, кроме первых часов жизни.",
+        "Вместо одеял можно использовать слои одежды или носимый спальный мешок (AAP, 2022)."
       ]
     },
     "en": {
@@ -100,8 +100,8 @@
         "Always put your baby down to sleep on the back, even if they later learn to roll over on their own.",
         "In the crib only a firm mattress and a fitted sheet: no pillows, bumpers, stuffed toys or soft blankets.",
         "Avoid falling asleep with your baby on the sofa or armchair: it is one of the riskiest situations.",
-        "Do not overdress your baby: no hat indoors and a comfortable room temperature.",
-        "If you use a sleep sack, choose the right size and one without a hood."
+        "Do not overdress your baby and do not cover the face or head; no hat indoors, except in the first hours of life.",
+        "Instead of blankets you can use layers of clothing or a wearable sleep sack (AAP 2022)."
       ]
     }
   },
@@ -147,30 +147,13 @@
           "to": 36
         },
         {
-          "t": "OMS (2019) e American Academy of Sleep Medicine: tra 3 e 5 anni 10–13 ore nelle 24 ore, riposino compreso.",
-          "from": 36,
-          "to": 72
-        },
-        "Sono intervalli: ogni bambino ha il suo fabbisogno, e conta più come sta di giorno che il numero esatto."
-      ],
-      "tips": [
-        "Osserva l'umore e l'energia durante il giorno: un bimbo sereno e attivo di solito dorme abbastanza.",
-        "Tieni orari regolari per la nanna e la sveglia, anche nel fine settimana.",
-        {
-          "t": "Nei primi mesi il sonno è frammentato: è normale e non dipende da errori dei genitori.",
-          "from": 0,
-          "to": 6
-        },
-        {
-          "t": "Tra 1 e 3 anni molti bimbi passano da due riposini a uno: segui i segnali di stanchezza.",
-          "from": 12,
-          "to": 36
-        },
-        {
-          "t": "Verso i 3–5 anni molti bambini smettono il riposino: se la sera è stanchissimo, anticipa un po' la nanna.",
+          "t": "OMS (2019): 3–4 anni 10–13 ore; AASM: 3–5 anni 10–13 ore nelle 24 ore, riposini compresi.",
           "from": 36,
           "to": 72
         }
+      ],
+      "tips": [
+        "Le ore indicate da OMS e AASM si contano nelle 24 ore, riposini compresi."
       ]
     },
     "ru": {
@@ -202,30 +185,13 @@
           "to": 36
         },
         {
-          "t": "ВОЗ (2019) и Американская академия медицины сна: в 3–5 лет — 10–13 часов в сутки, включая дневной сон.",
-          "from": 36,
-          "to": 72
-        },
-        "Это диапазоны: у каждого ребёнка своя потребность, и важнее самочувствие днём, чем точная цифра."
-      ],
-      "tips": [
-        "Обращайте внимание на настроение и энергию днём: спокойный и активный малыш обычно высыпается.",
-        "Сохраняйте постоянное время укладывания и подъёма, в том числе в выходные.",
-        {
-          "t": "В первые месяцы сон прерывистый — это нормально и не связано с ошибками родителей.",
-          "from": 0,
-          "to": 6
-        },
-        {
-          "t": "Между 1 и 3 годами многие дети переходят с двух дневных снов на один: ориентируйтесь на признаки усталости.",
-          "from": 12,
-          "to": 36
-        },
-        {
-          "t": "К 3–5 годам многие дети перестают спать днём: если вечером ребёнок очень устал, укладывайте его чуть раньше.",
+          "t": "ВОЗ (2019): 3–4 года — 10–13 часов; AASM: 3–5 лет — 10–13 часов в сутки, включая дневной сон.",
           "from": 36,
           "to": 72
         }
+      ],
+      "tips": [
+        "Часы, указанные ВОЗ и AASM, считаются в пределах суток, включая дневной сон."
       ]
     },
     "en": {
@@ -259,30 +225,13 @@
           "to": 36
         },
         {
-          "t": "WHO (2019) and the American Academy of Sleep Medicine: between 3 and 5 years, 10–13 hours in 24 hours, nap included.",
-          "from": 36,
-          "to": 72
-        },
-        "These are ranges: every child has their own needs, and how they are doing during the day matters more than the exact number."
-      ],
-      "tips": [
-        "Watch mood and energy during the day: a cheerful, active child usually sleeps enough.",
-        "Keep regular bedtimes and wake-up times, on weekends too.",
-        {
-          "t": "In the first months sleep is fragmented: this is normal and is not due to parents' mistakes.",
-          "from": 0,
-          "to": 6
-        },
-        {
-          "t": "Between 1 and 3 years many children go from two naps to one: follow the signs of tiredness.",
-          "from": 12,
-          "to": 36
-        },
-        {
-          "t": "Around 3–5 years many children stop napping: if they are exhausted in the evening, move bedtime a little earlier.",
+          "t": "WHO (2019): 3–4 years 10–13 hours; AASM: 3–5 years 10–13 hours in 24 hours, naps included.",
           "from": 36,
           "to": 72
         }
+      ],
+      "tips": [
+        "The hours indicated by the WHO and the AASM are counted over 24 hours, naps included."
       ]
     }
   },
@@ -300,7 +249,7 @@
     ],
     "it": {
       "title": "Si sveglia spesso di notte: cosa funziona",
-      "summary": "Una routine serale costante aiuta il sonno; dopo i 6 mesi alcuni metodi comportamentali graduali sono efficaci e, negli studi, non hanno mostrato effetti negativi a lungo termine.",
+      "summary": "Una routine serale costante è associata a un sonno migliore; dopo i 6 mesi alcuni metodi comportamentali graduali si sono dimostrati efficaci e, negli studi, senza effetti negativi a lungo termine.",
       "keywords": [
         "risvegli notturni",
         "si sveglia di notte",
@@ -314,26 +263,17 @@
         "notte"
       ],
       "research": [
-        "Uno studio in 14 Paesi (Mindell 2015) ha trovato che più spesso si segue una routine serale, migliore è il sonno del bambino: si addormenta prima, si sveglia meno.",
+        "Uno studio su bambini di 0–5 anni in 14 Paesi (Mindell 2015) ha trovato un'associazione: con una routine più regolare si addormentano prima e si svegliano meno; lo studio non dimostra la causa.",
         "Uno studio controllato (Gradisar 2016) su bimbi di 6–16 mesi ha mostrato che l'estinzione graduale e lo spostamento dell'orario della nanna migliorano il sonno.",
-        "Un follow-up a 5 anni (Price 2012) non ha trovato danni su emozioni, comportamento, stress o relazione genitore-figlio nei bambini trattati con metodi comportamentali.",
-        "Anche un approccio più responsivo è una scelta legittima: i metodi sono opzioni, non obblighi."
+        "Un follow-up a 5 anni (Price 2012) non ha trovato danni su emozioni, comportamento, stress o relazione genitore-figlio nei bambini trattati con metodi comportamentali."
       ],
       "tips": [
-        "Crea una sequenza breve e sempre uguale: bagnetto o lavaggio, pigiama, lettura, coccola, luce bassa.",
-        "Prova a metterlo nel lettino assonnato ma ancora sveglio, così impara ad addormentarsi da solo.",
-        "Se scegli un metodo graduale, decidi le regole in anticipo con l'altro genitore e mantienile per almeno 1–2 settimane.",
-        "Evita schermi nell'ora prima della nanna.",
-        {
-          "t": "Prima dei 6 mesi i risvegli per mangiare sono normali: non servono metodi.",
-          "from": 0,
-          "to": 6
-        }
+        "Una routine serale regolare è associata a un sonno migliore (Mindell 2015)."
       ]
     },
     "ru": {
       "title": "Часто просыпается ночью: что помогает",
-      "summary": "Постоянный вечерний ритуал улучшает сон; после 6 месяцев некоторые постепенные поведенческие методы эффективны и в исследованиях не показали долгосрочного вреда.",
+      "summary": "Постоянный вечерний ритуал связан с лучшим сном; после 6 месяцев некоторые постепенные поведенческие методы оказались эффективными и в исследованиях — без отрицательных долгосрочных последствий.",
       "keywords": [
         "ночные пробуждения",
         "просыпается ночью",
@@ -346,26 +286,17 @@
         "ночь"
       ],
       "research": [
-        "Исследование в 14 странах (Mindell, 2015) показало: чем регулярнее вечерний ритуал, тем лучше сон — ребёнок быстрее засыпает и реже просыпается.",
+        "Исследование детей 0–5 лет в 14 странах (Mindell, 2015) выявило ассоциацию: при более регулярном вечернем ритуале дети быстрее засыпают и реже просыпаются; исследование не доказывает причину.",
         "Контролируемое исследование (Gradisar, 2016) у детей 6–16 месяцев: постепенное угасание и сдвиг времени укладывания улучшают сон.",
-        "Наблюдение через 5 лет (Price, 2012) не выявило вреда для эмоций, поведения, уровня стресса и отношений с родителями у детей после поведенческих методов.",
-        "Более отзывчивый подход тоже законный выбор: методы — это варианты, а не обязанность."
+        "Наблюдение через 5 лет (Price, 2012) не выявило вреда для эмоций, поведения, уровня стресса и отношений с родителями у детей после поведенческих методов."
       ],
       "tips": [
-        "Создайте короткую и всегда одинаковую последовательность: купание или умывание, пижама, книжка, объятия, приглушённый свет.",
-        "Попробуйте класть малыша в кроватку сонным, но ещё не спящим — так он учится засыпать сам.",
-        "Если выбираете постепенный метод, заранее договоритесь о правилах со вторым родителем и соблюдайте их хотя бы 1–2 недели.",
-        "Избегайте экранов за час до сна.",
-        {
-          "t": "До 6 месяцев ночные пробуждения для кормления — норма: методы не нужны.",
-          "from": 0,
-          "to": 6
-        }
+        "Регулярный вечерний ритуал связан с лучшим сном (Mindell, 2015)."
       ]
     },
     "en": {
       "title": "Wakes up often at night: what works",
-      "summary": "A consistent bedtime routine helps sleep; after 6 months some gradual behavioral methods are effective and, in studies, have shown no long-term negative effects.",
+      "summary": "A consistent bedtime routine is associated with better sleep; after 6 months some gradual behavioral methods have been shown to be effective and, in studies, without negative long-term effects.",
       "keywords": [
         "night wakings",
         "wakes up at night",
@@ -379,21 +310,12 @@
         "night"
       ],
       "research": [
-        "A study in 14 countries (Mindell 2015) found that the more often a bedtime routine is followed, the better the child's sleep: they fall asleep sooner and wake up less.",
+        "A study of children aged 0–5 years in 14 countries (Mindell 2015) found an association: with a more regular routine they fall asleep sooner and wake less; the study does not show cause.",
         "A controlled trial (Gradisar 2016) on babies aged 6–16 months showed that graduated extinction and bedtime fading improve sleep.",
-        "A 5-year follow-up (Price 2012) found no harm to emotions, behavior, stress or the parent-child relationship in children treated with behavioral methods.",
-        "A more responsive approach is also a legitimate choice: the methods are options, not obligations."
+        "A 5-year follow-up (Price 2012) found no harm to emotions, behavior, stress or the parent-child relationship in children treated with behavioral methods."
       ],
       "tips": [
-        "Create a short sequence that is always the same: bath or wash, pajamas, a story, a cuddle, dim light.",
-        "Try putting your baby in the crib drowsy but still awake, so they learn to fall asleep on their own.",
-        "If you choose a gradual method, decide the rules in advance with the other parent and stick to them for at least 1–2 weeks.",
-        "Avoid screens in the hour before bedtime.",
-        {
-          "t": "Before 6 months, waking to feed is normal: no methods are needed.",
-          "from": 0,
-          "to": 6
-        }
+        "A regular bedtime routine is associated with better sleep (Mindell 2015)."
       ]
     }
   },
@@ -436,18 +358,14 @@
         "Una meta-analisi (Doğramacı 2016) ha trovato un'associazione tra suzione non nutritiva prolungata (ciuccio o dito) e malocclusioni come il morso aperto."
       ],
       "tips": [
-        "Non forzarlo se il bimbo lo rifiuta, e non rimetterlo in bocca se cade mentre dorme.",
+        "Non forzarlo se il bimbo lo rifiuta; se cade dopo che si è addormentato non è necessario rimetterlo (AAP 2022).",
         {
-          "t": "Mai intingerlo nel miele o nello zucchero: il miele è vietato sotto l'anno per il rischio di botulismo.",
+          "t": "CDC: non dare ai lattanti miele o prodotti fatti con il miele, compresi i ciucci al miele.",
           "from": 0,
-          "to": 12
+          "to": 12,
+          "strict": true
         },
-        "Non legarlo con cordini al collo o alla culla.",
-        {
-          "t": "Dopo i 2 anni prova a limitarlo gradualmente al momento della nanna, con calma e senza punizioni.",
-          "from": 24,
-          "to": 48
-        }
+        "Non appendere il ciuccio al collo né agganciarlo ai vestiti del bimbo che dorme (AAP 2022)."
       ]
     },
     "ru": {
@@ -476,18 +394,14 @@
         "Метаанализ (Doğramacı, 2016) выявил связь между длительным ненутритивным сосанием (пустышка или палец) и нарушениями прикуса, например открытым прикусом."
       ],
       "tips": [
-        "Не настаивайте, если малыш отказывается, и не вставляйте пустышку обратно, если она выпала во сне.",
+        "Не заставляйте, если малыш отказывается; если пустышка выпала после того, как он уснул, вставлять её обратно не обязательно (AAP, 2022).",
         {
-          "t": "Никогда не макайте её в мёд или сахар: мёд запрещён до года из-за риска ботулизма.",
+          "t": "CDC: не давайте младенцам мёд или продукты с ним, включая пустышки с мёдом.",
           "from": 0,
-          "to": 12
+          "to": 12,
+          "strict": true
         },
-        "Не привязывайте её шнурками к шее или кроватке.",
-        {
-          "t": "После 2 лет постепенно ограничивайте её временем сна — спокойно и без наказаний.",
-          "from": 24,
-          "to": 48
-        }
+        "Не вешайте пустышку на шею и не прикрепляйте её к одежде спящего малыша (AAP, 2022)."
       ]
     },
     "en": {
@@ -517,18 +431,14 @@
         "A meta-analysis (Doğramacı 2016) found an association between prolonged non-nutritive sucking (pacifier or finger) and malocclusions such as open bite."
       ],
       "tips": [
-        "Do not force it if your baby refuses it, and do not put it back in the mouth if it falls out while they sleep.",
+        "Do not force it if your baby refuses it; if it falls out after your baby has fallen asleep, there is no need to put it back (AAP 2022).",
         {
-          "t": "Never dip it in honey or sugar: honey must not be given under 1 year because of the risk of botulism.",
+          "t": "CDC: do not give infants honey or products made with it, including honey pacifiers.",
           "from": 0,
-          "to": 12
+          "to": 12,
+          "strict": true
         },
-        "Do not tie it with cords around the neck or to the crib.",
-        {
-          "t": "After 2 years try to gradually limit it to sleep time, calmly and without punishment.",
-          "from": 24,
-          "to": 48
-        }
+        "Do not hang the pacifier around the neck or clip it to the clothes of a baby who is sleeping (AAP 2022)."
       ]
     }
   },
@@ -546,7 +456,7 @@
     ],
     "it": {
       "title": "Incubi e terrori notturni",
-      "summary": "Nel terrore notturno il bambino urla ma non è davvero sveglio e al mattino non ricorda nulla; dall'incubo invece si sveglia, ricorda e si calma in braccio.",
+      "summary": "Nel terrore notturno il bambino urla ma non è davvero sveglio e al mattino non ricorda nulla; dall'incubo invece si sveglia del tutto, ricorda il sogno e può essere consolato.",
       "keywords": [
         "terrore notturno",
         "pavor nocturnus",
@@ -563,20 +473,17 @@
         "Gli incubi avvengono più verso il mattino: il bambino si sveglia del tutto, ricorda il sogno e può essere consolato (Kotagal 2009)."
       ],
       "tips": [
-        "Durante un terrore notturno non svegliarlo e non scuoterlo: resta vicino e assicurati che non si faccia male.",
-        "Dopo un incubo consolalo, ascolta il sogno e rassicuralo che è al sicuro.",
-        "Orari regolari e sonno sufficiente riducono gli episodi: la stanchezza li favorisce.",
-        "Se i terrori sono frequenti e sempre alla stessa ora, il pediatra può suggerire di svegliarlo dolcemente poco prima."
+        "Durante un terrore notturno evita di interromperlo (Leung 2020).",
+        "La privazione di sonno può predisporre ai terrori notturni: è importante una buona igiene del sonno (Leung 2020).",
+        "Per i terrori notturni frequenti, il risveglio anticipato, circa mezz'ora prima del momento in cui l'episodio è più probabile, è spesso efficace (Leung 2020)."
       ],
       "redFlags": [
-        "Episodi molto frequenti, più volte a notte o a qualsiasi ora della notte.",
-        "Movimenti ripetitivi sempre uguali, o rischio di farsi male.",
-        "Russa forte, fa pause nel respiro o è molto assonnato di giorno."
+        "Leung 2020: considerare la video-polisonnografia se i terrori notturni sono atipici (età di esordio, durata o comportamento) o avvengono più di 2 volte a settimana; se sono frequenti, serve un esame medico completo."
       ]
     },
     "ru": {
       "title": "Кошмары и ночные страхи",
-      "summary": "При ночном страхе ребёнок кричит, но на самом деле не проснулся и утром ничего не помнит; после кошмара он просыпается, помнит сон и успокаивается на руках.",
+      "summary": "При ночном страхе ребёнок кричит, но на самом деле не проснулся и утром ничего не помнит; после кошмара он полностью просыпается, помнит сон, и его можно утешить.",
       "keywords": [
         "ночные страхи",
         "ночной ужас",
@@ -593,20 +500,17 @@
         "Кошмары бывают ближе к утру: ребёнок полностью просыпается, помнит сон, и его можно утешить (Kotagal, 2009)."
       ],
       "tips": [
-        "Во время ночного страха не будите и не трясите ребёнка: будьте рядом и следите, чтобы он не ударился.",
-        "После кошмара утешьте, выслушайте сон и скажите, что он в безопасности.",
-        "Режим и достаточный сон уменьшают число эпизодов: усталость их провоцирует.",
-        "Если страхи частые и всегда в одно время, педиатр может посоветовать мягко будить ребёнка незадолго до этого."
+        "Во время ночного страха старайтесь не прерывать его (Leung, 2020).",
+        "Недосып может предрасполагать к ночным страхам: важна хорошая гигиена сна (Leung, 2020).",
+        "При частых ночных страхах часто помогает упреждающее пробуждение примерно за полчаса до времени, когда эпизод наиболее вероятен (Leung, 2020)."
       ],
       "redFlags": [
-        "Очень частые эпизоды — несколько раз за ночь или в любое время ночи.",
-        "Всегда одинаковые повторяющиеся движения или риск травмы.",
-        "Громко храпит, делает паузы в дыхании или очень сонлив днём."
+        "Leung, 2020: видеополисомнографию следует рассмотреть, если ночные страхи атипичны (возраст начала, длительность или поведение) или бывают чаще 2 раз в неделю; при частых эпизодах нужен полный медицинский осмотр."
       ]
     },
     "en": {
       "title": "Nightmares and night terrors",
-      "summary": "In a night terror the child screams but is not really awake and remembers nothing in the morning; from a nightmare, instead, they wake up, remember and calm down in your arms.",
+      "summary": "In a night terror the child screams but is not really awake and remembers nothing in the morning; from a nightmare, by contrast, they wake up fully, remember the dream and can be comforted.",
       "keywords": [
         "night terror",
         "pavor nocturnus",
@@ -623,15 +527,12 @@
         "Nightmares occur more toward morning: the child wakes up fully, remembers the dream and can be comforted (Kotagal 2009)."
       ],
       "tips": [
-        "During a night terror do not wake or shake your child: stay close and make sure they do not get hurt.",
-        "After a nightmare comfort your child, listen to the dream and reassure them that they are safe.",
-        "Regular schedules and enough sleep reduce episodes: tiredness makes them more likely.",
-        "If terrors are frequent and always at the same time, the pediatrician may suggest gently waking your child shortly before."
+        "During a night terror, avoid interrupting it (Leung 2020).",
+        "Sleep deprivation may predispose to night terrors: good sleep hygiene is important (Leung 2020).",
+        "For frequent night terrors, anticipatory awakening about half an hour before the time an episode is most likely is often effective (Leung 2020)."
       ],
       "redFlags": [
-        "Very frequent episodes, several times a night or at any time of the night.",
-        "Repetitive, always identical movements, or a risk of getting hurt.",
-        "Snores loudly, has pauses in breathing or is very sleepy during the day."
+        "Leung 2020: video-polysomnography should be considered if night terrors are atypical (age of onset, duration or behavior) or occur more than twice a week; if they are frequent, a full physical examination is needed."
       ]
     }
   },
@@ -675,10 +576,9 @@
         "L'AASM (comunicato 2023) suggerisce una routine rilassante prima di dormire (circa 15 minuti), dispositivi spenti 30–60 minuti prima di spegnere la luce e una camera silenziosa e fresca."
       ],
       "tips": [
-        "Scegli un orario di sonno abbastanza regolare, anche nel fine settimana, in modo da arrivare alle 9–12 ore.",
-        "Una routine breve e tranquilla di circa 15 minuti (lavarsi i denti, una lettura insieme) aiuta il passaggio al sonno.",
+        "Per i bambini di 6–12 anni l'AASM indica 9–12 ore di sonno.",
+        "L'AASM suggerisce una routine rilassante di circa 15 minuti, per esempio leggere, scrivere un diario o fare un bagno o una doccia calda.",
         "Prova a spegnere schermi e dispositivi 30–60 minuti prima di andare a letto.",
-        "Se puoi, tieni telefoni e tablet fuori dalla camera durante la notte.",
         "Camera silenziosa e fresca."
       ]
     },
@@ -708,10 +608,9 @@
         "AASM (пресс-релиз, 2023) советует спокойный ритуал перед сном (около 15 минут), выключать устройства за 30–60 минут до отбоя и поддерживать в комнате тишину и прохладу."
       ],
       "tips": [
-        "Выберите достаточно постоянное время отхода ко сну, в том числе в выходные, чтобы набиралось 9–12 часов.",
-        "Короткий спокойный ритуал около 15 минут (почистить зубы, почитать вместе) помогает перейти ко сну.",
+        "Для детей 6–12 лет AASM указывает 9–12 часов сна.",
+        "AASM советует спокойный ритуал около 15 минут, например читать, вести дневник или принять тёплую ванну или душ.",
         "Попробуйте выключать экраны и устройства за 30–60 минут до сна.",
-        "По возможности оставляйте телефоны и планшеты на ночь вне комнаты.",
         "В комнате тихо и прохладно."
       ]
     },
@@ -741,10 +640,9 @@
         "The AASM (2023 statement) suggests a relaxing routine before sleep (about 15 minutes), devices off 30–60 minutes before lights out, and a quiet, cool bedroom."
       ],
       "tips": [
-        "Choose a fairly regular bedtime, on weekends too, so that your child reaches 9–12 hours.",
-        "A short, calm routine of about 15 minutes (brushing teeth, reading together) helps the transition to sleep.",
+        "For children aged 6–12 years the AASM indicates 9–12 hours of sleep.",
+        "The AASM suggests a relaxing routine of about 15 minutes, for example reading, writing in a journal or taking a warm bath or shower.",
         "Try turning off screens and devices 30–60 minutes before bed.",
-        "If you can, keep phones and tablets out of the bedroom overnight.",
         "A quiet, cool bedroom."
       ]
     }

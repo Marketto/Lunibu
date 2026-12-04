@@ -8,11 +8,14 @@
     "evidence": "alta",
     "sources": [
       "A16",
-      "A14"
+      "A14",
+      "SF8",
+      "SF9",
+      "E27"
     ],
     "it": {
       "title": "Prevenire il soffocamento da cibo",
-      "summary": "Alcuni cibi, per forma e consistenza, sono particolarmente pericolosi sotto i 4–5 anni. Tagliarli nel modo giusto e mangiare seduti e sorvegliati riduce molto il rischio.",
+      "summary": "Alcuni cibi, per forma e consistenza, sono particolarmente pericolosi sotto i 4–5 anni. Il Ministero indica come prepararli (tagliare, schiacciare, cuocere) e di far mangiare i bambini seduti e sorvegliati.",
       "keywords": [
         "soffocamento",
         "si strozza",
@@ -32,31 +35,31 @@
       "research": [
         "Le linee di indirizzo del Ministero della Salute (2017) indicano tra i cibi più a rischio quelli piccoli, tondi, lisci o duri: uva, pomodorini, olive, würstel, frutta secca, caramelle, pop corn.",
         "Le stesse linee raccomandano di modificare forma e consistenza (tagliare per il lungo, schiacciare, cuocere) e di mangiare sempre seduti e sotto la supervisione di un adulto.",
-        "Nello studio BLISS (Fangupo 2016) l'autosvezzamento, con indicazioni ai genitori sui cibi a rischio di soffocamento, non ha causato più episodi di soffocamento dello svezzamento tradizionale."
+        "Nello studio BLISS (Fangupo 2016; 206 lattanti) un autosvezzamento modificato, con indicazioni sui cibi a rischio, non ha mostrato più soffocamenti del gruppo di controllo; in entrambi i gruppi molti bambini ricevevano cibi a rischio."
       ],
       "tips": [
-        "Taglia uva, pomodorini e olive in quattro per il lungo; i würstel per il lungo e poi a pezzetti.",
+        "Gli alimenti tondeggianti (uva, olive, pomodorini) vanno tagliati in pezzi piccoli (circa 5 mm), togliendo semi e noccioli; würstel e uva si tagliano in senso longitudinale e in pezzettini (Ministero della Salute).",
         {
           "t": "Niente frutta secca intera, caramelle dure, pop corn o gomme sotto i 4–5 anni.",
           "from": 0,
           "to": 60,
           "strict": true
         },
-        "Mai mangiare mentre corre, gioca, piange o è in macchina senza sorveglianza.",
-        "Segui un corso di disostruzione pediatrica: imparare le manovre dal vivo fa la differenza."
+        "Non lasciarlo mangiare da solo né giocare mentre mangia; niente cibo o bevande in un veicolo in movimento; mangiare seduto con la schiena dritta.",
+        "Il Ministero raccomanda a genitori, nonni e chi si occupa dei bambini di imparare le manovre di disostruzione pediatrica."
       ],
       "redFlags": [
-        "Dopo un episodio di soffocamento risolto, se resta tosse, respiro rumoroso o affanno, fallo visitare: un frammento può essere rimasto nelle vie aeree."
+        "Anche se l'oggetto è uscito, rivolgiti a un medico (NHS); a ostruzione risolta lo schema ERC indica un controllo medico urgente."
       ],
       "urgent": [
-        "Non riesce a tossire, piangere o parlare, o il colorito diventa bluastro: chiama subito il 112 e inizia le manovre di disostruzione.",
-        "Se tossisce con forza, lascialo tossire e non dare colpi né infilare le dita in bocca: chiama il 112 se non si risolve.",
-        "Bimbo che perde coscienza: 112 e rianimazione cardiopolmonare secondo le indicazioni dell'operatore."
+        "Se la tosse è silenziosa o il respiro è difficile, chiedi subito aiuto e verifica se è cosciente (NHS). Sotto 1 anno: fino a 5 colpi dorsali secchi con la base del palmo della mano e fino a 5 compressioni toraciche; sopra 1 anno: colpi dorsali e compressioni addominali, senza premere sulla parte bassa della gabbia toracica; alterna i cicli finché l'oggetto non esce (NHS, ERC). Se l'ostruzione non si risolve, chiama il 112 (NHS).",
+        "Se tossisce con forza, incoraggialo a continuare a tossire e non lasciarlo solo (NHS); controlla che non peggiori (ERC). Non frugare alla cieca o ripetutamente con le dita in bocca (NHS).",
+        "Se è incosciente, chiama il 112 mettendo il telefono in vivavoce per avere le mani libere e inizia la rianimazione cardiopolmonare (NHS). Lo schema ERC indica di aprire le vie aeree, tentare 5 insufflazioni di soccorso e proseguire con il supporto vitale di base pediatrico."
       ]
     },
     "ru": {
       "title": "Профилактика удушья едой",
-      "summary": "Некоторые продукты из-за формы и консистенции особенно опасны до 4–5 лет. Правильная нарезка и еда сидя под присмотром сильно снижают риск.",
+      "summary": "Некоторые продукты из-за формы и консистенции особенно опасны до 4–5 лет. Министерство указывает, как их готовить (нарезать, разминать, варить), и что детей нужно кормить сидя и под присмотром.",
       "keywords": [
         "удушье",
         "подавился",
@@ -74,31 +77,31 @@
       "research": [
         "Рекомендации Министерства здравоохранения Италии (2017) относят к самым опасным маленькие, круглые, гладкие или твёрдые продукты: виноград, помидоры черри, оливки, сосиски, орехи, леденцы, попкорн.",
         "Те же рекомендации советуют менять форму и консистенцию (резать вдоль, разминать, варить) и всегда есть сидя под присмотром взрослого.",
-        "В исследовании BLISS (Fangupo, 2016) прикорм по методу baby-led weaning при инструктаже родителей о продуктах с риском удушья не приводил к большему числу эпизодов удушья, чем традиционный прикорм с ложки."
+        "В исследовании BLISS (Fangupo, 2016; 206 младенцев) модифицированный прикорм, управляемый ребёнком (baby-led weaning), с рекомендациями по продуктам с риском удушья не показал больше случаев удушья, чем контрольная группа; в обеих группах многие дети получали продукты с риском удушья."
       ],
       "tips": [
-        "Режьте виноград, черри и оливки вдоль на четыре части; сосиски — вдоль, а потом кусочками.",
+        "Округлые продукты (виноград, оливки, черри) нужно резать на маленькие кусочки (около 5 мм), удаляя семена и косточки; сосиски и виноград режут вдоль и мелкими кусочками (Министерство здравоохранения Италии).",
         {
           "t": "Никаких целых орехов, твёрдых леденцов, попкорна и жвачки до 4–5 лет.",
           "from": 0,
           "to": 60,
           "strict": true
         },
-        "Никогда не есть на бегу, во время игры, плача или в машине без присмотра.",
-        "Пройдите курс первой помощи при удушье у детей: живая практика очень важна."
+        "Не оставляйте ребёнка есть одного и не позволяйте ему играть во время еды; никакой еды и напитков в движущемся транспортном средстве; есть сидя с прямой спиной.",
+        "Министерство рекомендует родителям, бабушкам и дедушкам и всем, кто ухаживает за детьми, научиться приёмам освобождения дыхательных путей у детей."
       ],
       "redFlags": [
-        "Если после эпизода удушья остаётся кашель, шумное дыхание или одышка, покажите ребёнка врачу: в дыхательных путях может остаться кусочек."
+        "Даже если предмет вышел, обратитесь к врачу (NHS); после устранения обструкции схема ERC предусматривает срочный медицинский осмотр."
       ],
       "urgent": [
-        "Не может кашлять, плакать или говорить, или синеет: сразу звоните 112 и начинайте приёмы освобождения дыхательных путей.",
-        "Если сильно кашляет, дайте ему кашлять, не стучите по спине и не лезьте пальцами в рот: звоните 112, если не проходит.",
-        "Ребёнок теряет сознание: 112 и сердечно-лёгочная реанимация по указаниям диспетчера."
+        "Если кашель беззвучный или дыхание затруднено, сразу зовите на помощь и проверьте, в сознании ли ребёнок (NHS). До 1 года: до 5 резких ударов основанием ладони по спине и до 5 толчков в грудную клетку; после 1 года: удары по спине и толчки в живот, не надавливая на нижнюю часть грудной клетки; чередуйте циклы, пока предмет не выйдет (NHS, ERC). Если обструкция не устраняется, звоните 112 (NHS).",
+        "Если ребёнок сильно кашляет, поощряйте его продолжать кашлять и не оставляйте одного (NHS); следите, чтобы состояние не ухудшалось (ERC). Не лезьте пальцами в рот вслепую или повторно (NHS).",
+        "Если ребёнок без сознания, звоните 112, включив громкую связь, чтобы руки были свободны, и начинайте сердечно-лёгочную реанимацию (NHS). Схема ERC: открыть дыхательные пути, сделать 5 спасательных вдохов и продолжать базовую реанимацию у детей."
       ]
     },
     "en": {
       "title": "Preventing choking on food",
-      "summary": "Some foods, because of their shape and texture, are especially dangerous under 4–5 years. Cutting them the right way and eating seated and supervised greatly reduces the risk.",
+      "summary": "Some foods, because of their shape and texture, are especially dangerous under 4–5 years. The Italian Ministry of Health indicates how to prepare them (cutting, mashing, cooking) and says children should eat seated and supervised.",
       "keywords": [
         "choking",
         "chokes",
@@ -118,26 +121,26 @@
       "research": [
         "The guidelines of the Italian Ministry of Health (2017) list among the highest-risk foods those that are small, round, smooth or hard: grapes, cherry tomatoes, olives, hot dogs, nuts, candy, popcorn.",
         "The same guidelines recommend changing shape and texture (cutting lengthwise, mashing, cooking) and always eating seated and under adult supervision.",
-        "In the BLISS trial (Fangupo 2016), baby-led weaning with advice to parents on choking-risk foods did not lead to more choking than traditional spoon-feeding."
+        "In the BLISS trial (Fangupo 2016; 206 infants), a modified baby-led weaning approach, with advice on choking-risk foods, did not show more choking than the control group; in both groups many children were given choking-risk foods."
       ],
       "tips": [
-        "Cut grapes, cherry tomatoes and olives into quarters lengthwise; hot dogs lengthwise and then into small pieces.",
+        "Round foods (grapes, olives, cherry tomatoes) should be cut into small pieces (about 5 mm), removing seeds and pits; hot dogs and grapes are cut lengthwise and into small pieces (Ministero della Salute, the Italian Ministry of Health).",
         {
           "t": "No whole nuts, hard candy, popcorn or chewing gum under 4–5 years.",
           "from": 0,
           "to": 60,
           "strict": true
         },
-        "Never let your child eat while running, playing, crying or in the car without supervision.",
-        "Take a pediatric choking-rescue course: learning the maneuvers in person makes a difference."
+        "Do not let your child eat alone or play while eating; no food or drinks in a moving vehicle; eat seated with the back straight.",
+        "The Italian Ministry of Health recommends that parents, grandparents and anyone who cares for children learn pediatric choking-rescue maneuvers."
       ],
       "redFlags": [
-        "After a choking episode that has resolved, if cough, noisy breathing or labored breathing remain, have your child examined: a fragment may have stayed in the airways."
+        "Even if the object has come out, see a doctor (NHS); once the obstruction has cleared, the ERC algorithm indicates an urgent medical check."
       ],
       "urgent": [
-        "Your child cannot cough, cry or speak, or their skin turns bluish: call 112 (in Italy; elsewhere, your local emergency number) right away and start choking-rescue maneuvers.",
-        "If your child is coughing forcefully, let them cough and do not hit their back or put fingers in their mouth: call 112 (in Italy; elsewhere, your local emergency number) if it does not resolve.",
-        "Child who loses consciousness: call 112 (in Italy; elsewhere, your local emergency number) and start CPR as instructed by the dispatcher."
+        "If the cough is silent or breathing is difficult, call for help right away and check whether your child is conscious (NHS). Under 1 year: up to 5 sharp back blows with the heel of your hand and up to 5 chest thrusts; over 1 year: back blows and abdominal thrusts, without pressing on the lower part of the rib cage; alternate the cycles until the object comes out (NHS, ERC). If the obstruction does not clear, call 112 (NHS).",
+        "If your child is coughing forcefully, encourage them to keep coughing and do not leave them alone (NHS); check that it does not get worse (ERC). Do not sweep blindly or repeatedly with your fingers in the mouth (NHS).",
+        "If your child is unconscious, call 112 with the phone on speaker so your hands are free, and start cardiopulmonary resuscitation (NHS). The ERC algorithm indicates opening the airway, giving 5 rescue breaths, and continuing with pediatric basic life support."
       ]
     }
   },
@@ -173,21 +176,17 @@
         "La policy AAP (Durbin e Hoffman 2018) raccomanda di tenere il bambino in contromarcia il più a lungo possibile, fino ai limiti di peso o altezza del seggiolino, senza più fissare un'età limite di 2 anni.",
         "La Legge 117/2018, attuata dal DM 122/2019, rende obbligatorio in Italia dal 7 novembre 2019 un dispositivo antiabbandono per i bambini sotto i 4 anni.",
         {
-          "t": "AAP: dopo la contromarcia, seggiolino in avanti con imbracatura a 5 punti il più a lungo possibile; poi rialzo con schienale finché la cintura dell'auto non sta bene (di solito intorno ai 145 cm, tra 8 e 12 anni).",
+          "t": "AAP: dopo la contromarcia, seggiolino in avanti con imbracatura a 5 punti il più a lungo possibile; poi un rialzo che posiziona la cintura, di solito fino a 145 cm e tra 8 e 12 anni.",
           "from": 24,
           "to": 72
         },
         "Codice della Strada (art. 172): i bambini sotto 1,50 m devono viaggiare con un sistema di ritenuta omologato adatto al loro peso."
       ],
       "tips": [
-        "Niente giubbotti imbottiti sotto le cinture: allentano l'imbracatura. Meglio una coperta sopra.",
-        "Le cinture devono essere aderenti: non devi riuscire a pizzicare il tessuto all'altezza della spalla.",
         "Mai il seggiolino in contromarcia davanti a un airbag frontale attivo.",
-        "Usa il seggiolino anche per i tragitti brevi.",
-        "Evita seggiolini usati di cui non conosci la storia: dopo un incidente vanno sostituiti.",
         {
-          "t": "Tutti i bambini viaggiano sul sedile posteriore.",
-          "from": 24,
+          "t": "AAP: tutti i bambini sotto i 13 anni dovrebbero viaggiare sui sedili posteriori.",
+          "from": 0,
           "to": 72
         }
       ]
@@ -211,21 +210,17 @@
         "Позиция AAP (Durbin, Hoffman, 2018): держать ребёнка против хода движения как можно дольше, до пределов кресла по весу или росту, без прежней возрастной границы в 2 года.",
         "Закон 117/2018 и указ DM 122/2019 с 7 ноября 2019 года обязывают в Италии использовать устройство против забывания для детей младше 4 лет.",
         {
-          "t": "AAP: после положения против хода — кресло по ходу с 5-точечными ремнями как можно дольше; затем бустер со спинкой, пока ремень автомобиля не будет правильно прилегать (обычно около 145 см, в 8–12 лет).",
+          "t": "AAP: после положения против хода движения — кресло лицом по ходу движения с 5-точечными ремнями как можно дольше; затем бустер, который правильно позиционирует ремень, обычно до 145 см и в возрасте от 8 до 12 лет.",
           "from": 24,
           "to": 72
         },
         "Правила дорожного движения Италии (ст. 172): дети ростом ниже 1,50 м должны ездить в сертифицированном удерживающем устройстве, подходящем по весу."
       ],
       "tips": [
-        "Без пухлых курток под ремнями — они ослабляют крепление. Лучше накрыть пледом сверху.",
-        "Ремни должны прилегать плотно: на плече не должно получаться защипнуть ткань.",
         "Никогда не ставьте кресло против хода перед активной фронтальной подушкой безопасности.",
-        "Используйте кресло и для коротких поездок.",
-        "Избегайте б/у кресел с неизвестной историей: после аварии их нужно менять.",
         {
-          "t": "Все дети ездят на заднем сиденье.",
-          "from": 24,
+          "t": "AAP: все дети младше 13 лет должны ездить на задних сиденьях.",
+          "from": 0,
           "to": 72
         }
       ]
@@ -250,21 +245,17 @@
         "The AAP policy (Durbin and Hoffman 2018) recommends keeping the child rear-facing for as long as possible, up to the weight or height limits of the car seat, no longer setting an age limit of 2 years.",
         "Law 117/2018, implemented by Ministerial Decree 122/2019, makes an anti-abandonment device mandatory in Italy from November 7, 2019 for children under 4 years.",
         {
-          "t": "AAP: after rear-facing, a forward-facing seat with a 5-point harness for as long as possible; then a booster seat with a back until the car's seat belt fits well (usually around 145 cm, between 8 and 12 years).",
+          "t": "AAP: after rear-facing, a forward-facing seat with a 5-point harness for as long as possible; then a booster seat that positions the seat belt, usually up to 145 cm and between 8 and 12 years.",
           "from": 24,
           "to": 72
         },
         "Italian Highway Code (Codice della Strada, art. 172): children under 1.50 m must travel with an approved restraint system suited to their weight."
       ],
       "tips": [
-        "No padded jackets under the harness straps: they loosen the harness. A blanket on top is better.",
-        "The harness must be snug: you should not be able to pinch any slack in the harness strap at the shoulder.",
         "Never use a rear-facing car seat in front of an active front airbag.",
-        "Use the car seat for short trips too.",
-        "Avoid used car seats whose history you do not know: after a crash they must be replaced.",
         {
-          "t": "All children ride in the back seat.",
-          "from": 24,
+          "t": "AAP: all children under 13 years should ride in the back seat.",
+          "from": 0,
           "to": 72
         }
       ]
@@ -278,11 +269,18 @@
     "alert": "urgente",
     "evidence": "alta",
     "sources": [
-      "A27"
+      "A27",
+      "SF10",
+      "SF11",
+      "SF12",
+      "SF13",
+      "T3",
+      "T3b",
+      "E27"
     ],
     "it": {
       "title": "Casa sicura: cadute, acqua, ustioni, veleni",
-      "summary": "Cadute, annegamento, ustioni e avvelenamenti sono tra le cause principali di incidenti nei bambini piccoli, e molti si possono prevenire con semplici accorgimenti.",
+      "summary": "Secondo il rapporto OMS/UNICEF, cadute, annegamento, ustioni e avvelenamenti sono tra le principali cause di lesioni nei bambini, e ci sono interventi di prevenzione efficaci.",
       "keywords": [
         "sicurezza in casa",
         "incidenti domestici",
@@ -303,29 +301,27 @@
       ],
       "research": [
         "Il rapporto OMS/UNICEF sulla prevenzione degli incidenti nei bambini (Peden 2008) individua cadute, annegamento, ustioni e avvelenamenti tra le principali cause di lesioni nell'infanzia.",
-        "Lo stesso rapporto indica che misure ambientali, come barriere, chiusure di sicurezza e conservazione corretta di prodotti pericolosi, sono tra gli interventi più efficaci.",
-        "I bambini piccoli possono annegare in pochi centimetri d'acqua e in pochi secondi, senza fare rumore."
+        "Il rapporto indica tra gli interventi meglio documentati le chiusure a prova di bambino per farmaci e prodotti domestici, le recinzioni sui 4 lati delle piscine e le protezioni alle finestre.",
+        "Un bambino piccolo può annegare in pochi centimetri d'acqua (secchio, vasca); l'annegamento avviene rapidamente e spesso l'adulto non si accorge che il bambino è caduto in acqua."
       ],
       "tips": [
-        "Mai lasciarlo da solo sul fasciatoio, sul letto o sul divano, nemmeno per un attimo.",
-        "Cancelletti sulle scale, blocchi su finestre e balconi, mobili fissati al muro.",
-        "Sorveglianza continua vicino all'acqua: vasca, piscina, secchi; svuota sempre la vasca dopo il bagnetto.",
-        "Farmaci, detersivi, batterie a bottone e magneti in alto e sotto chiave.",
-        "Manici delle pentole rivolti verso l'interno, bevande calde lontane dal bimbo; controlla la temperatura dell'acqua del bagnetto."
+        "Cancelletti sulle scale e protezioni alle finestre.",
+        "Non lasciare mai acqua nella vasca quando non la usi e non lasciare mai un bambino piccolo da solo nel bagnetto, nemmeno per un momento (AAP).",
+        "Farmaci e prodotti chimici in un luogo sicuro, sotto chiave o in alto, in confezioni a prova di bambino.",
+        "Il rapporto indica tra gli interventi efficaci le norme che limitano la temperatura dell'acqua calda del rubinetto."
       ],
       "redFlags": [
-        "Dopo una caduta: vomito, sonnolenza insolita, pianto inconsolabile o bernoccolo grande vanno valutati.",
-        "Ustione più grande del palmo della sua mano, o su viso, mani, genitali o articolazioni."
+        "Dopo una botta alla testa, se vomita chiedi un consiglio medico (NHS).",
+        "Secondo le indicazioni citate nel rapporto, le ustioni su viso, mani, piedi, genitali, perineo o grandi articolazioni vanno trattate in un centro ustioni."
       ],
       "urgent": [
-        "Sospetta ingestione di batteria a bottone, magneti, farmaci o prodotti chimici: 112 o Centro Antiveleni subito, senza far vomitare.",
-        "Dopo una caduta: perdita di coscienza, convulsioni, difficoltà a muoversi o a respirare.",
-        "Dopo un episodio in acqua, anche se sembra stare bene: tosse persistente, respiro difficile o sonnolenza."
+        "Farmaci o prodotti chimici ingeriti: chiama subito il 112 o vai al Pronto Soccorso; non provocare il vomito (potrebbe soffocare) e non dargli da mangiare o da bere (NHS). Batteria a bottone: portalo subito al Pronto Soccorso senza dargli da mangiare o da bere e senza provocare il vomito; può bloccarsi nell'esofago e causare danni gravi in poche ore (NHS West Yorkshire; ESPGHAN: danni rilevanti entro 2 ore). Magneti: portalo subito al Pronto Soccorso; più magneti possono attaccarsi tra loro nel corpo e causare danni (NHS West Yorkshire; ESPGHAN).",
+        "Dopo una botta alla testa chiama il 112 se è svenuto e non si è svegliato, ha una convulsione, non riesce a stare sveglio o a tenere gli occhi aperti, è cambiato nel comportamento (più irritabile o perde interesse per ciò che lo circonda), è caduto da più di 1 metro o 5 scalini, oppure ha meno di 1 anno e ha un livido, un gonfiore o un grosso taglio sulla testa (NHS)."
       ]
     },
     "ru": {
       "title": "Безопасный дом: падения, вода, ожоги, отравления",
-      "summary": "Падения, утопление, ожоги и отравления — среди главных причин травм у маленьких детей, и многие из них можно предотвратить простыми мерами.",
+      "summary": "Согласно докладу ВОЗ/ЮНИСЕФ, падения, утопление, ожоги и отравления входят в число основных причин травм у детей, и существуют эффективные меры профилактики.",
       "keywords": [
         "безопасность дома",
         "домашние травмы",
@@ -345,29 +341,27 @@
       ],
       "research": [
         "Доклад ВОЗ/ЮНИСЕФ о профилактике детского травматизма (Peden, 2008) называет падения, утопление, ожоги и отравления среди основных причин травм в детстве.",
-        "В том же докладе отмечено, что изменения среды — барьеры, защитные замки и правильное хранение опасных средств — одни из самых эффективных мер.",
-        "Маленькие дети могут утонуть в нескольких сантиметрах воды за несколько секунд и бесшумно."
+        "Доклад называет среди наиболее хорошо документированных мер защитные от детей запоры для лекарств и бытовых продуктов, ограждения бассейнов с 4 сторон и защиту на окнах.",
+        "Маленький ребёнок может утонуть в нескольких сантиметрах воды (ведро, ванна); утопление происходит быстро, и часто взрослый не замечает, что ребёнок упал в воду."
       ],
       "tips": [
-        "Никогда не оставляйте малыша одного на пеленальном столе, кровати или диване, даже на мгновение.",
-        "Ворота на лестницах, блокираторы на окнах и балконах, мебель закреплена на стене.",
-        "Постоянный присмотр рядом с водой: ванна, бассейн, вёдра; всегда сливайте ванну после купания.",
-        "Лекарства, химия, батарейки-таблетки и магниты — высоко и под замком.",
-        "Ручки кастрюль повёрнуты внутрь, горячие напитки подальше от малыша; проверяйте температуру воды для купания."
+        "Воротца на лестницах и защита на окнах.",
+        "Никогда не оставляйте воду в ванне, когда ею не пользуетесь, и никогда не оставляйте маленького ребёнка одного в ванне, даже на минуту (AAP).",
+        "Лекарства и химические продукты — в безопасном месте, под замком или наверху, в упаковках, защищённых от детей.",
+        "Доклад называет среди эффективных мер нормы, ограничивающие температуру горячей воды из крана."
       ],
       "redFlags": [
-        "После падения: рвота, необычная сонливость, неутешный плач или большая шишка требуют осмотра.",
-        "Ожог больше его ладони или на лице, руках, половых органах или суставах."
+        "Если после удара головой ребёнка рвёт, обратитесь за медицинским советом (NHS).",
+        "Согласно рекомендациям, приведённым в докладе, ожоги лица, рук, стоп, половых органов, промежности или крупных суставов следует лечить в ожоговом центре."
       ],
       "urgent": [
-        "Подозрение на проглатывание батарейки-таблетки, магнитов, лекарств или химии: сразу 112 или токсикологический центр, не вызывайте рвоту.",
-        "После падения: потеря сознания, судороги, трудности с движением или дыханием.",
-        "После эпизода в воде, даже если кажется, что всё хорошо: стойкий кашель, затруднённое дыхание или сонливость."
+        "Проглочены лекарства или химические средства: сразу звоните 112 или езжайте в приёмное отделение; не вызывайте рвоту (он может задохнуться) и не давайте есть и пить (NHS). Батарейка-таблетка: сразу везите в приёмное отделение, не давая есть и пить и не вызывая рвоту; она может застрять в пищеводе и за несколько часов причинить серьёзный вред (NHS West Yorkshire; ESPGHAN: значительные повреждения в течение 2 часов). Магниты: сразу везите в приёмное отделение; несколько магнитов могут притянуться друг к другу внутри тела и причинить вред (NHS West Yorkshire; ESPGHAN).",
+        "После удара головой звоните 112, если ребёнок потерял сознание и не пришёл в себя, у него судороги, он не может бодрствовать или держать глаза открытыми, изменилось поведение (стал раздражительнее или теряет интерес к окружающему), упал с высоты более 1 метра или 5 ступенек, либо ему меньше 1 года и на голове синяк, припухлость или большой порез (NHS)."
       ]
     },
     "en": {
       "title": "Safe home: falls, water, burns, poisons",
-      "summary": "Falls, drowning, burns and poisoning are among the main causes of injury in young children, and many can be prevented with simple precautions.",
+      "summary": "According to the WHO/UNICEF report, falls, drowning, burns and poisoning are among the main causes of injury in children, and there are effective prevention interventions.",
       "keywords": [
         "home safety",
         "household accidents",
@@ -388,24 +382,22 @@
       ],
       "research": [
         "The WHO/UNICEF report on child injury prevention (Peden 2008) identifies falls, drowning, burns and poisoning among the main causes of injury in childhood.",
-        "The same report indicates that environmental measures, such as barriers, safety locks and proper storage of dangerous products, are among the most effective interventions.",
-        "Young children can drown in a few centimeters of water and in a few seconds, without making a sound."
+        "The report lists among the best-documented interventions child-resistant closures for medicines and household products, four-sided fencing around swimming pools, and window guards.",
+        "A young child can drown in a few centimeters of water (bucket, bathtub); drowning happens quickly and often the adult does not notice that the child has fallen into the water."
       ],
       "tips": [
-        "Never leave your child alone on the changing table, bed or sofa, not even for a moment.",
-        "Gates on stairs, locks on windows and balconies, furniture anchored to the wall.",
-        "Constant supervision near water: bathtub, pool, buckets; always empty the tub after bath time.",
-        "Medicines, detergents, button batteries and magnets up high and locked away.",
-        "Pot handles turned inward, hot drinks out of your child's reach; check the bath water temperature."
+        "Gates on stairs and window guards.",
+        "Never leave water in the tub when you are not using it, and never leave a young child alone in the bath, not even for a moment (AAP).",
+        "Medicines and chemical products in a safe place, locked away or up high, in child-resistant packaging.",
+        "The report lists among the effective interventions regulations that limit the temperature of hot tap water."
       ],
       "redFlags": [
-        "After a fall: vomiting, unusual sleepiness, inconsolable crying or a large bump need to be evaluated.",
-        "A burn larger than the palm of your child's hand, or on the face, hands, genitals or joints."
+        "After a bump to the head, if your child vomits, ask for medical advice (NHS).",
+        "According to the guidance cited in the report, burns on the face, hands, feet, genitals, perineum or major joints should be treated at a burn center."
       ],
       "urgent": [
-        "Suspected ingestion of a button battery, magnets, medicines or chemicals: 112 (in Italy; elsewhere, your local emergency number) or a poison control center (Centro Antiveleni in Italy) right away, do not induce vomiting.",
-        "After a fall: loss of consciousness, seizures, difficulty moving or breathing.",
-        "After an episode in the water, even if your child seems fine: persistent cough, difficult breathing or sleepiness."
+        "Swallowed medicines or chemicals: call 112 right away or go to the Emergency Room (Pronto Soccorso in Italy); do not make your child vomit (they could choke) and do not give anything to eat or drink (NHS). Button battery: take your child to the Emergency Room right away, without giving anything to eat or drink and without inducing vomiting; it can get stuck in the esophagus and cause serious damage within a few hours (NHS West Yorkshire; ESPGHAN: significant damage within 2 hours). Magnets: take your child to the Emergency Room right away; multiple magnets can attach to each other inside the body and cause damage (NHS West Yorkshire; ESPGHAN).",
+        "After a bump to the head, call 112 if your child has passed out and has not woken up, has a seizure, cannot stay awake or keep their eyes open, has changed in behavior (more irritable or losing interest in things around them), has fallen from more than 1 meter or 5 steps, or is under 1 year old and has a bruise, swelling, or a large cut on the head (NHS)."
       ]
     }
   },
@@ -422,7 +414,7 @@
     ],
     "it": {
       "title": "Corsi di nuoto e sicurezza in acqua",
-      "summary": "L'AAP consiglia di iniziare i corsi di nuoto dopo il primo compleanno. Nuotare aiuta, ma da solo non protegge dall'annegamento: serve sempre un adulto a portata di braccio.",
+      "summary": "L'AAP consiglia di iniziare i corsi di nuoto dopo il primo compleanno e raccomanda più livelli di protezione, con un adulto a portata di braccio.",
       "keywords": [
         "nuoto",
         "corso di nuoto",
@@ -437,7 +429,7 @@
       ],
       "research": [
         {
-          "t": "AAP (Shenoi 2026): non ci sono prove che i corsi di acquaticità per lattanti riducano l'annegamento; possono essere un momento piacevole, non una protezione.",
+          "t": "AAP (Shenoi 2026): non ci sono prove che i corsi di nuoto per lattanti riducano l'annegamento.",
           "from": 0,
           "to": 12,
           "strict": true
@@ -453,18 +445,18 @@
           "from": 12,
           "to": 60
         },
-        "L'AAP raccomanda più livelli di protezione: sorveglianza costante di un adulto a portata di braccio per lattanti, bambini piccoli e chi non nuota ancora bene, recinzione della piscina sui 4 lati con cancelletto a chiusura automatica, giubbotti salvagente, saper chiamare aiuto e fare la rianimazione."
+        "L'AAP raccomanda più livelli di protezione: sorveglianza di un adulto che sa nuotare, a portata di braccio, per lattanti, bambini piccoli e chi nuota male; recinzioni previste dalle norme; giubbotti salvagente omologati; saper fare la rianimazione e il soccorso in sicurezza."
       ],
       "tips": [
-        "In acqua un adulto sempre a portata di braccio, senza telefono in mano.",
-        "Braccioli e ciambelle non sono dispositivi di sicurezza: in barca e al lago serve il giubbotto salvagente omologato.",
+        "Un adulto che sa nuotare a portata di braccio di lattanti, bambini piccoli e chi nuota male.",
+        "Giubbotto salvagente omologato per i bambini piccoli vicino all'acqua, per chi non sa nuotare e in barca; gli adulti diano l'esempio.",
         "Anche se sa nuotare, non lasciarlo mai solo vicino all'acqua.",
-        "Impara la rianimazione pediatrica: è un regalo per tutta la famiglia."
+        "L'AAP raccomanda a chi si prende cura dei bambini e agli adolescenti di imparare la rianimazione e il soccorso in sicurezza."
       ]
     },
     "ru": {
       "title": "Плавание и безопасность на воде",
-      "summary": "AAP советует начинать уроки плавания после первого дня рождения. Умение плавать помогает, но само по себе не защищает от утопления: взрослый всегда должен быть на расстоянии вытянутой руки.",
+      "summary": "AAP советует начинать занятия плаванием после первого дня рождения и рекомендует несколько уровней защиты, при этом взрослый должен находиться на расстоянии вытянутой руки.",
       "keywords": [
         "плавание",
         "уроки плавания",
@@ -478,7 +470,7 @@
       ],
       "research": [
         {
-          "t": "AAP (Shenoi, 2026): нет доказательств, что грудничковое плавание снижает риск утопления; это может быть приятным занятием, но не защитой.",
+          "t": "AAP (Shenoi, 2026): нет доказательств того, что занятия плаванием для младенцев снижают утопление.",
           "from": 0,
           "to": 12,
           "strict": true
@@ -494,18 +486,18 @@
           "from": 12,
           "to": 60
         },
-        "AAP рекомендует несколько уровней защиты: постоянный присмотр взрослого на расстоянии вытянутой руки для младенцев, малышей и тех, кто ещё плохо плавает, ограждение бассейна с 4 сторон с самозакрывающейся калиткой, спасательные жилеты, умение вызвать помощь и провести реанимацию."
+        "AAP рекомендует несколько уровней защиты: присмотр взрослого, умеющего плавать, на расстоянии вытянутой руки для младенцев, малышей и тех, кто плохо плавает; ограждения, предусмотренные нормами; сертифицированные спасательные жилеты; умение проводить реанимацию и безопасно оказывать помощь."
       ],
       "tips": [
-        "В воде взрослый всегда на расстоянии вытянутой руки и без телефона.",
-        "Нарукавники и круги — не средства безопасности: в лодке и на озере нужен сертифицированный спасательный жилет.",
+        "Взрослый, умеющий плавать, на расстоянии вытянутой руки от младенцев, малышей и тех, кто плохо плавает.",
+        "Сертифицированный спасательный жилет для маленьких детей у воды, для тех, кто не умеет плавать, и на лодке; взрослые должны подавать пример.",
         "Даже если ребёнок умеет плавать, никогда не оставляйте его одного у воды.",
-        "Научитесь детской реанимации — это подарок для всей семьи."
+        "AAP рекомендует тем, кто ухаживает за детьми, и подросткам научиться реанимации и безопасному оказанию помощи."
       ]
     },
     "en": {
       "title": "Swimming lessons and water safety",
-      "summary": "The AAP advises starting swimming lessons after the first birthday. Swimming helps, but on its own it does not protect against drowning: an adult within arm's reach is always needed.",
+      "summary": "The AAP advises starting swimming lessons after the first birthday and recommends multiple layers of protection, with an adult within arm's reach.",
       "keywords": [
         "swimming",
         "swimming lessons",
@@ -520,7 +512,7 @@
       ],
       "research": [
         {
-          "t": "AAP (Shenoi 2026): there is no evidence that water-familiarization classes for infants reduce drowning; they can be an enjoyable moment, not a protection.",
+          "t": "AAP (Shenoi 2026): there is no evidence that swimming lessons for infants reduce drowning.",
           "from": 0,
           "to": 12,
           "strict": true
@@ -536,13 +528,13 @@
           "from": 12,
           "to": 60
         },
-        "The AAP recommends multiple layers of protection: constant adult supervision within arm's reach for infants, toddlers and anyone who does not yet swim well, four-sided pool fencing with a self-closing gate, life jackets, knowing how to call for help and how to do resuscitation."
+        "The AAP recommends multiple layers of protection: supervision by an adult who can swim, within arm's reach, for infants, toddlers and weak swimmers; fencing required by regulations; approved life jackets; knowing how to do CPR and perform a safe rescue."
       ],
       "tips": [
-        "In the water, an adult always within arm's reach, with no phone in hand.",
-        "Arm floaties and pool rings are not safety devices: on a boat and at the lake a certified (approved) life jacket is needed.",
+        "An adult who can swim within arm's reach of infants, toddlers and anyone who does not swim well.",
+        "Approved life jacket for young children near water, for those who cannot swim and on boats; adults should set the example.",
         "Even if your child can swim, never leave them alone near water.",
-        "Learn pediatric resuscitation: it is a gift for the whole family."
+        "The AAP recommends that caregivers and adolescents learn resuscitation and safe rescue."
       ]
     }
   },
@@ -558,7 +550,7 @@
     ],
     "it": {
       "title": "Bici e casco",
-      "summary": "Negli studi, chi indossava il casco aveva circa la metà delle probabilità di trauma cranico in caso di caduta o incidente in bici. Va indossato sempre, anche per brevi tragitti e sulle bici senza pedali.",
+      "summary": "In una meta-analisi su ciclisti feriti, il casco si associava a odds di trauma cranico circa dimezzati (−51%).",
       "keywords": [
         "bici",
         "bicicletta",
@@ -571,18 +563,15 @@
       ],
       "research": [
         "Una meta-analisi di 40 studi su oltre 64.000 ciclisti feriti (Olivier e Creighton 2017) ha trovato che il casco si associa a circa il 51% in meno di traumi cranici, il 69% in meno di traumi cranici gravi e il 65% in meno di traumi cranici mortali.",
-        "La meta-analisi riguarda tutte le età e non riporta stime separate per i bambini piccoli: che il casco protegga anche loro è un'estensione ragionevole, non un risultato dello studio."
+        "La meta-analisi riguarda ciclisti di tutte le età e non riporta stime separate per i bambini piccoli."
       ],
       "tips": [
-        "Casco della misura giusta: appoggiato in piano sulla fronte, cinghie a V sotto le orecchie, un dito tra cinghia e mento.",
-        "Usalo anche su monopattino, pattini e bici senza pedali.",
-        "Dai il buon esempio indossandolo anche tu.",
-        "Sostituiscilo dopo un urto importante."
+        "Nella meta-analisi (Olivier e Creighton 2017) il casco si associava a circa il 69% in meno di traumi cranici gravi."
       ]
     },
     "ru": {
       "title": "Велосипед и шлем",
-      "summary": "В исследованиях у велосипедистов в шлеме вероятность травмы головы была примерно вдвое ниже при падении или аварии. Его надо надевать всегда, даже на короткие поездки и на беговеле.",
+      "summary": "В метаанализе пострадавших велосипедистов использование шлема было связано с примерно вдвое меньшими шансами травмы головы (−51%).",
       "keywords": [
         "велосипед",
         "шлем",
@@ -594,18 +583,15 @@
       ],
       "research": [
         "Метаанализ 40 исследований, более 64 000 пострадавших велосипедистов (Olivier, Creighton, 2017): шлем связан примерно с 51% меньшим числом травм головы, 69% меньшим числом тяжёлых и 65% меньшим числом смертельных травм головы.",
-        "Метаанализ охватывает все возрасты и не приводит отдельных оценок для малышей: то, что шлем защищает и их, — разумное допущение, а не вывод исследования."
+        "Метаанализ охватывает велосипедистов всех возрастов и не приводит отдельных оценок для маленьких детей."
       ],
       "tips": [
-        "Шлем по размеру: ровно на лбу, ремешки буквой V под ушами, между ремешком и подбородком проходит палец.",
-        "Надевайте его и на самокат, ролики и беговел.",
-        "Показывайте пример — надевайте шлем сами.",
-        "Меняйте шлем после сильного удара."
+        "В метаанализе (Olivier и Creighton, 2017) шлем был связан примерно с 69% меньшим числом тяжёлых травм головы."
       ]
     },
     "en": {
       "title": "Bike and helmet",
-      "summary": "In studies, people wearing a helmet had about half the likelihood of head injury in a fall or bike crash. It should always be worn, even on short trips and on balance bikes.",
+      "summary": "In a meta-analysis of injured cyclists, helmet use was associated with about halved odds of head injury (−51%).",
       "keywords": [
         "bike",
         "bicycle",
@@ -618,13 +604,10 @@
       ],
       "research": [
         "A meta-analysis of 40 studies on over 64,000 injured cyclists (Olivier and Creighton 2017) found that helmets are associated with about 51% fewer head injuries, 69% fewer serious head injuries and 65% fewer fatal head injuries.",
-        "The meta-analysis covers all ages and does not report separate estimates for young children: that a helmet protects them too is a reasonable extension, not a result of the study."
+        "The meta-analysis covers cyclists of all ages and does not report separate estimates for young children."
       ],
       "tips": [
-        "Helmet of the right size: sitting level on the forehead, straps forming a V under the ears, one finger between strap and chin.",
-        "Use it on scooters, skates and balance bikes too.",
-        "Set a good example by wearing one yourself.",
-        "Replace it after a significant impact."
+        "In the meta-analysis (Olivier and Creighton 2017), helmets were associated with about 69% fewer serious head injuries."
       ]
     }
   },
@@ -675,7 +658,6 @@
       "tips": [
         "Controlla l'altezza: finché è sotto 1,50 m serve il sistema di ritenuta omologato adatto al peso.",
         "Se hai già un seggiolino R44, puoi continuare a usarlo; nuovi acquisti sono R129.",
-        "Esercitati ad attraversare insieme, parlando di cosa guardare (lo studio citato usava un allenamento simulato, non la strada reale).",
         "Per approfondire consulta il testo dell'art. 172 e lo studio di Thomson (2005)."
       ]
     },
@@ -714,7 +696,6 @@
       "tips": [
         "Проверьте рост: пока он ниже 1,50 м, нужно сертифицированное удерживающее устройство по весу.",
         "Если у вас уже есть кресло R44, его можно продолжать использовать; новые покупки — R129.",
-        "Тренируйтесь переходить дорогу вместе, обсуждая, куда смотреть (в упомянутом исследовании использовалась тренировка в симуляторе, а не на реальной дороге).",
         "Чтобы узнать больше, прочитайте текст статьи 172 и исследование Thomson (2005)."
       ]
     },
@@ -753,7 +734,6 @@
       "tips": [
         "Check your child's height: as long as it is under 1.50 m, an approved restraint system suited to the weight is needed.",
         "If you already have an R44 car seat, you can keep using it; new purchases are R129.",
-        "Practice crossing together, talking about what to look at (the study cited used simulated training, not the real street).",
         "To learn more, consult the text of art. 172 and the study by Thomson (2005)."
       ]
     }
@@ -784,7 +764,7 @@
     ],
     "it": {
       "title": "Spiegare rischio e pericolo alle diverse età",
-      "summary": "L'educazione stradale può migliorare le conoscenze e cambiare il comportamento osservato nell'attraversare, ma nessuno degli studi della revisione Cochrane ne ha misurato l'effetto sugli incidenti; a 4–6 anni conoscere le regole di casa non era legato a meno incidenti, mentre rispettarle e la sorveglianza sì. Le prove sono moderate.",
+      "summary": "L'educazione stradale può migliorare le conoscenze e cambiare il comportamento osservato nell'attraversare, ma nessuno degli studi della revisione Cochrane ne ha misurato l'effetto sugli incidenti; a 4–6 anni conoscere le regole di casa non era legato a meno incidenti, mentre rispettarle e la sorveglianza sì. Gli studi sono di qualità scarsa (Cochrane 2002) o limitata (Brussoni 2015).",
       "keywords": [
         "rischio",
         "pericolo",
@@ -803,9 +783,9 @@
       ],
       "research": [
         {
-          "t": "Il controllo degli impulsi mostra un miglioramento particolarmente marcato negli anni prescolari (Best e Miller 2010).",
-          "from": 24,
-          "to": 36
+          "t": "I risultati non sono concordi, ma il controllo degli impulsi sembra migliorare in modo particolarmente marcato negli anni prescolari (Best e Miller 2010).",
+          "from": 36,
+          "to": 72
         },
         {
           "t": "Nei giochi di \"stop\" i bambini di 18–36 mesi hanno bisogno di promemoria frequenti dell'adulto (Center on the Developing Child).",
@@ -848,12 +828,12 @@
           "to": 108
         },
         {
-          "t": "Secondo uno studio citato, i maggiori progressi nel controllo degli impulsi avvengono tra 5 e 8 anni; i dati su quanto migliori dopo i 5 anni non sono concordi (Best e Miller 2010).",
+          "t": "Il controllo degli impulsi continua a migliorare, in particolare tra 5 e 8 anni; i dati su ulteriori miglioramenti dopo i 5 anni non sono concordi (Best e Miller 2010).",
           "from": 72,
           "to": 108
         },
         {
-          "t": "L'AAP raccomanda che la maggior parte dei bambini sotto i 10 anni attraversi la strada accompagnata da un adulto, nella maggior parte dei contesti (Kendi 2023).",
+          "t": "L'AAP raccomanda che gli adulti accompagnino la maggior parte dei bambini sotto i 10 anni e insegnino loro la sicurezza da pedoni in modo attivo e continuo.",
           "from": 24,
           "to": 120,
           "strict": true
@@ -873,7 +853,7 @@
           "from": 48,
           "to": 144
         },
-        "Una revisione sistematica (Brussoni 2015, 21 studi, prove di qualità limitata) associa il gioco all'aperto con un po' di rischio a più attività fisica e a effetti positivi su salute sociale e comportamento.",
+        "Una revisione sistematica (Brussoni 2015, 3–12 anni) trova effetti complessivamente positivi del gioco rischioso all'aperto, soprattutto sull'attività fisica, ma anche su salute sociale e comportamento; prove da molto deboli a moderate.",
         "Esperti di prevenzione propongono un gioco \"sicuro quanto necessario, non quanto possibile\" (Brussoni 2012)."
       ],
       "tips": [
@@ -902,13 +882,13 @@
           "from": 120,
           "to": 144
         },
-        "Il tuo esempio conta: i bambini imparano la sicurezza in strada soprattutto dai comportamenti degli adulti di cui si fidano.",
+        "I bambini imparano la sicurezza da pedoni soprattutto dai comportamenti degli adulti di cui si fidano (AAP).",
         "Nel gioco, lascia che scelga sfide adatte alle sue capacità (per esempio arrampicarsi); elimina i pericoli che non può riconoscere, come una ringhiera rotta (Brussoni 2012). Per traffico, acqua e veleni vedi le schede strada-auto, nuoto-acqua e casa-sicura."
       ]
     },
     "ru": {
       "title": "Как объяснять риск и опасность детям разного возраста",
-      "summary": "Обучение безопасности на дороге может улучшить знания и изменить наблюдаемое поведение при переходе дороги, но ни одно из исследований в обзоре Cochrane не оценивало его влияние на число несчастных случаев; в 4–6 лет знание домашних правил не было связано с меньшим числом травм, а их соблюдение и присмотр — были. Доказательства умеренные.",
+      "summary": "Обучение безопасности на дороге может улучшить знания и изменить наблюдаемое поведение при переходе дороги, но ни в одном из исследований обзора Cochrane не измерялось его влияние на травмы; в 4–6 лет знание домашних правил безопасности не было связано с меньшим числом травм, тогда как их соблюдение и присмотр были связаны. Исследования имеют низкое (Cochrane, 2002) или ограниченное (Brussoni, 2015) качество.",
       "keywords": [
         "риск",
         "опасность",
@@ -927,9 +907,9 @@
       ],
       "research": [
         {
-          "t": "Контроль импульсов особенно заметно улучшается в дошкольные годы (Best и Miller 2010).",
-          "from": 24,
-          "to": 36
+          "t": "Результаты неоднозначны, но контроль импульсов, по-видимому, улучшается особенно заметно в дошкольные годы (Best и Miller, 2010).",
+          "from": 36,
+          "to": 72
         },
         {
           "t": "В играх в «стоп» детям 18–36 месяцев часто нужны напоминания взрослого (Center on the Developing Child).",
@@ -972,12 +952,12 @@
           "to": 108
         },
         {
-          "t": "По данным одного из цитируемых исследований, наибольшие успехи в контроле импульсов приходятся на 5–8 лет; данные о его улучшении после 5 лет неоднозначны (Best и Miller 2010).",
+          "t": "Контроль импульсов продолжает улучшаться, в частности между 5 и 8 годами; данные о дальнейшем улучшении после 5 лет неоднозначны (Best и Miller, 2010).",
           "from": 72,
           "to": 108
         },
         {
-          "t": "AAP рекомендует, чтобы большинство детей младше 10 лет переходили дорогу в сопровождении взрослого, в большинстве ситуаций (Kendi 2023).",
+          "t": "AAP рекомендует, чтобы взрослые сопровождали большинство детей младше 10 лет и активно и постоянно обучали их безопасности пешехода.",
           "from": 24,
           "to": 120,
           "strict": true
@@ -997,7 +977,7 @@
           "from": 48,
           "to": 144
         },
-        "Систематический обзор (Brussoni 2015, 21 исследование, доказательства ограниченного качества) связывает рискованную игру на открытом воздухе с большей физической активностью и положительными эффектами для социального здоровья и поведения.",
+        "Систематический обзор (Brussoni, 2015, 3–12 лет) выявил в целом положительное влияние рискованной игры на улице, прежде всего на физическую активность, а также на социальное здоровье и поведение; доказательства от очень низкого до умеренного качества.",
         "Специалисты по профилактике предлагают принцип игры «настолько безопасной, насколько необходимо, а не насколько возможно» (Brussoni 2012)."
       ],
       "tips": [
@@ -1026,13 +1006,13 @@
           "from": 120,
           "to": 144
         },
-        "Ваш пример важен: безопасному поведению на улице дети учатся прежде всего на примере взрослых, которым доверяют.",
+        "Дети учатся безопасности пешехода главным образом на поведении взрослых, которым они доверяют (AAP).",
         "В игре позволяйте ребёнку выбирать посильные для него испытания (например, лазанье); устраняйте опасности, которые он не может распознать, например сломанные перила (Brussoni 2012). О транспорте, воде и ядах — см. карточки strada-auto, nuoto-acqua и casa-sicura."
       ]
     },
     "en": {
       "title": "Explaining risk and danger at different ages",
-      "summary": "Road-safety education can improve knowledge and change observed road-crossing behavior, but none of the studies in the Cochrane review measured its effect on injuries; at ages 4–6, knowing home safety rules was not linked to fewer injuries, while following them and supervision were. The evidence is moderate.",
+      "summary": "Road-safety education can improve knowledge and change observed road-crossing behavior, but none of the studies in the Cochrane review measured its effect on injuries; at ages 4–6, knowing home safety rules was not linked to fewer injuries, while following them and supervision were. The studies are of poor (Cochrane 2002) or limited (Brussoni 2015) quality.",
       "keywords": [
         "risk",
         "danger",
@@ -1051,9 +1031,9 @@
       ],
       "research": [
         {
-          "t": "Impulse control shows particularly striking improvement during the preschool years (Best and Miller 2010).",
-          "from": 24,
-          "to": 36
+          "t": "Results are not consistent, but impulse control appears to improve particularly markedly during the preschool years (Best and Miller 2010).",
+          "from": 36,
+          "to": 72
         },
         {
           "t": "In \"stop\" games, children 18–36 months old need frequent reminders from an adult (Center on the Developing Child).",
@@ -1096,12 +1076,12 @@
           "to": 108
         },
         {
-          "t": "According to one study they cite, the biggest gains in impulse control occur between ages 5 and 8; findings on further improvement after age 5 are mixed (Best and Miller 2010).",
+          "t": "Impulse control continues to improve, particularly between ages 5 and 8; findings on further improvement after age 5 are mixed (Best and Miller 2010).",
           "from": 72,
           "to": 108
         },
         {
-          "t": "The AAP recommends that most children under 10 cross the street accompanied by an adult, in most settings (Kendi 2023).",
+          "t": "The AAP recommends that adults accompany most children under 10 and teach them pedestrian safety actively and continuously.",
           "from": 24,
           "to": 120,
           "strict": true
@@ -1121,7 +1101,7 @@
           "from": 48,
           "to": 144
         },
-        "A systematic review (Brussoni 2015, 21 studies, limited-quality evidence) associates risky outdoor play with more physical activity and with positive effects on social health and behavior.",
+        "A systematic review (Brussoni 2015, ages 3–12) finds overall positive effects of risky outdoor play, mostly on physical activity but also on social health and behavior; very low- to moderate-quality evidence.",
         "Prevention experts propose play that is \"as safe as necessary, not as safe as possible\" (Brussoni 2012)."
       ],
       "tips": [
@@ -1141,7 +1121,7 @@
           "to": 72
         },
         {
-          "t": "When you walk together, point out what you are doing and explain why it keeps you safe, and tell your child why you choose a route (AAP). At this age children tend to apply rules rigidly and need a much clearer idea of what to look for (Thomson 1996).",
+          "t": "When you walk together, point out what you are doing and explain why it keeps you safe, and tell your child why you choose a route (AAP). At this age children tend to apply rules rigidly and need a clearer idea of what to look for (Thomson 1996).",
           "from": 72,
           "to": 108
         },
@@ -1150,7 +1130,7 @@
           "from": 120,
           "to": 144
         },
-        "Your example matters: children learn pedestrian safety mostly from the behavior of the adults they trust.",
+        "Children learn pedestrian safety mostly from the behavior of the adults they trust (AAP).",
         "In play, let your child choose challenges that suit their abilities (for example, climbing); remove hazards they cannot recognize, such as a broken railing (Brussoni 2012). For traffic, water and poisons, see the strada-auto, nuoto-acqua and casa-sicura cards."
       ]
     }

@@ -29,7 +29,7 @@
       ],
       "research": [
         "Lo studio multicentrico dell'OMS (2006) ha misurato le finestre di acquisizione (1°–99° percentile): seduto senza appoggio 3,8–9,2 mesi; gattonare 5,2–13,5; in piedi con aiuto 4,8–11,4; cammina con aiuto 5,9–13,7; in piedi da solo 6,9–16,9; cammina da solo 8,2–17,6 mesi.",
-        "Alcuni bambini saltano del tutto il gattonamento e passano direttamente a camminare: è una variante normale.",
+        "Nello studio OMS il 4,3% dei bambini sani non ha mai gattonato su mani e ginocchia.",
         {
           "t": "Le tappe CDC/AAP (Zubler 2022) indicano a 18 mesi il camminare senza appoggio: se non succede, va valutato.",
           "from": 12,
@@ -37,18 +37,15 @@
         }
       ],
       "tips": [
-        "Lascia molto tempo libero sul pavimento, in un ambiente sicuro: è la palestra migliore.",
-        "L'OMS consiglia di non tenerlo legato in seggiolini, passeggino o marsupio per più di 1 ora di fila.",
-        "Gioca a terra con lui: rotolare, strisciare, tirarsi su ai mobili sono tutti allenamenti."
+        "L'OMS raccomanda che i lattanti siano attivi più volte al giorno, soprattutto con il gioco interattivo sul pavimento.",
+        "L'OMS consiglia di non tenerlo legato in seggiolini, passeggino o marsupio per più di 1 ora di fila."
       ],
       "redFlags": [
         {
-          "t": "Non sta seduto da solo a 9–10 mesi o non cammina da solo a 18 mesi.",
+          "t": "Non sta seduto senza appoggio a 9 mesi (tappa CDC/AAP) o non cammina da solo a 18 mesi.",
           "from": 6,
           "to": 24
-        },
-        "Usa sempre un solo lato del corpo, o è molto rigido o molto molle.",
-        "Perde abilità che aveva già acquisito."
+        }
       ]
     },
     "ru": {
@@ -69,7 +66,7 @@
       ],
       "research": [
         "Многоцентровое исследование ВОЗ (2006) определило окна освоения навыков (1–99-й перцентиль): сидит без опоры 3,8–9,2 мес.; ползает на четвереньках 5,2–13,5; стоит с поддержкой 4,8–11,4; ходит с поддержкой 5,9–13,7; стоит сам 6,9–16,9; ходит сам 8,2–17,6 мес.",
-        "Некоторые дети совсем не ползают и сразу начинают ходить — это вариант нормы.",
+        "В исследовании ВОЗ 4,3% здоровых детей никогда не ползали на четвереньках.",
         {
           "t": "Этапы CDC/AAP (Zubler, 2022): к 18 месяцам ребёнок ходит без опоры; если нет — нужна оценка.",
           "from": 12,
@@ -77,18 +74,15 @@
         }
       ],
       "tips": [
-        "Давайте много свободного времени на полу в безопасном месте — это лучший спортзал.",
-        "ВОЗ советует не держать малыша пристёгнутым в креслице, коляске или переноске дольше 1 часа подряд.",
-        "Играйте с ним на полу: перекатываться, ползти, подтягиваться у мебели — всё это тренировка."
+        "ВОЗ рекомендует, чтобы младенцы были активны несколько раз в день, прежде всего через интерактивную игру на полу.",
+        "ВОЗ советует не держать малыша пристёгнутым в креслице, коляске или переноске дольше 1 часа подряд."
       ],
       "redFlags": [
         {
-          "t": "Не сидит сам в 9–10 месяцев или не ходит сам в 18 месяцев.",
+          "t": "Не сидит без опоры в 9 месяцев (этап CDC/AAP) или не ходит самостоятельно в 18 месяцев.",
           "from": 6,
           "to": 24
-        },
-        "Постоянно использует только одну сторону тела, слишком напряжён или слишком вялый.",
-        "Теряет уже освоенные навыки."
+        }
       ]
     },
     "en": {
@@ -109,7 +103,7 @@
       ],
       "research": [
         "The WHO multicenter study (2006) measured the windows for acquiring each skill (1st–99th percentile): sitting without support 3.8–9.2 months; hands-and-knees crawling 5.2–13.5; standing with assistance 4.8–11.4; walking with assistance 5.9–13.7; standing alone 6.9–16.9; walking alone 8.2–17.6 months.",
-        "Some children skip crawling altogether and go straight to walking: this is a normal variation.",
+        "In the WHO study, 4.3% of healthy children never crawled on hands and knees.",
         {
           "t": "The CDC/AAP milestones (Zubler 2022) list walking without support at 18 months: if this has not happened, it should be evaluated.",
           "from": 12,
@@ -117,18 +111,15 @@
         }
       ],
       "tips": [
-        "Give plenty of free time on the floor, in a safe space: it is the best gym.",
-        "The WHO advises against keeping babies restrained in seats, strollers or carriers for more than 1 hour at a time.",
-        "Play on the floor with your baby: rolling, crawling and pulling up on furniture are all good practice."
+        "The WHO recommends that infants be active several times a day, especially through interactive floor-based play.",
+        "The WHO advises against keeping babies restrained in seats, strollers or carriers for more than 1 hour at a time."
       ],
       "redFlags": [
         {
-          "t": "Does not sit alone by 9–10 months or does not walk alone by 18 months.",
+          "t": "Does not sit without support at 9 months (CDC/AAP milestone) or does not walk alone at 18 months.",
           "from": 6,
           "to": 24
-        },
-        "Always uses only one side of the body, or is very stiff or very floppy.",
-        "Loses skills they had already gained."
+        }
       ]
     }
   },
@@ -141,11 +132,12 @@
     "evidence": "alta",
     "sources": [
       "A3",
-      "A22"
+      "A22",
+      "A1"
     ],
     "it": {
       "title": "Tummy time: a pancia in giù da sveglio",
-      "summary": "L'OMS consiglia almeno 30 minuti al giorno a pancia in giù, divisi in più momenti, per i bimbi che non si spostano ancora da soli. Sempre da svegli e sorvegliati.",
+      "summary": "L'OMS consiglia almeno 30 minuti al giorno a pancia in giù, divisi in più momenti, per i bimbi che non si spostano ancora da soli. Sempre da svegli.",
       "keywords": [
         "tummy time",
         "pancia in giù",
@@ -159,18 +151,15 @@
       "research": [
         "Le linee guida OMS (2019) raccomandano almeno 30 minuti al giorno in posizione prona, distribuiti nella giornata, per i lattanti non ancora mobili.",
         "Una revisione sistematica (Hewitt 2020) associa il tummy time a un migliore sviluppo motorio e alla prevenzione della brachicefalia (testa piatta dietro); per la plagiocefalia l'associazione non era chiara.",
-        "Per dormire, invece, la posizione giusta resta sempre a pancia in su."
+        "Per dormire il lattante va messo a pancia in su (AAP 2022)."
       ],
       "tips": [
-        "Inizia dai primi giorni con pochi minuti, più volte al giorno, magari sul tuo petto.",
-        "Mettiti alla sua altezza, con la faccia vicino alla sua, o usa uno specchio infrangibile o giochi colorati.",
-        "Se protesta, fai pause brevi e riprova più tardi: il tempo totale conta più della durata della singola sessione.",
-        "Varia il lato da cui gli parli e da cui lo prendi in braccio."
+        "L'OMS consiglia di distribuire il tempo a pancia in giù nella giornata, sempre da sveglio."
       ]
     },
     "ru": {
       "title": "Время на животике, пока малыш бодрствует",
-      "summary": "ВОЗ советует малышам, которые ещё не передвигаются сами, проводить на животе не меньше 30 минут в день, в несколько подходов. Только когда не спит и под присмотром.",
+      "summary": "ВОЗ рекомендует не менее 30 минут в день на животе, разделённых на несколько приёмов, для детей, которые ещё не передвигаются самостоятельно. Всегда в бодрствовании.",
       "keywords": [
         "выкладывание на живот",
         "на животике",
@@ -183,19 +172,16 @@
       ],
       "research": [
         "Рекомендации ВОЗ (2019): не меньше 30 минут в день на животе, распределённых в течение дня, для ещё не мобильных младенцев.",
-        "Систематический обзор (Hewitt, 2020) связывает выкладывание на живот с лучшим моторным развитием и профилактикой брахицефалии (уплощение затылка); связь с плагиоцефалией не установлена.",
-        "Для сна же правильная поза — всегда на спине."
+        "Систематический обзор (Hewitt, 2020) связывает выкладывание на живот с лучшим моторным развитием и профилактикой брахицефалии (уплощение затылка); для плагиоцефалии связь была неясной.",
+        "Для сна младенца следует укладывать на спину (AAP, 2022)."
       ],
       "tips": [
-        "Начинайте с первых дней с нескольких минут несколько раз в день, например у себя на груди.",
-        "Опуститесь на его уровень, лицом к лицу, или используйте небьющееся зеркало и яркие игрушки.",
-        "Если протестует, делайте короткие перерывы и пробуйте позже: важнее общее время, чем длительность одного подхода.",
-        "Меняйте сторону, с которой разговариваете и берёте малыша на руки."
+        "ВОЗ рекомендует распределять время на животе в течение дня, всегда в бодрствовании."
       ]
     },
     "en": {
       "title": "Tummy time: on the tummy while awake",
-      "summary": "The WHO recommends at least 30 minutes a day on the tummy, spread over several sessions, for babies who are not yet moving around on their own. Always awake and supervised.",
+      "summary": "The WHO recommends at least 30 minutes a day on the tummy, spread over several sessions, for babies who are not yet moving around on their own. Always while awake.",
       "keywords": [
         "tummy time",
         "on the tummy",
@@ -209,13 +195,10 @@
       "research": [
         "The WHO guidelines (2019) recommend at least 30 minutes a day in the prone position, spread across the day, for infants who are not yet mobile.",
         "A systematic review (Hewitt 2020) links tummy time to better motor development and to prevention of brachycephaly (a flat back of the head); the link with plagiocephaly (flattening on one side) was unclear.",
-        "For sleep, however, the safe position is still always on the back."
+        "For sleep, the infant should be placed on the back (AAP 2022)."
       ],
       "tips": [
-        "Start in the first days with a few minutes, several times a day, perhaps on your chest.",
-        "Get down to their level with your face close to theirs, or use an unbreakable mirror or colorful toys.",
-        "If your baby protests, take short breaks and try again later: the total time matters more than the length of any single session.",
-        "Switch the side you talk to them from and the side you pick them up from."
+        "The WHO recommends spreading tummy time throughout the day, always while awake."
       ]
     }
   },
@@ -233,7 +216,7 @@
     ],
     "it": {
       "title": "Segnali precoci di autismo: cosa osservare",
-      "summary": "L'AAP raccomanda uno screening specifico per l'autismo a 18 e 24 mesi. Riconoscere presto alcuni segnali permette di intervenire prima, quando l'aiuto è più efficace.",
+      "summary": "L'AAP raccomanda uno screening specifico per l'autismo a 18 e 24 mesi. Secondo l'AAP l'intervento precoce influenza gli esiti; il trattamento prima dei 36 mesi ha mostrato esiti positivi.",
       "keywords": [
         "autismo",
         "spettro autistico",
@@ -253,29 +236,22 @@
         "Un risultato positivo allo screening non è una diagnosi: indica che serve una valutazione specialistica."
       ],
       "tips": [
-        "Osserva se indica con il dito per mostrarti qualcosa, se segue il tuo sguardo e se risponde quando lo chiami.",
-        "Gioca faccia a faccia, imita i suoi suoni e gesti, e aspetta la sua risposta.",
-        "Annota esempi concreti da raccontare al pediatra: aiutano molto la valutazione.",
-        "Chiedi del questionario M-CHAT al bilancio di salute dei 18 e dei 24 mesi."
+        "Segnali descritti dall'AAP: risposta al nome, indicare per mostrare interesse, gioco di finzione.",
+        "L'AAP raccomanda ai pediatri uno screening specifico a 18 e 24 mesi."
       ],
       "redFlags": [
         {
-          "t": "A 12 mesi, anche uno solo di questi: non fa ciao con la mano, non indica, non risponde al proprio nome.",
+          "t": "Hyman 2020: entro i 12 mesi non risponde al nome; entro i 14 mesi non indica oggetti per mostrare interesse; entro i 18 mesi non fa giochi di finzione.",
           "from": 12,
-          "to": 18
-        },
-        {
-          "t": "A 16–18 mesi non usa parole singole, o raramente cerca il tuo sguardo per condividere qualcosa.",
-          "from": 15,
           "to": 24
         },
-        "Movimenti ripetitivi molto frequenti, interessi molto ristretti, forte disagio per piccoli cambiamenti.",
-        "Perdita di parole o di abilità sociali già acquisite, a qualsiasi età: parlane subito."
+        "Movimenti ripetitivi molto frequenti, interessi molto ristretti, forte disagio per piccoli cambiamenti (Hyman 2020).",
+        "La perdita di tappe già raggiunte va valutata dal medico (Hyman 2020)."
       ]
     },
     "ru": {
       "title": "Ранние признаки аутизма: на что обратить внимание",
-      "summary": "AAP рекомендует специальный скрининг на аутизм в 18 и 24 месяца. Раннее распознавание признаков позволяет начать помощь раньше, когда она эффективнее.",
+      "summary": "AAP рекомендует специальный скрининг на аутизм в 18 и 24 месяца. По мнению AAP, раннее вмешательство влияет на исходы; лечение до 36 месяцев показало положительные результаты.",
       "keywords": [
         "аутизм",
         "расстройство аутистического спектра",
@@ -295,29 +271,22 @@
         "Положительный результат скрининга — не диагноз: он означает, что нужна оценка специалиста."
       ],
       "tips": [
-        "Посмотрите, показывает ли малыш пальцем, чтобы что-то вам показать, следит ли за вашим взглядом, откликается ли на имя.",
-        "Играйте лицом к лицу, повторяйте его звуки и жесты и ждите ответа.",
-        "Записывайте конкретные примеры для педиатра: это очень помогает оценке.",
-        "Спросите про опросник M-CHAT на осмотрах в 18 и 24 месяца."
+        "Признаки, описанные AAP: отклик на имя, указывание, чтобы показать интерес, игра «понарошку».",
+        "AAP рекомендует педиатрам проводить специальный скрининг на аутизм в 18 и 24 месяца."
       ],
       "redFlags": [
         {
-          "t": "В 12 месяцев — хотя бы один из признаков: не машет «пока», не показывает пальцем, не откликается на имя.",
+          "t": "Hyman, 2020: к 12 месяцам не откликается на имя; к 14 месяцам не указывает на предметы, чтобы показать интерес; к 18 месяцам не играет в игры «понарошку».",
           "from": 12,
-          "to": 18
-        },
-        {
-          "t": "В 16–18 месяцев не говорит отдельных слов или редко ищет ваш взгляд, чтобы чем-то поделиться.",
-          "from": 15,
           "to": 24
         },
-        "Очень частые повторяющиеся движения, узкие интересы, сильный дискомфорт от мелких перемен.",
-        "Потеря слов или социальных навыков в любом возрасте: обсудите сразу."
+        "Очень частые повторяющиеся движения, очень узкие интересы, сильный дискомфорт от мелких перемен (Hyman 2020).",
+        "Утрату уже достигнутых этапов развития должен оценить врач (Hyman, 2020)."
       ]
     },
     "en": {
       "title": "Early signs of autism: what to look for",
-      "summary": "The AAP recommends autism-specific screening at 18 and 24 months. Spotting some signs early makes it possible to step in sooner, when help is most effective.",
+      "summary": "The AAP recommends autism-specific screening at 18 and 24 months. According to the AAP, early intervention influences outcomes; treatment before 36 months has shown positive outcomes.",
       "keywords": [
         "autism",
         "autism spectrum",
@@ -337,24 +306,17 @@
         "A positive screening result is not a diagnosis: it means a specialist evaluation is needed."
       ],
       "tips": [
-        "Notice whether your child points with a finger to show you something, follows your gaze and responds when you call.",
-        "Play face to face, imitate their sounds and gestures, and wait for their response.",
-        "Write down concrete examples to tell the pediatrician: they help the evaluation a lot.",
-        "Ask about the M-CHAT questionnaire at the 18- and 24-month well-child visits (bilanci di salute, in Italy)."
+        "Signs described by the AAP: response to name, pointing to show interest, pretend play.",
+        "The AAP recommends that pediatricians do autism-specific screening at 18 and 24 months."
       ],
       "redFlags": [
         {
-          "t": "At 12 months, any of these: does not wave bye-bye, does not point, does not respond to their own name.",
+          "t": "Hyman 2020: by 12 months does not respond to name; by 14 months does not point to objects to show interest; by 18 months does not engage in pretend play.",
           "from": 12,
-          "to": 18
-        },
-        {
-          "t": "At 16–18 months does not use single words, or rarely looks to you to share something.",
-          "from": 15,
           "to": 24
         },
-        "Very frequent repetitive movements, very narrow interests, strong distress at small changes.",
-        "Loss of words or social skills already gained, at any age: talk to the pediatrician right away."
+        "Very frequent repetitive movements, very narrow interests, strong distress at small changes (Hyman 2020).",
+        "Loss of milestones already reached should be evaluated by the doctor (Hyman 2020)."
       ]
     }
   },
@@ -370,7 +332,7 @@
     ],
     "it": {
       "title": "Cosa sa fare a 4 e 5 anni",
-      "summary": "Le tappe CDC/AAP 2022 per i 4 e i 5 anni: movimento, linguaggio e autonomia. Sono fissate in modo che circa il 75% dei bambini le raggiunga entro quell'età.",
+      "summary": "Le tappe CDC/AAP 2022 per i 4 e i 5 anni: tappe sociali, di linguaggio, cognitive e di movimento. Sono fissate in modo che almeno il 75% dei bambini le raggiunga entro quell'età.",
       "keywords": [
         "tappe dello sviluppo",
         "4 anni",
@@ -403,23 +365,18 @@
           "from": 54,
           "to": 72
         },
-        "Ogni bambino ha i suoi tempi: una singola tappa in ritardo, da sola, di solito non è un problema."
+        "Le tappe sono fissate in modo che una tappa mancata porti a un approfondimento (screening) con il pediatra."
       ],
       "tips": [
-        "Giochi con la palla, saltelli, percorsi e bici aiutano la coordinazione.",
-        "Lascia che si vesta, si serva e apparecchi da solo: l'autonomia si allena.",
-        "Disegnare, ritagliare e infilare perline allenano la mano per la scuola.",
-        "Fagli raccontare la giornata e le storie che conosce."
+        "Le tappe CDC/AAP sono uno strumento di sorveglianza: una tappa mancata porta a un approfondimento con il pediatra (Zubler 2022)."
       ],
       "redFlags": [
-        "Perde abilità che aveva già.",
-        "Non riesce a fare diverse cose della sua età, o le insegnanti notano difficoltà.",
-        "Dubbi sull'udito o sulla vista."
+        "Perde abilità che aveva già."
       ]
     },
     "ru": {
       "title": "Что умеет в 4 и 5 лет",
-      "summary": "Этапы CDC/AAP 2022 для 4 и 5 лет: движение, речь и самостоятельность. Они установлены так, что около 75% детей достигают их к этому возрасту.",
+      "summary": "Этапы CDC/AAP 2022 для 4 и 5 лет: социальные, речевые, когнитивные и двигательные. Они установлены так, чтобы их достигало не менее 75% детей к указанному возрасту.",
       "keywords": [
         "этапы развития",
         "4 года",
@@ -452,23 +409,18 @@
           "from": 54,
           "to": 72
         },
-        "У каждого ребёнка свой темп: одна отстающая отдельно взятая ступень обычно не проблема."
+        "Этапы установлены так, чтобы недостигнутый этап приводил к более подробному рассмотрению (скринингу) с педиатром."
       ],
       "tips": [
-        "Игры с мячом, прыжки, полосы препятствий и велосипед развивают координацию.",
-        "Пусть одевается, накладывает еду и накрывает на стол сам: самостоятельность тренируется.",
-        "Рисование, вырезание и нанизывание бусин готовят руку к школе.",
-        "Просите рассказать о дне и знакомых историях."
+        "Этапы CDC/AAP — инструмент наблюдения: недостигнутый этап ведёт к более подробному рассмотрению с педиатром (Zubler, 2022)."
       ],
       "redFlags": [
-        "Теряет уже освоенные навыки.",
-        "Не может делать многое из того, что умеют сверстники, или воспитатели замечают трудности.",
-        "Сомнения в слухе или зрении."
+        "Теряет уже освоенные навыки."
       ]
     },
     "en": {
       "title": "What children can do at 4 and 5 years",
-      "summary": "The CDC/AAP 2022 milestones for ages 4 and 5: movement, language and independence. They are set so that about 75% of children reach them by that age.",
+      "summary": "The CDC/AAP 2022 milestones for ages 4 and 5: social, language, cognitive and movement milestones. They are set so that at least 75% of children reach them by that age.",
       "keywords": [
         "developmental milestones",
         "4 years",
@@ -501,18 +453,13 @@
           "from": 54,
           "to": 72
         },
-        "Every child has their own pace: a single delayed milestone, on its own, is usually not a problem."
+        "The milestones are set so that a missed milestone leads to a closer look (screening) with the pediatrician."
       ],
       "tips": [
-        "Ball games, hopping, obstacle courses and bike riding help coordination.",
-        "Let them dress, serve themselves and set the table: independence is a skill that can be practiced.",
-        "Drawing, cutting and threading beads train the hand for school.",
-        "Ask them to tell you about their day and the stories they know."
+        "The CDC/AAP milestones are a surveillance tool: a missed milestone leads to a closer look with the pediatrician (Zubler 2022)."
       ],
       "redFlags": [
-        "Loses skills they already had.",
-        "Cannot do several things expected for their age, or teachers notice difficulties.",
-        "Doubts about hearing or vision."
+        "Loses skills they already had."
       ]
     }
   },
@@ -529,7 +476,7 @@
     ],
     "it": {
       "title": "ADHD: attenzione e iperattività",
-      "summary": "Un po' di distrazione e irrequietezza è comune a questa età. Il NICE spiega come procede la valutazione dell'ADHD, che può essere diagnosticato solo da uno specialista. Parlane col pediatra se i problemi pesano su scuola e casa.",
+      "summary": "Il NICE spiega come procede la valutazione dell'ADHD, che può essere diagnosticato solo da uno specialista. Parlane col pediatra se i problemi pesano su scuola e casa.",
       "keywords": [
         "ADHD",
         "iperattività",
@@ -557,22 +504,19 @@
         "Il NICE (NG87) indica di valutare i farmaci solo se una compromissione significativa persiste dopo i cambiamenti dell'ambiente (1.5.13)."
       ],
       "tips": [
-        "Annota con esempi quando e dove compaiono le difficoltà (casa, scuola, sport) e da quanto tempo.",
-        "Parlane con gli insegnanti per avere uno sguardo da più contesti.",
+        "NICE: chi valuta considera quanto sono gravi le difficoltà, che impatto hanno e in quanti contesti compaiono (1.2.6).",
         "Parlane col pediatra, che può indirizzarti a uno specialista: la diagnosi non si fa da soli.",
-        "Routine prevedibili, istruzioni brevi e una cosa alla volta possono aiutare a casa.",
-        "Un sostegno per i genitori centrato sull'ADHD può essere utile: chiedi allo specialista."
+        "NICE consiglia ai genitori di dare struttura alla giornata, con regole e gestione coerenti (1.4.9).",
+        "NICE raccomanda di offrire ai genitori di bambini con ADHD dai 5 anni un sostegno centrato sull'ADHD, anche di gruppo e anche di 1–2 sessioni (1.5.10)."
       ],
       "redFlags": [
         "Le difficoltà di attenzione o l'irrequietezza durano da tempo e pesano su scuola, amicizie o vita familiare.",
-        "Il bambino si mette in pericolo per impulsività.",
-        "Insegnanti e famiglia notano le stesse difficoltà in più contesti.",
-        "Il bambino è molto scoraggiato o dice di non farcela."
+        "Insegnanti e famiglia notano le stesse difficoltà in più contesti."
       ]
     },
     "ru": {
       "title": "СДВГ: внимание и гиперактивность",
-      "summary": "Некоторая рассеянность и непоседливость в этом возрасте встречаются часто. NICE описывает, как проходит оценка СДВГ, который может диагностировать только специалист. Поговорите с педиатром, если трудности мешают в школе и дома.",
+      "summary": "NICE объясняет, как проходит оценка СДВГ, который может быть диагностирован только специалистом. Поговорите с педиатром, если трудности отражаются на школе и доме.",
       "keywords": [
         "СДВГ",
         "гиперактивность",
@@ -600,22 +544,19 @@
         "NICE (NG87) указывает рассматривать лекарства, только если значительные нарушения сохраняются после изменений в окружении (1.5.13)."
       ],
       "tips": [
-        "Записывайте с примерами, когда и где возникают трудности (дома, в школе, в спорте) и как давно.",
-        "Поговорите с учителями, чтобы увидеть ребёнка в разных обстановках.",
+        "NICE: оценивающий специалист учитывает, насколько тяжелы трудности, какое влияние они оказывают и в скольких обстановках проявляются (1.2.6).",
         "Обсудите это с педиатром, который может направить к специалисту: диагноз самостоятельно не ставится.",
-        "Предсказуемый распорядок, короткие инструкции и по одному делу за раз могут помочь дома.",
-        "Поддержка родителей, ориентированная на СДВГ, может быть полезной: спросите специалиста."
+        "NICE советует родителям придавать дню структуру, с последовательными правилами и подходом (1.4.9).",
+        "NICE рекомендует предлагать родителям детей с СДВГ от 5 лет поддержку, ориентированную на СДВГ, в том числе групповую и в том числе из 1–2 занятий (1.5.10)."
       ],
       "redFlags": [
         "Трудности с вниманием или непоседливость длятся давно и мешают школе, дружбе или жизни семьи.",
-        "Ребёнок подвергает себя опасности из-за импульсивности.",
-        "Учителя и семья замечают одни и те же трудности в разных обстановках.",
-        "Ребёнок сильно упал духом или говорит, что у него не получается."
+        "Учителя и семья замечают одни и те же трудности в разных обстановках."
       ]
     },
     "en": {
       "title": "ADHD: attention and hyperactivity",
-      "summary": "A bit of distraction and restlessness is common at this age. NICE (the UK's National Institute for Health and Care Excellence) explains how an ADHD assessment works; only a specialist can diagnose ADHD. Talk to the pediatrician if the difficulties weigh on school and home.",
+      "summary": "NICE (the UK's National Institute for Health and Care Excellence) explains how an ADHD assessment works; only a specialist can diagnose ADHD. Talk to the pediatrician if the difficulties weigh on school and home.",
       "keywords": [
         "ADHD",
         "hyperactivity",
@@ -636,24 +577,21 @@
         "NICE (NG87, 2018, updated 2019) states that only a specialist can diagnose ADHD (1.3.1).",
         "NICE (NG87) states that watchful waiting for up to 10 weeks can be considered, with referral to a specialist if the difficulties persist with at least moderate impairment (1.2.7); if the impairment is severe, direct referral (1.2.8).",
         {
-          "t": "For children aged 5 and over, NICE (NG87) recommends ADHD-focused support for parents (1.5.10).",
+          "t": "For children aged 5 and over, NICE (NG87) indicates ADHD-focused support for parents (1.5.10).",
           "from": 72,
           "to": 144
         },
         "NICE (NG87) states that medication should be considered only if significant impairment persists after changes to the environment (1.5.13)."
       ],
       "tips": [
-        "Write down, with examples, when and where the difficulties appear (home, school, sports) and for how long.",
-        "Talk to the teachers to get a view from more than one setting.",
+        "NICE: the assessor considers how severe the difficulties are, what impact they have and in how many settings they appear (1.2.6).",
         "Talk to the pediatrician, who can refer you to a specialist: the diagnosis is not something to make on your own.",
-        "Predictable routines, short instructions and one thing at a time can help at home.",
-        "Parent support focused on ADHD can be useful: ask the specialist."
+        "NICE advises parents to give the day structure, with consistent rules and management (1.4.9).",
+        "NICE recommends offering parents of children with ADHD aged 5 and over ADHD-focused support, including in a group and including 1–2 sessions (1.5.10)."
       ],
       "redFlags": [
         "Attention difficulties or restlessness have lasted a while and weigh on school, friendships or family life.",
-        "The child puts themselves in danger because of impulsivity.",
-        "Teachers and family notice the same difficulties in more than one setting.",
-        "The child is very discouraged or says they can't manage."
+        "Teachers and family notice the same difficulties in more than one setting."
       ]
     }
   },

@@ -12,7 +12,7 @@
     ],
     "it": {
       "title": "Come aiutarlo a parlare",
-      "summary": "Più delle parole ascoltate conta la conversazione: i botta e risposta tra adulto e bambino sono legati allo sviluppo del linguaggio.",
+      "summary": "In bambini di 4–6 anni, gli scambi conversazionali con l'adulto, più delle parole ascoltate, sono risultati associati all'attività dell'area di Broca e alle abilità verbali (Romeo 2018).",
       "keywords": [
         "parlare",
         "linguaggio",
@@ -26,28 +26,13 @@
       ],
       "research": [
         "Uno studio di neuroimmagine (Romeo 2018, su bambini di 4–6 anni) ha trovato che il numero di scambi conversazionali, più del numero di parole ascoltate, si associa all'attività delle aree cerebrali del linguaggio.",
-        "Una meta-analisi (Dowdall 2020) mostra che i programmi di lettura condivisa di libri illustrati migliorano il linguaggio espressivo e ricettivo.",
-        {
-          "t": "Fin dai primi mesi i lattanti rispondono a voce, sguardo e turni di \"conversazione\" fatti di versi e sorrisi.",
-          "from": 0,
-          "to": 12
-        }
+        "Una meta-analisi di 19 RCT (bambini di 1–6 anni; Dowdall 2020) trova effetti piccoli dei programmi di lettura condivisa sul linguaggio espressivo e ricettivo; effetto minimo con dosi basse."
       ],
-      "tips": [
-        "Rispondi ai suoi versi come se fosse una conversazione, e lascia il tempo per il suo turno.",
-        "Descrivi ciò che fate insieme: \"Ora mettiamo le scarpe rosse\".",
-        {
-          "t": "Riprendi e amplia ciò che dice: se dice \"palla\", rispondi \"Sì, la palla blu rotola!\".",
-          "from": 12,
-          "to": 48
-        },
-        "Canta canzoncine e filastrocche con gesti.",
-        "Riduci la TV in sottofondo: toglie spazio agli scambi."
-      ]
+      "tips": []
     },
     "ru": {
       "title": "Как помочь малышу заговорить",
-      "summary": "Важнее количества услышанных слов — разговор: обмен репликами между взрослым и ребёнком связан с развитием речи.",
+      "summary": "У детей 4–6 лет обмен репликами со взрослым, в большей степени, чем количество услышанных слов, был связан с активностью области Брока и речевыми навыками (Romeo, 2018).",
       "keywords": [
         "говорить",
         "речь",
@@ -60,29 +45,14 @@
         "слова"
       ],
       "research": [
-        "Нейровизуализационное исследование (Romeo, 2018, дети 4–6 лет): число разговорных обменов, а не число услышанных слов, связано с активностью речевых зон мозга.",
-        "Метаанализ (Dowdall, 2020): программы совместного чтения книжек с картинками улучшают экспрессивную и импрессивную речь.",
-        {
-          "t": "С первых месяцев младенцы откликаются на голос, взгляд и «разговор» по очереди из звуков и улыбок.",
-          "from": 0,
-          "to": 12
-        }
+        "Нейровизуализационное исследование (Romeo, 2018, дети 4–6 лет): число разговорных обменов, в большей степени, чем число услышанных слов, связано с активностью речевых зон мозга.",
+        "Метаанализ 19 РКИ (дети 1–6 лет; Dowdall, 2020) обнаруживает небольшие эффекты программ совместного чтения на экспрессивную и рецептивную речь; минимальный эффект при малых дозах."
       ],
-      "tips": [
-        "Отвечайте на его звуки как в разговоре и оставляйте время для его «реплики».",
-        "Описывайте, что вы делаете вместе: «Сейчас наденем красные ботинки».",
-        {
-          "t": "Повторяйте и расширяйте его слова: если говорит «мяч», ответьте «Да, синий мяч катится!».",
-          "from": 12,
-          "to": 48
-        },
-        "Пойте песенки и потешки с жестами.",
-        "Выключайте фоновый телевизор: он забирает место у общения."
-      ]
+      "tips": []
     },
     "en": {
       "title": "How to help your child talk",
-      "summary": "More than the words heard, conversation matters: back-and-forth exchanges between adult and child are linked to language development.",
+      "summary": "In children aged 4–6 years, conversational exchanges with the adult, more than the words heard, were associated with activity in Broca's area and with verbal skills (Romeo 2018).",
       "keywords": [
         "talking",
         "language",
@@ -96,24 +66,9 @@
       ],
       "research": [
         "A neuroimaging study (Romeo 2018, on children aged 4–6 years) found that the number of conversational exchanges, more than the number of words heard, is associated with activity in the brain's language areas.",
-        "A meta-analysis (Dowdall 2020) shows that shared picture-book reading programs improve expressive and receptive language.",
-        {
-          "t": "From the first months infants respond to voice, gaze and \"conversation\" turns made of sounds and smiles.",
-          "from": 0,
-          "to": 12
-        }
+        "A meta-analysis of 19 RCTs (children aged 1–6 years; Dowdall 2020) finds small effects of shared reading programs on expressive and receptive language; minimal effect with low doses."
       ],
-      "tips": [
-        "Respond to your baby's sounds as if it were a conversation, and leave time for their turn.",
-        "Describe what you are doing together: \"Now we are putting on the red shoes.\"",
-        {
-          "t": "Pick up and expand on what your child says: if they say \"ball\", answer \"Yes, the blue ball is rolling!\".",
-          "from": 12,
-          "to": 48
-        },
-        "Sing songs and nursery rhymes with gestures.",
-        "Cut down on background TV: it takes space away from exchanges."
-      ]
+      "tips": []
     }
   },
   {
@@ -128,7 +83,7 @@
     ],
     "it": {
       "title": "Parla poco: quando preoccuparsi",
-      "summary": "Le tappe CDC/AAP 2022 sono fissate in modo che la maggior parte dei bambini (circa il 75%) le raggiunga entro quell'età: se non ci sono, conviene parlarne col pediatra.",
+      "summary": "Le tappe CDC/AAP 2022 sono fissate in modo che almeno il 75% dei bambini le raggiunga entro quell'età: se non ci sono, conviene parlarne col pediatra.",
       "keywords": [
         "non parla",
         "parla poco",
@@ -153,7 +108,7 @@
           "to": 24
         },
         {
-          "t": "Tappe CDC/AAP: a 24 mesi dice almeno 2 parole insieme, per esempio \"altra pappa\".",
+          "t": "Tappe CDC/AAP: a 24 mesi dice almeno 2 parole insieme, per esempio \"altro latte\".",
           "from": 24,
           "to": 30
         },
@@ -177,18 +132,12 @@
           "from": 60,
           "to": 72
         },
-        "Le tappe sono fissate in modo che circa il 75% dei bambini le raggiunga entro quell'età.",
-        "Valutare presto non significa etichettare: aiuta a capire se serve un sostegno, ad esempio un controllo dell'udito o del logopedista."
+        "Le tappe sono fissate in modo che almeno il 75% dei bambini le raggiunga entro quell'età."
       ],
-      "tips": [
-        "Dagli il tempo di rispondere e non anticipare sempre le sue richieste.",
-        "Offri scelte semplici: \"Vuoi la mela o la banana?\".",
-        "Leggete insieme ogni giorno, indicando e nominando le figure.",
-        "I bimbi bilingui raggiungono le tappe nei tempi tipici considerando le due lingue insieme."
-      ],
+      "tips": [],
       "redFlags": [
         {
-          "t": "A 12 mesi non lalla, non indica e non fa gesti come ciao.",
+          "t": "A 12 mesi non fa ciao con la mano e non chiama mamma o papà con un nome speciale.",
           "from": 12,
           "to": 18
         },
@@ -203,12 +152,12 @@
           "to": 36
         },
         {
-          "t": "A 36 mesi è difficile da capire anche per i familiari.",
+          "t": "A 36 mesi non parla abbastanza bene da farsi capire dagli altri la maggior parte delle volte.",
           "from": 36,
           "to": 48
         },
         {
-          "t": "A 4–5 anni parla per lo più con parole singole o frasi molto brevi, o non riesce a raccontare cosa ha fatto.",
+          "t": "A 4 anni non dice frasi di 4 o più parole o non racconta almeno una cosa della sua giornata.",
           "from": 48,
           "to": 72
         },
@@ -217,7 +166,7 @@
     },
     "ru": {
       "title": "Мало говорит: когда волноваться",
-      "summary": "Этапы CDC/AAP 2022 установлены так, что большинство детей (около 75%) достигают их к указанному возрасту: если навыка нет, стоит обсудить это с педиатром.",
+      "summary": "Этапы CDC/AAP 2022 установлены так, чтобы их достигало не менее 75% детей к указанному возрасту: если их нет, стоит обсудить это с педиатром.",
       "keywords": [
         "не говорит",
         "мало говорит",
@@ -241,7 +190,7 @@
           "to": 24
         },
         {
-          "t": "Этапы CDC/AAP: в 24 месяца соединяет хотя бы 2 слова, например «ещё каши».",
+          "t": "Этапы CDC/AAP: в 24 месяца говорит не менее 2 слов вместе, например «ещё молока».",
           "from": 24,
           "to": 30
         },
@@ -265,18 +214,12 @@
           "from": 60,
           "to": 72
         },
-        "Этапы установлены так, что около 75% детей достигают их к указанному возрасту.",
-        "Ранняя оценка — не ярлык: она помогает понять, нужна ли поддержка, например проверка слуха или логопед."
+        "Этапы установлены так, чтобы их достигало не менее 75% детей к указанному возрасту."
       ],
-      "tips": [
-        "Дайте время ответить и не угадывайте все его желания заранее.",
-        "Предлагайте простой выбор: «Хочешь яблоко или банан?».",
-        "Читайте вместе каждый день, показывая и называя картинки.",
-        "Двуязычные дети достигают этапов в обычные сроки, если учитывать оба языка вместе."
-      ],
+      "tips": [],
       "redFlags": [
         {
-          "t": "В 12 месяцев не лепечет, не показывает пальцем и не машет «пока».",
+          "t": "В 12 месяцев не машет рукой «пока» и не называет маму или папу особым именем.",
           "from": 12,
           "to": 18
         },
@@ -291,12 +234,12 @@
           "to": 36
         },
         {
-          "t": "В 36 месяцев его трудно понять даже близким.",
+          "t": "В 36 месяцев говорит недостаточно хорошо, чтобы в большинстве случаев быть понятным другим.",
           "from": 36,
           "to": 48
         },
         {
-          "t": "В 4–5 лет говорит в основном отдельными словами или очень короткими фразами либо не может рассказать, что делал.",
+          "t": "В 4 года не говорит предложениями из 4 и более слов или не рассказывает хотя бы об одном событии своего дня.",
           "from": 48,
           "to": 72
         },
@@ -305,7 +248,7 @@
     },
     "en": {
       "title": "Talks little: when to worry",
-      "summary": "The CDC/AAP 2022 milestones are set so that most children (about 75%) reach them by that age: if they are not there, it is worth talking to the pediatrician.",
+      "summary": "The CDC/AAP 2022 milestones are set so that at least 75% of children reach them by that age: if they are not there, it is worth talking to the pediatrician.",
       "keywords": [
         "not talking",
         "talks little",
@@ -329,7 +272,7 @@
           "to": 24
         },
         {
-          "t": "CDC/AAP milestones: at 24 months says at least 2 words together, for example \"more food\".",
+          "t": "CDC/AAP milestones: at 24 months says at least 2 words together, for example \"more milk\".",
           "from": 24,
           "to": 30
         },
@@ -353,18 +296,12 @@
           "from": 60,
           "to": 72
         },
-        "The milestones are set so that about 75% of children reach them by that age.",
-        "Assessing early does not mean labeling: it helps to understand whether support is needed, for example a hearing check or a speech-language pathologist (speech therapist)."
+        "The milestones are set so that at least 75% of children reach them by that age."
       ],
-      "tips": [
-        "Give your child time to answer and do not always anticipate their requests.",
-        "Offer simple choices: \"Do you want the apple or the banana?\".",
-        "Read together every day, pointing to and naming the pictures.",
-        "Bilingual children reach the milestones on the typical schedule when both languages are considered together."
-      ],
+      "tips": [],
       "redFlags": [
         {
-          "t": "At 12 months does not babble, does not point and does not use gestures like waving bye-bye.",
+          "t": "At 12 months does not wave bye-bye and does not call mom or dad by a special name.",
           "from": 12,
           "to": 18
         },
@@ -379,12 +316,12 @@
           "to": 36
         },
         {
-          "t": "At 36 months is hard to understand even for family members.",
+          "t": "At 36 months does not speak well enough to be understood by others most of the time.",
           "from": 36,
           "to": 48
         },
         {
-          "t": "At 4–5 years speaks mostly in single words or very short sentences, or cannot tell what they have done.",
+          "t": "At 4 years does not say sentences of 4 or more words or does not tell at least one thing about their day.",
           "from": 48,
           "to": 72
         },
@@ -420,31 +357,11 @@
       ],
       "research": [
         "La policy AAP (Klass 2024) considera la promozione della lettura una parte essenziale delle cure pediatriche, a partire dalla nascita.",
-        "Una meta-analisi (Dowdall 2020) mostra benefici della lettura condivisa sul linguaggio, maggiori quando l'adulto coinvolge attivamente il bambino.",
-        "Non serve leggere tutto il testo: indicare, nominare, fare domande e lasciare che giri le pagine conta di più."
+        "Una meta-analisi (Dowdall 2020) trova effetti piccoli della lettura condivisa sul linguaggio, minimi quando la dose dell'intervento è bassa.",
+        "La policy AAP suggerisce anche attività interattive che non richiedono di leggere il testo, come parlare di colori, numeri, forme o personaggi."
       ],
       "tips": [
-        {
-          "t": "Da 0 a 6 mesi: libri con immagini grandi e contrastate, voce cantilenante, ritmo.",
-          "from": 0,
-          "to": 6
-        },
-        {
-          "t": "Da 6 a 18 mesi: libri cartonati da toccare e mordicchiare, figure da indicare e nominare.",
-          "from": 6,
-          "to": 18
-        },
-        {
-          "t": "Dopo i 18 mesi: storie brevi, domande aperte (\"Cosa succede adesso?\"), rileggere gli stessi libri tutte le volte che li chiede.",
-          "from": 18,
-          "to": 48
-        },
-        "Rendi la lettura un momento fisso, ad esempio prima della nanna.",
-        {
-          "t": "Dai 3 anni: lascia che sia lui a raccontare la storia guardando le figure, chiedi cosa pensa che succederà e collegala alla sua vita.",
-          "from": 36,
-          "to": 72
-        }
+        "La policy AAP (Klass 2024) incoraggia a creare routine intorno ai libri e alla lettura condivisa, anche nella routine della nanna."
       ]
     },
     "ru": {
@@ -462,31 +379,11 @@
       ],
       "research": [
         "Позиция AAP (Klass, 2024): поддержка чтения — необходимая часть педиатрической помощи, начиная с рождения.",
-        "Метаанализ (Dowdall, 2020) показывает пользу совместного чтения для речи, особенно когда взрослый активно вовлекает ребёнка.",
-        "Не обязательно читать весь текст: показывать, называть, задавать вопросы и давать перелистывать страницы важнее."
+        "Метаанализ (Dowdall, 2020) обнаруживает небольшие эффекты совместного чтения на речь, минимальные при малой дозе вмешательства.",
+        "Политика AAP предлагает также интерактивные занятия, не требующие чтения текста, например разговор о цветах, числах, формах или персонажах."
       ],
       "tips": [
-        {
-          "t": "0–6 месяцев: книги с крупными контрастными картинками, напевный голос, ритм.",
-          "from": 0,
-          "to": 6
-        },
-        {
-          "t": "6–18 месяцев: картонные книжки, которые можно трогать и грызть, картинки, чтобы показывать и называть.",
-          "from": 6,
-          "to": 18
-        },
-        {
-          "t": "После 18 месяцев: короткие истории, открытые вопросы («Что сейчас будет?»), перечитывайте одни и те же книги, сколько попросит.",
-          "from": 18,
-          "to": 48
-        },
-        "Сделайте чтение постоянным ритуалом, например перед сном.",
-        {
-          "t": "С 3 лет: пусть он сам рассказывает историю по картинкам, спрашивайте, что будет дальше, и связывайте её с его жизнью.",
-          "from": 36,
-          "to": 72
-        }
+        "Политика AAP (Klass, 2024) поощряет создавать ритуалы вокруг книг и совместного чтения, в том числе в ритуале отхода ко сну."
       ]
     },
     "en": {
@@ -506,31 +403,11 @@
       ],
       "research": [
         "The AAP policy (Klass 2024) considers promoting reading an essential part of pediatric care, starting from birth.",
-        "A meta-analysis (Dowdall 2020) shows benefits of shared reading on language, greater when the adult actively involves the child.",
-        "You do not need to read the whole text: pointing, naming, asking questions and letting your child turn the pages matters more."
+        "A meta-analysis (Dowdall 2020) finds small effects of shared reading on language, minimal when the dose of the intervention is low.",
+        "The AAP policy also suggests interactive activities that do not require reading the text, such as talking about colors, numbers, shapes or characters."
       ],
       "tips": [
-        {
-          "t": "From 0 to 6 months: books with large, high-contrast pictures, a sing-song voice, rhythm.",
-          "from": 0,
-          "to": 6
-        },
-        {
-          "t": "From 6 to 18 months: board books to touch and chew on, pictures to point to and name.",
-          "from": 6,
-          "to": 18
-        },
-        {
-          "t": "After 18 months: short stories, open questions (\"What happens now?\"), rereading the same books as often as they ask for them.",
-          "from": 18,
-          "to": 48
-        },
-        "Make reading a fixed moment, for example before bedtime.",
-        {
-          "t": "From 3 years: let your child tell the story by looking at the pictures, ask what they think will happen and connect it to their life.",
-          "from": 36,
-          "to": 72
-        }
+        "The AAP policy (Klass 2024) encourages building routines around books and shared reading, including at bedtime."
       ]
     }
   },
@@ -546,7 +423,7 @@
     ],
     "it": {
       "title": "Crescere con due lingue",
-      "summary": "Il bilinguismo non causa ritardi o disturbi del linguaggio. In ciascuna lingua il vocabolario dipende da quanto il bimbo la sente, ma considerando le due lingue insieme è in linea con l'età.",
+      "summary": "In uno studio su bimbi di 1;10–2;6 anni, i bilingui misurati in una sola lingua erano indietro rispetto ai monolingui in vocabolario e grammatica; il vocabolario totale nelle due lingue era paragonabile (Hoff 2012).",
       "keywords": [
         "bilinguismo",
         "bilingue",
@@ -558,20 +435,14 @@
         "lingua straniera"
       ],
       "research": [
-        "Uno studio longitudinale (Hoff 2012) ha trovato che i bimbi bilingui, misurati in una sola lingua, possono avere meno parole; considerando le due lingue insieme, il loro vocabolario è paragonabile a quello dei monolingui.",
-        "La quantità di esposizione a ciascuna lingua predice la velocità di sviluppo in quella lingua.",
-        "Mescolare le lingue nella stessa frase è normale nei bambini bilingui e non è un segno di confusione."
+        "Uno studio longitudinale (Hoff 2012) ha trovato che i bimbi bilingui di 1;10–2;6 anni, misurati in una sola lingua, avevano vocabolario e grammatica meno sviluppati dei monolingui; il vocabolario totale era paragonabile.",
+        "La quantità di esposizione a ciascuna lingua predice la velocità di sviluppo in quella lingua."
       ],
-      "tips": [
-        "Parla al bambino nella lingua in cui ti esprimi meglio e con più affetto.",
-        "Cerca occasioni ricche in ogni lingua: libri, canzoni, nonni, amici, videochiamate.",
-        "Non serve una regola rigida: conta la qualità e la quantità dell'esposizione.",
-        "Se hai dubbi sullo sviluppo del linguaggio, chiedi una valutazione che tenga conto di tutte e due le lingue."
-      ]
+      "tips": []
     },
     "ru": {
       "title": "Расти с двумя языками",
-      "summary": "Двуязычие не вызывает задержки или нарушения речи. Словарный запас в каждом языке зависит от того, сколько ребёнок его слышит, но в сумме двух языков он соответствует возрасту.",
+      "summary": "В исследовании детей 1;10–2;6 лет билингвы, измеренные только на одном языке, отставали от монолингвов по словарному запасу и грамматике; общий словарный запас на двух языках был сопоставим (Hoff, 2012).",
       "keywords": [
         "двуязычие",
         "билингв",
@@ -583,20 +454,14 @@
         "иностранный язык"
       ],
       "research": [
-        "Лонгитюдное исследование (Hoff, 2012): у двуязычных детей при оценке одного языка слов может быть меньше; в сумме двух языков словарь сопоставим с монолингвами.",
-        "Количество времени с каждым языком предсказывает скорость развития в этом языке.",
-        "Смешивание языков в одной фразе нормально для билингвов и не говорит о путанице."
+        "Лонгитюдное исследование (Hoff, 2012) показало, что билингвальные дети 1;10–2;6 лет, измеренные только на одном языке, имели менее развитые словарный запас и грамматику, чем монолингвы; общий словарный запас был сопоставим.",
+        "Количество времени с каждым языком предсказывает скорость развития в этом языке."
       ],
-      "tips": [
-        "Говорите с ребёнком на языке, на котором вам легче и теплее выражать себя.",
-        "Ищите богатые возможности на каждом языке: книги, песни, бабушки и дедушки, друзья, видеозвонки.",
-        "Жёсткие правила не обязательны: важны качество и количество общения.",
-        "Если есть сомнения в развитии речи, просите оценку с учётом обоих языков."
-      ]
+      "tips": []
     },
     "en": {
       "title": "Growing up with two languages",
-      "summary": "Bilingualism does not cause language delays or disorders. In each language the vocabulary depends on how much the child hears it, but considering both languages together it is in line with age.",
+      "summary": "In a study of children aged 1;10–2;6 years, bilinguals measured in one language only were behind monolinguals in vocabulary and grammar; total vocabulary across the two languages was comparable (Hoff 2012).",
       "keywords": [
         "bilingualism",
         "bilingual",
@@ -608,16 +473,10 @@
         "foreign language"
       ],
       "research": [
-        "A longitudinal study (Hoff 2012) found that bilingual children, measured in one language only, may have fewer words; considering both languages together, their vocabulary is comparable to that of monolingual children.",
-        "The amount of exposure to each language predicts the speed of development in that language.",
-        "Mixing languages in the same sentence is normal in bilingual children and is not a sign of confusion."
+        "A longitudinal study (Hoff 2012) found that bilingual children aged 1;10–2;6 years, measured in one language only, had less developed vocabulary and grammar than monolinguals; total vocabulary was comparable.",
+        "The amount of exposure to each language predicts the speed of development in that language."
       ],
-      "tips": [
-        "Speak to your child in the language in which you express yourself best and with the most affection.",
-        "Look for rich opportunities in each language: books, songs, grandparents, friends, video calls.",
-        "A rigid rule is not needed: the quality and quantity of exposure matter.",
-        "If you have doubts about language development, ask for an assessment that takes both languages into account."
-      ]
+      "tips": []
     }
   },
   {
@@ -633,7 +492,7 @@
     ],
     "it": {
       "title": "Balbetta: è normale?",
-      "summary": "La balbuzie inizia spesso tra 2 e 3 anni e mezzo ed è più comune di quanto si pensi. Molti bambini smettono da soli, ma non sempre entro l'anno: alcuni segnali vanno valutati.",
+      "summary": "La balbuzie era iniziata nell'11% dei bambini entro i 4 anni in uno studio australiano; solo il 6% aveva smesso entro 12 mesi dall'inizio. Alcuni segnali vanno valutati.",
       "keywords": [
         "balbuzie",
         "balbetta",
@@ -645,16 +504,11 @@
       ],
       "research": [
         "In uno studio australiano che ha seguito i bambini dalla nascita (Reilly 2013) l'11% aveva iniziato a balbettare entro i 4 anni, per lo più tra i 2 e i 3 anni e mezzo.",
-        "Nello stesso studio solo il 6% aveva smesso entro 12 mesi dall'inizio: il recupero, quando arriva, richiede spesso più tempo.",
+        "Nello stesso studio solo il 6% aveva smesso entro 12 mesi dall'inizio.",
         "I bambini che balbettavano non avevano un linguaggio, un temperamento o una qualità di vita peggiori degli altri.",
         "Secondo l'ASHA il rischio che persista è maggiore nei maschi, con familiari che balbettano, se dura più di 6–12 mesi o se inizia dopo i 3 anni e mezzo."
       ],
-      "tips": [
-        "Ascolta con calma e guardalo: conta quello che dice, non come lo dice.",
-        "Non finire le parole al posto suo e non dirgli \"rallenta\" o \"respira\".",
-        "Parla tu più lentamente e con pause: è un modello più utile di qualsiasi correzione.",
-        "Crea momenti tranquilli di chiacchiera, senza fretta e senza domande a raffica."
-      ],
+      "tips": [],
       "redFlags": [
         "Tensione evidente nel parlare: smorfie, occhi che sbattono, movimenti della testa.",
         "Il bambino è frustrato, evita di parlare o tu sei preoccupato.",
@@ -664,7 +518,7 @@
     },
     "ru": {
       "title": "Заикается: это нормально?",
-      "summary": "Заикание часто начинается между 2 и 3,5 годами и встречается чаще, чем кажется. Многие дети перестают сами, но не обязательно в течение года: некоторые признаки стоит оценить.",
+      "summary": "В австралийском исследовании заикание началось у 11% детей к 4 годам; лишь 6% перестали заикаться в течение 12 месяцев после начала. Некоторые признаки нужно оценить.",
       "keywords": [
         "заикание",
         "заикается",
@@ -676,16 +530,11 @@
       ],
       "research": [
         "В австралийском исследовании, наблюдавшем детей с рождения (Reilly, 2013), у 11% заикание началось до 4 лет, в основном между 2 и 3,5 годами.",
-        "В том же исследовании только 6% перестали заикаться в течение 12 месяцев: если заикание проходит, это часто занимает больше времени.",
+        "В том же исследовании лишь 6% перестали заикаться в течение 12 месяцев после начала.",
         "У заикающихся детей речь, темперамент и качество жизни были не хуже, чем у остальных.",
         "По данным ASHA, риск сохранения выше у мальчиков, при заикании у родственников, если оно длится больше 6–12 месяцев или началось после 3,5 лет."
       ],
-      "tips": [
-        "Слушайте спокойно и смотрите на ребёнка: важно, что он говорит, а не как.",
-        "Не договаривайте за него и не говорите «помедленнее» или «вдохни».",
-        "Говорите сами медленнее и с паузами — это полезнее любых поправок.",
-        "Устраивайте спокойные разговоры без спешки и без потока вопросов."
-      ],
+      "tips": [],
       "redFlags": [
         "Заметное напряжение при речи: гримасы, моргание, движения головой.",
         "Ребёнок расстраивается, избегает говорить, или вы обеспокоены.",
@@ -695,7 +544,7 @@
     },
     "en": {
       "title": "Stutters: is it normal?",
-      "summary": "Stuttering often starts between ages 2 and 3½ and is more common than people think. Many children stop on their own, but not always within a year: some signs should be assessed.",
+      "summary": "Stuttering had started in 11% of children by age 4 in an Australian study; only 6% had stopped within 12 months of onset. Some signs should be assessed.",
       "keywords": [
         "stuttering",
         "stutters",
@@ -707,16 +556,11 @@
       ],
       "research": [
         "In an Australian study that followed children from birth (Reilly 2013), 11% had started to stutter by age 4, mostly between ages 2 and 3½.",
-        "In the same study only 6% had stopped within 12 months of onset: recovery, when it comes, often takes longer.",
+        "In the same study only 6% had stopped within 12 months of onset.",
         "Children who stuttered did not have worse language, temperament or quality of life than the others.",
         "According to ASHA, the risk that it persists is higher in boys, with relatives who stutter, if it lasts more than 6–12 months or if it starts after age 3½."
       ],
-      "tips": [
-        "Listen calmly and look at your child: what they say matters, not how they say it.",
-        "Do not finish words for them and do not tell them \"slow down\" or \"take a breath\".",
-        "Speak more slowly yourself and with pauses: it is a more useful model than any correction.",
-        "Create calm moments of chatting, without hurry and without a barrage of questions."
-      ],
+      "tips": [],
       "redFlags": [
         "Obvious tension when speaking: grimaces, blinking eyes, head movements.",
         "The child is frustrated, avoids speaking or you are worried.",
@@ -738,7 +582,7 @@
     ],
     "it": {
       "title": "Difficoltà a scuola: DSA",
-      "summary": "I Disturbi Specifici dell'Apprendimento (dislessia, disortografia, disgrafia, discalculia) sono riconosciuti dalla legge. Se leggere, scrivere o fare i conti è molto faticoso, parlane con insegnanti e pediatra: la diagnosi spetta ai servizi specialistici.",
+      "summary": "I Disturbi Specifici dell'Apprendimento (dislessia, disortografia, disgrafia, discalculia) sono riconosciuti dalla legge. La scuola individua i casi sospetti e li comunica alla famiglia; la diagnosi spetta ai servizi sanitari (legge 170).",
       "keywords": [
         "DSA",
         "dislessia",
@@ -765,22 +609,18 @@
         "Per i bambini bilingui la linea guida ISS-SNLG (2022) indica almeno 2 anni di scolarizzazione regolare in italiano prima della diagnosi."
       ],
       "tips": [
-        "Parla con gli insegnanti: osservano come legge, scrive e calcola rispetto ai compagni.",
-        "Parlane con il pediatra, che può indirizzarti ai servizi per la valutazione.",
-        "Valorizza ciò che il bambino sa fare: i DSA, per definizione della legge 170, si presentano in bambini con capacità cognitive adeguate.",
+        "Per la legge 170 i DSA si manifestano in presenza di capacità cognitive adeguate.",
         "Se tuo figlio è bilingue, ricorda che servono almeno 2 anni di scuola regolare in italiano prima della diagnosi.",
         "Per approfondire consulta la linea guida ISS-SNLG e il testo della legge 170."
       ],
       "redFlags": [
-        "Leggere, scrivere o fare i conti resta molto faticoso nonostante l'impegno e l'aiuto.",
-        "Il bambino evita i compiti, si scoraggia o dice di «essere stupido».",
         "Gli insegnanti segnalano difficoltà persistenti rispetto ai compagni.",
         "Calligrafia molto faticosa o illeggibile, segnalata dalla fine della seconda primaria."
       ]
     },
     "ru": {
       "title": "Трудности в школе: специфические расстройства обучения (DSA)",
-      "summary": "Специфические расстройства обучения (дислексия, дизорфография, дисграфия, дискалькулия) признаны законом. Если читать, писать или считать очень трудно, поговорите с учителями и педиатром: диагноз ставят специализированные службы.",
+      "summary": "Специфические расстройства обучения (дислексия, дизорфография, дисграфия, дискалькулия) признаны законом. Школа выявляет подозрительные случаи и сообщает о них семье; диагноз ставят службы здравоохранения (закон № 170).",
       "keywords": [
         "DSA",
         "дислексия",
@@ -807,22 +647,18 @@
         "Для двуязычных детей рекомендации ISS-SNLG (2022) указывают минимум 2 года регулярного обучения в итальянской школе до постановки диагноза."
       ],
       "tips": [
-        "Поговорите с учителями: они видят, как ребёнок читает, пишет и считает по сравнению с одноклассниками.",
-        "Обсудите это с педиатром, который может направить в службы для обследования.",
-        "Отмечайте то, что ребёнок умеет: по определению закона № 170, DSA бывают у детей с нормальными когнитивными способностями.",
+        "Согласно закону № 170, DSA проявляются при наличии адекватных когнитивных способностей.",
         "Если ваш ребёнок двуязычный, помните: до диагноза нужно минимум 2 года регулярного обучения в итальянской школе.",
         "Для углубления изучите рекомендации ISS-SNLG и текст закона № 170."
       ],
       "redFlags": [
-        "Читать, писать или считать по-прежнему очень трудно, несмотря на старание и помощь.",
-        "Ребёнок избегает уроков, падает духом или говорит, что он «глупый».",
         "Учителя сообщают о стойких трудностях по сравнению с одноклассниками.",
         "Очень трудный или неразборчивый почерк, замеченный с конца второго класса начальной школы."
       ]
     },
     "en": {
       "title": "Difficulties at school: specific learning disorders (DSA)",
-      "summary": "Specific learning disorders (DSA: dyslexia, dysorthography, dysgraphia, dyscalculia) are recognized by Italian law. If reading, writing or doing math is very hard work, talk to teachers and the pediatrician: diagnosis is up to the specialist services.",
+      "summary": "Specific learning disorders (DSA in Italy: dyslexia, dysorthography, dysgraphia, dyscalculia) are recognized by law. The school identifies suspected cases and informs the family; diagnosis is up to the health services (Law 170).",
       "keywords": [
         "DSA",
         "specific learning disorders",
@@ -851,15 +687,11 @@
         "For bilingual children the ISS-SNLG guideline (2022) indicates at least 2 years of regular schooling in Italian before diagnosis."
       ],
       "tips": [
-        "Talk to teachers: they observe how your child reads, writes and calculates compared with classmates.",
-        "Talk to the pediatrician, who can direct you to the services for assessment.",
-        "Value what your child can do: DSA, as defined by Law 170, occur in children with adequate cognitive abilities.",
+        "Under Law 170, DSA occur in the presence of adequate cognitive abilities.",
         "If your child is bilingual, remember that at least 2 years of regular school in Italian are needed before diagnosis.",
         "To learn more, consult the ISS-SNLG guideline and the text of Law 170."
       ],
       "redFlags": [
-        "Reading, writing or doing math remains very hard work despite effort and help.",
-        "The child avoids homework, gets discouraged or says they are \"stupid\".",
         "Teachers report persistent difficulties compared with classmates.",
         "Very laborious or illegible handwriting, reported from the end of 2nd grade of primary school."
       ]
@@ -877,7 +709,7 @@
     ],
     "it": {
       "title": "Compiti a casa: cosa dice la ricerca",
-      "summary": "Le prove sui compiti nella scuola primaria sono deboli: negli studi correlazionali il legame con il rendimento è più debole che nelle classi successive. Consiglio pratico: se i compiti sono sempre molto faticosi, parlane con gli insegnanti.",
+      "summary": "Le prove sui compiti nella scuola primaria sono deboli: negli studi correlazionali il legame con il rendimento è più debole che nelle classi successive.",
       "keywords": [
         "compiti",
         "compiti a casa",
@@ -895,15 +727,13 @@
         "Gli autori (Cooper 2006) segnalano che tutti i disegni di studio avevano limiti: sono associazioni, non prove che i compiti migliorino o non migliorino il rendimento."
       ],
       "tips": [
-        "Se i compiti diventano una fonte costante di tensione o sono molto faticosi, parlane con gli insegnanti.",
-        "Offri un posto tranquillo e un orario regolare, senza sostituirti al bambino.",
         "Se leggere o scrivere resta molto difficile nonostante l'impegno, vedi la scheda sui DSA.",
         "Per approfondire consulta la sintesi di Cooper e colleghi (2006)."
       ]
     },
     "ru": {
       "title": "Домашние задания: что говорят исследования",
-      "summary": "Данные о домашних заданиях в начальной школе слабые: в корреляционных исследованиях их связь с успеваемостью слабее, чем в старших классах. Практический совет: если задания всегда очень утомительны, поговорите с учителями.",
+      "summary": "Доказательства о домашних заданиях в начальной школе слабые: в корреляционных исследованиях связь с успеваемостью слабее, чем в последующих классах.",
       "keywords": [
         "домашние задания",
         "уроки",
@@ -921,15 +751,13 @@
         "Авторы (Cooper, 2006) отмечают, что у всех типов исследований были ограничения: это связи, а не доказательство того, что задания улучшают или не улучшают успеваемость."
       ],
       "tips": [
-        "Если задания стали постоянным источником напряжения или очень утомительны, поговорите с учителями.",
-        "Дайте спокойное место и регулярное время, не выполняя задания за ребёнка.",
         "Если читать или писать по-прежнему очень трудно, несмотря на старания, посмотрите карточку про DSA.",
         "Чтобы узнать больше, прочитайте обзор Cooper и коллег (2006)."
       ]
     },
     "en": {
       "title": "Homework: what the research says",
-      "summary": "The evidence on homework in primary school is weak: in correlational studies the link with achievement is weaker than in later grades. Practical advice: if homework is always very hard work, talk to the teachers.",
+      "summary": "The evidence on homework in primary school is weak: in correlational studies the link with achievement is weaker than in later grades.",
       "keywords": [
         "homework",
         "homework at home",
@@ -947,8 +775,6 @@
         "The authors (Cooper 2006) point out that all the study designs had limitations: these are associations, not proof that homework improves or does not improve achievement."
       ],
       "tips": [
-        "If homework becomes a constant source of tension or is very hard work, talk to the teachers.",
-        "Offer a quiet place and a regular time, without doing the homework for your child.",
         "If reading or writing remains very difficult despite effort, see the card on DSA.",
         "To learn more, consult the synthesis by Cooper and colleagues (2006)."
       ]

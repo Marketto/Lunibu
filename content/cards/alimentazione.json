@@ -13,7 +13,7 @@
     ],
     "it": {
       "title": "Allattamento: quanto e fino a quando",
-      "summary": "L'OMS raccomanda l'allattamento esclusivo al seno per i primi 6 mesi e di continuarlo, insieme ad altri cibi, fino a 2 anni e oltre, se mamma e bimbo lo desiderano.",
+      "summary": "L'OMS raccomanda l'allattamento esclusivo per i primi 6 mesi e di continuarlo, insieme ad altri cibi, fino a 2 anni o oltre.",
       "keywords": [
         "allattamento",
         "allattare",
@@ -28,23 +28,19 @@
       ],
       "research": [
         {
-          "t": "Una revisione Cochrane (Kramer e Kakuma 2012) ha trovato che l'allattamento esclusivo per 6 mesi riduce le infezioni gastrointestinali rispetto a 3–4 mesi, senza effetti negativi sulla crescita.",
+          "t": "Una revisione Cochrane (Kramer e Kakuma 2012) ha trovato meno infezioni gastrointestinali con l'allattamento esclusivo per 6 mesi rispetto a quello esclusivo per 3–4 mesi seguito da allattamento misto, senza deficit di crescita; gli studi sono in gran parte osservazionali.",
           "from": 0,
           "to": 12
         },
-        "La serie del Lancet (Victora 2016) associa l'allattamento a meno infezioni e ricoveri nei bambini e a benefici di salute anche per la mamma.",
-        "Il latte artificiale è un'alternativa sicura e adeguata quando l'allattamento non è possibile o non è la scelta della famiglia."
+        "La serie del Lancet (Victora 2016) associa l'allattamento a meno infezioni e ricoveri nei bambini e a benefici di salute anche per la mamma."
       ],
       "tips": [
-        "Allatta a richiesta, seguendo i segnali di fame: il bimbo che cerca, si porta le mani alla bocca, schiocca le labbra.",
-        "Se senti dolore persistente o hai dubbi sulla crescita, chiedi aiuto presto a un'ostetrica, a una consulente per l'allattamento o al pediatra.",
-        "Non c'è un'età in cui il latte materno smette di essere utile: decidi tu quando smettere, senza sensi di colpa.",
-        "Qualunque sia il modo in cui nutri il tuo bimbo, il contatto e la vicinanza durante la poppata contano."
+        "L'OMS raccomanda l'allattamento esclusivo per i primi 6 mesi e poi, insieme ad altri cibi, fino a 2 anni o oltre."
       ]
     },
     "ru": {
       "title": "Грудное вскармливание: сколько и как долго",
-      "summary": "ВОЗ рекомендует исключительно грудное вскармливание первые 6 месяцев и продолжать его вместе с другой едой до 2 лет и дольше, если мама и малыш этого хотят.",
+      "summary": "ВОЗ рекомендует исключительно грудное вскармливание первые 6 месяцев и продолжать его вместе с другой едой до 2 лет и дольше.",
       "keywords": [
         "грудное вскармливание",
         "кормить грудью",
@@ -58,23 +54,19 @@
       ],
       "research": [
         {
-          "t": "Кокрейновский обзор (Kramer, Kakuma, 2012): исключительно грудное вскармливание 6 месяцев снижает число кишечных инфекций по сравнению с 3–4 месяцами без вреда для роста.",
+          "t": "Кокрейновский обзор (Kramer, Kakuma, 2012) показал меньше желудочно-кишечных инфекций при исключительно грудном вскармливании 6 месяцев по сравнению с исключительно грудным вскармливанием 3–4 месяца с последующим смешанным вскармливанием, без дефицита роста; исследования в значительной части наблюдательные.",
           "from": 0,
           "to": 12
         },
-        "Серия статей в Lancet (Victora, 2016) связывает грудное вскармливание с меньшим числом инфекций и госпитализаций у детей и с пользой для здоровья мамы.",
-        "Детская смесь — безопасная и полноценная альтернатива, когда грудное вскармливание невозможно или семья выбирает другое."
+        "Серия статей в Lancet (Victora, 2016) связывает грудное вскармливание с меньшим числом инфекций и госпитализаций у детей и с пользой для здоровья мамы."
       ],
       "tips": [
-        "Кормите по требованию, ориентируясь на признаки голода: малыш ищет грудь, тянет руки ко рту, причмокивает.",
-        "Если есть постоянная боль или сомнения в прибавке веса, обратитесь как можно раньше к акушерке, консультанту по грудному вскармливанию или педиатру.",
-        "Нет возраста, когда грудное молоко перестаёт быть полезным: вы сами решаете, когда закончить, без чувства вины.",
-        "Как бы вы ни кормили малыша, важны близость и контакт во время кормления."
+        "ВОЗ рекомендует исключительно грудное вскармливание первые 6 месяцев, а затем — вместе с другой едой — до 2 лет и дольше."
       ]
     },
     "en": {
       "title": "Breastfeeding: how much and for how long",
-      "summary": "The WHO recommends exclusive breastfeeding for the first 6 months, and continuing it alongside other foods up to 2 years and beyond, if mother and baby both wish to.",
+      "summary": "The WHO recommends exclusive breastfeeding for the first 6 months and continuing it, alongside other foods, up to 2 years or beyond.",
       "keywords": [
         "breastfeeding",
         "nursing",
@@ -88,18 +80,14 @@
       ],
       "research": [
         {
-          "t": "A Cochrane review (Kramer and Kakuma 2012) found that exclusive breastfeeding for 6 months reduces gastrointestinal infections compared with 3–4 months, with no negative effects on growth.",
+          "t": "A Cochrane review (Kramer and Kakuma 2012) found fewer gastrointestinal infections with exclusive breastfeeding for 6 months than with exclusive breastfeeding for 3–4 months followed by mixed feeding, with no growth deficit; the studies are largely observational.",
           "from": 0,
           "to": 12
         },
-        "The Lancet series (Victora 2016) links breastfeeding to fewer infections and hospital admissions in children, and to health benefits for the mother as well.",
-        "Infant formula is a safe and adequate alternative when breastfeeding is not possible or is not the family's choice."
+        "The Lancet series (Victora 2016) links breastfeeding to fewer infections and hospital admissions in children, and to health benefits for the mother as well."
       ],
       "tips": [
-        "Feed on demand, following hunger cues: the baby roots around, brings hands to the mouth, smacks the lips.",
-        "If you have persistent pain or doubts about growth, ask for help early from a midwife, a lactation consultant or the pediatrician.",
-        "There is no age at which breast milk stops being useful: you decide when to stop, without guilt.",
-        "However you feed your baby, closeness and contact during the feed matter."
+        "The WHO recommends exclusive breastfeeding for the first 6 months and then, alongside other foods, up to 2 years or beyond."
       ]
     }
   },
@@ -117,7 +105,7 @@
     ],
     "it": {
       "title": "Svezzamento: quando e come iniziare",
-      "summary": "Le società pediatriche europee indicano di iniziare con i cibi solidi non prima delle 17 settimane e non dopo le 26; l'OMS indica i 6 mesi. Contano i segnali di prontezza del bimbo.",
+      "summary": "Le società pediatriche europee indicano di iniziare con i cibi solidi non prima delle 17 settimane e non dopo le 26; l'OMS indica i 6 mesi.",
       "keywords": [
         "svezzamento",
         "autosvezzamento",
@@ -135,20 +123,18 @@
       ],
       "research": [
         "ESPGHAN (2017): i cibi complementari non vanno introdotti prima delle 17 settimane né dopo le 26 settimane; l'OMS (2023) indica di iniziare a 6 mesi.",
-        "Niente sale e zucchero aggiunti nel primo anno; il glutine può essere introdotto tra i 4 e i 12 mesi.",
+        "ESPGHAN (2017): non aggiungere sale né zucchero ai cibi complementari; il glutine può essere introdotto tra i 4 e i 12 mesi.",
         "Nello studio BLISS (Fangupo 2016) l'autosvezzamento, con indicazioni ai genitori sui cibi a rischio di soffocamento, non ha causato più episodi di soffocamento dello svezzamento tradizionale.",
-        "Servono cibi ricchi di ferro (carne, pesce, legumi, uova, cereali fortificati) perché le riserve di ferro calano verso i 6 mesi."
+        "ESPGHAN (2017): tutti i lattanti dovrebbero ricevere cibi ricchi di ferro, come carne e/o alimenti fortificati; verso i 6 mesi le riserve di ferro si esauriscono."
       ],
       "tips": [
-        "Segnali di prontezza: sta seduto con poco sostegno, controlla bene la testa, mostra interesse per il cibo e non spinge fuori tutto con la lingua.",
-        "Offri una varietà di sapori, comprese le verdure amare, e riproponi più volte quelli rifiutati.",
-        "Che tu scelga pappe o pezzetti, servi consistenze morbide e forme sicure e tieni sempre il bimbo seduto e sorvegliato.",
-        "Il latte (materno o formula) resta l'alimento principale per buona parte del primo anno."
+        "ESPGHAN (2017): offri una varietà di sapori, comprese le verdure amare, e riproponi più volte quelli rifiutati.",
+        "ESPGHAN (2017): cibi di consistenza adatta allo stadio di sviluppo, evitando quelli a rischio di soffocamento."
       ]
     },
     "ru": {
       "title": "Прикорм: когда и как начинать",
-      "summary": "Европейские педиатрические общества советуют вводить твёрдую пищу не раньше 17 недель и не позже 26; ВОЗ указывает 6 месяцев. Важны признаки готовности малыша.",
+      "summary": "Европейские педиатрические общества советуют вводить твёрдую пищу не раньше 17 недель и не позже 26; ВОЗ указывает 6 месяцев.",
       "keywords": [
         "прикорм",
         "педагогический прикорм",
@@ -164,20 +150,18 @@
       ],
       "research": [
         "ESPGHAN (2017): прикорм не следует вводить раньше 17 недель и позже 26 недель; ВОЗ (2023) рекомендует начинать в 6 месяцев.",
-        "Без добавленной соли и сахара на первом году; глютен можно вводить между 4 и 12 месяцами.",
-        "В исследовании BLISS (Fangupo, 2016) прикорм по методу baby-led weaning при инструктаже родителей о продуктах с риском удушья не приводил к большему числу эпизодов удушья, чем традиционный прикорм с ложки.",
-        "Нужны продукты, богатые железом (мясо, рыба, бобовые, яйца, обогащённые каши): запасы железа к 6 месяцам снижаются."
+        "ESPGHAN (2017): не добавлять соль и сахар в продукты прикорма; глютен можно вводить между 4 и 12 месяцами.",
+        "В исследовании BLISS (Fangupo, 2016) прикорм по методу baby-led weaning при инструктаже родителей о продуктах с риском удушья не приводил к большему числу эпизодов удушья, чем традиционный прикорм.",
+        "ESPGHAN (2017): все младенцы должны получать продукты, богатые железом, такие как мясо и/или обогащённые продукты; к 6 месяцам запасы железа истощаются."
       ],
       "tips": [
-        "Признаки готовности: сидит с небольшой поддержкой, хорошо держит голову, интересуется едой и не выталкивает всё языком.",
-        "Предлагайте разнообразные вкусы, включая горьковатые овощи, и повторно — те, от которых отказался.",
-        "Пюре или кусочки — подавайте мягкую текстуру безопасной формы, малыш всегда сидит и под присмотром.",
-        "Молоко (грудное или смесь) остаётся основной едой большую часть первого года."
+        "ESPGHAN (2017): предлагайте разнообразные вкусы, включая горькие овощи, и повторно — те, от которых ребёнок отказался.",
+        "ESPGHAN (2017): продукты консистенции, подходящей стадии развития, избегая тех, что несут риск удушья."
       ]
     },
     "en": {
       "title": "Starting solids: when and how",
-      "summary": "European pediatric societies advise starting solid foods no earlier than 17 weeks and no later than 26; the WHO says 6 months. Your baby's readiness signs matter.",
+      "summary": "European pediatric societies advise starting solid foods no earlier than 17 weeks and no later than 26; the WHO says 6 months.",
       "keywords": [
         "starting solids",
         "complementary feeding",
@@ -194,15 +178,13 @@
       ],
       "research": [
         "ESPGHAN (2017): complementary foods should not be introduced before 17 weeks or after 26 weeks; the WHO (2023) says to start at 6 months.",
-        "No added salt or sugar in the first year; gluten can be introduced between 4 and 12 months.",
-        "In the BLISS trial (Fangupo 2016), baby-led weaning with advice to parents on choking-risk foods did not lead to more choking than traditional spoon-feeding.",
-        "Iron-rich foods are needed (meat, fish, legumes, eggs, fortified cereals) because iron stores run down around 6 months."
+        "ESPGHAN (2017): do not add salt or sugar to complementary foods; gluten can be introduced between 4 and 12 months.",
+        "In the BLISS trial (Fangupo 2016), baby-led weaning with advice to parents on choking-risk foods did not lead to more choking than traditional complementary feeding.",
+        "ESPGHAN (2017): all infants should receive iron-rich foods, such as meat and/or fortified foods; around 6 months iron stores run out."
       ],
       "tips": [
-        "Readiness signs: sits with little support, has good head control, shows interest in food and does not push everything out with the tongue.",
-        "Offer a variety of flavors, including bitter vegetables, and offer rejected ones again several times.",
-        "Whether you choose purees or finger foods, serve soft textures and safe shapes, and always keep your baby seated and supervised.",
-        "Milk (breast milk or formula) remains the main food for much of the first year."
+        "ESPGHAN (2017): offer a variety of flavors, including bitter vegetables, and offer rejected ones again several times.",
+        "ESPGHAN (2017): foods with a texture suited to the stage of development, avoiding those that carry a choking risk."
       ]
     }
   },
@@ -216,11 +198,14 @@
     "sources": [
       "A13",
       "A11",
-      "A12"
+      "A12",
+      "SF2",
+      "SF3",
+      "E27"
     ],
     "it": {
       "title": "Allergeni: uovo e arachidi vanno ritardati?",
-      "summary": "No: ritardare gli alimenti allergizzanti non previene le allergie. Le linee guida europee suggeriscono di introdurre l'uovo ben cotto durante lo svezzamento e, dove l'allergia alle arachidi è frequente, anche le arachidi in forma sicura.",
+      "summary": "Le linee guida EAACI (2021) suggeriscono di introdurre l'uovo ben cotto durante lo svezzamento e, dove l'allergia alle arachidi è frequente, le arachidi in forma adatta all'età.",
       "keywords": [
         "allergeni",
         "allergia alimentare",
@@ -235,27 +220,24 @@
       ],
       "research": [
         "Lo studio LEAP (Du Toit 2015) ha mostrato che dare arachidi regolarmente dai 4–11 mesi a bimbi ad alto rischio riduceva molto l'allergia alle arachidi a 5 anni.",
-        "Le linee guida EAACI (2021) suggeriscono di introdurre l'uovo ben cotto (non crudo né pastorizzato non cotto) all'inizio dello svezzamento e, dove l'allergia alle arachidi è frequente, le arachidi in forma adatta all'età.",
-        "Lo studio EAT (Perkin 2016) indica che l'introduzione precoce funziona se l'assunzione è regolare nel tempo."
+        "Le linee guida EAACI (2021) suggeriscono di introdurre l'uovo ben cotto (non crudo né pastorizzato non cotto) durante lo svezzamento e, dove l'allergia alle arachidi è frequente, le arachidi in forma adatta all'età.",
+        "Lo studio EAT (Perkin 2016) non ha dimostrato efficacia dell'introduzione precoce nell'analisi principale; nei bimbi che seguivano il protocollo l'allergia era meno frequente (2,4% vs 7,3%), dato da confermare."
       ],
       "tips": [
-        "Mai arachidi o frutta secca intere sotto i 4–5 anni: usa creme lisce diluite o farine.",
-        "Introduci un alimento nuovo alla volta, di giorno e a casa, così puoi osservare eventuali reazioni.",
-        "Una volta introdotto e tollerato, continua a offrirlo regolarmente.",
-        "Se il bimbo ha un eczema grave o un'allergia già nota, parlane col pediatra prima di introdurre questi cibi."
+        "Le arachidi vanno date in forma adatta all'età per evitare il rischio di soffocamento (EAACI).",
+        "In caso di sintomi che fanno sospettare un'allergia alimentare, l'EAACI indica la valutazione in un servizio specialistico di allergologia."
       ],
       "redFlags": [
-        "Orticaria, gonfiore delle labbra o del viso o vomito dopo un alimento nuovo: sospendi quel cibo e senti il pediatra.",
-        "Eczema grave o allergia già diagnosticata: chiedi un piano di introduzione al pediatra."
+        "Possibili sintomi di reazione allergica: orticaria o pelle rossa e pruriginosa, gonfiore di occhi, labbra, bocca o gola, nausea o vomito; possono comparire in pochi minuti o dopo qualche ora. Se pensi che possa avere un'allergia, consulta il medico (NHS)."
       ],
       "urgent": [
-        "Difficoltà a respirare, tosse insistente o voce rauca improvvisa dopo un alimento.",
-        "Gonfiore della lingua o della gola, pallore, svenimento o bimbo molto abbattuto."
+        "Possibili segni di anafilassi: difficoltà a respirare o respiro molto veloce, respiro sibilante, tosse o respiro rumoroso, difficoltà a deglutire, gola stretta o voce rauca. Se pensi che sia una reazione anafilattica, chiama il 112 (NHS).",
+        "Chiama il 112 se labbra, bocca, gola o lingua si gonfiano all'improvviso, se pelle, lingua o labbra diventano blu, grigie o pallide, se sviene e non si riesce a svegliarlo, o se il bambino è floscio o non risponde come al solito (NHS)."
       ]
     },
     "ru": {
       "title": "Аллергены: нужно ли откладывать яйцо и арахис?",
-      "summary": "Нет: откладывание аллергенных продуктов не предотвращает аллергию. Европейские рекомендации предлагают вводить хорошо проваренное яйцо во время прикорма, а там, где аллергия на арахис распространена, — и арахис в безопасной форме.",
+      "summary": "Рекомендации EAACI (2021) предлагают вводить хорошо проваренное яйцо во время прикорма, а там, где аллергия на арахис распространена, — арахис в форме, подходящей по возрасту.",
       "keywords": [
         "аллергены",
         "пищевая аллергия",
@@ -270,27 +252,24 @@
       ],
       "research": [
         "Исследование LEAP (Du Toit, 2015): регулярное употребление арахиса с 4–11 месяцев детьми из группы высокого риска сильно снижало аллергию на арахис к 5 годам.",
-        "В рекомендациях EAACI (2021) предлагается вводить хорошо проваренное яйцо (не сырое и не пастеризованное без термообработки) в начале прикорма и там, где аллергия на арахис распространена, — арахис в подходящей возрасту форме.",
-        "Исследование EAT (Perkin, 2016) показывает, что раннее введение работает при регулярном употреблении."
+        "В рекомендациях EAACI (2021) предлагается вводить хорошо проваренное яйцо (не сырое и не пастеризованное без термообработки) во время прикорма и там, где аллергия на арахис распространена, — арахис в подходящей возрасту форме.",
+        "Исследование EAT (Perkin, 2016) не показало эффективности раннего введения в основном анализе; у детей, следовавших протоколу, аллергия встречалась реже (2,4% против 7,3%), данные требуют подтверждения."
       ],
       "tips": [
-        "Никаких целых орехов и арахиса до 4–5 лет: используйте гладкую разведённую пасту или муку.",
-        "Вводите по одному новому продукту, днём и дома, чтобы заметить возможную реакцию.",
-        "Если продукт введён и хорошо переносится, продолжайте давать его регулярно.",
-        "Если у малыша тяжёлая экзема или уже известная аллергия, обсудите введение этих продуктов с педиатром."
+        "Арахис следует давать в форме, подходящей по возрасту, чтобы избежать риска удушья (EAACI).",
+        "При симптомах, позволяющих заподозрить пищевую аллергию, EAACI рекомендует оценку в специализированной аллергологической службе."
       ],
       "redFlags": [
-        "Крапивница, отёк губ или лица или рвота после нового продукта: прекратите его давать и свяжитесь с педиатром.",
-        "Тяжёлая экзема или диагностированная аллергия: попросите у педиатра план введения."
+        "Возможные симптомы аллергической реакции: крапивница или красная зудящая кожа, отёк глаз, губ, рта или горла, тошнота или рвота; они могут появиться через несколько минут или через несколько часов. Если вы думаете, что у ребёнка может быть аллергия, обратитесь к врачу (NHS)."
       ],
       "urgent": [
-        "Затруднённое дыхание, упорный кашель или внезапная осиплость после еды.",
-        "Отёк языка или горла, бледность, обморок или сильная вялость."
+        "Возможные признаки анафилаксии: затруднённое дыхание или очень частое дыхание, свистящее дыхание, кашель или шумное дыхание, затруднённое глотание, сдавленное горло или охрипший голос. Если вы думаете, что это анафилактическая реакция, звоните 112 (NHS).",
+        "Звоните 112, если губы, рот, горло или язык внезапно отекают, если кожа, язык или губы становятся синими, серыми или бледными, если ребёнок потерял сознание и его не удаётся разбудить, или если ребёнок вялый или реагирует не так, как обычно (NHS)."
       ]
     },
     "en": {
       "title": "Allergens: should egg and peanuts be delayed?",
-      "summary": "No: delaying allergenic foods does not prevent allergies. European guidelines suggest introducing well-cooked egg when starting solids and, where peanut allergy is common, peanuts in a safe form.",
+      "summary": "The EAACI guidelines (2021) suggest introducing well-cooked egg during the introduction of solids and, where peanut allergy is common, peanuts in an age-appropriate form.",
       "keywords": [
         "allergens",
         "food allergy",
@@ -305,22 +284,19 @@
       ],
       "research": [
         "The LEAP study (Du Toit 2015) showed that giving peanuts regularly from 4–11 months to high-risk babies greatly reduced peanut allergy at 5 years.",
-        "The EAACI guidelines (2021) suggest introducing well-cooked egg (not raw, and not uncooked pasteurized egg) when starting solids and, where peanut allergy is common, peanuts in an age-appropriate form.",
-        "The EAT study (Perkin 2016) indicates that early introduction works if intake is regular over time."
+        "The EAACI guidelines (2021) suggest introducing well-cooked egg (not raw, and not uncooked pasteurized egg) as part of complementary feeding and, where peanut allergy is common, peanuts in an age-appropriate form.",
+        "The EAT study (Perkin 2016) did not show that early introduction was effective in the main analysis; among babies who followed the protocol, allergy was less frequent (2.4% vs 7.3%), a finding that needs confirmation."
       ],
       "tips": [
-        "Never give whole peanuts or nuts under 4–5 years: use smooth, thinned nut butters or finely ground nuts.",
-        "Introduce one new food at a time, during the day and at home, so you can watch for any reactions.",
-        "Once a food has been introduced and tolerated, keep offering it regularly.",
-        "If your baby has severe eczema or an already known allergy, talk to the pediatrician before introducing these foods."
+        "Peanuts should be given in an age-appropriate form to avoid the risk of choking (EAACI).",
+        "If symptoms suggest a food allergy, the EAACI advises assessment in a specialist allergy service."
       ],
       "redFlags": [
-        "Hives, swelling of the lips or face, or vomiting after a new food: stop that food and call the pediatrician.",
-        "Severe eczema or an already diagnosed allergy: ask the pediatrician for an introduction plan."
+        "Possible symptoms of an allergic reaction: hives or red, itchy skin, swelling of the eyes, lips, mouth or throat, nausea or vomiting; they can appear within minutes or after a few hours. If you think your child may have an allergy, see a doctor (NHS)."
       ],
       "urgent": [
-        "Difficulty breathing, persistent cough or a sudden hoarse voice after a food.",
-        "Swelling of the tongue or throat, paleness, fainting or a baby who is very drowsy or listless."
+        "Possible signs of anaphylaxis: difficulty breathing or breathing very fast, wheezing, coughing or noisy breathing, difficulty swallowing, a tight throat or a hoarse voice. If you think it is an anaphylactic reaction, call 112 (NHS).",
+        "Call 112 if the lips, mouth, throat or tongue suddenly swell, if the skin, tongue or lips turn blue, gray or pale, if your child faints and cannot be woken, or if your child is floppy or not responding as usual (NHS)."
       ]
     }
   },
@@ -352,15 +328,18 @@
         "camomilla"
       ],
       "research": [
-        "I CDC raccomandano di non dare miele, nemmeno nei prodotti che lo contengono o sul ciuccio, ai bambini sotto 1 anno: può contenere spore del botulino.",
-        "ESPGHAN (2017) indica di non usare il latte vaccino come bevanda principale prima dei 12 mesi; piccole quantità nelle preparazioni vanno bene.",
-        "L'OMS (2023), per i bimbi di 6–11 mesi non allattati al seno, considera accettabile sia il latte formulato sia il latte animale. Molte società pediatriche, compresa ESPGHAN, non concordano.",
-        "Dopo i 12 mesi l'OMS non ritiene necessari i cosiddetti latti di crescita."
+        "I CDC raccomandano di non dare miele, nemmeno nei prodotti che lo contengono o sul ciuccio, ai bambini sotto 1 anno: può contenere i batteri che causano il botulismo.",
+        "L'OMS (2023), per i bimbi di 6–11 mesi non allattati al seno, considera accettabile sia il latte formulato sia il latte animale. ESPGHAN (2017) indica invece di non usare il latte vaccino come bevanda principale prima dei 12 mesi.",
+        "Tra 12 e 23 mesi l'OMS raccomanda il latte animale e non raccomanda le formule di proseguimento."
       ],
       "tips": [
-        "Niente miele prima del primo compleanno, nemmeno cotto nei biscotti o nelle tisane.",
-        "Prima dell'anno, se non allatti al seno, chiedi al pediatra quale latte usare.",
-        "Dopo i 6 mesi l'acqua è la bevanda migliore, da offrire nel bicchiere; evita succhi e bevande zuccherate."
+        {
+          "t": "Niente miele prima del primo compleanno.",
+          "from": 0,
+          "to": 12,
+          "strict": true
+        },
+        "ESPGHAN (2017): succhi di frutta e bevande zuccherate vanno evitati."
       ]
     },
     "ru": {
@@ -379,15 +358,18 @@
         "чай"
       ],
       "research": [
-        "CDC рекомендует не давать детям до 1 года мёд, включая продукты с мёдом и пустышку в мёде: в нём могут быть споры ботулизма.",
-        "ESPGHAN (2017): не использовать коровье молоко как основной напиток до 12 месяцев; небольшие количества в блюдах допустимы.",
-        "ВОЗ (2023) для детей 6–11 месяцев на искусственном вскармливании допускает как смесь, так и молоко животных. Многие педиатрические общества, включая ESPGHAN, не согласны.",
-        "После 12 месяцев ВОЗ не считает необходимыми так называемые «детские молочки» для роста."
+        "CDC рекомендует не давать детям до 1 года мёд, включая продукты с мёдом и пустышку в мёде: он может содержать бактерии, вызывающие ботулизм.",
+        "ВОЗ (2023) для детей 6–11 месяцев, не находящихся на грудном вскармливании, считает приемлемыми как детскую смесь, так и животное молоко. ESPGHAN (2017), напротив, указывает не использовать коровье молоко как основной напиток до 12 месяцев.",
+        "В возрасте от 12 до 23 месяцев ВОЗ рекомендует животное молоко и не рекомендует последующие смеси."
       ],
       "tips": [
-        "Никакого мёда до первого дня рождения, даже в выпечке или чаях.",
-        "До года, если вы не кормите грудью, уточните у педиатра, какое молоко давать.",
-        "После 6 месяцев лучший напиток — вода из чашки; избегайте соков и сладких напитков."
+        {
+          "t": "Никакого мёда до первого дня рождения.",
+          "from": 0,
+          "to": 12,
+          "strict": true
+        },
+        "ESPGHAN (2017): соков и сладких напитков следует избегать."
       ]
     },
     "en": {
@@ -405,15 +387,18 @@
         "chamomile"
       ],
       "research": [
-        "The CDC recommends not giving honey, even in products that contain it or on a pacifier, to babies under 1 year: it may contain botulism spores.",
-        "ESPGHAN (2017) advises not using cow's milk as the main drink before 12 months; small amounts in prepared foods are fine.",
-        "The WHO (2023), for non-breastfed babies aged 6–11 months, considers both formula and animal milk acceptable. Many pediatric societies, including ESPGHAN, disagree.",
-        "After 12 months the WHO does not consider so-called growing-up milks necessary."
+        "The CDC recommends not giving honey, even in products that contain it or on a pacifier, to babies under 1 year: it can contain the bacteria that cause botulism.",
+        "The WHO (2023), for non-breastfed babies aged 6–11 months, considers both formula milk and animal milk acceptable. ESPGHAN (2017), by contrast, advises not using cow's milk as the main drink before 12 months.",
+        "Between 12 and 23 months the WHO recommends animal milk and does not recommend follow-on formulas."
       ],
       "tips": [
-        "No honey before the first birthday, not even cooked into cookies or in herbal teas.",
-        "Before 1 year, if you are not breastfeeding, ask the pediatrician which milk to use.",
-        "After 6 months water is the best drink, offered in a cup; avoid juices and sugary drinks."
+        {
+          "t": "No honey before the first birthday.",
+          "from": 0,
+          "to": 12,
+          "strict": true
+        },
+        "ESPGHAN (2017): fruit juices and sugary drinks should be avoided."
       ]
     }
   },
@@ -432,7 +417,7 @@
     ],
     "it": {
       "title": "Non mangia niente o solo poche cose",
-      "summary": "La selettività alimentare è molto comune tra 1 e 3 anni. Offrire più volte gli stessi cibi, senza pressioni, aumenta l'accettazione.",
+      "summary": "Nella coorte ALSPAC la selettività riguardava il 10% dei bambini a 2 anni e il 15% verso i 3 anni. Assaggi ripetuti aumentano gradimento e consumo.",
       "keywords": [
         "non mangia",
         "inappetenza",
@@ -449,25 +434,19 @@
         "Una revisione (Taylor 2015) descrive la selettività alimentare come frequente nella prima infanzia; nella maggior parte dei casi non influisce sulla crescita.",
         "La paura dei cibi nuovi (neofobia) compare verso i 2 anni, è più marcata in età prescolare (circa 2–6 anni) e poi tende a ridursi (Dovey 2008).",
         "Una revisione (Cooke 2007) mostra che assaggiare ripetutamente un cibo aumenta il gradimento e il consumo; spesso servono 8–10 assaggi o più.",
-        "Pressioni, ricatti e premi con il cibo tendono a peggiorare il rifiuto.",
+        "Nella coorte ALSPAC la pressione a mangiare a 4 anni era associata alla selettività a 6 anni, e viceversa (Taylor ed Emmett 2019).",
         "Nella coorte inglese ALSPAC i bambini \"schizzinosi\" erano il 10% a 2 anni, il 15% verso i 3 anni, e poi diminuivano (Taylor ed Emmett 2019)."
       ],
       "tips": [
-        "Tu scegli cosa e quando offrire; lui decide quanto mangiarne.",
-        "Metti sempre nel piatto anche un cibo che conosce e gli piace, accanto a quello nuovo.",
-        "Mangiate insieme: i bambini imparano guardando gli adulti.",
-        "Porzioni piccole, pasti a orari regolari, niente spuntini continui o latte in eccesso tra un pasto e l'altro.",
-        "Spegni gli schermi a tavola."
+        "Limitare spuntini e bevande caloriche (latte, succhi, bibite) tra un pasto e l'altro (Taylor ed Emmett 2019)."
       ],
       "redFlags": [
-        "Perde peso o non cresce come previsto dalle curve del pediatra.",
-        "Rifiuta intere categorie di cibi, ha conati, vomito o grande difficoltà a masticare o deglutire.",
-        "Il momento del pasto è sempre fonte di forte stress per tutta la famiglia."
+        "Perde peso o non cresce come previsto dalle curve del pediatra."
       ]
     },
     "ru": {
       "title": "Ничего не ест или ест только пару продуктов",
-      "summary": "Избирательность в еде очень распространена от 1 до 3 лет. Повторное предложение тех же продуктов без давления повышает их принятие.",
+      "summary": "В когорте ALSPAC избирательность в еде отмечалась у 10% детей в 2 года и у 15% около 3 лет. Повторные пробы повышают симпатию к продукту и потребление.",
       "keywords": [
         "не ест",
         "плохой аппетит",
@@ -483,25 +462,19 @@
         "Обзор (Taylor, 2015) описывает избирательность в еде как частое явление в раннем детстве; в большинстве случаев она не влияет на рост.",
         "Страх новой еды (неофобия) появляется около 2 лет, сильнее всего выражен в дошкольном возрасте (примерно 2–6 лет) и затем ослабевает (Dovey, 2008).",
         "Обзор (Cooke, 2007): повторные пробы продукта повышают симпатию к нему и потребление; часто нужно 8–10 проб и больше.",
-        "Давление, уговоры и награды едой обычно усиливают отказ.",
-        "В английской когорте ALSPAC «привередливых» детей было 10% в 2 года, около 15% к 3 годам, затем меньше (Taylor, Emmett, 2019)."
+        "В когорте ALSPAC давление с целью заставить есть в 4 года было связано с избирательностью в 6 лет, и наоборот (Taylor, Emmett, 2019).",
+        "В английской когорте ALSPAC «привередливых» детей было 10% в 2 года, 15% около 3 лет, затем их становилось меньше (Taylor, Emmett, 2019)."
       ],
       "tips": [
-        "Вы решаете, что и когда предложить, малыш — сколько съесть.",
-        "Всегда кладите на тарелку рядом с новым продуктом и знакомый, который он любит.",
-        "Ешьте вместе: дети учатся, глядя на взрослых.",
-        "Маленькие порции, регулярные приёмы пищи, без постоянных перекусов и избытка молока между ними.",
-        "Выключайте экраны за столом."
+        "Ограничивать перекусы и калорийные напитки (молоко, соки, газировки) между приёмами пищи (Taylor, Emmett, 2019)."
       ],
       "redFlags": [
-        "Теряет вес или растёт хуже, чем ожидается по кривым роста.",
-        "Отказывается от целых групп продуктов, давится, срыгивает или с трудом жуёт и глотает.",
-        "Еда — постоянный источник сильного стресса для всей семьи."
+        "Теряет вес или растёт хуже, чем ожидается по кривым роста."
       ]
     },
     "en": {
       "title": "Won't eat anything, or only a few things",
-      "summary": "Picky eating is very common between 1 and 3 years. Offering the same foods several times, without pressure, increases acceptance.",
+      "summary": "In the ALSPAC cohort, picky eating affected 10% of children at 2 years and 15% around 3 years. Repeated tastes increase liking and intake.",
       "keywords": [
         "won't eat",
         "loss of appetite",
@@ -518,20 +491,14 @@
         "A review (Taylor 2015) describes picky eating as frequent in early childhood; in most cases it does not affect growth.",
         "Fear of new foods (neophobia) appears around 2 years, is stronger in the preschool years (about 2–6 years) and then tends to fade (Dovey 2008).",
         "A review (Cooke 2007) shows that repeatedly tasting a food increases liking and intake; often 8–10 tastes or more are needed.",
-        "Pressure, bribes and food rewards tend to make refusal worse.",
-        "In the English ALSPAC cohort, about 10% of children were \"picky\" at 2 years and 15% around 3 years, with fewer after that (Taylor and Emmett 2019)."
+        "In the ALSPAC cohort, pressure to eat at 4 years was associated with picky eating at 6 years, and vice versa (Taylor and Emmett 2019).",
+        "In the English ALSPAC cohort, 10% of children were \"picky\" at 2 years and 15% around 3 years, with fewer after that (Taylor and Emmett 2019)."
       ],
       "tips": [
-        "You choose what and when to offer; your child decides how much to eat.",
-        "Always put a food they know and like on the plate, next to the new one.",
-        "Eat together: children learn by watching adults.",
-        "Small portions, meals at regular times, no constant snacking or too much milk between meals.",
-        "Turn off screens at the table."
+        "Limit snacks and caloric drinks (milk, juices, soft drinks) between meals (Taylor and Emmett 2019)."
       ],
       "redFlags": [
-        "Is losing weight or not growing as expected on the pediatrician's growth charts.",
-        "Refuses whole categories of food, gags, vomits or has great difficulty chewing or swallowing.",
-        "Mealtime is always a source of strong stress for the whole family."
+        "Is losing weight or not growing as expected on the pediatrician's growth charts."
       ]
     }
   },
@@ -562,12 +529,15 @@
       "research": [
         "Il consensus della Società Italiana di Pediatria (Saggese 2018) indica 400 UI al giorno dalla nascita fino a 12 mesi, sia per i bimbi allattati al seno sia per quelli con formula.",
         "ESPGHAN (2013) raccomanda la stessa dose per tutti i lattanti europei.",
-        "In presenza di fattori di rischio il pediatra può indicare dosi diverse."
+        "Il consensus SIP indica che, in presenza di fattori di rischio di carenza, la dose può essere più alta (fino a 1000 UI al giorno)."
       ],
       "tips": [
-        "Dai le gocce ogni giorno alla stessa ora, ad esempio durante una poppata o un pasto.",
-        "Usa sempre il prodotto e la dose indicati dal tuo pediatra.",
-        "Non esporre il neonato al sole diretto per \"fare vitamina D\": la pelle è delicata e serve la protezione."
+        "Il consensus SIP raccomanda, nel primo anno, la somministrazione giornaliera della vitamina D.",
+        {
+          "t": "Il consensus SIP riporta l'indicazione dell'AAP: sotto i 6 mesi i lattanti vanno tenuti lontani dalla luce solare diretta, con indumenti protettivi e cappellino.",
+          "from": 0,
+          "to": 6
+        }
       ]
     },
     "ru": {
@@ -586,12 +556,15 @@
       "research": [
         "Консенсус Итальянского общества педиатрии (Saggese, 2018): 400 МЕ в день с рождения до 12 месяцев — и при грудном, и при искусственном вскармливании.",
         "ESPGHAN (2013) рекомендует ту же дозу всем европейским младенцам.",
-        "При наличии факторов риска педиатр может назначить другую дозу."
+        "Консенсус SIP указывает, что при наличии факторов риска дефицита доза может быть выше (до 1000 МЕ в день)."
       ],
       "tips": [
-        "Давайте капли каждый день в одно и то же время, например во время кормления.",
-        "Используйте препарат и дозу, назначенные педиатром.",
-        "Не держите новорождённого на прямом солнце «ради витамина D»: кожа нежная и нуждается в защите."
+        "Консенсус SIP рекомендует в течение первого года ежедневный приём витамина D.",
+        {
+          "t": "Консенсус SIP приводит рекомендацию AAP: детей до 6 месяцев следует держать подальше от прямых солнечных лучей, в защитной одежде и в шапочке.",
+          "from": 0,
+          "to": 6
+        }
       ]
     },
     "en": {
@@ -609,12 +582,15 @@
       "research": [
         "The consensus of the Italian Society of Pediatrics (Saggese 2018) indicates 400 IU a day from birth to 12 months, for both breastfed and formula-fed babies.",
         "ESPGHAN (2013) recommends the same dose for all European infants.",
-        "When risk factors are present, the pediatrician may indicate different doses."
+        "The SIP consensus indicates that, when risk factors for deficiency are present, the dose may be higher (up to 1000 IU a day)."
       ],
       "tips": [
-        "Give the drops every day at the same time, for example during a feed or a meal.",
-        "Always use the product and dose your pediatrician has indicated.",
-        "Do not expose your newborn to direct sun to \"make vitamin D\": the skin is delicate and needs protection."
+        "The SIP consensus recommends giving vitamin D daily in the first year.",
+        {
+          "t": "The SIP consensus reports the AAP indication: under 6 months, infants should be kept out of direct sunlight, with protective clothing and a hat.",
+          "from": 0,
+          "to": 6
+        }
       ]
     }
   },
@@ -637,8 +613,8 @@
       "F6",
       "F7",
       "F10",
-      "F10b",
-      "F15"
+      "F15",
+      "SF7"
     ],
     "it": {
       "title": "Cibi sì e cibi no: 6–12 mesi",
@@ -658,50 +634,43 @@
         "ESPGHAN (2017): niente sale né zucchero aggiunti; succhi di frutta e bevande zuccherate vanno evitati."
       ],
       "tips": [
-        "Il latte (materno o formula) resta l'alimento principale per buona parte del primo anno.",
-        "Proponi più volte anche i cibi rifiutati: il gusto si costruisce con l'esposizione."
+        "Un sapore nuovo può dover essere offerto 8–10 volte prima di essere accettato (ESPGHAN 2017)."
       ],
       "guide": [
         {
-          "t": "Carne, pesce, uova ben cotte, legumi",
+          "t": "Carne, pesce o uova ogni giorno; legumi spesso",
           "v": "si",
-          "why": "Danno ferro e proteine proprio quando le riserve di ferro del bambino calano, verso i 6 mesi.",
+          "why": "L'OMS (2023) li raccomanda.",
           "src": "A9"
         },
         {
           "t": "Verdura e frutta ogni giorno, anche dal gusto amaro",
           "v": "si",
-          "why": "L'OMS le raccomanda quotidianamente; assaggi ripetuti aiutano ad accettarle.",
-          "src": "A9"
+          "why": "ESPGHAN (2017) indica di offrire sapori diversi, comprese le verdure dal gusto amaro, e di riproporli più volte.",
+          "src": "A10"
         },
         {
-          "t": "Uovo ben cotto e arachidi in crema liscia o farina",
+          "t": "Uovo ben cotto; arachidi in forma adatta all'età",
           "v": "si",
-          "why": "Introdurli presto e regolarmente può ridurre il rischio di allergia, secondo le linee guida EAACI.",
+          "why": "L'EAACI (2021) suggerisce di introdurli con lo svezzamento, le arachidi dove l'allergia è frequente.",
           "src": "A13"
-        },
-        {
-          "t": "Acqua, nel bicchiere o nella tazza",
-          "v": "si",
-          "why": "È la bevanda giusta oltre al latte; succhi e bibite non servono.",
-          "src": "F1"
         },
         {
           "t": "Spinaci, bietole e altre verdure a foglia",
           "v": "limita",
-          "why": "Possono contenere molti nitrati: porzioni moderate, in frigo subito dopo la cottura, niente spinaci durante una gastroenterite.",
+          "why": "L'EFSA indica rischi con grandi quantità di spinaci, con verdure cotte lasciate a lungo a temperatura ambiente e nei bimbi con infezioni intestinali batteriche.",
           "src": "F15"
         },
         {
-          "t": "Pesci grandi predatori (pesce spada, squalo, luccio) e tonno",
+          "t": "Pesce spada, luccio, tonno e nasello",
           "v": "limita",
-          "why": "Accumulano mercurio. L'EFSA consiglia di limitare queste specie; gli altri pesci vanno benissimo.",
+          "why": "L'EFSA consiglia di limitare le specie ricche di metilmercurio, come pesce spada, luccio, tonno e nasello.",
           "src": "F5"
         },
         {
-          "t": "Miele, anche nei biscotti o sul ciuccio",
+          "t": "Miele e prodotti fatti con il miele, compresi i ciucci al miele",
           "v": "no",
-          "why": "Può contenere spore del botulino, pericolose sotto i 12 mesi.",
+          "why": "Può contenere i batteri che causano il botulismo: non va dato sotto 1 anno (CDC).",
           "src": "A17",
           "from": 0,
           "to": 12,
@@ -710,13 +679,13 @@
         {
           "t": "Sale e zucchero aggiunti",
           "v": "no",
-          "why": "I reni sono immaturi e il gusto si abitua al dolce e al salato: ESPGHAN li sconsiglia nel primo anno.",
+          "why": "ESPGHAN (2017): non aggiungere sale né zucchero ai cibi complementari.",
           "src": "A10"
         },
         {
           "t": "Succhi di frutta e bevande zuccherate",
           "v": "no",
-          "why": "Zuccheri senza fibre e rischio di carie; l'AAP sconsiglia il succo prima dei 12 mesi.",
+          "why": "L'AAP sconsiglia il succo prima dei 12 mesi; il consumo eccessivo è associato a carie.",
           "src": "F1",
           "from": 0,
           "to": 12,
@@ -732,16 +701,16 @@
           "strict": true
         },
         {
-          "t": "Bevande vegetali (riso, mandorla, avena…) al posto del latte",
+          "t": "Bevande di riso",
           "v": "no",
-          "why": "Non sono adatte: quelle di riso contengono arsenico; sotto l'anno solo latte materno o formula.",
+          "why": "ESPGHAN: per l'arsenico non vanno date a lattanti e bambini piccoli.",
           "src": "F4"
         },
         {
-          "t": "Uova, carne e pesce crudi o poco cotti; latte crudo e formaggi a latte crudo",
+          "t": "Latte crudo",
           "v": "no",
-          "why": "Rischio di Salmonella, Listeria ed E. coli, che nei bimbi sotto i 5 anni può causare gravi complicazioni ai reni (sindrome emolitico-uremica, SEU).",
-          "src": "F6",
+          "why": "L'ISS indica i bambini sotto i cinque anni come la categoria più vulnerabile alle infezioni da E. coli STEC, che possono arrivare alla sindrome emolitico-uremica, e per loro sconsiglia assolutamente il latte crudo e i prodotti a base di latte non pastorizzato i cui processi produttivi non ne garantiscano la sicurezza.",
+          "src": "SF7",
           "from": 0,
           "to": 60,
           "strict": true
@@ -754,12 +723,6 @@
           "from": 0,
           "to": 60,
           "strict": true
-        },
-        {
-          "t": "Tè, tisane e caffè",
-          "v": "no",
-          "why": "Riducono l'assorbimento del ferro (il tè nero fino all'80–90%) e contengono caffeina.",
-          "src": "F10b"
         }
       ]
     },
@@ -781,50 +744,43 @@
         "ESPGHAN (2017): без добавленной соли и сахара; соков и сладких напитков следует избегать."
       ],
       "tips": [
-        "Молоко (грудное или смесь) остаётся основной едой большую часть первого года.",
-        "Снова предлагайте продукты, от которых ребёнок отказался: вкус формируется со временем."
+        "Новый вкус, возможно, придётся предложить 8–10 раз, прежде чем его примут (ESPGHAN, 2017)."
       ],
       "guide": [
         {
-          "t": "Мясо, рыба, хорошо проваренные яйца, бобовые",
+          "t": "Мясо, рыба или яйца каждый день; бобовые часто",
           "v": "si",
-          "why": "Дают железо и белок как раз тогда, когда запасы железа к 6 месяцам снижаются.",
+          "why": "ВОЗ (2023) рекомендует их.",
           "src": "A9"
         },
         {
-          "t": "Овощи и фрукты каждый день, в том числе горьковатые",
+          "t": "Овощи и фрукты каждый день, в том числе с горьким вкусом",
           "v": "si",
-          "why": "ВОЗ рекомендует их ежедневно; повторные пробы помогают их принять.",
-          "src": "A9"
+          "why": "ESPGHAN (2017) советует предлагать разные вкусы, включая горькие овощи, и предлагать их повторно.",
+          "src": "A10"
         },
         {
-          "t": "Хорошо проваренное яйцо и арахис в виде гладкой пасты или муки",
+          "t": "Хорошо проваренное яйцо; арахис в форме, подходящей по возрасту",
           "v": "si",
-          "why": "Раннее и регулярное введение может снизить риск аллергии (рекомендации EAACI).",
+          "why": "EAACI (2021) предлагает вводить их с началом прикорма, арахис — там, где аллергия распространена.",
           "src": "A13"
-        },
-        {
-          "t": "Вода из стаканчика или чашки",
-          "v": "si",
-          "why": "Правильный напиток помимо молока; соки и газировка не нужны.",
-          "src": "F1"
         },
         {
           "t": "Шпинат, мангольд и другая листовая зелень",
           "v": "limita",
-          "why": "Могут содержать много нитратов: умеренные порции, сразу в холодильник после варки, не давать шпинат при кишечной инфекции.",
+          "why": "EFSA указывает на риски при больших количествах шпината, при варёных овощах, долго остававшихся при комнатной температуре, и у детей с бактериальными кишечными инфекциями.",
           "src": "F15"
         },
         {
-          "t": "Крупные хищные рыбы (меч-рыба, акула, щука) и тунец",
+          "t": "Меч-рыба, щука, тунец и мерлуза",
           "v": "limita",
-          "why": "Накапливают ртуть. EFSA советует ограничивать эти виды; другая рыба подходит отлично.",
+          "why": "EFSA советует ограничивать виды, богатые метилртутью, такие как меч-рыба, щука, тунец и мерлуза.",
           "src": "F5"
         },
         {
-          "t": "Мёд, в том числе в печенье или на пустышке",
+          "t": "Мёд и продукты с мёдом, включая пустышки с мёдом",
           "v": "no",
-          "why": "Может содержать споры ботулизма, опасные до 12 месяцев.",
+          "why": "Может содержать бактерии, вызывающие ботулизм: не давайте его детям до 1 года (CDC).",
           "src": "A17",
           "from": 0,
           "to": 12,
@@ -833,13 +789,13 @@
         {
           "t": "Добавленные соль и сахар",
           "v": "no",
-          "why": "Почки незрелые, а вкус привыкает к сладкому и солёному: ESPGHAN не рекомендует их на первом году.",
+          "why": "ESPGHAN (2017): не добавлять соль и сахар в продукты прикорма.",
           "src": "A10"
         },
         {
           "t": "Фруктовые соки и сладкие напитки",
           "v": "no",
-          "why": "Сахар без клетчатки и риск кариеса; AAP не рекомендует сок до 12 месяцев.",
+          "why": "AAP не рекомендует сок до 12 месяцев; чрезмерное потребление связано с кариесом.",
           "src": "F1",
           "from": 0,
           "to": 12,
@@ -855,34 +811,28 @@
           "strict": true
         },
         {
-          "t": "Растительные напитки (рисовый, миндальный, овсяный…) вместо молока",
+          "t": "Рисовые напитки",
           "v": "no",
-          "why": "Не подходят: рисовые содержат мышьяк; до года — только грудное молоко или смесь.",
+          "why": "ESPGHAN: из-за мышьяка их не следует давать младенцам и маленьким детям.",
           "src": "F4"
         },
         {
-          "t": "Сырые или недоваренные яйца, мясо и рыба; сырое молоко и сыры из него",
+          "t": "Сырое молоко",
           "v": "no",
-          "why": "Риск сальмонеллы, листерии и кишечной палочки, которая у детей до 5 лет может вызвать тяжёлые осложнения на почки (гемолитико-уремический синдром, ГУС).",
-          "src": "F6",
+          "why": "ISS указывает, что дети младше пяти лет — самая уязвимая категория при инфекциях E. coli STEC, вплоть до гемолитико-уремического синдрома, и категорически не рекомендует им сырое молоко и продукты из непастеризованного молока, производство которых не гарантирует их безопасность.",
+          "src": "SF7",
           "from": 0,
           "to": 60,
           "strict": true
         },
         {
-          "t": "Цельные орехи, целый виноград и черри, твёрдые кусочки",
+          "t": "Цельные орехи, целый виноград и помидоры черри, твёрдые кусочки",
           "v": "no",
           "why": "Риск удушья: резать вдоль на четыре части, разминать или измельчать.",
           "src": "A16",
           "from": 0,
           "to": 60,
           "strict": true
-        },
-        {
-          "t": "Чай, травяные чаи и кофе",
-          "v": "no",
-          "why": "Снижают усвоение железа (чёрный чай — до 80–90%) и содержат кофеин.",
-          "src": "F10b"
         }
       ]
     },
@@ -904,50 +854,43 @@
         "ESPGHAN (2017): no added salt or sugar; fruit juices and sugary drinks should be avoided."
       ],
       "tips": [
-        "Milk (breast milk or formula) remains the main food for much of the first year.",
-        "Offer rejected foods again several times: taste is built through exposure."
+        "A new flavor may need to be offered 8–10 times before it is accepted (ESPGHAN 2017)."
       ],
       "guide": [
         {
-          "t": "Meat, fish, well-cooked eggs, legumes",
+          "t": "Meat, fish or eggs every day; legumes often",
           "v": "si",
-          "why": "They provide iron and protein just when a baby's iron stores run down, around 6 months.",
+          "why": "The WHO (2023) recommends them.",
           "src": "A9"
         },
         {
           "t": "Vegetables and fruit every day, including bitter-tasting ones",
           "v": "si",
-          "why": "The WHO recommends them daily; repeated tastes help acceptance.",
-          "src": "A9"
+          "why": "ESPGHAN (2017) advises offering a variety of flavors, including bitter vegetables, and offering them repeatedly.",
+          "src": "A10"
         },
         {
-          "t": "Well-cooked egg and peanuts as smooth spread or flour",
+          "t": "Well-cooked egg; peanuts in an age-appropriate form",
           "v": "si",
-          "why": "Introducing them early and regularly may reduce the risk of allergy, according to the EAACI guidelines.",
+          "why": "The EAACI (2021) suggests introducing them when starting solids, peanuts where allergy is common.",
           "src": "A13"
-        },
-        {
-          "t": "Water, in a cup or glass",
-          "v": "si",
-          "why": "It is the right drink besides milk; juices and soft drinks are not needed.",
-          "src": "F1"
         },
         {
           "t": "Spinach, chard and other leafy greens",
           "v": "limita",
-          "why": "They can contain a lot of nitrates: moderate portions, refrigerate right after cooking, no spinach during a stomach bug.",
+          "why": "EFSA points to risks with large amounts of spinach, with cooked vegetables left for a long time at room temperature, and in children with bacterial intestinal infections.",
           "src": "F15"
         },
         {
-          "t": "Large predatory fish (swordfish, shark, pike) and tuna",
+          "t": "Swordfish, pike, tuna and hake",
           "v": "limita",
-          "why": "They accumulate mercury. EFSA advises limiting these species; other fish are perfectly fine.",
+          "why": "EFSA advises limiting species high in methylmercury, such as swordfish, pike, tuna and hake.",
           "src": "F5"
         },
         {
-          "t": "Honey, even in cookies or on a pacifier",
+          "t": "Honey and products made with honey, including honey pacifiers",
           "v": "no",
-          "why": "It may contain botulism spores, which are dangerous under 12 months.",
+          "why": "It can contain the bacteria that cause botulism: do not give it under 1 year (CDC).",
           "src": "A17",
           "from": 0,
           "to": 12,
@@ -956,13 +899,13 @@
         {
           "t": "Added salt and sugar",
           "v": "no",
-          "why": "The kidneys are immature and taste gets used to sweet and salty: ESPGHAN advises against them in the first year.",
+          "why": "ESPGHAN (2017): do not add salt or sugar to complementary foods.",
           "src": "A10"
         },
         {
           "t": "Fruit juices and sugary drinks",
           "v": "no",
-          "why": "Sugars without fiber and a risk of cavities; the AAP advises against juice before 12 months.",
+          "why": "The AAP advises against juice before 12 months; excessive consumption is associated with cavities.",
           "src": "F1",
           "from": 0,
           "to": 12,
@@ -978,16 +921,16 @@
           "strict": true
         },
         {
-          "t": "Plant-based drinks (rice, almond, oat…) instead of milk",
+          "t": "Rice drinks",
           "v": "no",
-          "why": "They are not suitable: rice drinks contain arsenic; under 1 year, only breast milk or formula.",
+          "why": "ESPGHAN: because of arsenic, they should not be given to infants and young children.",
           "src": "F4"
         },
         {
-          "t": "Raw or undercooked eggs, meat and fish; raw milk and raw-milk cheeses",
+          "t": "Raw milk",
           "v": "no",
-          "why": "Risk of Salmonella, Listeria and E. coli, which in children under 5 years can cause serious kidney complications (hemolytic uremic syndrome, HUS).",
-          "src": "F6",
+          "why": "ISS (the Italian National Institute of Health) identifies children under five as the most vulnerable group for STEC E. coli infections, which can lead to hemolytic uremic syndrome, and strongly advises against giving them raw milk and products made from unpasteurized milk whose production process does not guarantee their safety.",
+          "src": "SF7",
           "from": 0,
           "to": 60,
           "strict": true
@@ -1000,12 +943,6 @@
           "from": 0,
           "to": 60,
           "strict": true
-        },
-        {
-          "t": "Tea, herbal teas and coffee",
-          "v": "no",
-          "why": "They reduce iron absorption (black tea by up to 80–90%) and contain caffeine.",
-          "src": "F10b"
         }
       ]
     }
@@ -1030,11 +967,12 @@
       "F10",
       "F13",
       "F13b",
-      "F14"
+      "F14",
+      "SF7"
     ],
     "it": {
       "title": "Cibi sì e cibi no: 1–3 anni",
-      "summary": "Dal primo compleanno si mangia quasi come la famiglia, con qualche attenzione in più su sale, zuccheri, bevande e sicurezza.",
+      "summary": "Cosa offrire, limitare ed evitare tra 1 e 3 anni, con le fonti.",
       "keywords": [
         "cosa può mangiare",
         "cibi consigliati",
@@ -1051,8 +989,7 @@
         "ESPGHAN (2017): gli zuccheri liberi dovrebbero essere meno del 5% delle calorie dai 2 anni, e ancora meno sotto i 2."
       ],
       "tips": [
-        "Porta in tavola gli stessi cibi della famiglia, preparati con poco sale.",
-        "Frutta intera al posto di succhi e merendine."
+        "L'AAP incoraggia la frutta intera al posto del succo."
       ],
       "guide": [
         {
@@ -1062,15 +999,15 @@
           "src": "F14"
         },
         {
-          "t": "Latte vaccino intero e yogurt bianco",
+          "t": "Latte animale",
           "v": "si",
           "why": "L'OMS indica il latte animale dopo i 12 mesi; i latti di crescita non servono.",
           "src": "A9"
         },
         {
-          "t": "Pesce, 1–4 porzioni a settimana",
+          "t": "Pesce, scegliendo specie a basso contenuto di metilmercurio",
           "v": "si",
-          "why": "L'EFSA lega i benefici del pesce a 1–4 porzioni a settimana, scegliendo soprattutto specie povere di mercurio.",
+          "why": "L'EFSA indica di ottenere i benefici del pesce aumentando il consumo di specie a basso contenuto di metilmercurio.",
           "src": "F5"
         },
         {
@@ -1086,19 +1023,19 @@
           "src": "F1"
         },
         {
-          "t": "Sale e cibi molto salati (formaggi stagionati, dadi, snack)",
+          "t": "Sale e cibi molto salati",
           "v": "limita",
-          "why": "Per 1–3 anni l'EFSA indica circa 1,1 g di sodio al giorno (circa 2,8 g di sale) da tutti i cibi: il sale aggiunto serve poco.",
+          "why": "Per 1–3 anni l'EFSA indica circa 1,1 g di sodio al giorno (circa 2,8 g di sale) da tutti i cibi.",
           "src": "F8"
         },
         {
           "t": "Salumi, würstel e carni lavorate",
           "v": "limita",
-          "why": "Molto sale e nitriti; la IARC classifica la carne lavorata come cancerogena per l'uomo.",
+          "why": "La IARC classifica la carne lavorata come cancerogena per l'uomo (gruppo 1).",
           "src": "F13"
         },
         {
-          "t": "Dolci, biscotti, merendine e cereali zuccherati",
+          "t": "Dolci e cereali zuccherati",
           "v": "limita",
           "why": "ESPGHAN: zuccheri liberi sotto il 5% delle calorie, e ancora meno prima dei 2 anni.",
           "src": "F9"
@@ -1106,19 +1043,19 @@
         {
           "t": "Pesci grandi predatori e tonno",
           "v": "limita",
-          "why": "Accumulano mercurio: meglio limitarli e variare con altri pesci.",
+          "why": "L'EFSA consiglia di limitare le specie ricche di metilmercurio (pesce spada, luccio, tonno, nasello).",
           "src": "F5"
         },
         {
-          "t": "Bibite zuccherate, tè freddo, succhi con zucchero",
+          "t": "Bibite e succhi zuccherati",
           "v": "no",
-          "why": "Zuccheri liquidi senza sazietà: vanno sostituiti con acqua o latte.",
+          "why": "ESPGHAN: gli zuccheri liberi in forma liquida vanno sostituiti con acqua o bevande a base di latte non zuccherate.",
           "src": "F9"
         },
         {
           "t": "Caffè, bevande con caffeina ed energy drink",
-          "v": "no",
-          "why": "Per i bambini piccoli l'EFSA non ha fissato un livello sicuro di caffeina.",
+          "v": "limita",
+          "why": "L'EFSA (2015) propone per bambini e adolescenti un livello di sicurezza di 3 mg di caffeina per kg di peso al giorno; per i bambini di 1–3 anni riporta solo dati di consumo.",
           "src": "F10"
         },
         {
@@ -1130,14 +1067,14 @@
         {
           "t": "Bevande vegetali al posto del latte (mandorla, avena, cocco…)",
           "v": "no",
-          "why": "Poche proteine e nutrienti: non sono un sostituto adatto. Se serve un'alternativa, chiedi al pediatra (la soia arricchita è la più indicata).",
+          "why": "Poche proteine e nutrienti: non sono un sostituto adatto.",
           "src": "F7"
         },
         {
-          "t": "Latte crudo, formaggi a latte crudo, uova o carne poco cotte",
+          "t": "Latte crudo",
           "v": "no",
-          "why": "Rischio di infezioni gravi; l'ISS sconsiglia il latte crudo sotto i 5 anni.",
-          "src": "F6",
+          "why": "L'ISS indica i bambini sotto i cinque anni come la categoria più vulnerabile alle infezioni da E. coli STEC, che possono arrivare alla sindrome emolitico-uremica, e per loro sconsiglia assolutamente il latte crudo e i prodotti a base di latte non pastorizzato i cui processi produttivi non ne garantiscano la sicurezza.",
+          "src": "SF7",
           "from": 0,
           "to": 60,
           "strict": true
@@ -1155,7 +1092,7 @@
     },
     "ru": {
       "title": "Можно и нельзя: 1–3 года",
-      "summary": "С первого дня рождения ребёнок ест почти как семья, но с вниманием к соли, сахару, напиткам и безопасности.",
+      "summary": "Что предлагать, ограничивать и чего избегать в возрасте от 1 до 3 лет, со ссылками на источники.",
       "keywords": [
         "что можно есть",
         "рекомендуемые продукты",
@@ -1172,8 +1109,7 @@
         "ESPGHAN (2017): свободные сахара — меньше 5% калорий с 2 лет и ещё меньше до 2 лет."
       ],
       "tips": [
-        "Давайте те же блюда, что ест семья, с небольшим количеством соли.",
-        "Цельные фрукты вместо соков и сладких перекусов."
+        "AAP поощряет цельные фрукты вместо сока."
       ],
       "guide": [
         {
@@ -1183,21 +1119,21 @@
           "src": "F14"
         },
         {
-          "t": "Цельное коровье молоко и натуральный йогурт",
+          "t": "Животное молоко",
           "v": "si",
-          "why": "ВОЗ рекомендует животное молоко после 12 месяцев; «детские молочки» не нужны.",
+          "why": "ВОЗ указывает животное молоко после 12 месяцев; «детские молочки» не нужны.",
           "src": "A9"
         },
         {
-          "t": "Рыба 1–4 раза в неделю",
+          "t": "Рыба — виды с низким содержанием метилртути",
           "v": "si",
-          "why": "EFSA связывает пользу рыбы с 1–4 порциями в неделю, преимущественно видов с низким содержанием ртути.",
+          "why": "EFSA советует получать пользу от рыбы, увеличивая потребление видов с низким содержанием метилртути.",
           "src": "F5"
         },
         {
-          "t": "Вода как основной напиток",
+          "t": "Вода как обычный напиток",
           "v": "si",
-          "why": "Основной напиток по рекомендациям CREA.",
+          "why": "Это основной напиток по рекомендациям CREA.",
           "src": "F14"
         },
         {
@@ -1207,19 +1143,19 @@
           "src": "F1"
         },
         {
-          "t": "Соль и очень солёное (выдержанные сыры, бульонные кубики, снеки)",
+          "t": "Соль и очень солёные продукты",
           "v": "limita",
-          "why": "Для 1–3 лет EFSA указывает около 1,1 г натрия в день (около 2,8 г соли) из всех продуктов: добавленная соль почти не нужна.",
+          "why": "Для 1–3 лет EFSA указывает около 1,1 г натрия в день (около 2,8 г соли) из всех продуктов.",
           "src": "F8"
         },
         {
-          "t": "Колбасы, сосиски и мясные полуфабрикаты",
+          "t": "Колбасные изделия, сосиски и переработанное мясо",
           "v": "limita",
-          "why": "Много соли и нитритов; МАИР относит переработанное мясо к канцерогенам для человека.",
+          "why": "МАИР классифицирует переработанное мясо как канцероген для человека (группа 1).",
           "src": "F13"
         },
         {
-          "t": "Сладости, печенье, кексы и сладкие хлопья",
+          "t": "Сладости и сладкие хлопья",
           "v": "limita",
           "why": "ESPGHAN: свободных сахаров меньше 5% калорий, а до 2 лет ещё меньше.",
           "src": "F9"
@@ -1227,19 +1163,19 @@
         {
           "t": "Крупные хищные рыбы и тунец",
           "v": "limita",
-          "why": "Накапливают ртуть: лучше ограничивать и чередовать с другой рыбой.",
+          "why": "EFSA советует ограничивать виды, богатые метилртутью (меч-рыба, щука, тунец, мерлуза).",
           "src": "F5"
         },
         {
-          "t": "Сладкие газировки, холодный чай, соки с сахаром",
+          "t": "Сладкие напитки и соки с сахаром",
           "v": "no",
-          "why": "Жидкий сахар без сытости: заменяйте водой или молоком.",
+          "why": "ESPGHAN: свободные сахара в жидком виде следует заменять водой или несладкими молочными напитками.",
           "src": "F9"
         },
         {
           "t": "Кофе, напитки с кофеином и энергетики",
-          "v": "no",
-          "why": "Для маленьких детей EFSA не установила безопасный уровень кофеина.",
+          "v": "limita",
+          "why": "EFSA (2015) предлагает для детей и подростков уровень безопасности 3 мг кофеина на кг массы тела в сутки; для детей 1–3 лет приводит только данные о потреблении.",
           "src": "F10"
         },
         {
@@ -1251,14 +1187,14 @@
         {
           "t": "Растительные напитки вместо молока (миндальный, овсяный, кокосовый…)",
           "v": "no",
-          "why": "Мало белка и питательных веществ: неподходящая замена. Если нужна альтернатива, спросите педиатра (лучше всего обогащённый соевый).",
+          "why": "Мало белка и питательных веществ: не подходят в качестве замены.",
           "src": "F7"
         },
         {
-          "t": "Сырое молоко, сыры из сырого молока, недоваренные яйца или мясо",
+          "t": "Сырое молоко",
           "v": "no",
-          "why": "Риск тяжёлых инфекций; ISS не рекомендует сырое молоко до 5 лет.",
-          "src": "F6",
+          "why": "ISS указывает, что дети младше пяти лет — самая уязвимая категория при инфекциях E. coli STEC, вплоть до гемолитико-уремического синдрома, и категорически не рекомендует им сырое молоко и продукты из непастеризованного молока, производство которых не гарантирует их безопасность.",
+          "src": "SF7",
           "from": 0,
           "to": 60,
           "strict": true
@@ -1276,7 +1212,7 @@
     },
     "en": {
       "title": "Foods to offer and foods to avoid: 1–3 years",
-      "summary": "From the first birthday your child eats almost like the family, with a bit more care around salt, sugars, drinks and safety.",
+      "summary": "What to offer, limit and avoid between 1 and 3 years, with the sources.",
       "keywords": [
         "what can they eat",
         "recommended foods",
@@ -1293,8 +1229,7 @@
         "ESPGHAN (2017): free sugars should be less than 5% of calories from age 2, and even less under 2."
       ],
       "tips": [
-        "Bring the same foods as the family to the table, prepared with little salt.",
-        "Whole fruit instead of juices and packaged snacks."
+        "The AAP encourages whole fruit instead of juice."
       ],
       "guide": [
         {
@@ -1304,15 +1239,15 @@
           "src": "F14"
         },
         {
-          "t": "Whole cow's milk and plain yogurt",
+          "t": "Animal milk",
           "v": "si",
           "why": "The WHO indicates animal milk after 12 months; growing-up milks are not needed.",
           "src": "A9"
         },
         {
-          "t": "Fish, 1–4 servings a week",
+          "t": "Fish, choosing species low in methylmercury",
           "v": "si",
-          "why": "EFSA links the benefits of fish to 1–4 servings a week, choosing mainly low-mercury species.",
+          "why": "EFSA advises getting the benefits of fish by eating more species low in methylmercury.",
           "src": "F5"
         },
         {
@@ -1328,19 +1263,19 @@
           "src": "F1"
         },
         {
-          "t": "Salt and very salty foods (aged cheeses, bouillon cubes, snacks)",
+          "t": "Salt and very salty foods",
           "v": "limita",
-          "why": "For ages 1–3 EFSA indicates about 1.1 g of sodium a day (about 2.8 g of salt) from all foods: added salt is hardly needed.",
+          "why": "For ages 1–3 EFSA indicates about 1.1 g of sodium a day (about 2.8 g of salt) from all foods.",
           "src": "F8"
         },
         {
           "t": "Cold cuts, hot dogs and processed meats",
           "v": "limita",
-          "why": "A lot of salt and nitrites; IARC classifies processed meat as carcinogenic to humans.",
+          "why": "IARC classifies processed meat as carcinogenic to humans (group 1).",
           "src": "F13"
         },
         {
-          "t": "Sweets, cookies, packaged snacks and sugary cereals",
+          "t": "Sweets and sugary cereals",
           "v": "limita",
           "why": "ESPGHAN: free sugars under 5% of calories, and even less before age 2.",
           "src": "F9"
@@ -1348,19 +1283,19 @@
         {
           "t": "Large predatory fish and tuna",
           "v": "limita",
-          "why": "They accumulate mercury: better to limit them and vary with other fish.",
+          "why": "EFSA advises limiting species high in methylmercury (swordfish, pike, tuna, hake).",
           "src": "F5"
         },
         {
-          "t": "Sugary drinks, iced tea, juices with sugar",
+          "t": "Sugary drinks and sweetened juices",
           "v": "no",
-          "why": "Liquid sugars that do not fill you up: replace them with water or milk.",
+          "why": "ESPGHAN: free sugars in liquid form should be replaced by water or unsweetened milk drinks.",
           "src": "F9"
         },
         {
           "t": "Coffee, caffeinated drinks and energy drinks",
-          "v": "no",
-          "why": "For young children EFSA has not set a safe level of caffeine.",
+          "v": "limita",
+          "why": "EFSA (2015) proposes a safety level of 3 mg of caffeine per kg of body weight a day for children and adolescents; for children aged 1–3 it reports intake data only.",
           "src": "F10"
         },
         {
@@ -1372,14 +1307,14 @@
         {
           "t": "Plant-based drinks instead of milk (almond, oat, coconut…)",
           "v": "no",
-          "why": "Little protein and few nutrients: they are not a suitable substitute. If an alternative is needed, ask the pediatrician (fortified soy is the most suitable).",
+          "why": "Little protein and few nutrients: they are not a suitable substitute.",
           "src": "F7"
         },
         {
-          "t": "Raw milk, raw-milk cheeses, undercooked eggs or meat",
+          "t": "Raw milk",
           "v": "no",
-          "why": "Risk of serious infections; Italy's National Institute of Health (ISS) advises against raw milk under 5 years.",
-          "src": "F6",
+          "why": "ISS (the Italian National Institute of Health) identifies children under five as the most vulnerable group for STEC E. coli infections, which can lead to hemolytic uremic syndrome, and strongly advises against giving them raw milk and products made from unpasteurized milk whose production process does not guarantee their safety.",
+          "src": "SF7",
           "from": 0,
           "to": 60,
           "strict": true
@@ -1412,11 +1347,12 @@
       "F9",
       "F10",
       "F13",
-      "A16"
+      "A16",
+      "SF7"
     ],
     "it": {
       "title": "Cibi sì e cibi no: 3–6 anni",
-      "summary": "In età prescolare la base è la stessa dieta sana della famiglia; attenzione a bevande zuccherate, sale e cibi a rischio di soffocamento.",
+      "summary": "Cosa offrire, limitare ed evitare tra 3 e 6 anni, con le fonti.",
       "keywords": [
         "cosa può mangiare",
         "cibi consigliati",
@@ -1433,8 +1369,7 @@
         "OMS e ESPGHAN: zuccheri liberi il più bassi possibile, idealmente sotto il 5% delle calorie."
       ],
       "tips": [
-        "Coinvolgilo nella spesa e in cucina: assaggia più volentieri ciò che ha preparato.",
-        "Merende semplici: frutta, yogurt bianco, pane, verdure da sgranocchiare."
+        "Le linee guida CREA (2018) consigliano per tutti più frutta, verdura, legumi e cereali integrali e acqua in abbondanza."
       ],
       "guide": [
         {
@@ -1446,13 +1381,13 @@
         {
           "t": "Acqua",
           "v": "si",
-          "why": "La bevanda di tutti i giorni, anche a scuola e durante il gioco.",
+          "why": "L'acqua è la bevanda di riferimento delle linee guida CREA.",
           "src": "F14"
         },
         {
-          "t": "Pesce 1–4 volte a settimana, variando le specie",
+          "t": "Pesce, scegliendo specie a basso contenuto di metilmercurio",
           "v": "si",
-          "why": "Benefici per la crescita con un consumo regolare (EFSA).",
+          "why": "L'EFSA indica di ottenere i benefici del pesce aumentando il consumo di specie a basso contenuto di metilmercurio.",
           "src": "F5"
         },
         {
@@ -1462,13 +1397,13 @@
           "src": "F1"
         },
         {
-          "t": "Sale, snack salati e patatine",
+          "t": "Sale e cibi molto salati",
           "v": "limita",
           "why": "A 4–6 anni l'EFSA indica circa 1,3 g di sodio al giorno (circa 3,3 g di sale) da tutti i cibi.",
           "src": "F8"
         },
         {
-          "t": "Dolci, merendine, gelati, cereali zuccherati",
+          "t": "Dolci e cereali zuccherati",
           "v": "limita",
           "why": "Zuccheri liberi sotto il 5% delle calorie (ESPGHAN): meglio nei pasti che come spuntino continuo.",
           "src": "F9"
@@ -1476,32 +1411,32 @@
         {
           "t": "Salumi, würstel e carni lavorate",
           "v": "limita",
-          "why": "Sale e nitriti; carne lavorata cancerogena secondo la IARC.",
+          "why": "La IARC classifica la carne lavorata come cancerogena per l'uomo (gruppo 1).",
           "src": "F13"
         },
         {
-          "t": "Pesce spada, squalo, tonno",
+          "t": "Pesce spada, luccio, tonno, nasello",
           "v": "limita",
-          "why": "Specie ricche di mercurio: occasionalmente, non ogni settimana.",
+          "why": "L'EFSA consiglia di limitare le specie ricche di metilmercurio.",
           "src": "F5"
         },
         {
           "t": "Bibite zuccherate e succhi con zucchero aggiunto",
           "v": "no",
-          "why": "Zucchero liquido: aumenta il rischio di carie e di eccesso di peso.",
+          "why": "Zucchero liquido: è associato a carie ed eccesso di peso.",
           "src": "F9"
         },
         {
           "t": "Energy drink, caffè e bevande con caffeina",
-          "v": "no",
-          "why": "L'EFSA indica per i bambini un limite di 3 mg di caffeina per kg di peso al giorno: per un bambino piccolo basta poco per superarlo.",
+          "v": "limita",
+          "why": "L'EFSA (2015) propone per bambini e adolescenti un livello di sicurezza di 3 mg di caffeina per kg di peso al giorno.",
           "src": "F10"
         },
         {
-          "t": "Latte crudo e formaggi a latte crudo",
+          "t": "Latte crudo",
           "v": "no",
-          "why": "L'ISS li sconsiglia sotto i 5 anni per il rischio di infezioni gravi che possono danneggiare i reni (sindrome emolitico-uremica, SEU).",
-          "src": "F6",
+          "why": "L'ISS indica i bambini sotto i cinque anni come la categoria più vulnerabile alle infezioni da E. coli STEC, che possono arrivare alla sindrome emolitico-uremica, e per loro sconsiglia assolutamente il latte crudo e i prodotti a base di latte non pastorizzato i cui processi produttivi non ne garantiscano la sicurezza.",
+          "src": "SF7",
           "from": 36,
           "to": 60,
           "strict": true
@@ -1514,21 +1449,12 @@
           "from": 36,
           "to": 60,
           "strict": true
-        },
-        {
-          "t": "Frutta secca intera, seduti e sorvegliati",
-          "v": "si",
-          "why": "Dopo i 5 anni si può introdurre, sempre a tavola, mai mentre corre o gioca.",
-          "src": "A16",
-          "from": 60,
-          "to": 72,
-          "strict": true
         }
       ]
     },
     "ru": {
       "title": "Можно и нельзя: 3–6 лет",
-      "summary": "В дошкольном возрасте основа — то же здоровое питание, что и у семьи; внимание к сладким напиткам, соли и продуктам с риском удушья.",
+      "summary": "Что предлагать, ограничивать и чего избегать в возрасте от 3 до 6 лет, со ссылками на источники.",
       "keywords": [
         "что можно есть",
         "рекомендуемые продукты",
@@ -1545,8 +1471,7 @@
         "ВОЗ и ESPGHAN: свободных сахаров как можно меньше, в идеале меньше 5% калорий."
       ],
       "tips": [
-        "Привлекайте ребёнка к покупкам и готовке: он охотнее пробует то, что приготовил сам.",
-        "Простые перекусы: фрукты, натуральный йогурт, хлеб, овощи «похрустеть»."
+        "Рекомендации CREA (2018) советуют всем больше фруктов, овощей, бобовых и цельных злаков и много воды."
       ],
       "guide": [
         {
@@ -1558,13 +1483,13 @@
         {
           "t": "Вода",
           "v": "si",
-          "why": "Ежедневный напиток — и в саду, и во время игр.",
+          "why": "Вода — основной напиток по рекомендациям CREA.",
           "src": "F14"
         },
         {
-          "t": "Рыба 1–4 раза в неделю, разных видов",
+          "t": "Рыба — виды с низким содержанием метилртути",
           "v": "si",
-          "why": "Польза для роста при регулярном употреблении (EFSA).",
+          "why": "EFSA советует получать пользу от рыбы, увеличивая потребление видов с низким содержанием метилртути.",
           "src": "F5"
         },
         {
@@ -1574,13 +1499,13 @@
           "src": "F1"
         },
         {
-          "t": "Соль, солёные снеки и чипсы",
+          "t": "Соль и очень солёные продукты",
           "v": "limita",
           "why": "В 4–6 лет EFSA указывает около 1,3 г натрия в день (около 3,3 г соли) из всех продуктов.",
           "src": "F8"
         },
         {
-          "t": "Сладости, кексы, мороженое, сладкие хлопья",
+          "t": "Сладости и сладкие хлопья",
           "v": "limita",
           "why": "Свободных сахаров меньше 5% калорий (ESPGHAN): лучше во время еды, а не как постоянный перекус.",
           "src": "F9"
@@ -1588,32 +1513,32 @@
         {
           "t": "Колбасы, сосиски и переработанное мясо",
           "v": "limita",
-          "why": "Соль и нитриты; переработанное мясо — канцероген по МАИР.",
+          "why": "МАИР классифицирует переработанное мясо как канцероген для человека (группа 1).",
           "src": "F13"
         },
         {
-          "t": "Меч-рыба, акула, тунец",
+          "t": "Меч-рыба, щука, тунец, мерлуза",
           "v": "limita",
-          "why": "Виды с большим содержанием ртути: изредка, не каждую неделю.",
+          "why": "EFSA советует ограничивать виды, богатые метилртутью.",
           "src": "F5"
         },
         {
-          "t": "Сладкие газировки и соки с добавленным сахаром",
+          "t": "Сладкие напитки и соки с добавленным сахаром",
           "v": "no",
-          "why": "Жидкий сахар: повышает риск кариеса и лишнего веса.",
+          "why": "Жидкий сахар: связан с кариесом и избыточным весом.",
           "src": "F9"
         },
         {
           "t": "Энергетики, кофе и напитки с кофеином",
-          "v": "no",
-          "why": "EFSA указывает для детей предел 3 мг кофеина на кг веса в день: маленькому ребёнку легко его превысить.",
+          "v": "limita",
+          "why": "EFSA (2015) предлагает для детей и подростков уровень безопасности 3 мг кофеина на кг массы тела в сутки.",
           "src": "F10"
         },
         {
-          "t": "Сырое молоко и сыры из сырого молока",
+          "t": "Сырое молоко",
           "v": "no",
-          "why": "ISS не рекомендует их до 5 лет из-за риска тяжёлых инфекций, которые могут повредить почки (гемолитико-уремический синдром, ГУС).",
-          "src": "F6",
+          "why": "ISS указывает, что дети младше пяти лет — самая уязвимая категория при инфекциях E. coli STEC, вплоть до гемолитико-уремического синдрома, и категорически не рекомендует им сырое молоко и продукты из непастеризованного молока, производство которых не гарантирует их безопасность.",
+          "src": "SF7",
           "from": 36,
           "to": 60,
           "strict": true
@@ -1626,21 +1551,12 @@
           "from": 36,
           "to": 60,
           "strict": true
-        },
-        {
-          "t": "Цельные орехи — сидя и под присмотром",
-          "v": "si",
-          "why": "После 5 лет можно давать, но только за столом, а не на бегу или во время игры.",
-          "src": "A16",
-          "from": 60,
-          "to": 72,
-          "strict": true
         }
       ]
     },
     "en": {
       "title": "Foods to offer and foods to avoid: 3–6 years",
-      "summary": "In the preschool years the basis is the same healthy diet as the family; watch out for sugary drinks, salt and choking-risk foods.",
+      "summary": "What to offer, limit and avoid between 3 and 6 years, with the sources.",
       "keywords": [
         "what can they eat",
         "recommended foods",
@@ -1657,8 +1573,7 @@
         "WHO and ESPGHAN: free sugars as low as possible, ideally under 5% of calories."
       ],
       "tips": [
-        "Involve your child in shopping and cooking: children are more willing to try food they helped prepare.",
-        "Simple snacks: fruit, plain yogurt, bread, crunchy raw vegetables."
+        "The CREA guidelines (2018) recommend, for everyone, more fruit, vegetables, legumes and whole grains, and plenty of water."
       ],
       "guide": [
         {
@@ -1670,13 +1585,13 @@
         {
           "t": "Water",
           "v": "si",
-          "why": "The everyday drink, at school and during play too.",
+          "why": "Water is the reference drink in the CREA guidelines.",
           "src": "F14"
         },
         {
-          "t": "Fish 1–4 times a week, varying the species",
+          "t": "Fish, choosing species low in methylmercury",
           "v": "si",
-          "why": "Benefits for growth with regular consumption (EFSA).",
+          "why": "EFSA advises getting the benefits of fish by eating more species low in methylmercury.",
           "src": "F5"
         },
         {
@@ -1686,13 +1601,13 @@
           "src": "F1"
         },
         {
-          "t": "Salt, salty snacks and chips",
+          "t": "Salt and very salty foods",
           "v": "limita",
           "why": "At ages 4–6 EFSA indicates about 1.3 g of sodium a day (about 3.3 g of salt) from all foods.",
           "src": "F8"
         },
         {
-          "t": "Sweets, packaged snacks, ice cream, sugary cereals",
+          "t": "Sweets and sugary cereals",
           "v": "limita",
           "why": "Free sugars under 5% of calories (ESPGHAN): better with meals than as constant snacking.",
           "src": "F9"
@@ -1700,32 +1615,32 @@
         {
           "t": "Cold cuts, hot dogs and processed meats",
           "v": "limita",
-          "why": "Salt and nitrites; processed meat is carcinogenic according to IARC.",
+          "why": "IARC classifies processed meat as carcinogenic to humans (group 1).",
           "src": "F13"
         },
         {
-          "t": "Swordfish, shark, tuna",
+          "t": "Swordfish, pike, tuna, hake",
           "v": "limita",
-          "why": "Species high in mercury: occasionally, not every week.",
+          "why": "EFSA advises limiting species high in methylmercury.",
           "src": "F5"
         },
         {
           "t": "Sugary drinks and juices with added sugar",
           "v": "no",
-          "why": "Liquid sugar: increases the risk of cavities and excess weight.",
+          "why": "Liquid sugar: it is associated with cavities and excess weight.",
           "src": "F9"
         },
         {
           "t": "Energy drinks, coffee and caffeinated drinks",
-          "v": "no",
-          "why": "For children EFSA indicates a limit of 3 mg of caffeine per kg of body weight a day: for a small child it takes very little to exceed it.",
+          "v": "limita",
+          "why": "EFSA (2015) proposes a safety level of 3 mg of caffeine per kg of body weight a day for children and adolescents.",
           "src": "F10"
         },
         {
-          "t": "Raw milk and raw-milk cheeses",
+          "t": "Raw milk",
           "v": "no",
-          "why": "Italy's National Institute of Health (ISS) advises against them under 5 years because of the risk of serious infections that can damage the kidneys (hemolytic uremic syndrome, HUS).",
-          "src": "F6",
+          "why": "ISS (the Italian National Institute of Health) identifies children under five as the most vulnerable group for STEC E. coli infections, which can lead to hemolytic uremic syndrome, and strongly advises against giving them raw milk and products made from unpasteurized milk whose production process does not guarantee their safety.",
+          "src": "SF7",
           "from": 36,
           "to": 60,
           "strict": true
@@ -1737,15 +1652,6 @@
           "src": "A16",
           "from": 36,
           "to": 60,
-          "strict": true
-        },
-        {
-          "t": "Whole nuts, seated and supervised",
-          "v": "si",
-          "why": "After 5 years they can be introduced, always at the table, never while running or playing.",
-          "src": "A16",
-          "from": 60,
-          "to": 72,
           "strict": true
         }
       ]
@@ -1787,15 +1693,13 @@
       "research": [
         "L'OMS (2015) raccomanda di ridurre gli zuccheri liberi a meno del 10% dell'energia totale (raccomandazione forte); scendere sotto il 5% (circa 25 g, 6 cucchiaini al giorno per un adulto) darebbe ulteriori benefici (raccomandazione condizionata). Gli zuccheri della frutta fresca, della verdura e quelli naturalmente presenti nel latte non sono considerati zuccheri liberi; quelli dei succhi di frutta sì.",
         "L'OMS (2015) riporta che i bambini che consumano molte bevande zuccherate hanno più probabilità di essere in sovrappeso: è un'associazione.",
-        "L'indagine OKkio alla SALUTE dell'ISS (2023), su oltre 46.000 bambini di terza primaria (8–9 anni), descrive sovrappeso 19,0% e obesità 9,8% (di cui obesità grave 2,6%, inclusa); bevande zuccherate o gassate ogni giorno 24,6%; nessuna colazione 10,9%, colazione inadeguata 36,5%; schermi per più di 2 ore al giorno 45,1%. Sono dati descrittivi: non indicano cause.",
+        "L'indagine OKkio alla SALUTE dell'ISS (2023), su oltre 46.000 bambini di terza primaria, descrive sovrappeso 19,0% e obesità 9,8% (di cui obesità grave 2,6%, inclusa); bevande zuccherate o gassate ogni giorno 24,6%; nessuna colazione 10,9%, colazione inadeguata 36,5%; schermi per più di 2 ore al giorno 45,1%. Sono dati descrittivi: non indicano cause.",
         "Le Linee guida per una sana alimentazione del CREA (2018) sono il riferimento italiano per approfondire."
       ],
       "tips": [
-        "Per sete, acqua: tieni le bibite zuccherate come eccezione.",
         "Gli zuccheri della frutta fresca, della verdura e del latte non rientrano negli zuccheri liberi dell'OMS; quelli dei succhi di frutta invece sì.",
-        "Una colazione adeguata è un'abitudine da curare: secondo OKkio 2023 quasi metà dei bambini la salta o la fa inadeguata.",
-        "Mangiare insieme e coinvolgere i bambini nella scelta e nella preparazione dei pasti.",
-        "Per approfondire, consulta le linee guida CREA e parlane col pediatra se hai dubbi sul peso."
+        "Secondo OKkio 2023, il 10,9% dei bambini salta la colazione e il 36,5% la fa inadeguata.",
+        "Per approfondire, consulta le linee guida CREA."
       ]
     },
     "ru": {
@@ -1822,15 +1726,13 @@
       "research": [
         "ВОЗ (2015) рекомендует снизить свободные сахара до менее чем 10% общей энергии (сильная рекомендация); снижение до менее чем 5% (около 25 г, 6 чайных ложек в день для взрослого) принесло бы дополнительную пользу (условная рекомендация). Сахара свежих фруктов, овощей и естественные сахара молока не считаются свободными; сахара фруктовых соков — считаются.",
         "ВОЗ (2015) сообщает, что у детей, которые много пьют сладких напитков, вероятность избыточного веса выше: это ассоциация.",
-        "Обследование OKkio alla SALUTE Высшего института здравоохранения (ISS, 2023) более чем 46 000 детей третьего класса начальной школы (8–9 лет) описывает избыточный вес 19,0% и ожирение 9,8% (из них тяжёлое ожирение 2,6%, входит в эту цифру); сладкие или газированные напитки каждый день 24,6%; без завтрака 10,9%, неполноценный завтрак 36,5%; экраны более 2 часов в день 45,1%. Это описательные данные: они не указывают на причины.",
+        "Обследование OKkio alla SALUTE (ISS, 2023) более чем 46 000 детей третьего класса начальной школы описывает избыточный вес 19,0% и ожирение 9,8% (из них тяжёлое ожирение 2,6%, входит в эту цифру); сладкие или газированные напитки каждый день 24,6%; без завтрака 10,9%, неполноценный завтрак 36,5%; экраны более 2 часов в день 45,1%. Это описательные данные: они не указывают на причины.",
         "Рекомендации CREA по здоровому питанию (2018) — итальянский источник для углублённого изучения."
       ],
       "tips": [
-        "Если хочется пить, давайте воду: сладкие напитки оставьте как исключение.",
-        "Сахара свежих фруктов, овощей и молока не входят в свободные сахара по определению ВОЗ, а сахара фруктовых соков — входят.",
-        "Полноценный завтрак — привычка, о которой стоит заботиться: по данным OKkio 2023 почти половина детей его пропускает или завтракает неполноценно.",
-        "Ешьте вместе и привлекайте детей к выбору и приготовлению еды.",
-        "Для углубления обратитесь к рекомендациям CREA и поговорите с педиатром, если есть сомнения насчёт веса."
+        "Сахара свежих фруктов, овощей и молока не входят в свободные сахара ВОЗ, а сахара фруктовых соков — входят.",
+        "Согласно OKkio 2023, 10,9% детей пропускают завтрак, а 36,5% завтракают неполноценно.",
+        "Для углубления обратитесь к рекомендациям CREA."
       ]
     },
     "en": {
@@ -1857,15 +1759,13 @@
       "research": [
         "The WHO (2015) recommends reducing free sugars to less than 10% of total energy (strong recommendation); going below 5% (about 25 g, 6 teaspoons a day for an adult) would give further benefits (conditional recommendation). The sugars in fresh fruit, vegetables and those naturally present in milk are not considered free sugars; those in fruit juices are.",
         "The WHO (2015) reports that children who consume a lot of sugary drinks are more likely to be overweight: this is an association.",
-        "The OKkio alla SALUTE survey by the ISS (2023), on more than 46,000 children in 3rd grade of primary school in Italy (ages 8–9), describes overweight at 19.0% and obesity at 9.8% (of which severe obesity 2.6%, included in the obesity figure); sugary or fizzy drinks every day 24.6%; no breakfast 10.9%, inadequate breakfast 36.5%; screens for more than 2 hours a day 45.1%. These are descriptive data: they do not indicate causes.",
+        "The OKkio alla SALUTE survey by the ISS (2023), on more than 46,000 third-grade primary school children in Italy, describes overweight at 19.0% and obesity at 9.8% (of which severe obesity 2.6%, included); sugary or fizzy drinks every day 24.6%; no breakfast 10.9%, inadequate breakfast 36.5%; screens for more than 2 hours a day 45.1%. These are descriptive data: they do not indicate causes.",
         "The CREA Guidelines for healthy eating (2018) are the Italian reference for further reading."
       ],
       "tips": [
-        "When thirsty, water first: keep sugary drinks as an exception.",
         "The sugars in fresh fruit, vegetables and milk are not part of the WHO's free sugars; those in fruit juices are.",
-        "A proper breakfast is a habit worth nurturing: according to OKkio 2023 almost half of children skip it or have an inadequate one.",
-        "Eat together and involve children in choosing and preparing meals.",
-        "To learn more, consult the CREA guidelines and talk to the pediatrician if you have doubts about weight."
+        "According to OKkio 2023, 10.9% of children skip breakfast and 36.5% have an inadequate one.",
+        "To learn more, consult the CREA guidelines."
       ]
     }
   }

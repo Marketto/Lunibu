@@ -1473,5 +1473,135 @@
     "label": "Brussoni M, Olsen LL, Pike I, Sleet DA. Risky play and children's safety: balancing priorities for optimal child development. Int J Environ Res Public Health. 2012;9(9):3134-3148",
     "url": "https://stacks.cdc.gov/view/cdc/11059",
     "type": "revisione narrativa"
+  },
+  "SF1": {
+    "label": "NHS. Febrile seizures",
+    "url": "https://www.nhs.uk/conditions/febrile-seizures/",
+    "type": "ente sanitario"
+  },
+  "SF2": {
+    "label": "NHS. Anaphylaxis",
+    "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+    "type": "ente sanitario"
+  },
+  "SF3": {
+    "label": "NHS. Allergies – symptoms",
+    "url": "https://www.nhs.uk/conditions/allergies/symptoms/",
+    "type": "ente sanitario"
+  },
+  "SF4": {
+    "label": "NHS. Atopic eczema – complications",
+    "url": "https://www.nhs.uk/conditions/atopic-eczema/complications/",
+    "type": "ente sanitario"
+  },
+  "SF5": {
+    "label": "American Academy of Dermatology. Cold sores: should I keep a child with eczema away? (eczema herpeticum)",
+    "url": "https://www.aad.org/diseases/eczema/child-diseases-cold-sores",
+    "type": "società scientifica"
+  },
+  "SF6": {
+    "label": "NHS. Paracetamol for children",
+    "url": "https://www.nhs.uk/medicines/paracetamol-for-children/",
+    "type": "ente sanitario"
+  },
+  "SF7": {
+    "label": "Istituto Superiore di Sanità. Latte crudo: sicurezza e prevenzione, facciamo chiarezza sui rischi dei formaggi da latte non pastorizzato. 2026",
+    "url": "https://www.iss.it/-/latte-crudo-sicurezza-prevenzione",
+    "type": "ente sanitario"
+  },
+  "SF8": {
+    "label": "NHS. How to stop a child from choking",
+    "url": "https://www.nhs.uk/baby/first-aid-and-safety/first-aid/how-to-stop-a-child-from-choking/",
+    "type": "ente sanitario"
+  },
+  "SF9": {
+    "label": "European Resuscitation Council. Paediatric Life Support algorithms: paediatric foreign body airway obstruction (Linee guida ERC 2021)",
+    "url": "https://www.cprguidelines.eu/assets/posters/3.PLSGL-Algorithms-1.pdf",
+    "type": "linea guida"
+  },
+  "SF10": {
+    "label": "NHS. Head injury and concussion",
+    "url": "https://www.nhs.uk/conditions/head-injury-and-concussion/",
+    "type": "ente sanitario"
+  },
+  "SF11": {
+    "label": "NHS. Poisoning",
+    "url": "https://www.nhs.uk/conditions/poisoning/",
+    "type": "ente sanitario"
+  },
+  "SF12": {
+    "label": "NHS West Yorkshire Healthier Together. Swallowed an object (batterie a bottone e magneti)",
+    "url": "https://wyhealthiertogether.nhs.uk/parentscarers/worried-your-child-unwell/swallowed-foreign-object",
+    "type": "ente sanitario"
+  },
+  "SF13": {
+    "label": "American Academy of Pediatrics (HealthyChildren.org). Bathroom Safety",
+    "url": "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Bathroom-Safety.aspx",
+    "type": "ente sanitario"
+  },
+  "SF14": {
+    "label": "American Academy of Pediatrics (HealthyChildren.org). Fears & Phobias in Children: How Parents Can Help",
+    "url": "https://www.healthychildren.org/English/health-issues/conditions/emotional-problems/Pages/Understanding-Childhood-Fears-and-Anxieties.aspx",
+    "type": "ente sanitario"
+  },
+  "SF15": {
+    "label": "NHS. Separation anxiety",
+    "url": "https://www.nhs.uk/baby/babys-development/behaviour/separation-anxiety/",
+    "type": "ente sanitario"
+  },
+  "SF16": {
+    "label": "American Academy of Pediatrics (HealthyChildren.org). Bullying: It's Not OK. 2025",
+    "url": "https://www.healthychildren.org/English/safety-prevention/at-play/pages/Bullying-Its-Not-Ok.aspx",
+    "type": "ente sanitario"
+  },
+  "SF17": {
+    "label": "U.S. Department of Health and Human Services (StopBullying.gov). Warning signs for bullying",
+    "url": "https://www.stopbullying.gov/bullying/warning-signs",
+    "type": "ente governativo"
+  },
+  "SF18": {
+    "label": "NHS. Anxiety disorders in children",
+    "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-disorders-in-children/",
+    "type": "ente sanitario"
+  },
+  "SF19": {
+    "label": "NHS. Postpartum psychosis",
+    "url": "https://www.nhs.uk/mental-health/conditions/post-partum-psychosis/",
+    "type": "ente sanitario"
+  },
+  "SF20": {
+    "label": "NHS Just One Norfolk. Dealing with suicidal thoughts",
+    "url": "https://www.justonenorfolk.nhs.uk/emotional-health/children-young-peoples-emotional-health/dealing-with-suicidal-thoughts/",
+    "type": "ente sanitario"
+  },
+  "VXIT": {
+    "label": "Ministero della Salute, Conferenza Stato-Regioni. Piano nazionale di prevenzione vaccinale (PNPV) 2023-2025 e Calendario nazionale vaccinale. Intesa Rep. atti n. 193/CSR del 2 agosto 2023 (GU Serie Generale n. 194 del 21-08-2023), prorogato al 31/12/2026 con Intesa Rep. atti n. 243/CSR del 18 dicembre 2025",
+    "url": "https://www.gazzettaufficiale.it/eli/id/2023/08/21/23A04685/sg",
+    "type": "ente governativo"
+  },
+  "VXITb": {
+    "label": "Istituto Superiore di Sanità, EpiCentro. Vaccinazioni per bambini (calendario vaccinale), aggiornamento 24 aprile 2025",
+    "url": "https://www.epicentro.iss.it/vaccini/bambini",
+    "type": "ente sanitario"
+  },
+  "VXRU": {
+    "label": "Минздрав России. Национальный календарь профилактических прививок (Приложение N 1 к приказу от 06.12.2021 N 1122н), в ред. приказа от 12.12.2023 N 677н",
+    "url": "https://base.garant.ru/403258640/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+    "type": "norma"
+  },
+  "VXUS": {
+    "label": "CDC / ACIP. Child and Adolescent Immunization Schedule by Age, Recommendations for Ages 18 Years or Younger, United States, 2025 (addendum July 2, 2025), with Notes",
+    "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html",
+    "type": "linea guida"
+  },
+  "VXITL": {
+    "label": "AIFA. Vaccini obbligatori e a offerta gratuita e attiva – legge 119/2017",
+    "url": "https://www.aifa.gov.it/it/vaccini-obbligatori-e-a-offerta-gratuita-e-attiva-legge-119-2017",
+    "type": "ente regolatorio"
+  },
+  "VXRUb": {
+    "label": "Минздрав России. Приказ от 06.12.2021 N 1122н (ред. от 12.12.2023 N 677н), Приложение N 3 «Порядок проведения профилактических прививок» (текст на портале Контур.Экстерн)",
+    "url": "https://www.kontur-extern.ru/info/normativ/document/1/475217-prikaz-minzdrava-rf-ot-06-12-2021-n-1122n",
+    "type": "norma"
   }
 }

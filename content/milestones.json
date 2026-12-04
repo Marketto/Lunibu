@@ -5,7 +5,7 @@
       "id": "m-tummy",
       "area": "motor",
       "from": 0,
-      "to": null,
+      "to": 12,
       "type": "not-before",
       "warn": false,
       "src": [
@@ -434,9 +434,9 @@
       "note": {
         "at": 6.5,
         "level": "talk",
-        "it": "ESPGHAN consiglia di non ritardare oltre i 6 mesi (26 settimane); l'OMS indica di iniziare a 6 mesi: parlane con il pediatra.",
-        "ru": "ESPGHAN советует не откладывать прикорм дольше 6 месяцев (26 недель); ВОЗ рекомендует начинать в 6 месяцев: поговорите с педиатром.",
-        "en": "ESPGHAN advises not delaying beyond 6 months (26 weeks); the WHO advises starting at 6 months: talk to your pediatrician."
+        "it": "ESPGHAN consiglia di non ritardare oltre i 6 mesi (26 settimane); l'OMS indica di iniziare a 6 mesi.",
+        "ru": "ESPGHAN советует не откладывать прикорм дольше 6 месяцев (26 недель); ВОЗ указывает начинать в 6 месяцев.",
+        "en": "ESPGHAN advises not delaying beyond 6 months (26 weeks); the WHO advises starting at 6 months."
       }
     },
     {
@@ -453,15 +453,15 @@
       ],
       "verified": true,
       "it": {
-        "title": "Uovo e arachidi (in forma sicura) nel primo anno, senza ritardarli",
+        "title": "Alimenti allergizzanti (uovo, arachidi in forma sicura) dai 4 mesi, senza ritardarli",
         "info": "ESPGHAN: non ci sono prove che ritardare gli alimenti allergizzanti oltre i 4 mesi riduca il rischio di allergia. Con eczema grave o allergia all'uovo l'introduzione precoce delle arachidi va valutata con il pediatra o l'allergologo (NIAID). Mai arachidi intere prima dei 5 anni: rischio di soffocamento."
       },
       "ru": {
-        "title": "Яйцо и арахис (в безопасной форме) в первый год, без отсрочки",
-        "info": "ESPGHAN: нет данных, что откладывание аллергенных продуктов после 4 месяцев снижает риск аллергии. При тяжёлой экземе или аллергии на яйцо раннее введение арахиса нужно обсудить с педиатром или аллергологом (NIAID). Никогда не давайте целый арахис до 5 лет: риск удушья."
+        "title": "Аллергенные продукты (яйцо, арахис в безопасной форме) с 4 месяцев, без отсрочки",
+        "info": "ESPGHAN: нет доказательств того, что откладывание аллергенных продуктов позже 4 месяцев снижает риск аллергии. При тяжёлой экземе или аллергии на яйцо раннее введение арахиса следует обсудить с педиатром или аллергологом (NIAID). Никогда не давайте цельный арахис до 5 лет: риск удушья."
       },
       "en": {
-        "title": "Egg and peanuts (in a safe form) in the first year, without delaying them",
+        "title": "Allergenic foods (egg, peanuts in a safe form) from 4 months, without delaying them",
         "info": "ESPGHAN: there is no evidence that delaying allergenic foods beyond 4 months reduces the risk of allergy. With severe eczema or egg allergy, early introduction of peanuts should be evaluated with the pediatrician or allergist (NIAID). Never whole peanuts before age 5: choking risk."
       }
     },
@@ -607,15 +607,15 @@
       "verified": true,
       "it": {
         "title": "Segnali di prontezza per il vasino",
-        "info": "Di solito i segnali di controllo di vescica e intestino compaiono tra 18 e 24 mesi; fino a un bambino su tre è pronto solo verso i 30 mesi. L'educazione al vasino di solito inizia tra 2 e 3 anni."
+        "info": "Di solito i segnali di controllo di vescica e intestino compaiono tra 18 e 24 mesi; fino a un bambino su tre è pronto solo verso i 30 mesi. Negli Stati Uniti l'età media di inizio è tra 2 e 3 anni."
       },
       "ru": {
         "title": "Признаки готовности к горшку",
-        "info": "Обычно признаки контроля мочевого пузыря и кишечника появляются между 18 и 24 месяцами; до трети детей готовы только к 30 месяцам. Приучение к горшку обычно начинается в 2–3 года."
+        "info": "Обычно признаки контроля мочевого пузыря и кишечника появляются между 18 и 24 месяцами; до трети детей готовы лишь к 30 месяцам. В США средний возраст начала — от 2 до 3 лет."
       },
       "en": {
         "title": "Signs of readiness for the potty",
-        "info": "Signs of bladder and bowel control usually appear between 18 and 24 months; up to one child in three is ready only around 30 months. Potty training usually starts between ages 2 and 3."
+        "info": "Signs of bladder and bowel control usually appear between 18 and 24 months; up to one child in three is ready only around 30 months. In the United States the average starting age is between 2 and 3 years."
       }
     },
     {
@@ -677,9 +677,9 @@
       "note": {
         "at": 60,
         "level": "tip",
-        "it": "Dopo i 5 anni bagnare il letto è ancora abbastanza comune e non è colpa del bambino: parlane con il pediatra, che può aiutare.",
-        "ru": "После 5 лет ночное мочеиспускание всё ещё встречается довольно часто и не является виной ребёнка: поговорите с педиатром, он поможет.",
-        "en": "After age 5, bedwetting is still fairly common and is not the child's fault: talk to your pediatrician, who can help."
+        "it": "Bagnare il letto non è colpa del bambino (NICE): parlane con il pediatra, che può aiutare.",
+        "ru": "Мочиться в постель — не вина ребёнка (NICE): поговорите с педиатром, который может помочь.",
+        "en": "Bedwetting is not the child's fault (NICE): talk to your pediatrician, who can help."
       }
     },
     {
@@ -793,15 +793,15 @@
       "verified": true,
       "it": {
         "title": "Leggere e scrivere: la fine della seconda primaria",
-        "info": "Imparare a leggere e scrivere richiede tempo: secondo la Consensus Conference promossa dall'ISS, la dislessia si diagnostica di solito dalla fine della seconda primaria, perché una diagnosi anticipata aumenterebbe il rischio di falsi positivi. Per la disgrafia la linea guida ISS 2022 indica di segnalare le difficoltà dalla fine della seconda e di diagnosticarla alla fine della terza. Le attività della scuola per individuare i casi sospetti non sono una diagnosi (legge 170). Se leggere o scrivere resta molto faticoso, parlane con gli insegnanti e con il pediatra."
+        "info": "Imparare a leggere e scrivere richiede tempo: secondo la Consensus Conference promossa dall'ISS, la dislessia si diagnostica di solito dalla fine della seconda primaria, perché una diagnosi anticipata aumenterebbe il rischio di falsi positivi. Per la disgrafia la linea guida ISS 2022 indica di segnalare le difficoltà dalla fine della seconda e di diagnosticarla alla fine della terza. Le attività della scuola per individuare i casi sospetti non sono una diagnosi (legge 170)."
       },
       "ru": {
         "title": "Чтение и письмо: конец второго класса",
-        "info": "Учиться читать и писать — долгий процесс: по данным консенсусной конференции, организованной ISS, дислексию в Италии обычно диагностируют с конца второго класса начальной школы, потому что более ранний диагноз повышал бы риск ложноположительных результатов. Для дисграфии рекомендации ISS 2022 советуют отмечать трудности с конца второго класса, а диагноз ставить в конце третьего. Школьные мероприятия по выявлению подозрительных случаев не являются диагнозом (закон № 170). Если читать или писать по-прежнему очень трудно, поговорите с учителями и педиатром."
+        "info": "Учиться читать и писать — долгий процесс: по данным консенсусной конференции, организованной ISS, дислексию обычно диагностируют с конца второго класса начальной школы, потому что более ранний диагноз повышал бы риск ложноположительных результатов. Для дисграфии рекомендации ISS 2022 советуют отмечать трудности с конца второго класса, а диагноз ставить в конце третьего. Школьные мероприятия по выявлению подозрительных случаев не являются диагнозом (закон № 170)."
       },
       "en": {
         "title": "Reading and writing: end of second grade (Italy)",
-        "info": "Learning to read and write takes time: according to the Consensus Conference promoted by the ISS (the Italian National Institute of Health), dyslexia is usually diagnosed from the end of the second year of primary school, because an earlier diagnosis would increase the risk of false positives. For dysgraphia, the 2022 ISS guideline says to flag difficulties from the end of second grade and to diagnose it at the end of third grade. School activities to identify suspected cases are not a diagnosis (Italian Law 170/2010). If reading or writing remains very hard, talk to their teachers and your pediatrician."
+        "info": "Learning to read and write takes time: according to the Consensus Conference promoted by the ISS (Italy's National Institute of Health), dyslexia is usually diagnosed from the end of second grade of primary school, because an earlier diagnosis would increase the risk of false positives. For dysgraphia, the 2022 ISS guideline says to flag difficulties from the end of second grade and to diagnose it at the end of third grade. School activities to identify suspected cases are not a diagnosis (Law 170 in Italy)."
       }
     }
   ]

@@ -35,11 +35,11 @@ describe('nuove schede 3–6 e guide', () => {
       expect(r.slice(0, 3).map((x) => x.id), JSON.stringify(r.slice(0, 4).map((x) => [x.id, x.score]))).toContain(id);
     });
   }
-  it('cibi 3–6: frutta secca intera "no" a 4 anni, "sì sorvegliati" a 5 anni e mezzo', () => {
+  it('cibi 3–6: frutta secca intera "no" a 4 anni; nessun "sì" dopo i 5 anni senza fonte (regola 0)', () => {
     const at48 = filterByAge(card('cibi-3-6').it.guide, 48).filter((x) => /Frutta secca intera/.test(x.t));
     expect(at48.map((x) => x.v)).toEqual(['no']);
     const at66 = filterByAge(card('cibi-3-6').it.guide, 66).filter((x) => /Frutta secca intera/.test(x.t));
-    expect(at66.map((x) => x.v)).toEqual(['si']);
+    expect(at66.map((x) => x.v)).toEqual([]);
   });
   it('cibi 6–12: miele e succo "no" non compaiono come consigli', () => {
     const g = card('cibi-6-12').it.guide;

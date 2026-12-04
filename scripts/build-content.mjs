@@ -46,7 +46,7 @@ for (const file of fs.readdirSync(cardsDir).filter((f) => f.endsWith('.json')).s
     const langProblems = (lang) => {
       const out = [];
       const t = c[lang];
-      if (!t?.title || !t?.summary || !t?.keywords?.length || !t?.research?.length || !t?.tips?.length) out.push(`${where} testo ${lang} incompleto`);
+      if (!t?.title || !t?.summary || !t?.keywords?.length || !t?.research?.length || !Array.isArray(t?.tips)) out.push(`${where} testo ${lang} incompleto`);
       if (c.alert !== 'none' && !t?.redFlags?.length) out.push(`${where} ${lang}: alert senza segnali d'allarme`);
       if (c.alert === 'urgente' && !t?.urgent?.length) out.push(`${where} ${lang}: urgente senza segni di emergenza`);
       if (lang !== 'it') {

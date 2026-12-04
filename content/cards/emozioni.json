@@ -13,7 +13,7 @@
     ],
     "it": {
       "title": "Capricci e crisi di rabbia",
-      "summary": "Le crisi di rabbia sono una parte normale dello sviluppo tra 1 e 4 anni: il bimbo prova emozioni forti ma non sa ancora gestirle. Alcune caratteristiche però meritano attenzione.",
+      "summary": "Le crisi di rabbia sono frequenti nei bambini piccoli: studi citati da Belden (2008) le riportano nel 70% dei bambini di 18–24 mesi. Alcune caratteristiche però meritano attenzione.",
       "keywords": [
         "capricci",
         "crisi di rabbia",
@@ -29,27 +29,34 @@
         "frustrazione"
       ],
       "research": [
-        "Uno studio sul comportamento durante le crisi (Potegal 2003) descrive rabbia e tristezza che si intrecciano: è un'onda emotiva, non una strategia.",
+        "Studi su racconti dei genitori (Potegal 2003) descrivono nelle crisi due processi sovrapposti: la rabbia, con il picco all'inizio, e il disagio (pianto, ricerca di conforto), che cresce lentamente.",
         "Uno studio clinico (Belden 2008) indica come più preoccupanti le crisi con aggressività verso persone o oggetti nella maggior parte degli episodi, autolesionismo, durata media oltre 25 minuti, crisi molto frequenti o incapacità di calmarsi da solo.",
         "L'AAP (Sege 2018) raccomanda una disciplina positiva: limiti chiari, coerenza e attenzione ai comportamenti positivi."
       ],
       "tips": [
-        "Resta vicino e calmo; nomina l'emozione: \"Sei arrabbiato perché volevi restare al parco\".",
-        "Durante la crisi parla poco: le spiegazioni funzionano meglio dopo, quando è tranquillo.",
-        "Proteggi lui e gli altri se diventa aggressivo, senza punizioni fisiche.",
-        "Previeni dove puoi: fame, stanchezza e transizioni improvvise sono i grandi inneschi.",
-        "Avvisa prima dei cambiamenti e offri piccole scelte."
+        "L'AAP sconsiglia le punizioni fisiche (Sege 2018)."
       ],
       "redFlags": [
-        "Si fa male da solo durante le crisi (sbatte la testa, si morde).",
-        "Crisi che durano spesso più di 25 minuti, o molto frequenti ogni giorno.",
-        "Aggressività verso le persone nella maggior parte degli episodi, o non riesce mai a calmarsi da solo.",
-        "Le crisi aumentano dopo i 4 anni o si associano a un ritardo del linguaggio."
+        {
+          "t": "Si fa male da solo durante le crisi (sbatte la testa, si morde).",
+          "from": 36,
+          "to": 72
+        },
+        {
+          "t": "Crisi che durano in media più di 25 minuti; oppure 10–20 crisi in giorni diversi nell'arco di un mese a casa, o più di 5 al giorno in più giorni fuori casa (Belden 2008).",
+          "from": 36,
+          "to": 72
+        },
+        {
+          "t": "Aggressività verso chi lo accudisce o distruttività violenta verso oggetti in più della metà delle ultime 10–20 crisi, oppure di solito non riesce a calmarsi senza l'aiuto di un adulto (Belden 2008).",
+          "from": 36,
+          "to": 72
+        }
       ]
     },
     "ru": {
       "title": "Капризы и истерики",
-      "summary": "Вспышки гнева — нормальная часть развития от 1 до 4 лет: ребёнок испытывает сильные эмоции, но ещё не умеет с ними справляться. Некоторые особенности, однако, требуют внимания.",
+      "summary": "Вспышки гнева часто встречаются у маленьких детей: исследования, цитируемые Belden (2008), отмечают их у 70% детей в возрасте 18–24 месяцев. Однако некоторые особенности заслуживают внимания.",
       "keywords": [
         "капризы",
         "истерики",
@@ -65,27 +72,34 @@
         "фрустрация"
       ],
       "research": [
-        "Исследование поведения во время истерик (Potegal, 2003) описывает переплетение гнева и грусти: это эмоциональная волна, а не стратегия.",
+        "Исследования, основанные на рассказах родителей (Potegal, 2003), описывают в истериках два накладывающихся процесса: гнев, пик которого приходится на начало, и огорчение (плач, поиск утешения), которое нарастает медленно.",
         "Клиническое исследование (Belden, 2008) указывает как более тревожные истерики с агрессией к людям или предметам в большинстве эпизодов, самоповреждением, средней длительностью более 25 минут, очень частыми вспышками или неспособностью успокоиться самому.",
         "AAP (Sege, 2018) рекомендует позитивную дисциплину: чёткие границы, последовательность и внимание к хорошему поведению."
       ],
       "tips": [
-        "Оставайтесь рядом и спокойны; назовите эмоцию: «Ты злишься, потому что хотел остаться в парке».",
-        "Во время истерики говорите мало: объяснения лучше работают потом, когда он успокоится.",
-        "Защитите его и других, если он агрессивен, без физических наказаний.",
-        "Предупреждайте, где можете: голод, усталость и резкие переходы — главные триггеры.",
-        "Заранее предупреждайте о переменах и предлагайте маленький выбор."
+        "AAP не рекомендует физические наказания (Sege, 2018)."
       ],
       "redFlags": [
-        "Причиняет себе вред во время истерик (бьётся головой, кусает себя).",
-        "Истерики часто длятся более 25 минут или очень часты каждый день.",
-        "Агрессия к людям в большинстве эпизодов или никогда не может успокоиться сам.",
-        "Истерики усиливаются после 4 лет или сочетаются с задержкой речи."
+        {
+          "t": "Причиняет себе вред во время истерик (бьётся головой, кусает себя).",
+          "from": 36,
+          "to": 72
+        },
+        {
+          "t": "Истерики длительностью в среднем более 25 минут; либо 10–20 истерик в разные дни в течение месяца дома, либо более 5 в день в несколько дней вне дома (Belden, 2008).",
+          "from": 36,
+          "to": 72
+        },
+        {
+          "t": "Агрессия по отношению к тому, кто за ним ухаживает, или яростная разрушительность по отношению к предметам более чем в половине из последних 10–20 истерик, либо обычно не может успокоиться без помощи взрослого (Belden, 2008).",
+          "from": 36,
+          "to": 72
+        }
       ]
     },
     "en": {
       "title": "Tantrums and angry outbursts",
-      "summary": "Angry outbursts are a normal part of development between ages 1 and 4: your child feels strong emotions but cannot manage them yet. Some features, however, deserve attention.",
+      "summary": "Angry outbursts are common in young children: studies cited by Belden (2008) report them in 70% of children aged 18–24 months. Some features, however, deserve attention.",
       "keywords": [
         "tantrums",
         "angry outbursts",
@@ -101,22 +115,29 @@
         "frustration"
       ],
       "research": [
-        "A study of behavior during tantrums (Potegal 2003) describes anger and sadness intertwined: it is a wave of emotion, not a strategy.",
+        "Studies based on parents' reports (Potegal 2003) describe two overlapping processes in tantrums: anger, which peaks at the start, and distress (crying, seeking comfort), which builds slowly.",
         "A clinical study (Belden 2008) identifies as more concerning tantrums with aggression toward people or objects in most episodes, self-harm, an average length over 25 minutes, very frequent tantrums, or being unable to calm down alone.",
         "The AAP (Sege 2018) recommends positive discipline: clear limits, consistency and attention to positive behaviors."
       ],
       "tips": [
-        "Stay close and calm; name the emotion: \"You're angry because you wanted to stay at the park.\"",
-        "Say little during the tantrum: explanations work better afterward, when your child is calm.",
-        "Protect your child and others if they become aggressive, without physical punishment.",
-        "Prevent where you can: hunger, tiredness and sudden transitions are the big triggers.",
-        "Give a heads-up before changes and offer small choices."
+        "The AAP advises against physical punishment (Sege 2018)."
       ],
       "redFlags": [
-        "Hurts themselves during tantrums (bangs their head, bites themselves).",
-        "Tantrums that often last more than 25 minutes, or are very frequent every day.",
-        "Aggression toward people in most episodes, or never manages to calm down alone.",
-        "Tantrums increase after age 4 or come with a language delay."
+        {
+          "t": "Hurts themselves during tantrums (bangs their head, bites themselves).",
+          "from": 36,
+          "to": 72
+        },
+        {
+          "t": "Tantrums that last more than 25 minutes on average; or 10–20 tantrums on different days over a month at home, or more than 5 a day on several days outside the home (Belden 2008).",
+          "from": 36,
+          "to": 72
+        },
+        {
+          "t": "Aggression toward the caregiver or violent destructiveness toward objects in more than half of the last 10–20 tantrums, or usually cannot calm down without an adult's help (Belden 2008).",
+          "from": 36,
+          "to": 72
+        }
       ]
     }
   },
@@ -151,14 +172,12 @@
       "research": [
         "Una meta-analisi su decenni di studi (Gershoff e Grogan-Kaylor 2016) ha associato le sculacciate a esiti peggiori, come più aggressività e problemi di comportamento, e a nessun beneficio a lungo termine.",
         "La policy AAP (Sege e Siegel 2018) sconsiglia sia le punizioni fisiche sia le umiliazioni verbali, e indica strategie basate su relazione, regole chiare e rinforzo positivo.",
-        "Riconoscere e lodare i comportamenti desiderati li rende più frequenti."
+        "L'AAP raccomanda di partire dal premiare i comportamenti positivi (Sege 2018)."
       ],
       "tips": [
-        "Poche regole, semplici e dette in positivo: \"Camminiamo in casa\" invece di \"Non correre\".",
-        "Loda i comportamenti specifici: \"Grazie per aver messo a posto i cubi\".",
-        "Usa conseguenze logiche e immediate, ad esempio mettere via per un po' il gioco lanciato.",
-        "Se sei al limite, prenditi una pausa: anche i genitori hanno bisogno di calmarsi.",
-        "Dopo un momento difficile, ripara: un abbraccio e due parole ricostruiscono il legame."
+        "Stabilisci in anticipo regole e aspettative e sii coerente nel farle rispettare (AAP).",
+        "Premia i comportamenti positivi (AAP).",
+        "L'AAP indica di mantenere un atteggiamento calmo e controllato."
       ]
     },
     "ru": {
@@ -181,14 +200,12 @@
       "research": [
         "Метаанализ исследований за несколько десятилетий (Gershoff, Grogan-Kaylor, 2016) связал шлепки с худшими исходами — большей агрессией и проблемами поведения — и не выявил долгосрочной пользы.",
         "Позиция AAP (Sege, Siegel, 2018) не рекомендует ни физические наказания, ни словесное унижение и предлагает стратегии на основе отношений, чётких правил и положительного подкрепления.",
-        "Если замечать и хвалить желаемое поведение, оно становится чаще."
+        "AAP рекомендует начинать с поощрения положительного поведения (Sege, 2018)."
       ],
       "tips": [
-        "Мало правил, простых и в позитивной форме: «Дома ходим шагом» вместо «Не бегай».",
-        "Хвалите конкретные действия: «Спасибо, что убрал кубики».",
-        "Используйте логичные и немедленные последствия, например уберите на время брошенную игрушку.",
-        "Если вы на пределе, сделайте паузу: родителям тоже нужно успокоиться.",
-        "После трудного момента восстановите связь: объятие и пара слов многое значат."
+        "Заранее установите правила и ожидания и последовательно добивайтесь их выполнения (AAP).",
+        "Поощряйте положительное поведение (AAP).",
+        "AAP советует сохранять спокойствие и самообладание."
       ]
     },
     "en": {
@@ -211,14 +228,12 @@
       "research": [
         "A meta-analysis of decades of studies (Gershoff and Grogan-Kaylor 2016) linked spanking to worse outcomes, such as more aggression and behavior problems, and found no long-term benefit.",
         "The AAP policy (Sege and Siegel 2018) advises against both physical punishment and verbal humiliation, and points to strategies based on relationship, clear rules and positive reinforcement.",
-        "Recognizing and praising the behaviors you want makes them more frequent."
+        "The AAP recommends starting by rewarding positive behaviors (Sege 2018)."
       ],
       "tips": [
-        "Few rules, simple and stated in positive terms: \"We walk inside\" instead of \"Don't run.\"",
-        "Praise specific behaviors: \"Thank you for putting the blocks away.\"",
-        "Use logical, immediate consequences, for example putting the thrown toy away for a while.",
-        "If you are at your limit, take a break: parents need to calm down too.",
-        "After a hard moment, repair: a hug and a few words rebuild the bond."
+        "Set rules and expectations in advance and be consistent in enforcing them (AAP).",
+        "Reward positive behaviors (AAP).",
+        "The AAP advises staying calm and in control."
       ]
     }
   },
@@ -226,15 +241,15 @@
     "id": "inserimento-nido",
     "category": "emozioni",
     "ageFrom": 6,
-    "ageTo": 72,
+    "ageTo": 36,
     "alert": "none",
     "evidence": "moderata",
     "sources": [
       "B32"
     ],
     "it": {
-      "title": "Inserimento al nido o alla scuola dell'infanzia",
-      "summary": "Le prime settimane al nido sono un cambiamento impegnativo per il bimbo. Un inserimento graduale, con il genitore presente all'inizio, aiuta ad affrontarlo.",
+      "title": "Inserimento al nido",
+      "summary": "In uno studio sull'ingresso al nido il cortisolo dei bimbi era più alto nelle prime settimane; la presenza della madre nella fase iniziale, con un attaccamento sicuro, era associata a meno stress (Ahnert 2004).",
       "keywords": [
         "nido",
         "asilo nido",
@@ -251,21 +266,16 @@
         "primo giorno di scuola"
       ],
       "research": [
-        "Uno studio (Ahnert 2004) ha misurato livelli di cortisolo più alti nei bimbi nelle prime settimane di nido rispetto a casa, a indicare che il distacco è un vero impegno emotivo.",
-        "Nello stesso studio la presenza del genitore durante le prime fasi dell'inserimento e un attaccamento sicuro erano associati a reazioni di stress più contenute.",
-        "Piangere al momento del saluto è comune e di solito si attenua con le settimane."
+        "Uno studio (Ahnert 2004) ha misurato livelli di cortisolo più alti nei bimbi nelle prime settimane di nido rispetto a casa.",
+        "Nello stesso studio la presenza della madre durante le prime fasi dell'inserimento e un attaccamento sicuro erano associati a reazioni di stress più contenute."
       ],
       "tips": [
-        "Pianifica un inserimento graduale: prima insieme, poi brevi distacchi che si allungano.",
-        "Saluta sempre prima di andare via, in modo breve e sereno: sparire di nascosto aumenta l'ansia.",
-        "Crea un piccolo rito del saluto e porta un oggetto da casa.",
-        "Parla con le educatrici di abitudini, sonno e segnali del tuo bimbo.",
-        "Aspettati qualche giorno più difficile anche dopo che sembrava ambientato: è normale."
+        "Nello studio la madre era presente nei primi giorni di nido (Ahnert 2004)."
       ]
     },
     "ru": {
-      "title": "Адаптация в яслях и детском саду",
-      "summary": "Первые недели в яслях — серьёзная перемена для малыша. Постепенная адаптация с присутствием родителя в начале помогает её пройти.",
+      "title": "Адаптация в яслях",
+      "summary": "В одном исследовании поступления в ясли уровень кортизола у детей был выше в первые недели; присутствие матери на начальном этапе при надёжной привязанности было связано с меньшим стрессом (Ahnert, 2004).",
       "keywords": [
         "ясли",
         "детский сад",
@@ -279,21 +289,16 @@
         "первый день в саду"
       ],
       "research": [
-        "Исследование (Ahnert, 2004) показало более высокий уровень кортизола у малышей в первые недели в яслях по сравнению с домом: расставание — реальная эмоциональная нагрузка.",
-        "В том же исследовании присутствие родителя на первых этапах адаптации и надёжная привязанность были связаны с менее выраженной стрессовой реакцией.",
-        "Плач при прощании — частое явление, обычно со временем он ослабевает."
+        "Исследование (Ahnert, 2004) выявило более высокий уровень кортизола у детей в первые недели в яслях по сравнению с домом.",
+        "В том же исследовании присутствие матери на первых этапах адаптации и надёжная привязанность были связаны с менее выраженной стрессовой реакцией."
       ],
       "tips": [
-        "Планируйте постепенную адаптацию: сначала вместе, затем короткие расставания, которые удлиняются.",
-        "Всегда прощайтесь перед уходом — коротко и спокойно: исчезать тайком значит усиливать тревогу.",
-        "Придумайте маленький ритуал прощания и дайте с собой вещь из дома.",
-        "Расскажите воспитателям о привычках, сне и сигналах вашего малыша.",
-        "Будьте готовы к трудным дням даже после того, как казалось, что он привык: это нормально."
+        "В исследовании мать присутствовала в первые дни в яслях (Ahnert, 2004)."
       ]
     },
     "en": {
-      "title": "Starting daycare or preschool",
-      "summary": "The first weeks at daycare are a demanding change for your child. A gradual start, with a parent present at the beginning, helps them cope.",
+      "title": "Starting daycare",
+      "summary": "In a study of children starting daycare, cortisol was higher in the first weeks; the mother's presence in the initial phase, with a secure attachment, was associated with less stress (Ahnert 2004).",
       "keywords": [
         "daycare",
         "nursery",
@@ -310,16 +315,11 @@
         "first day of school"
       ],
       "research": [
-        "A study (Ahnert 2004) measured higher cortisol levels in children during the first weeks of daycare than at home, indicating that separation is a real emotional effort.",
-        "In the same study, a parent's presence during the early phases of the transition and a secure attachment were associated with milder stress reactions.",
-        "Crying at goodbye is common and usually eases over the weeks."
+        "A study (Ahnert 2004) measured higher cortisol levels in children during the first weeks of daycare than at home.",
+        "In the same study, the mother's presence during the early phases of the transition and a secure attachment were associated with milder stress reactions."
       ],
       "tips": [
-        "Plan a gradual start: first together, then short separations that get longer.",
-        "Always say goodbye before leaving, briefly and calmly: slipping away unnoticed increases anxiety.",
-        "Create a small goodbye ritual and bring an item from home.",
-        "Talk with the teachers about your child's habits, sleep and cues.",
-        "Expect a few harder days even after they seemed settled: it is normal."
+        "In the study, the mother was present during the first days of daycare (Ahnert 2004)."
       ]
     }
   },
@@ -335,7 +335,7 @@
     ],
     "it": {
       "title": "Arriva un fratellino o una sorellina",
-      "summary": "Dopo la nascita di un fratello è comune che il primogenito mostri gelosia, regressioni o più capricci. Di solito sono reazioni temporanee.",
+      "summary": "Una revisione (Volling 2012) non trova prove di una 'crisi' generalizzata dopo la nascita di un fratello: i cambiamenti nel primogenito variano tra gli studi e le differenze individuali sono grandi.",
       "keywords": [
         "fratellino",
         "sorellina",
@@ -349,21 +349,15 @@
         "fratelli"
       ],
       "research": [
-        "Una revisione della letteratura (Volling 2012) riporta che dopo la nascita di un fratello molti primogeniti mostrano cambiamenti: più richieste di attenzione, regressioni, problemi di sonno o comportamento.",
-        "Nella maggior parte dei casi questi cambiamenti sono temporanei; il clima familiare e il sostegno ai genitori influenzano l'adattamento.",
-        "Le reazioni variano molto in base all'età e al temperamento del primogenito."
+        "Una revisione (Volling 2012) riporta come cambiamento più chiaro un calo di affetto e responsività del primogenito verso la madre; diversi studi trovano più richieste di attenzione, mentre per sonno, ansia, aggressività e regressione i risultati sono incoerenti.",
+        "La revisione indica che fattori dei genitori e del contesto potrebbero prevedere l'adattamento, ma sono stati poco studiati.",
+        "Le reazioni variano molto da bambino a bambino; i primogeniti più piccoli mostravano in genere più difficoltà (Volling 2012)."
       ],
-      "tips": [
-        "Preparalo con libri e racconti semplici, senza troppo anticipo per i più piccoli.",
-        "Tieni ogni giorno un piccolo momento solo per lui, anche 10 minuti.",
-        "Coinvolgilo se vuole (\"Mi passi il pannolino?\"), senza obbligarlo.",
-        "Accetta le regressioni con pazienza: tornano indietro da sole.",
-        "Evita grandi cambiamenti nello stesso periodo, come togliere il pannolino o cambiare letto."
-      ]
+      "tips": []
     },
     "ru": {
       "title": "Появляется братик или сестрёнка",
-      "summary": "После рождения второго ребёнка старший часто ревнует, «откатывается» назад или чаще капризничает. Обычно это временные реакции.",
+      "summary": "Обзор (Volling, 2012) не находит доказательств общего «кризиса» после рождения брата или сестры: изменения у первенца различаются между исследованиями, а индивидуальные различия велики.",
       "keywords": [
         "братик",
         "сестрёнка",
@@ -377,21 +371,15 @@
         "сиблинги"
       ],
       "research": [
-        "Обзор литературы (Volling, 2012): после рождения сиблинга у многих старших детей появляются изменения — больше требований внимания, регресс, проблемы со сном или поведением.",
-        "В большинстве случаев изменения временные; на адаптацию влияют атмосфера в семье и поддержка родителей.",
-        "Реакции сильно зависят от возраста и темперамента старшего ребёнка."
+        "Обзор (Volling, 2012) указывает как наиболее чёткое изменение снижение привязанности и отзывчивости первенца по отношению к матери; ряд исследований обнаруживает больше требований внимания, тогда как по сну, тревожности, агрессивности и регрессу результаты противоречивы.",
+        "Обзор указывает, что факторы, связанные с родителями и контекстом, возможно, предсказывают адаптацию, но они мало изучены.",
+        "Реакции сильно различаются у разных детей; более младшие первенцы, как правило, испытывали больше трудностей (Volling, 2012)."
       ],
-      "tips": [
-        "Подготовьте его с помощью книжек и простых рассказов; малышам — не слишком заранее.",
-        "Каждый день уделяйте немного времени только ему, хотя бы 10 минут.",
-        "Вовлекайте, если он хочет («Подашь подгузник?»), но не заставляйте.",
-        "Принимайте регресс терпеливо: он проходит сам.",
-        "Избегайте больших перемен в тот же период, например отучения от подгузника или смены кровати."
-      ]
+      "tips": []
     },
     "en": {
       "title": "A baby brother or sister is coming",
-      "summary": "After a sibling is born, it is common for the firstborn to show jealousy, regression or more tantrums. These are usually temporary reactions.",
+      "summary": "A review (Volling 2012) finds no evidence of a generalized \"crisis\" after a sibling is born: changes in the firstborn vary across studies and individual differences are large.",
       "keywords": [
         "baby brother",
         "baby sister",
@@ -405,17 +393,11 @@
         "siblings"
       ],
       "research": [
-        "A literature review (Volling 2012) reports that after a sibling is born many firstborns show changes: more demands for attention, regression, sleep or behavior problems.",
-        "In most cases these changes are temporary; the family atmosphere and support for parents influence adjustment.",
-        "Reactions vary a lot depending on the firstborn's age and temperament."
+        "A review (Volling 2012) reports as the clearest change a decline in the firstborn's affection and responsiveness toward the mother; several studies find more demands for attention, while for sleep, anxiety, aggression and regression the results are inconsistent.",
+        "The review indicates that parent and context factors may predict adjustment, but they have been little studied.",
+        "Reactions vary a lot from child to child; younger firstborns generally showed more difficulty (Volling 2012)."
       ],
-      "tips": [
-        "Prepare them with simple books and stories, not too far ahead for the youngest children.",
-        "Set aside a little time every day just for them, even 10 minutes.",
-        "Involve them if they want (\"Can you hand me the diaper?\"), without forcing them.",
-        "Accept regression with patience: it goes away on its own.",
-        "Avoid big changes at the same time, such as starting potty training or switching beds."
-      ]
+      "tips": []
     }
   },
   {
@@ -431,7 +413,7 @@
     ],
     "it": {
       "title": "Togliere il pannolino: quando è pronto?",
-      "summary": "Non esiste un'età giusta per tutti: si parte quando il bimbo mostra segnali di prontezza, di solito tra i 18 e i 36 mesi, con un approccio sereno e senza punizioni.",
+      "summary": "Non c'è accordo su quali o quanti segnali di prontezza usare: una revisione ne ha trovati 21, e a seconda del segnale il momento per iniziare varia molto (Kaerts 2012).",
       "keywords": [
         "vasino",
         "togliere il pannolino",
@@ -447,20 +429,13 @@
       ],
       "research": [
         "Una revisione (Kaerts 2012) elenca i segnali di prontezza più usati: stare asciutto per un paio d'ore, interesse per il bagno, capacità di comunicare il bisogno e di seguire semplici istruzioni.",
-        "La stessa revisione nota che non c'è un accordo unico su quali segnali siano decisivi: conviene guardare il bimbo nel suo insieme.",
-        "La stitichezza può ostacolare lo spannolinamento, e la pressione può peggiorare la tendenza a trattenere."
+        "La stessa revisione nota che non c'è un accordo unico su quali segnali siano decisivi."
       ],
-      "tips": [
-        "Scegli un periodo tranquillo, senza traslochi, nascite o inizio del nido.",
-        "Proponi il vasino a orari regolari, ad esempio dopo i pasti e al risveglio.",
-        "Gli incidenti sono normali: puliscili senza commenti negativi.",
-        "Loda l'impegno, non solo il risultato.",
-        "Il pannolino per la notte spesso resta ancora a lungo: il controllo notturno arriva più tardi."
-      ]
+      "tips": []
     },
     "ru": {
       "title": "Отказ от подгузника: когда малыш готов?",
-      "summary": "Единого «правильного» возраста нет: начинают, когда ребёнок показывает признаки готовности, обычно от 18 до 36 месяцев, спокойно и без наказаний.",
+      "summary": "Нет согласия относительно того, какие и сколько признаков готовности использовать: в одном обзоре их нашли 21, и в зависимости от признака момент начала сильно различается (Kaerts, 2012).",
       "keywords": [
         "горшок",
         "приучение к горшку",
@@ -475,20 +450,13 @@
       ],
       "research": [
         "Обзор (Kaerts, 2012) перечисляет самые используемые признаки готовности: остаётся сухим пару часов, интересуется туалетом, может сообщить о потребности и выполнять простые просьбы.",
-        "В том же обзоре отмечено, что единого мнения о решающих признаках нет: лучше смотреть на ребёнка в целом.",
-        "Запор может мешать приучению к горшку, а давление усиливает склонность сдерживаться."
+        "Тот же обзор отмечает, что нет единого согласия о том, какие признаки являются решающими."
       ],
-      "tips": [
-        "Выберите спокойный период — без переезда, рождения братика или начала яслей.",
-        "Предлагайте горшок регулярно, например после еды и после сна.",
-        "Промахи нормальны: убирайте их без негативных комментариев.",
-        "Хвалите старание, а не только результат.",
-        "Ночной подгузник часто остаётся надолго: ночной контроль приходит позже."
-      ]
+      "tips": []
     },
     "en": {
       "title": "Potty training: when are they ready?",
-      "summary": "There is no right age for everyone: you start when your child shows signs of readiness, usually between 18 and 36 months, with a calm approach and no punishment.",
+      "summary": "There is no agreement on which or how many readiness signs to use: one review found 21, and depending on the sign the time to start varies a lot (Kaerts 2012).",
       "keywords": [
         "potty",
         "potty training",
@@ -504,16 +472,9 @@
       ],
       "research": [
         "A review (Kaerts 2012) lists the most commonly used signs of readiness: staying dry for a couple of hours, interest in the bathroom, the ability to communicate the need and to follow simple instructions.",
-        "The same review notes that there is no single agreement on which signs are decisive: it is better to look at the child as a whole.",
-        "Constipation can get in the way of potty training, and pressure can worsen the tendency to hold it in."
+        "The same review notes that there is no single agreement on which signs are decisive."
       ],
-      "tips": [
-        "Choose a quiet period, without a move, a birth or the start of daycare.",
-        "Offer the potty at regular times, for example after meals and on waking.",
-        "Accidents are normal: clean them up without negative comments.",
-        "Praise the effort, not just the result.",
-        "A nighttime diaper often stays for a long time: nighttime control comes later."
-      ]
+      "tips": []
     }
   },
   {
@@ -525,11 +486,13 @@
     "evidence": "moderata",
     "sources": [
       "D14",
-      "D14b"
+      "D14b",
+      "SF14",
+      "SF15"
     ],
     "it": {
       "title": "Paure del buio, dei mostri e amici immaginari",
-      "summary": "Paura del buio, dei mostri, degli animali o di separarsi sono tipiche dell'età prescolare e di solito si attenuano crescendo. Anche l'amico immaginario è normale.",
+      "summary": "Paura del buio, dei mostri, degli animali o di separarsi sono tipiche dell'età prescolare e di solito si attenuano crescendo. L'amico immaginario è frequente.",
       "keywords": [
         "paura del buio",
         "paura dei mostri",
@@ -543,25 +506,25 @@
       ],
       "research": [
         "Una revisione di un secolo di studi (Gullone 2000) descrive le paure del buio, delle creature immaginarie, degli animali e della separazione come comuni e normali in età prescolare, in calo con l'età.",
-        "Le paure diventano un problema quando sono eccessive per l'età, durano a lungo e limitano la vita quotidiana del bambino o della famiglia.",
-        "In uno studio americano (Taylor 2004) il 65% dei bambini aveva avuto un amico immaginario entro i 7 anni: è un segno di fantasia, non di un problema."
+        "In uno studio (Taylor 2004) il 65% dei bambini fino a 7 anni aveva avuto un amico immaginario."
       ],
-      "tips": [
-        "Prendi sul serio la paura senza ridicolizzarla: \"Capisco che il buio ti spaventa\".",
-        "Una lucina notturna o un pupazzo \"guardiano\" possono aiutare.",
-        "Avvicinati a ciò che spaventa a piccoli passi, insieme e senza forzare.",
-        "Limita storie, video e notizie spaventose, soprattutto la sera.",
-        "Accogli con curiosità l'amico immaginario: è un modo per esercitare linguaggio ed emozioni."
-      ],
+      "tips": [],
       "redFlags": [
-        "Una paura molto intensa che dura da mesi e gli impedisce di fare cose normali per la sua età.",
-        "Forte angoscia per settimane ogni volta che vi separate, con mal di pancia o rifiuto di andare all'asilo.",
-        "Cambiamenti improvvisi dopo un evento difficile (lutto, incidente, separazione)."
+        {
+          "t": "Quando le paure diventano così intense, persistenti e circoscritte da trasformarsi in fobie e interferiscono con le attività quotidiane, l'AAP indica di parlarne con il pediatra; può essere utile uno psicologo o psichiatra dell'infanzia (AAP, testo per bambini di 5–12 anni).",
+          "from": 60,
+          "to": 72
+        },
+        {
+          "t": "Per l'ansia da separazione l'NHS indica di parlarne con un operatore sanitario se causa molto disagio, se il bambino resta sconvolto a lungo dopo il distacco o se dura da più di qualche settimana (NHS, 6 mesi–3 anni).",
+          "from": 24,
+          "to": 36
+        }
       ]
     },
     "ru": {
       "title": "Страх темноты, монстров и воображаемые друзья",
-      "summary": "Страх темноты, монстров, животных или расставания типичен для дошкольного возраста и обычно ослабевает с ростом. Воображаемый друг — тоже норма.",
+      "summary": "Страх темноты, монстров, животных или расставания типичен для дошкольного возраста и обычно ослабевает с возрастом. Воображаемый друг — частое явление.",
       "keywords": [
         "страх темноты",
         "боится монстров",
@@ -575,25 +538,25 @@
       ],
       "research": [
         "Обзор исследований за целый век (Gullone, 2000) описывает страхи темноты, воображаемых существ, животных и разлуки как частые и нормальные у дошкольников, с возрастом они ослабевают.",
-        "Страхи становятся проблемой, когда они чрезмерны для возраста, длятся долго и мешают повседневной жизни ребёнка или семьи.",
-        "В американском исследовании (Taylor, 2004) у 65% детей к 7 годам был воображаемый друг: это признак фантазии, а не проблемы."
+        "В одном исследовании (Taylor, 2004) воображаемый друг был у 65% детей до 7 лет."
       ],
-      "tips": [
-        "Относитесь к страху серьёзно и не высмеивайте: «Я понимаю, что темнота тебя пугает».",
-        "Помочь может ночник или игрушка-«охранник».",
-        "Приближайтесь к пугающему маленькими шагами, вместе и без принуждения.",
-        "Ограничьте страшные истории, видео и новости, особенно вечером.",
-        "Принимайте воображаемого друга с интересом: так ребёнок тренирует речь и эмоции."
-      ],
+      "tips": [],
       "redFlags": [
-        "Очень сильный страх, который длится месяцами и мешает делать обычные для возраста вещи.",
-        "Сильная тревога неделями при каждом расставании, с болью в животе или отказом идти в садик.",
-        "Резкие изменения после тяжёлого события (утрата, авария, расставание родителей)."
+        {
+          "t": "Когда страхи становятся настолько сильными, стойкими и конкретными, что превращаются в фобии и мешают повседневной жизни, AAP советует обсудить это с педиатром; может помочь детский психолог или психиатр (AAP, текст для детей 5–12 лет).",
+          "from": 60,
+          "to": 72
+        },
+        {
+          "t": "При тревоге разлуки NHS советует обратиться к медицинскому специалисту, если она вызывает сильный дистресс, если ребёнок долго остаётся расстроенным после расставания или если это длится больше нескольких недель (NHS, 6 месяцев–3 года).",
+          "from": 24,
+          "to": 36
+        }
       ]
     },
     "en": {
       "title": "Fear of the dark, monsters and imaginary friends",
-      "summary": "Fear of the dark, monsters, animals or separation is typical of the preschool years and usually fades with age. An imaginary friend is normal too.",
+      "summary": "Fear of the dark, monsters, animals or separation is typical of the preschool years and usually fades with age. An imaginary friend is common.",
       "keywords": [
         "fear of the dark",
         "fear of monsters",
@@ -607,20 +570,20 @@
       ],
       "research": [
         "A review of a century of studies (Gullone 2000) describes fears of the dark, imaginary creatures, animals and separation as common and normal in the preschool years, declining with age.",
-        "Fears become a problem when they are excessive for the age, last a long time and limit the daily life of the child or the family.",
-        "In an American study (Taylor 2004), 65% of children had had an imaginary friend by age 7: it is a sign of imagination, not of a problem."
+        "In one study (Taylor 2004), 65% of children up to age 7 had had an imaginary friend."
       ],
-      "tips": [
-        "Take the fear seriously without making fun of it: \"I understand the dark scares you.\"",
-        "A night-light or a \"guardian\" stuffed toy can help.",
-        "Approach what scares them in small steps, together and without forcing.",
-        "Limit scary stories, videos and news, especially in the evening.",
-        "Welcome the imaginary friend with curiosity: it is a way to practice language and emotions."
-      ],
+      "tips": [],
       "redFlags": [
-        "A very intense fear that has lasted for months and keeps them from doing things normal for their age.",
-        "Strong distress for weeks every time you separate, with stomachaches or refusing to go to preschool.",
-        "Sudden changes after a difficult event (a death, an accident, parents separating)."
+        {
+          "t": "When fears become so intense, persistent, and specific that they turn into phobias and interfere with daily activities, the AAP advises talking to the pediatrician; a child psychologist or psychiatrist may help (AAP, text for children aged 5–12).",
+          "from": 60,
+          "to": 72
+        },
+        {
+          "t": "For separation anxiety, the NHS advises talking to a health professional if it causes a lot of distress, if the child stays upset for a long time after the separation, or if it lasts for more than a few weeks (NHS, 6 months–3 years).",
+          "from": 24,
+          "to": 36
+        }
       ]
     }
   },
@@ -658,7 +621,7 @@
       "research": [
         "Il grande studio americano NICHD (NICHD 2006; Belsky 2007) ha trovato che il modo di essere genitori pesa più del tipo di cura: a 4 anni e mezzo l'effetto della qualità del nido sul linguaggio era circa un terzo di quello della famiglia.",
         "Nello stesso studio una qualità più alta si associava a un vocabolario migliore fino alla prima media; più ore in strutture collettive si associavano a un po' più di comportamenti difficili segnalati dalle maestre. Gli effetti erano piccoli.",
-        "Una meta-analisi di esperimenti naturali europei e non (van Huizen e Plantenga 2018) trova risultati misti nel complesso, ma servizi di alta qualità con effetti positivi costanti, maggiori per i bambini di famiglie svantaggiate; l'età d'ingresso non cambiava in modo coerente i risultati.",
+        "Una meta-analisi di 30 studi su esperimenti naturali (van Huizen e Plantenga 2018) trova risultati misti nel complesso, ma servizi di alta qualità con effetti positivi costanti; i benefici si concentrano nei bambini di famiglie a basso reddito; l'età d'ingresso non è un fattore principale.",
         "Una meta-analisi di 17 studi europei (Ulferts 2019) collega la qualità delle interazioni educative a piccoli vantaggi in linguaggio e matematica che durano negli anni di scuola.",
         {
           "t": "Una meta-analisi (Vermeer e van IJzendoorn 2006) ha trovato livelli di cortisolo, l'ormone dello stress, più alti nei giorni di nido che a casa, soprattutto sotto i 3 anni.",
@@ -667,11 +630,10 @@
         }
       ],
       "tips": [
-        "Guarda la qualità: educatrici stabili e calde, gruppi piccoli, rapporto adulti/bambini adeguato, tempo per giocare.",
-        "Se puoi scegliere, valuta anche quante ore al giorno: per i più piccoli giornate lunghe sono più impegnative.",
-        "Fai un inserimento graduale con te presente all'inizio (Ahnert 2004).",
-        "Non pensare che \"non piange più\" voglia dire per forza che si è ambientato: conta che esplori, sorrida e interagisca (Datler 2012).",
-        "A casa continuate a leggere, giocare e parlare: è l'ingrediente che pesa di più."
+        "Conta soprattutto la qualità del servizio (NICHD 2006; Ulferts 2019).",
+        "Nello studio NICHD più ore di nido si associavano a un po' più di problemi di comportamento segnalati dalle educatrici; gli effetti erano piccoli.",
+        "Nello studio di Ahnert (2004) la presenza della madre nelle prime fasi era associata a meno stress nei bimbi con attaccamento sicuro.",
+        "Non pensare che \"non piange più\" voglia dire per forza che si è ambientato: conta che esplori, sorrida e interagisca (Datler 2012)."
       ]
     },
     "ru": {
@@ -690,8 +652,8 @@
       ],
       "research": [
         "Крупное американское исследование NICHD (NICHD, 2006; Belsky, 2007): родительское поведение влияет сильнее, чем тип ухода; в 4,5 года эффект качества яслей на речь составлял около трети эффекта семьи.",
-        "В том же исследовании более высокое качество было связано с лучшим словарным запасом вплоть до 6-го класса; больше часов в группах — с немного большим числом поведенческих трудностей по оценке воспитателей. Эффекты были небольшими.",
-        "Метаанализ естественных экспериментов (van Huizen, Plantenga, 2018): в целом результаты смешанные, но качественные учреждения стабильно дают положительный эффект, особенно для детей из неблагополучных семей; возраст начала посещения не менял результаты последовательно.",
+        "В том же исследовании более высокое качество было связано с лучшим словарным запасом вплоть до 6-го класса; больше часов в группах — с немного большим числом поведенческих трудностей по оценке учителей. Эффекты были небольшими.",
+        "Метаанализ 30 исследований естественных экспериментов (van Huizen и Plantenga, 2018) в целом обнаруживает смешанные результаты, но высококачественные услуги дают устойчиво положительные эффекты; польза сосредоточена у детей из семей с низким доходом; возраст поступления не является главным фактором.",
         "Метаанализ 17 европейских исследований (Ulferts, 2019) связывает качество педагогического взаимодействия с небольшими преимуществами в речи и математике, сохраняющимися в школьные годы.",
         {
           "t": "Метаанализ (Vermeer, van IJzendoorn, 2006) выявил более высокий уровень кортизола, гормона стресса, в дни в яслях, чем дома, особенно до 3 лет.",
@@ -700,11 +662,10 @@
         }
       ],
       "tips": [
-        "Смотрите на качество: стабильные и тёплые воспитатели, небольшие группы, достаточное число взрослых на детей, время для игры.",
-        "Если есть выбор, учитывайте и количество часов в день: для малышей длинные дни труднее.",
-        "Проводите адаптацию постепенно, в начале оставаясь рядом (Ahnert, 2004).",
-        "«Перестал плакать» не всегда значит «привык»: важно, что ребёнок исследует, улыбается и общается (Datler, 2012).",
-        "Дома продолжайте читать, играть и разговаривать — это весит больше всего."
+        "Больше всего значит качество услуги (NICHD, 2006; Ulferts, 2019).",
+        "В исследовании NICHD больше часов в яслях было связано с несколько большим числом проблем поведения, о которых сообщали воспитатели; эффекты были небольшими.",
+        "В исследовании Ahnert (2004) присутствие матери на начальных этапах было связано с меньшим стрессом у детей с надёжной привязанностью.",
+        "«Перестал плакать» не всегда значит «привык»: важно, что ребёнок исследует, улыбается и общается (Datler, 2012)."
       ]
     },
     "en": {
@@ -724,8 +685,8 @@
       ],
       "research": [
         "The large American NICHD study (NICHD 2006; Belsky 2007) found that parenting matters more than the type of care: at 4.5 years, the effect of daycare quality on language was about one third of that of the family.",
-        "In the same study, higher quality was associated with a better vocabulary up to the end of sixth grade; more hours in group settings were associated with slightly more difficult behaviors reported by teachers. The effects were small.",
-        "A meta-analysis of natural experiments, European and non-European (van Huizen and Plantenga 2018), finds mixed results overall, but high-quality services with consistently positive effects, larger for children from disadvantaged families; age of entry did not change the results in a consistent way.",
+        "In the same study, higher quality was associated with a better vocabulary up to sixth grade; more hours in group settings were associated with slightly more difficult behaviors reported by teachers. The effects were small.",
+        "A meta-analysis of 30 studies of natural experiments (van Huizen and Plantenga 2018) finds mixed results overall, but high-quality services with consistently positive effects; the benefits are concentrated in children from low-income families; age of entry is not a main factor.",
         "A meta-analysis of 17 European studies (Ulferts 2019) links the quality of educational interactions to small advantages in language and math that last through the school years.",
         {
           "t": "A meta-analysis (Vermeer and van IJzendoorn 2006) found higher levels of cortisol, the stress hormone, on daycare days than at home, especially under age 3.",
@@ -734,11 +695,10 @@
         }
       ],
       "tips": [
-        "Look at quality: stable, warm caregivers, small groups, an appropriate adult-to-child ratio, time to play.",
-        "If you can choose, also consider how many hours a day: for the youngest children, long days are more demanding.",
-        "Plan a gradual start with you present at the beginning (Ahnert 2004).",
-        "Don't assume that \"no longer cries\" necessarily means they have settled in: what matters is that they explore, smile and interact (Datler 2012).",
-        "At home, keep reading, playing and talking: it's the ingredient that matters most."
+        "Service quality is what matters most (NICHD 2006; Ulferts 2019).",
+        "In the NICHD study, more hours in child care were associated with slightly more behavior problems reported by caregivers; the effects were small.",
+        "In Ahnert's study (2004), the mother's presence in the early phase was associated with less stress in children with a secure attachment.",
+        "Don't assume that \"no longer cries\" necessarily means they have settled in: what matters is that they explore, smile and interact (Datler 2012)."
       ]
     }
   },
@@ -797,17 +757,9 @@
         },
         "Una meta-analisi di 48 studi (Murano 2020) mostra che i programmi di educazione socio-emotiva nella scuola dell'infanzia migliorano le competenze sociali e riducono i comportamenti problematici, con effetti da piccoli a medi."
       ],
-      "tips": [
-        "Organizza ogni tanto incontri di gioco con uno o due bambini: per iniziare, piccoli gruppi sono più facili.",
-        "Dai un nome alle emozioni (\"Luca è triste perché…\") e chiedi cosa si potrebbe fare.",
-        "Giochi a turni come rotolare una palla o i giochi da tavolo semplici allenano l'attesa.",
-        "Non forzare la condivisione dei giochi preferiti: proponi di metterli via prima che arrivino gli amici.",
-        "La timidezza è un tratto, non un difetto: dai tempo e resta vicino all'inizio."
-      ],
+      "tips": [],
       "redFlags": [
-        "Non mostra interesse per le altre persone o non cerca di condividere con te ciò che lo interessa.",
-        "Perde abilità sociali o di linguaggio che aveva.",
-        "Aggressività frequente che non migliora, o le maestre segnalano difficoltà importanti."
+        "Perde abilità sociali o di linguaggio che aveva."
       ]
     },
     "ru": {
@@ -853,17 +805,9 @@
         },
         "Метаанализ 48 исследований (Murano, 2020): программы социально-эмоционального обучения в детском саду улучшают социальные навыки и уменьшают проблемное поведение, эффекты от малых до средних."
       ],
-      "tips": [
-        "Иногда устраивайте игровые встречи с одним-двумя детьми: для начала маленькие группы проще.",
-        "Называйте эмоции («Лука грустит, потому что…») и спрашивайте, что можно сделать.",
-        "Игры по очереди — катать мяч, простые настольные игры — учат ждать.",
-        "Не заставляйте делиться любимыми игрушками: предложите убрать их до прихода друзей.",
-        "Застенчивость — черта, а не недостаток: дайте время и будьте рядом в начале."
-      ],
+      "tips": [],
       "redFlags": [
-        "Не проявляет интереса к другим людям и не пытается делиться с вами тем, что его интересует.",
-        "Теряет уже освоенные социальные или речевые навыки.",
-        "Частая агрессия, которая не проходит, или воспитатели сообщают о серьёзных трудностях."
+        "Теряет уже освоенные социальные или речевые навыки."
       ]
     },
     "en": {
@@ -909,17 +853,9 @@
         },
         "A meta-analysis of 48 studies (Murano 2020) shows that social-emotional learning programs in preschool improve social skills and reduce problem behaviors, with small to medium effects."
       ],
-      "tips": [
-        "Set up playdates now and then with one or two children: small groups are easier to start with.",
-        "Name emotions (\"Luke is sad because...\") and ask what could be done.",
-        "Turn-taking games such as rolling a ball or simple board games practice waiting.",
-        "Don't force sharing of favorite toys: suggest putting them away before friends arrive.",
-        "Shyness is a trait, not a flaw: give them time and stay close at the beginning."
-      ],
+      "tips": [],
       "redFlags": [
-        "Shows no interest in other people or does not try to share with you what interests them.",
-        "Loses social or language skills they had.",
-        "Frequent aggression that does not improve, or teachers report significant difficulties."
+        "Loses social or language skills they had."
       ]
     }
   },
@@ -942,7 +878,7 @@
     ],
     "it": {
       "title": "Genitorialità positiva: attenzione, lodi e regole",
-      "summary": "I programmi per genitori basati su attenzione, regole chiare e rinforzo positivo hanno effetti da piccoli a moderati sul comportamento: l'OMS li raccomanda con forza (certezza delle prove moderata). Parte dei dati però viene da genitori e da autori legati ai programmi.",
+      "summary": "I programmi per genitori basati sulla teoria dell'apprendimento sociale hanno effetti da piccoli a moderati sul comportamento: l'OMS li raccomanda con forza (certezza delle prove moderata). Parte dei dati però viene da genitori e da autori legati ai programmi.",
       "keywords": [
         "genitorialità positiva",
         "corso per genitori",
@@ -975,16 +911,16 @@
         "Per le punizioni fisiche vedi la scheda dedicata (Sege 2018; Gershoff e Grogan-Kaylor 2016)."
       ],
       "tips": [
-        "Dai attenzione e lode ai comportamenti che vuoi vedere più spesso; descrivi cosa ha fatto: \"Hai aspettato il tuo turno\".",
-        "Per le piccole scorrettezze senza rischi, ignorare per breve tempo può bastare (AAP).",
+        "Dai lodi e affetto sincero quando si comporta come desideri, ad esempio con gentilezza (AAP).",
+        "Per le piccole scorrettezze, ignora brevemente e poi digli cosa fare invece (AAP).",
         "Il time-out è l'ultima risorsa, non la prima (AAP).",
-        "Poche regole chiare e coerenti, dette in positivo.",
-        "Se vuoi un sostegno in più, chiedi al pediatra o al consultorio quali corsi per genitori sono disponibili vicino a te."
+        "Stabilisci in anticipo regole e aspettative e sii coerente (AAP).",
+        "L'OMS raccomanda che questi programmi siano accessibili a tutti i genitori di bambini di 2–10 anni."
       ]
     },
     "ru": {
       "title": "Позитивное родительство: внимание, похвала и правила",
-      "summary": "Программы для родителей, основанные на внимании, чётких правилах и положительном подкреплении, дают эффекты от малых до умеренных для поведения: ВОЗ настоятельно рекомендует такие программы (достоверность данных умеренная). Но часть данных получена от самих родителей и от авторов, связанных с программами.",
+      "summary": "Программы для родителей, основанные на теории социального обучения, оказывают от малого до умеренного влияния на поведение: ВОЗ настоятельно рекомендует их (достоверность доказательств умеренная). Однако часть данных получена от родителей и от авторов, связанных с программами.",
       "keywords": [
         "позитивное родительство",
         "курсы для родителей",
@@ -1017,16 +953,16 @@
         "О физических наказаниях см. отдельную карточку (Sege, 2018; Gershoff, Grogan-Kaylor, 2016)."
       ],
       "tips": [
-        "Уделяйте внимание и хвалите то поведение, которое хотите видеть чаще; описывайте, что ребёнок сделал: «Ты дождался своей очереди».",
-        "Мелкие проступки без риска можно ненадолго проигнорировать (AAP).",
+        "Хвалите и сердечно проявляйте привязанность, когда ребёнок ведёт себя так, как вы хотите, например проявляет доброту (AAP).",
+        "При мелких проступках ненадолго проигнорируйте их, а затем скажите ребёнку, что делать вместо этого (AAP).",
         "Тайм-аут — последнее средство, а не первое (AAP).",
-        "Мало правил, чётких и последовательных, в позитивной форме.",
-        "Если нужна дополнительная поддержка, спросите у педиатра или в семейной консультации, какие курсы для родителей есть рядом с вами."
+        "Заранее установите правила и ожидания и будьте последовательны (AAP).",
+        "ВОЗ рекомендует, чтобы такие программы были доступны всем родителям детей 2–10 лет."
       ]
     },
     "en": {
       "title": "Positive parenting: attention, praise and rules",
-      "summary": "Parenting programs based on attention, clear rules and positive reinforcement have small to moderate effects on behavior: the WHO strongly recommends them (moderate certainty of evidence). However, part of the data comes from parents and from authors tied to the programs.",
+      "summary": "Parenting programs based on social learning theory have small to moderate effects on behavior: the WHO strongly recommends them (moderate certainty of evidence). However, part of the data comes from parents and from authors tied to the programs.",
       "keywords": [
         "positive parenting",
         "parenting class",
@@ -1059,11 +995,11 @@
         "For physical punishment see the dedicated card (Sege 2018; Gershoff and Grogan-Kaylor 2016)."
       ],
       "tips": [
-        "Give attention and praise to the behaviors you want to see more often; describe what they did: \"You waited for your turn.\"",
-        "For minor misbehavior with no risk, briefly ignoring can be enough (AAP).",
+        "Give praise and genuine affection when your child behaves the way you want, for example by being kind (AAP).",
+        "For minor misbehavior, briefly ignore it and then tell your child what to do instead (AAP).",
         "Time-out is a last resort, not a first step (AAP).",
-        "A few clear, consistent rules, stated in positive terms.",
-        "If you want extra support, ask the pediatrician or the public family health center (consultorio familiare, in Italy) which parenting courses are available near you."
+        "Set rules and expectations in advance and be consistent (AAP).",
+        "The WHO recommends that these programs be accessible to all parents of children aged 2–10 years."
       ]
     }
   },
@@ -1080,7 +1016,7 @@
     ],
     "it": {
       "title": "Dare un nome alle emozioni",
-      "summary": "Un programma per genitori che insegna ad accogliere e nominare le emozioni dei figli ha dato risultati promettenti in uno studio controllato su bambini di 4–5 anni. Prove di livello medio: le prove vengono soprattutto da uno studio controllato, e le tabelle per età non esistono.",
+      "summary": "Un programma per genitori che insegna ad accogliere e nominare le emozioni dei figli ha dato risultati promettenti in uno studio controllato su bambini di 4–5 anni. Prove di livello medio: le prove vengono soprattutto da uno studio controllato.",
       "keywords": [
         "emozioni",
         "dare un nome alle emozioni",
@@ -1095,7 +1031,7 @@
       ],
       "research": [
         {
-          "t": "Uno studio controllato (Wilson 2012) su 128 genitori (62 nel programma) di bambini di da 4 anni a 5 anni e 11 mesi, con 6 incontri e un follow-up di circa 7 mesi, ha trovato che i genitori del programma erano meno svalutanti e facevano più \"coaching emotivo\"; i problemi di comportamento riferiti dai genitori sono calati più che nella lista d'attesa.",
+          "t": "Uno studio controllato (Wilson 2012) su 128 genitori (62 nel programma) di bambini da 4 anni a 5 anni e 11 mesi, con 6 incontri e un follow-up di circa 7 mesi, ha trovato che i genitori del programma erano meno svalutanti e facevano più \"coaching emotivo\"; i problemi di comportamento riferiti dai genitori sono calati più che nella lista d'attesa.",
           "from": 48,
           "to": 72
         },
@@ -1104,18 +1040,16 @@
           "from": 48,
           "to": 72
         },
-        "Uno studio precedente in comunità (Havighurst 2010) conferma i risultati sui genitori; qui è una conferma secondaria.",
-        "Non esiste una tabella per età sulla regolazione delle emozioni: ogni bambino ha i suoi tempi."
+        "Uno studio precedente in comunità (Havighurst 2010) conferma i risultati sui genitori; qui è una conferma secondaria."
       ],
       "tips": [
-        "Nomina l'emozione che vedi: \"Sei deluso perché è finito il gioco\".",
-        "Accogli prima il sentimento, poi, se serve, metti il limite al comportamento: \"Capisco che sei arrabbiato; non si tirano i giochi\".",
-        "Accogliere e nominare le emozioni è ciò che i genitori hanno imparato a fare nel programma studiato: puoi provarci a piccoli passi."
+        "Nel programma studiato i genitori imparavano a essere meno svalutanti e a fare 'coaching emotivo' davanti alle emozioni negative dei figli (Wilson 2012).",
+        "Accogliere e nominare le emozioni è ciò che i genitori hanno imparato a fare nel programma studiato."
       ]
     },
     "ru": {
       "title": "Назвать эмоцию по имени",
-      "summary": "Программа для родителей, которая учит принимать и называть эмоции детей, дала многообещающие результаты в контролируемом исследовании с детьми 4–5 лет. Доказательства среднего уровня: данные получены в основном из одного контролируемого исследования, а таблиц по возрасту не существует.",
+      "summary": "Программа для родителей, обучающая принимать и называть эмоции детей, дала многообещающие результаты в контролируемом исследовании с детьми 4–5 лет. Доказательства среднего уровня: они получены в основном из одного контролируемого исследования.",
       "keywords": [
         "эмоции",
         "называть эмоции",
@@ -1130,7 +1064,7 @@
       ],
       "research": [
         {
-          "t": "Контролируемое исследование (Wilson, 2012) с 128 родителями (62 в программе) детей от 4 лет до 5 лет 11 месяцев, 6 занятий и последующее наблюдение около 7 месяцев, показало, что родители из программы реже обесценивали чувства и чаще применяли «эмоциональный коучинг»; проблемы поведения по оценке родителей снизились больше, чем в группе ожидания.",
+          "t": "Контролируемое исследование (Wilson, 2012) с участием 128 родителей (62 в программе) детей от 4 лет до 5 лет 11 месяцев, с 6 встречами и последующим наблюдением около 7 месяцев, показало, что родители из программы реже обесценивали чувства и чаще применяли «эмоциональный коучинг»; проблемы поведения, о которых сообщали родители, снизились больше, чем в группе ожидания.",
           "from": 48,
           "to": 72
         },
@@ -1139,18 +1073,16 @@
           "from": 48,
           "to": 72
         },
-        "Более раннее исследование в сообществе (Havighurst, 2010) подтверждает результаты по родителям; здесь это вторичное подтверждение.",
-        "Таблицы по возрасту для регуляции эмоций не существует: у каждого ребёнка свой темп."
+        "Более раннее исследование в сообществе (Havighurst, 2010) подтверждает результаты по родителям; здесь это вторичное подтверждение."
       ],
       "tips": [
-        "Называйте эмоцию, которую видите: «Ты расстроен, потому что игра закончилась».",
-        "Сначала примите чувство, потом при необходимости поставьте границу поведению: «Понимаю, что ты злишься; игрушки бросать нельзя».",
-        "Принимать и называть эмоции — этому учились родители в изученной программе: можно пробовать маленькими шагами."
+        "В изученной программе родители учились меньше обесценивать чувства и применять «эмоциональный коучинг» при негативных эмоциях детей (Wilson, 2012).",
+        "Принимать и называть эмоции — этому родители учились в изученной программе."
       ]
     },
     "en": {
       "title": "Naming emotions",
-      "summary": "A parent program that teaches how to accept and name children's emotions gave promising results in a controlled study of 4- to 5-year-olds. Medium-level evidence: it comes mostly from one controlled study, and there are no age tables.",
+      "summary": "A parent program that teaches how to accept and name children's emotions gave promising results in a controlled study of 4- to 5-year-olds. Medium-level evidence: the evidence comes mostly from one controlled study.",
       "keywords": [
         "emotions",
         "naming emotions",
@@ -1174,13 +1106,11 @@
           "from": 48,
           "to": 72
         },
-        "An earlier community study (Havighurst 2010) confirms the results on parents; here it serves only as secondary support.",
-        "There is no age table for emotion regulation: every child has their own pace."
+        "An earlier community study (Havighurst 2010) confirms the results on parents; here it serves only as secondary support."
       ],
       "tips": [
-        "Name the emotion you see: \"You're disappointed because the game is over.\"",
-        "Accept the feeling first, then, if needed, set the limit on the behavior: \"I understand you're angry; we don't throw toys.\"",
-        "Accepting and naming emotions is what the parents learned to do in the program studied: you can try it in small steps."
+        "In the program studied, parents learned to be less dismissive and to do \"emotion coaching\" when their children had negative emotions (Wilson 2012).",
+        "Accepting and naming emotions is what the parents learned to do in the program studied."
       ]
     }
   },
@@ -1219,12 +1149,12 @@
           "to": 6
         },
         {
-          "t": "Secondo l'AAP diventa più marcata verso i 9 mesi.",
+          "t": "Secondo l'AAP la maggior parte dei bambini la sviluppa verso i 9 mesi.",
           "from": 8,
           "to": 12
         },
         {
-          "t": "Secondo l'AAP può ripresentarsi a 15–18 mesi.",
+          "t": "Secondo l'AAP molti bambini non hanno ansia da separazione da lattanti e iniziano ad averla a 15 o 18 mesi.",
           "from": 15,
           "to": 18
         },
@@ -1232,15 +1162,14 @@
         "Una meta-analisi (Groh 2017) associa un attaccamento sicuro a una migliore competenza sociale e a meno problemi esternalizzanti e interiorizzati: è un'associazione, senza cifre qui riportate."
       ],
       "tips": [
-        "Usa un rituale di saluto breve e sempre uguale.",
-        "Al momento del saluto dagli tutta la tua attenzione, poi vai.",
-        "Mantieni le promesse: torna sempre quando hai detto che saresti tornato.",
-        "Esercitati con separazioni brevi, allungandole poco alla volta.",
-        "Spiega il tempo con parole da bambino: \"Torno dopo la merenda\"."
+        "Usa un rituale di saluto breve e sempre uguale (AAP).",
+        "Al momento del saluto dagli tutta la tua attenzione, poi vai (AAP).",
+        "Mantieni le promesse: torna sempre quando hai detto che saresti tornato (AAP).",
+        "Esercitatevi a stare separati, ad esempio con i nonni o con altre persone di fiducia (AAP).",
+        "Spiega il tempo con parole da bambino, per esempio: \"Torno dopo il riposino e prima della merenda\" (AAP)."
       ],
       "redFlags": [
-        "Se il bambino non riesce ad adattarsi alle separazioni, parlane col pediatra.",
-        "Se il disagio resta quotidiano oltre l'età prescolare, parlane col pediatra."
+        "Se il bambino non riesce ad adattarsi alle separazioni, parlane col pediatra."
       ]
     },
     "ru": {
@@ -1267,12 +1196,12 @@
           "to": 6
         },
         {
-          "t": "По данным AAP, она становится заметнее около 9 месяцев.",
+          "t": "По данным AAP, у большинства детей она появляется около 9 месяцев.",
           "from": 8,
           "to": 12
         },
         {
-          "t": "По данным AAP, она может вернуться в 15–18 месяцев.",
+          "t": "По данным AAP, у многих детей тревоги разлуки в младенчестве нет, и трудности начинаются в 15 или 18 месяцев.",
           "from": 15,
           "to": 18
         },
@@ -1280,15 +1209,14 @@
         "Метаанализ (Groh, 2017) связывает надёжную привязанность с лучшей социальной компетентностью и меньшим числом экстернализирующих и интернализирующих проблем: это связь, цифры здесь не приводятся."
       ],
       "tips": [
-        "Используйте короткий и всегда одинаковый ритуал прощания.",
-        "Во время прощания уделите ребёнку всё внимание, потом уходите.",
-        "Выполняйте обещания: возвращайтесь всегда, когда обещали.",
-        "Тренируйтесь на коротких разлуках, понемногу удлиняя их.",
-        "Объясняйте время понятными ребёнку словами: «Вернусь после полдника»."
+        "Используйте короткий и всегда одинаковый ритуал прощания (AAP).",
+        "Во время прощания уделите ребёнку всё внимание, потом уходите (AAP).",
+        "Выполняйте обещания: возвращайтесь всегда, когда обещали (AAP).",
+        "Тренируйтесь быть врозь, например с бабушками и дедушками или другими людьми, которым вы доверяете (AAP).",
+        "Объясняйте время понятными ребёнку словами, например: «Вернусь после дневного сна и до полдника» (AAP)."
       ],
       "redFlags": [
-        "Если ребёнок не может привыкнуть к разлукам, обсудите это с педиатром.",
-        "Если тревога остаётся ежедневной и после дошкольного возраста, обсудите это с педиатром."
+        "Если ребёнок не может привыкнуть к разлукам, обсудите это с педиатром."
       ]
     },
     "en": {
@@ -1315,12 +1243,12 @@
           "to": 6
         },
         {
-          "t": "According to the AAP, it becomes more marked around 9 months.",
+          "t": "According to the AAP, most babies develop it at around 9 months.",
           "from": 8,
           "to": 12
         },
         {
-          "t": "According to the AAP, it can come back at 15–18 months.",
+          "t": "According to the AAP, many toddlers skip separation anxiety in infancy and start showing it at 15 or 18 months.",
           "from": 15,
           "to": 18
         },
@@ -1328,15 +1256,14 @@
         "A meta-analysis (Groh 2017) associates secure attachment with better social competence and fewer externalizing and internalizing problems: it is an association, with no figures reported here."
       ],
       "tips": [
-        "Use a short goodbye ritual that is always the same.",
-        "At goodbye, give your child your full attention, then go.",
-        "Keep your promises: always come back when you said you would.",
-        "Practice with short separations, lengthening them little by little.",
-        "Explain time in kid terms: \"I'll be back after snack.\""
+        "Use a short goodbye ritual that is always the same (AAP).",
+        "At goodbye, give your child your full attention, then go (AAP).",
+        "Keep your promises: always come back when you said you would (AAP).",
+        "Practice being apart, for example with grandparents or other trusted people (AAP).",
+        "Explain time in kid terms, for example: \"I'll be back after nap time and before afternoon snack\" (AAP)."
       ],
       "redFlags": [
-        "If your child cannot adjust to separations, talk to the pediatrician.",
-        "If the distress stays daily beyond the preschool years, talk to the pediatrician."
+        "If your child cannot adjust to separations, talk to the pediatrician."
       ]
     }
   },
@@ -1389,7 +1316,7 @@
         }
       ],
       "tips": [
-        "Insegna le parole: \"Dillo con le parole: voglio il giocattolo\" (AAP).",
+        "Insegnagli a esprimere i sentimenti con le parole (AAP).",
         "Separalo per un momento dall'altro bambino finché si calma (AAP).",
         "Coinvolgilo in un'altra attività per aiutarlo a calmarsi (AAP).",
         "Loda la gentilezza quando la vedi (AAP).",
@@ -1439,7 +1366,7 @@
         }
       ],
       "tips": [
-        "Учите слова: «Скажи словами: хочу игрушку» (AAP).",
+        "Учите ребёнка выражать чувства словами (AAP).",
         "На время отделите его от другого ребёнка, пока он не успокоится (AAP).",
         "Переключите его на другое занятие, чтобы помочь успокоиться (AAP).",
         "Хвалите доброту, когда её видите (AAP).",
@@ -1489,7 +1416,7 @@
         }
       ],
       "tips": [
-        "Teach the words: \"Use your words: I want the toy\" (AAP).",
+        "Teach your child to express feelings with words (AAP).",
         "Separate them for a moment from the other child until they calm down (AAP).",
         "Involve them in another activity to help them calm down (AAP).",
         "Praise kindness when you see it (AAP).",
@@ -1546,9 +1473,8 @@
         }
       ],
       "tips": [
-        "Descrivi l'impegno o la strategia: \"Hai provato in tanti modi finché ci sei riuscito\".",
-        "Quando riesce, lodare l'impegno invece di dire «sei intelligente» può aiutarlo ad affrontare meglio gli insuccessi successivi (Mueller e Dweck 1998, esperimenti a breve termine).",
-        "Accompagna le lodi con calore e affetto."
+        "Loda l'impegno e le strategie (lodi al processo) (Gunderson 2013).",
+        "In esperimenti brevi con bambini di quinta elementare, chi era lodato per l'impegno anziché per l'intelligenza reagiva meglio a un insuccesso successivo (Mueller e Dweck 1998)."
       ]
     },
     "ru": {
@@ -1581,9 +1507,8 @@
         }
       ],
       "tips": [
-        "Описывайте усилие или стратегию: «Ты пробовал разными способами, пока не получилось».",
-        "Когда получилось, хвалите усилие, а не «ты умный»: это может помочь легче переносить последующие неудачи (Mueller, Dweck, 1998, краткосрочные эксперименты).",
-        "Сопровождайте похвалу теплом и лаской."
+        "Хвалите усилие и стратегии (похвала за процесс) (Gunderson, 2013).",
+        "В коротких экспериментах с детьми пятого класса те, кого хвалили за усилие, а не за интеллект, лучше реагировали на последующую неудачу (Mueller и Dweck, 1998)."
       ]
     },
     "en": {
@@ -1616,9 +1541,8 @@
         }
       ],
       "tips": [
-        "Describe the effort or the strategy: \"You tried so many ways until you got it.\"",
-        "When they succeed, praising effort instead of saying \"you're smart\" may help them handle later setbacks better (Mueller and Dweck 1998, short-term experiments).",
-        "Pair praise with warmth and affection."
+        "Praise effort and strategies (process praise) (Gunderson 2013).",
+        "In brief experiments with fifth-grade children, those praised for effort rather than for intelligence reacted better to a later failure (Mueller and Dweck 1998)."
       ]
     }
   },
@@ -1634,7 +1558,7 @@
     ],
     "it": {
       "title": "Calmare con telefono o tablet",
-      "summary": "Capita di usare lo schermo per calmare un bambino di 3–5 anni. Un solo studio, con prove deboli, lo associa a più reattività emotiva dopo alcuni mesi: è un'associazione e non dimostra che sia la causa. Sotto i 2 anni valgono le regole sugli schermi.",
+      "summary": "Un solo studio, con prove deboli, associa l'uso dello schermo per calmare bambini di 3–5 anni a più reattività emotiva dopo alcuni mesi: è un'associazione e non dimostra che sia la causa. Sotto i 2 anni valgono le regole sugli schermi.",
       "keywords": [
         "calmare",
         "telefono",
@@ -1656,14 +1580,13 @@
         }
       ],
       "tips": [
-        "Quando puoi, prova prima altri modi di calmare: un abbraccio, nominare l'emozione, una pausa insieme.",
-        "Niente panico se a volte usi lo schermo: lo studio è un'associazione, non dice che un uso occasionale faccia danni.",
+        "Gli autori suggeriscono di incoraggiare modi alternativi per calmare il bambino (Radesky 2023).",
         "Sotto i 2 anni valgono le regole della scheda sugli schermi."
       ]
     },
     "ru": {
       "title": "Успокаивать с помощью телефона или планшета",
-      "summary": "Иногда ребёнка 3–5 лет успокаивают с помощью экрана. Одно исследование, со слабыми доказательствами, связывает это с большей эмоциональной реактивностью через несколько месяцев: это связь, и она не доказывает причину. До 2 лет действуют правила об экранах.",
+      "summary": "Одно-единственное исследование, со слабыми доказательствами, связывает использование экрана для успокоения детей 3–5 лет с большей эмоциональной реактивностью через несколько месяцев: это связь, а не доказательство того, что она является причиной. До 2 лет действуют правила об экранах.",
       "keywords": [
         "успокоить",
         "телефон",
@@ -1685,14 +1608,13 @@
         }
       ],
       "tips": [
-        "Когда можете, сначала пробуйте другие способы успокоить: объятия, назвать эмоцию, пауза вместе.",
-        "Не паникуйте, если иногда используете экран: исследование показывает связь и не говорит, что эпизодическое использование вредит.",
+        "Авторы предлагают поощрять альтернативные способы успокоить ребёнка (Radesky, 2023).",
         "До 2 лет действуют правила из карточки об экранах."
       ]
     },
     "en": {
       "title": "Calming with a phone or tablet",
-      "summary": "Parents sometimes use a screen to calm a 3- to 5-year-old. A single study, with weak evidence, links this to more emotional reactivity a few months later: it is an association and does not show that it is the cause. Under age 2 the screen rules apply.",
+      "summary": "A single study, with weak evidence, associates using a screen to calm 3- to 5-year-olds with more emotional reactivity a few months later: it is an association and does not show that it is the cause. Under age 2 the screen rules apply.",
       "keywords": [
         "calming",
         "phone",
@@ -1714,8 +1636,7 @@
         }
       ],
       "tips": [
-        "When you can, try other ways of calming first: a hug, naming the emotion, a break together.",
-        "No need to panic if you sometimes use a screen: the study is an association and does not say that occasional use does harm.",
+        "The authors suggest encouraging alternative ways of calming the child (Radesky 2023).",
         "Under age 2, the rules on the screens card apply."
       ]
     }
@@ -1733,7 +1654,7 @@
     ],
     "it": {
       "title": "Temperamento: ogni bambino è diverso",
-      "summary": "Ogni bambino ha un suo modo di reagire fin dalla nascita. Le prove sono deboli e in parte descrittive: servono per adattare le aspettative, non per etichettare il bambino.",
+      "summary": "Ogni bambino ha un suo modo di reagire fin dalla nascita. Le prove sono deboli e in parte descrittive. L'AAP avverte che categorie come 'facile' o 'impegnativo' sono etichette approssimative che non descrivono del tutto un bambino.",
       "keywords": [
         "temperamento",
         "carattere",
@@ -1753,14 +1674,13 @@
         "Una revisione teorica (Belsky e Pluess 2009) propone che alcuni bambini, per esempio quelli con temperamenti più reattivi, siano più sensibili sia alla genitorialità negativa sia a quella positiva; le prove sono correlazionali e quindi deboli."
       ],
       "tips": [
-        "Osserva il suo modo di reagire a novità, rumori e cambiamenti, e adatta le tue aspettative (AAP).",
-        "Un temperamento non è un difetto: non serve etichettare il bambino.",
-        "Se ti sembra difficile, parlane con il pediatra."
+        "Conoscere i tratti del suo temperamento può aiutarti a essere più paziente e a proporre compiti realistici (AAP).",
+        "Il pediatra può aiutarti a distinguere un temperamento impegnativo da altri problemi (AAP)."
       ]
     },
     "ru": {
       "title": "Темперамент: каждый ребёнок особенный",
-      "summary": "У каждого ребёнка с рождения свой способ реагировать. Доказательства слабые и отчасти описательные: они помогают скорректировать ожидания, а не навешивать ярлыки.",
+      "summary": "У каждого ребёнка с рождения свой способ реагировать. Доказательства слабые и отчасти описательные. AAP предупреждает, что категории вроде «лёгкий» или «трудный» — приблизительные ярлыки, которые не описывают ребёнка полностью.",
       "keywords": [
         "темперамент",
         "характер",
@@ -1780,14 +1700,13 @@
         "Теоретический обзор (Belsky, Pluess, 2009) предполагает, что некоторые дети, например с более реактивным темпераментом, могут быть более чувствительны как к негативному, так и к позитивному родительству; данные корреляционные, а потому слабые."
       ],
       "tips": [
-        "Наблюдайте, как он реагирует на новое, шум и перемены, и корректируйте свои ожидания (AAP).",
-        "Темперамент — не недостаток: ярлыки навешивать не нужно.",
-        "Если вам кажется, что с ним трудно, обсудите это с педиатром."
+        "Знание особенностей темперамента ребёнка может помочь вам быть терпеливее и ставить реалистичные задачи (AAP).",
+        "Педиатр может помочь отличить трудный темперамент от других проблем (AAP)."
       ]
     },
     "en": {
       "title": "Temperament: every child is different",
-      "summary": "Every child has their own way of reacting from birth. The evidence is weak and partly descriptive: it is useful for adjusting expectations, not for labeling the child.",
+      "summary": "Every child has their own way of reacting from birth. The evidence is weak and partly descriptive. The AAP warns that categories such as \"easy\" or \"challenging\" are rough labels that do not fully describe a child.",
       "keywords": [
         "temperament",
         "personality",
@@ -1807,9 +1726,8 @@
         "A theoretical review (Belsky and Pluess 2009) proposes that some children, for example those with more reactive temperaments, are more sensitive to both negative and positive parenting; the evidence is correlational and therefore weak."
       ],
       "tips": [
-        "Notice how your child reacts to new things, noises and changes, and adjust your expectations (AAP).",
-        "A temperament is not a flaw: there is no need to label the child.",
-        "If your child's temperament feels hard to handle, talk to the pediatrician."
+        "Knowing the traits of your child's temperament can help you be more patient and set realistic tasks (AAP).",
+        "The pediatrician can help you tell a challenging temperament from other problems (AAP)."
       ]
     }
   },
@@ -1828,11 +1746,12 @@
       "E24",
       "E25",
       "E26",
-      "E27"
+      "E27",
+      "SF19"
     ],
     "it": {
       "title": "Il benessere dei genitori",
-      "summary": "Stanchezza, tristezza o ansia dopo la nascita di un figlio sono più comuni di quanto si pensi e riguardano anche i papà. Chiedere aiuto è utile e legittimo; esistono strumenti di screening e linee guida italiane. Prove forti, ma lo screening non è una diagnosi.",
+      "summary": "Sintomi depressivi dopo il parto riguardano l'11–18% delle donne (AAP) e anche i padri (Paulson 2010). Esistono strumenti di screening e linee guida italiane (ISS 2023). Prove forti, ma lo screening non è una diagnosi.",
       "keywords": [
         "depressione post partum",
         "baby blues",
@@ -1868,24 +1787,21 @@
         "Le linee guida dell'ISS RISEUP-PPD (dicembre 2023) contengono 48 raccomandazioni su prevenzione, screening e trattamento; l'ISS stima che circa 1 donna su 5 abbia problemi di salute mentale perinatali."
       ],
       "tips": [
-        "Parlane con il pediatra, il medico di famiglia, l'ostetrica o il consultorio: i controlli dopo il parto servono anche a questo.",
-        "Se vuoi, compila un questionario come l'EPDS (10 domande, circa 5 minuti) e portalo al medico: è uno screening, non una diagnosi.",
-        "Anche i papà possono avere sintomi: vale per entrambi i genitori.",
-        "Accetta l'aiuto di chi ti sta vicino e non restare solo con i pensieri."
+        "L'AAP raccomanda che il pediatra faccia lo screening della depressione materna alle visite di 1, 2, 4 e 6 mesi (Earls 2019).",
+        "Anche i papà possono avere sintomi: vale per entrambi i genitori."
       ],
       "redFlags": [
         "Tristezza, ansia o perdita di interesse che durano e interferiscono con la vita quotidiana o con la cura del bambino: parlane con un medico.",
         "Un punteggio EPDS di 10 o più: parlane con un medico. Se alla domanda sul farti del male (domanda 10) rispondi qualcosa di diverso da «Mai», è urgente anche con punteggio basso: vedi sotto."
       ],
       "urgent": [
-        "Pensieri di farti del male o di fare del male al bambino: chiama subito il 112 (numero gratuito di emergenza europeo, attivo insieme al 118 in Italia). Non restare solo.",
-        "Confusione o allucinazioni, soprattutto nelle prime settimane dopo il parto: chiama subito il 112. Non restare solo.",
-        "Paura per la tua sicurezza o per quella del bambino: chiama subito il 112. Non restare solo."
+        "Confusione o allucinazioni, di solito nelle prime 2 settimane dopo il parto: l'NHS indica di vedere subito un medico e chiedere una valutazione urgente in giornata (NHS).",
+        "Se pensi che tu o qualcun altro possiate essere in pericolo di danno imminente, chiama subito il 112 o vai al Pronto Soccorso (NHS, psicosi post partum)."
       ]
     },
     "ru": {
       "title": "Благополучие родителей",
-      "summary": "Усталость, грусть или тревога после рождения ребёнка встречаются чаще, чем принято думать, и касаются также пап. Просить о помощи — полезно и нормально; есть инструменты скрининга и итальянские рекомендации. Доказательства убедительные, но скрининг — не диагноз.",
+      "summary": "Депрессивные симптомы после родов затрагивают 11–18% женщин (AAP), а также отцов (Paulson, 2010). Существуют инструменты скрининга и итальянские рекомендации (ISS, 2023). Доказательства убедительные, но скрининг — не диагноз.",
       "keywords": [
         "послеродовая депрессия",
         "бэби-блюз",
@@ -1921,24 +1837,21 @@
         "Рекомендации ISS RISEUP-PPD (декабрь 2023) содержат 48 рекомендаций по профилактике, скринингу и лечению; по оценке ISS, около 1 женщины из 5 имеет перинатальные проблемы с психическим здоровьем."
       ],
       "tips": [
-        "Поговорите с педиатром, семейным врачом, акушеркой или в семейной консультации: послеродовые осмотры нужны и для этого.",
-        "При желании заполните опросник вроде EPDS (10 вопросов, около 5 минут) и покажите врачу: это скрининг, а не диагноз.",
-        "Симптомы могут быть и у пап: это касается обоих родителей.",
-        "Принимайте помощь близких и не оставайтесь наедине с мыслями."
+        "AAP рекомендует, чтобы педиатр проводил скрининг материнской депрессии на осмотрах в 1, 2, 4 и 6 месяцев (Earls, 2019).",
+        "Симптомы могут быть и у пап: это касается обоих родителей."
       ],
       "redFlags": [
         "Грусть, тревога или потеря интереса, которые не проходят и мешают повседневной жизни или уходу за ребёнком: обсудите это с врачом.",
         "Балл EPDS 10 или выше: обсудите это с врачом. Если на вопрос о причинении себе вреда (вопрос 10) вы ответили что-либо, кроме «Никогда», это срочно даже при низком балле: см. ниже."
       ],
       "urgent": [
-        "Мысли причинить вред себе или ребёнку: немедленно звоните 112 (бесплатный европейский номер экстренной помощи, в Италии работает наряду с 118). Не оставайтесь одни.",
-        "Спутанность сознания или галлюцинации, особенно в первые недели после родов: немедленно звоните 112. Не оставайтесь одни.",
-        "Страх за свою безопасность или безопасность ребёнка: немедленно звоните 112. Не оставайтесь одни."
+        "Спутанность сознания или галлюцинации, обычно в первые 2 недели после родов: NHS советует немедленно обратиться к врачу и попросить срочную оценку в тот же день (NHS).",
+        "Если вы думаете, что вам или кому-то другому может грозить непосредственная опасность, немедленно звоните 112 или езжайте в приёмное отделение (NHS, послеродовой психоз)."
       ]
     },
     "en": {
       "title": "Parents' well-being",
-      "summary": "Tiredness, sadness or anxiety after a child is born are more common than people think and also affect fathers. Asking for help is useful and legitimate; screening tools and Italian guidelines exist. Strong evidence, but screening is not a diagnosis.",
+      "summary": "Depressive symptoms after childbirth affect 11–18% of women (AAP) and also fathers (Paulson 2010). Screening tools and Italian guidelines (ISS 2023) exist. Strong evidence, but screening is not a diagnosis.",
       "keywords": [
         "postpartum depression",
         "baby blues",
@@ -1974,19 +1887,16 @@
         "The Italian National Institute of Health (ISS) RISEUP-PPD guidelines (December 2023) contain 48 recommendations on prevention, screening and treatment; the ISS estimates that about 1 in 5 women has perinatal mental health problems."
       ],
       "tips": [
-        "Talk to the pediatrician, your family doctor, the midwife or the public family health center (consultorio familiare, in Italy): postpartum checkups are for this too.",
-        "If you like, fill in a questionnaire such as the EPDS (10 questions, about 5 minutes) and bring it to the doctor: it is a screening tool, not a diagnosis.",
-        "Fathers can have symptoms too: this applies to both parents.",
-        "Accept help from people close to you and don't stay alone with your thoughts."
+        "The AAP recommends that the pediatrician screen for maternal depression at the 1-, 2-, 4- and 6-month visits (Earls 2019).",
+        "Fathers can have symptoms too: this applies to both parents."
       ],
       "redFlags": [
         "Sadness, anxiety or loss of interest that last and interfere with daily life or with caring for the baby: talk to a doctor.",
         "An EPDS score of 10 or more: talk to a doctor. If you give any answer other than \"Never\" to the question about harming yourself (question 10), it is urgent even with a low score: see below."
       ],
       "urgent": [
-        "Thoughts of harming yourself or the baby: call 112 right away (the free EU-wide emergency number; in Italy you can also call 118 for medical emergencies). Outside Italy, call your local emergency number. Do not stay alone.",
-        "Confusion or hallucinations, especially in the first weeks after birth: call 112 right away. Outside Italy, call your local emergency number. Do not stay alone.",
-        "Fear for your safety or the baby's: call 112 right away. Outside Italy, call your local emergency number. Do not stay alone."
+        "Confusion or hallucinations, usually in the first 2 weeks after birth: the NHS advises seeing a doctor immediately and asking for an urgent same-day assessment (NHS).",
+        "If you think that you or someone else may be in danger of imminent harm, call 112 right away or go to the Emergency Room (Pronto Soccorso) (NHS, postpartum psychosis)."
       ]
     }
   },
@@ -1999,11 +1909,12 @@
     "evidence": "moderata",
     "sources": [
       "K16",
-      "K17"
+      "K17",
+      "SF18"
     ],
     "it": {
       "title": "Ansia nei bambini di 6-12 anni",
-      "summary": "Preoccupazioni e paure fanno parte della crescita. Se l'ansia limita scuola, sonno, amicizie o vita quotidiana, parlane con il pediatra: esistono percorsi di aiuto studiati, anche rivolti ai genitori.",
+      "summary": "Se il bambino è sempre ansioso e l'ansia incide sulla scuola, sulla vita familiare o sulle amicizie, l'NHS indica di cercare aiuto professionale. Una linea guida AACAP (2020) raccomanda la CBT; uno studio randomizzato (Lebowitz 2020) ha valutato un trattamento rivolto solo ai genitori.",
       "keywords": [
         "ansia",
         "ansioso",
@@ -2021,7 +1932,7 @@
         "genitori"
       ],
       "research": [
-        "Una linea guida dell'AACAP (Walter 2020), per bambini e adolescenti di 6-18 anni, raccomanda la terapia cognitivo-comportamentale (CBT) per diversi disturbi d'ansia (1C: raccomandazione con prove di forza bassa). Raccomanda anche alcuni farmaci (1B, prove moderate) e suggerisce che si possa preferire il trattamento combinato (2C); la scelta dei farmaci spetta allo specialista.",
+        "Una linea guida dell'AACAP (Walter 2020), per bambini e adolescenti di 6-18 anni, raccomanda la terapia cognitivo-comportamentale (CBT) per diversi disturbi d'ansia (1C: raccomandazione con prove di forza bassa). Raccomanda anche alcuni farmaci (1B, prove moderate) e suggerisce che si possa preferire il trattamento combinato (2C).",
         {
           "t": "Uno studio randomizzato su 124 bambini di 7-14 anni (Lebowitz 2020) ha rilevato che SPACE, un trattamento rivolto solo ai genitori (il terapeuta non vede il bambino), non è risultato inferiore alla CBT del bambino sugli esiti dell'ansia.",
           "from": 84,
@@ -2034,21 +1945,17 @@
         }
       ],
       "tips": [
-        "Ascolta senza minimizzare e senza spaventarti.",
-        "Nota se le routine di casa si stanno adattando all'ansia (evitare luoghi, rimanere sempre con lui): è utile parlarne con un professionista.",
-        "Tieni nota di quando l'ansia compare e di cosa la peggiora, per portarla alla visita.",
         "Per approfondire consulta la linea guida AACAP e lo studio SPACE."
       ],
       "redFlags": [
-        "L'ansia limita la scuola.",
-        "L'ansia disturba il sonno.",
-        "L'ansia limita le amicizie.",
-        "L'ansia limita la vita quotidiana del bambino o della famiglia."
+        "Il bambino è sempre ansioso e l'ansia incide sulla scuola, sulla vita familiare o sulle amicizie (NHS).",
+        "Il bambino è sempre ansioso e l'ansia non migliora o peggiora, oppure l'auto-aiuto non funziona (NHS).",
+        "In questi casi l'NHS indica di cercare aiuto professionale: il medico è un buon punto di partenza (NHS)."
       ]
     },
     "ru": {
       "title": "Тревожность у детей 6-12 лет",
-      "summary": "Беспокойства и страхи — часть взросления. Если тревога мешает школе, сну, дружбе или повседневной жизни, поговорите с педиатром: существуют изученные способы помощи, в том числе направленные на родителей.",
+      "summary": "Если ребёнок постоянно тревожен и тревога влияет на учёбу, семейную жизнь или дружбу, NHS советует обратиться за профессиональной помощью. Руководство AACAP (2020) рекомендует КПТ; рандомизированное исследование (Lebowitz, 2020) оценило лечение, направленное только на родителей.",
       "keywords": [
         "тревога",
         "тревожный",
@@ -2066,7 +1973,7 @@
         "родители"
       ],
       "research": [
-        "Клиническое руководство AACAP (Walter, 2020) для детей и подростков 6-18 лет рекомендует когнитивно-поведенческую терапию (КПТ) при ряде тревожных расстройств (1C: рекомендация при низкой силе доказательств). Оно также рекомендует некоторые лекарства (1B, умеренные доказательства) и предполагает, что комбинированное лечение может быть предпочтительнее (2C); решение о лекарствах принимает специалист.",
+        "Руководство AACAP (Walter, 2020) для детей и подростков 6–18 лет рекомендует когнитивно-поведенческую терапию (КПТ) при ряде тревожных расстройств (1C: рекомендация с доказательствами низкой силы). Оно рекомендует также некоторые лекарства (1B, умеренные доказательства) и предполагает, что можно отдавать предпочтение комбинированному лечению (2C).",
         {
           "t": "Рандомизированное исследование на 124 детях 7-14 лет (Lebowitz, 2020) показало, что SPACE — лечение, направленное только на родителей (терапевт не встречается с ребёнком), — не уступило КПТ, проводимой с ребёнком, по показателям тревоги.",
           "from": 84,
@@ -2079,21 +1986,17 @@
         }
       ],
       "tips": [
-        "Слушайте, не преуменьшая и не пугаясь.",
-        "Обратите внимание, не подстраивается ли распорядок дома под тревогу (избегание мест, постоянное присутствие рядом): об этом полезно поговорить со специалистом.",
-        "Записывайте, когда появляется тревога и что её усиливает, и расскажите об этом на приёме.",
         "Чтобы узнать больше, прочитайте руководство AACAP и исследование SPACE."
       ],
       "redFlags": [
-        "Тревога мешает учёбе в школе.",
-        "Тревога нарушает сон.",
-        "Тревога мешает дружбе.",
-        "Тревога ограничивает повседневную жизнь ребёнка или семьи."
+        "Ребёнок постоянно тревожен, и тревога влияет на учёбу, семейную жизнь или дружбу (NHS).",
+        "Ребёнок постоянно тревожен, и тревога не уменьшается или усиливается, либо самопомощь не работает (NHS).",
+        "В таких случаях NHS советует обратиться за профессиональной помощью: хорошая отправная точка — врач (NHS)."
       ]
     },
     "en": {
       "title": "Anxiety in children aged 6-12",
-      "summary": "Worries and fears are part of growing up. If anxiety limits school, sleep, friendships or daily life, talk to the pediatrician: there are forms of help that have been studied, including some aimed at parents.",
+      "summary": "If the child is constantly anxious and the anxiety affects school, family life or friendships, the NHS advises seeking professional help. An AACAP guideline (2020) recommends CBT; a randomized study (Lebowitz 2020) evaluated a treatment aimed only at parents.",
       "keywords": [
         "anxiety",
         "anxious",
@@ -2111,7 +2014,7 @@
         "parents"
       ],
       "research": [
-        "An AACAP guideline (Walter 2020), for children and adolescents aged 6-18, recommends cognitive behavioral therapy (CBT) for several anxiety disorders (1C: recommendation with low-strength evidence). It also recommends some medications (1B, moderate evidence) and suggests that combined treatment may be preferred (2C); the choice of medication is up to the specialist.",
+        "An AACAP guideline (Walter 2020), for children and adolescents aged 6–18, recommends cognitive behavioral therapy (CBT) for several anxiety disorders (1C: recommendation with low-strength evidence). It also recommends some medications (1B, moderate evidence) and suggests that combined treatment may be preferred (2C).",
         {
           "t": "A randomized study of 124 children aged 7-14 (Lebowitz 2020) found that SPACE, a treatment aimed only at parents (the therapist does not see the child), was not inferior to the child's CBT on anxiety outcomes.",
           "from": 84,
@@ -2124,16 +2027,12 @@
         }
       ],
       "tips": [
-        "Listen without minimizing and without getting scared.",
-        "Notice whether home routines are adapting to the anxiety (avoiding places, always staying with them): it is useful to talk about this with a professional.",
-        "Keep a note of when the anxiety shows up and what makes it worse, to bring to the visit.",
         "To learn more, see the AACAP guideline and the SPACE study."
       ],
       "redFlags": [
-        "The anxiety limits school.",
-        "The anxiety disturbs sleep.",
-        "The anxiety limits friendships.",
-        "The anxiety limits the daily life of the child or the family."
+        "The child is always anxious and the anxiety affects school, family life, or friendships (NHS).",
+        "The child is always anxious and the anxiety is not getting better or is getting worse, or self-help is not working (NHS).",
+        "In these cases the NHS advises seeking professional help: the doctor is a good starting point (NHS)."
       ]
     }
   },
@@ -2149,11 +2048,14 @@
       "K19",
       "K20",
       "K21",
-      "E27"
+      "E27",
+      "SF16",
+      "SF17",
+      "SF20"
     ],
     "it": {
       "title": "Bullismo e cyberbullismo",
-      "summary": "Il bullismo è frequente e può lasciare conseguenze. Se tuo figlio ne parla, ascoltalo; gli interventi nelle scuole riducono in media bullismo e vittimizzazione di circa il 15-19%, con risultati molto variabili tra gli studi.",
+      "summary": "Il bullismo è frequente e può lasciare conseguenze. Gli interventi nelle scuole riducono in media bullismo e vittimizzazione di circa il 15-19%, con risultati molto variabili tra gli studi.",
       "keywords": [
         "bullismo",
         "cyberbullismo",
@@ -2178,23 +2080,21 @@
         "Legge 71/2017 (art. 2): un minore di almeno 14 anni, o un genitore, può chiedere al gestore del sito o del social di oscurare, rimuovere o bloccare i contenuti; il gestore ha 24 ore per prendere in carico e 48 ore per intervenire, altrimenti ci si può rivolgere al Garante privacy, che decide entro 48 ore."
       ],
       "tips": [
-        "Chiedi con calma cosa succede, senza giudicare e senza togliergli subito il telefono.",
-        "Conserva messaggi e schermate: servono se devi segnalare ai gestori o alla scuola.",
-        "Parlane con gli insegnanti: esistono programmi scolastici valutati in molti studi (Gaffney 2021).",
+        "Esistono programmi scolastici contro il bullismo valutati in 100 studi, con effetti modesti (Gaffney 2021).",
         "Per i contenuti online puoi chiedere la rimozione al gestore del sito o del social e, se non agisce, rivolgerti al Garante privacy (legge 71/2017).",
         "Per approfondire consulta i dati HBSC e il testo della legge 71."
       ],
       "redFlags": [
-        "Tristezza o ansia che non passano: parlane con il pediatra.",
-        "Se parla di farsi del male o di non voler vivere: non lasciarlo solo e contatta subito il pediatra; se non è raggiungibile, vai in Pronto Soccorso."
+        "Possibili segni di bullismo secondo l'AAP: cambiamenti nelle abitudini alimentari, evitare situazioni sociali, difficoltà di sonno o incubi frequenti, perdita improvvisa di amici, odiare o evitare la scuola, voti più bassi; possono dipendere anche da altri traumi. Se il bullismo non si ferma, chiedi aiuto alla scuola e al pediatra (AAP).",
+        "Parlare di suicidio o di farsi del male è tra i segni indicati da AAP e StopBullying.gov: se qualcuno è in grave difficoltà o pericolo, non ignorare il problema e chiedi aiuto subito (StopBullying.gov)."
       ],
       "urgent": [
-        "Pensi che sia in pericolo immediato: chiama subito il 112 (numero gratuito di emergenza europeo, in Italia attivo insieme al 118). Non lasciarlo solo."
+        "Se pensi che sia in pericolo immediato o abbia già tentato il suicidio, chiama subito il 112 (numero gratuito di emergenza europeo, in Italia attivo insieme al 118) o vai al Pronto Soccorso (NHS)."
       ]
     },
     "ru": {
       "title": "Буллинг и кибербуллинг",
-      "summary": "Буллинг распространён и может оставлять последствия. Если ребёнок рассказывает о нём, выслушайте; школьные программы в среднем снижают травлю и виктимизацию примерно на 15-19%, но результаты сильно различаются между исследованиями.",
+      "summary": "Буллинг распространён и может иметь последствия. Школьные вмешательства в среднем снижают буллинг и виктимизацию примерно на 15–19%, при очень разных результатах в разных исследованиях.",
       "keywords": [
         "буллинг",
         "кибербуллинг",
@@ -2219,23 +2119,21 @@
         "Закон 71/2017 (ст. 2): несовершеннолетний от 14 лет или родитель может попросить владельца сайта или соцсети скрыть, удалить или заблокировать контент; у владельца 24 часа на принятие обращения и 48 часов на действие, иначе можно обратиться в Garante privacy, который решает в течение 48 часов."
       ],
       "tips": [
-        "Спокойно спросите, что происходит, без осуждения и не отнимая сразу телефон.",
-        "Сохраняйте сообщения и скриншоты: они нужны для жалобы владельцам платформ или школе.",
-        "Поговорите с учителями: школьные программы против травли изучены во многих исследованиях (Gaffney, 2021).",
+        "Существуют школьные программы против буллинга, оценённые в 100 исследованиях, с умеренными эффектами (Gaffney, 2021).",
         "Для онлайн-контента можно запросить удаление у владельца сайта или соцсети, а если он не действует, обратиться в Garante privacy (закон 71/2017).",
         "Чтобы узнать больше, прочитайте данные HBSC и текст закона 71."
       ],
       "redFlags": [
-        "Стойкая грусть или тревога: обсудите это с педиатром.",
-        "Если ребёнок говорит о том, чтобы причинить себе вред, или о том, что не хочет жить: не оставляйте его одного и сразу свяжитесь с педиатром; если он недоступен, поезжайте в приёмное отделение больницы."
+        "Возможные признаки травли по данным AAP: изменение пищевых привычек, избегание общения, проблемы со сном или частые кошмары, внезапная потеря друзей, ненависть к школе или избегание её, более низкие оценки; они могут быть связаны и с другими травмами. Если травля не прекращается, обратитесь за помощью в школу и к педиатру (AAP).",
+        "Разговоры о самоубийстве или о том, чтобы причинить себе вред, относятся к признакам, которые называют AAP и StopBullying.gov: если кто-то в серьёзной беде или опасности, не игнорируйте проблему и сразу обратитесь за помощью (StopBullying.gov)."
       ],
       "urgent": [
-        "Вы считаете, что ребёнок в непосредственной опасности: немедленно звоните 112 (бесплатный европейский номер экстренной помощи, в Италии работает наряду с 118). Не оставляйте его одного."
+        "Если вы считаете, что ребёнок в непосредственной опасности или уже совершил попытку самоубийства, немедленно звоните 112 (бесплатный европейский номер экстренной помощи, в Италии работает наряду с 118) или езжайте в приёмное отделение (NHS)."
       ]
     },
     "en": {
       "title": "Bullying and cyberbullying",
-      "summary": "Bullying is common and can have lasting consequences. If your child talks about it, listen; school interventions reduce bullying and victimization by about 15-19% on average, with very variable results across studies.",
+      "summary": "Bullying is common and can have lasting consequences. School interventions reduce bullying and victimization by about 15–19% on average, with very variable results across studies.",
       "keywords": [
         "bullying",
         "cyberbullying",
@@ -2260,18 +2158,16 @@
         "Italian Law 71/2017 (art. 2): a minor aged at least 14, or a parent, can ask the site or social network operator to obscure, remove or block the content; the operator has 24 hours to take the request on and 48 hours to act, otherwise you can turn to the Italian data protection authority (Garante privacy), which decides within 48 hours."
       ],
       "tips": [
-        "Calmly ask what is happening, without judging and without immediately taking the phone away.",
-        "Keep messages and screenshots: you need them if you have to report to the platforms or the school.",
-        "Talk to the teachers: school programs have been evaluated in many studies (Gaffney 2021).",
+        "There are school anti-bullying programs evaluated in 100 studies, with modest effects (Gaffney 2021).",
         "For online content you can ask the site or social network operator to remove it and, if it does not act, turn to the Garante privacy (Law 71/2017, in Italy).",
         "To learn more, see the HBSC data and the text of Law 71."
       ],
       "redFlags": [
-        "Sadness or anxiety that do not go away: talk to the pediatrician.",
-        "If they talk about hurting themselves or not wanting to live: do not leave them alone and contact the pediatrician right away; if you can't reach the pediatrician, go to the hospital emergency room (Pronto Soccorso)."
+        "Possible signs of bullying according to the AAP: changes in eating habits, avoiding social situations, trouble sleeping or frequent nightmares, sudden loss of friends, hating or avoiding school, lower grades; they can also be due to other traumas. If the bullying does not stop, ask the school and the pediatrician for help (AAP).",
+        "Talking about suicide or self-harm is among the signs indicated by the AAP and StopBullying.gov: if someone is in serious distress or danger, do not ignore the problem and get help right away (StopBullying.gov)."
       ],
       "urgent": [
-        "If you think your child is in immediate danger, call 112 right away (the free EU-wide emergency number, active in Italy alongside 118). Outside Italy, call your local emergency number. Do not leave them alone."
+        "If you think your child is in immediate danger or has already made a suicide attempt, call 112 right away (the free European emergency number, active in Italy alongside 118) or go to the Emergency Room (Pronto Soccorso) (NHS)."
       ]
     }
   },
@@ -2297,7 +2193,7 @@
     ],
     "it": {
       "title": "Critiche, litigi e senso di colpa: cosa dicono studi e indicazioni",
-      "summary": "Le prove su come parlare al bambino durante i conflitti sono limitate: un breve esperimento di laboratorio, alcuni studi di associazione e indicazioni di enti sanitari e società scientifiche. Le indicazioni disponibili suggeriscono di dire chiaramente ai bambini piccoli e in età prescolare cosa fare (CDC), di non umiliare i figli (AAP) e, in caso di separazione, di non litigare con l'altro genitore né criticarlo davanti a loro (AAP). Vedi anche le schede disciplina, capricci e lodi.",
+      "summary": "Le prove su come parlare al bambino durante i conflitti sono limitate: alcuni brevi esperimenti di laboratorio, alcuni studi di associazione e indicazioni di enti sanitari e società scientifiche. Le indicazioni disponibili suggeriscono di dire chiaramente ai bambini piccoli e in età prescolare cosa fare (CDC), di non umiliare i figli (AAP) e, in caso di separazione, di non litigare con l'altro genitore né criticarlo davanti a loro (AAP). Vedi anche le schede disciplina, capricci e lodi.",
       "keywords": [
         "etichette",
         "critica alla persona",
@@ -2358,7 +2254,7 @@
     },
     "ru": {
       "title": "Критика, ссоры и чувство вины: что говорят исследования и рекомендации",
-      "summary": "Данных о том, как разговаривать с ребёнком во время конфликтов, немного: один краткий лабораторный эксперимент, несколько исследований связи и рекомендации органов здравоохранения и научных обществ. Имеющиеся рекомендации советуют ясно говорить малышам и дошкольникам, что делать (CDC), не унижать детей (AAP), а при разводе или расставании не ссориться с другим родителем и не критиковать его при детях (AAP). См. также карточки о дисциплине, капризах и похвале.",
+      "summary": "Данных о том, как разговаривать с ребёнком во время конфликтов, немного: несколько кратких лабораторных экспериментов, несколько исследований связи и рекомендации органов здравоохранения и научных обществ. Имеющиеся рекомендации советуют ясно говорить малышам и дошкольникам, что делать (CDC), не унижать детей (AAP), а при разводе или расставании не ссориться с другим родителем и не критиковать его при детях (AAP). См. также карточки о дисциплине, капризах и похвале.",
       "keywords": [
         "ярлыки",
         "критика личности",
@@ -2419,7 +2315,7 @@
     },
     "en": {
       "title": "Criticism, arguments and guilt: what studies and guidance say",
-      "summary": "The evidence on how to talk to a child during conflicts is limited: one brief laboratory experiment, some association studies and guidance from health agencies and professional societies. The available guidance suggests telling toddlers and preschoolers clearly what to do (CDC), not humiliating children (AAP), and, in a divorce or separation, not fighting with or criticizing the other parent in front of them (AAP). See also the cards on discipline, tantrums and praise.",
+      "summary": "The evidence on how to talk to a child during conflicts is limited: a few brief laboratory experiments, some association studies and guidance from health agencies and professional societies. The available guidance suggests telling toddlers and preschoolers clearly what to do (CDC), not humiliating children (AAP), and, in a divorce or separation, not fighting with or criticizing the other parent in front of them (AAP). See also the cards on discipline, tantrums and praise.",
       "keywords": [
         "labels",
         "criticizing the person",
@@ -2467,7 +2363,7 @@
           "from": 24,
           "to": 60
         },
-        "Young children may have tantrums when they are tired, hungry, in pain or coming down with a mild illness (AACAP).",
+        "Young children may have tantrums when they are tired, hungry, in pain or coming down with an illness (AACAP).",
         {
           "t": "Speak in a firm but calm voice, without yelling (CDC).",
           "from": 24,

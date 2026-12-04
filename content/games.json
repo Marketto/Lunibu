@@ -9,7 +9,8 @@
     "evidence": "media",
     "sources": [
       "A3",
-      "A22"
+      "A22",
+      "A1"
     ],
     "it": {
       "title": "A pancia in giù, faccia a faccia",
@@ -25,11 +26,11 @@
         "Fermati appena protesta e riprova più tardi: più momenti brevi vanno benissimo."
       ],
       "why": "L'OMS consiglia almeno 30 minuti al giorno, distribuiti nella giornata, da sveglio, a pancia in giù per i bimbi che non si spostano ancora. Una revisione sistematica (Hewitt 2020) lo associa a un migliore sviluppo motorio e a meno appiattimento della parte posteriore della testa.",
-      "tip": "Per dormire, invece, sempre a pancia in su."
+      "tip": "Per dormire il lattante va messo a pancia in su (AAP 2022)."
     },
     "ru": {
       "title": "На животике, лицом к лицу",
-      "intro": "Игра для самых первых месяцев: только когда малыш не спит и вы рядом.",
+      "intro": "Игра для самых первых месяцев, пока малыш бодрствует и всегда с вами рядом.",
       "materials": [
         "Мягкий коврик",
         "Яркая игрушка или небьющееся зеркальце"
@@ -40,8 +41,8 @@
         "Медленно двигайте игрушку перед глазами и говорите весёлым голосом.",
         "Остановитесь, как только он начнёт протестовать, и попробуйте позже: несколько коротких подходов — это отлично."
       ],
-      "why": "ВОЗ советует не меньше 30 минут в день на животе для детей, которые ещё не передвигаются самостоятельно. Систематический обзор (Hewitt, 2020) связывает это с лучшим моторным развитием и меньшим уплощением затылка.",
-      "tip": "А спать — всегда на спине."
+      "why": "ВОЗ советует не менее 30 минут в день, распределённых в течение дня, в бодрствующем состоянии, на животе для детей, которые ещё не передвигаются самостоятельно. Систематический обзор (Hewitt, 2020) связывает это с лучшим моторным развитием и меньшим уплощением задней части головы.",
+      "tip": "Для сна младенца следует укладывать на спину (AAP, 2022)."
     },
     "en": {
       "title": "Tummy down, face to face",
@@ -57,12 +58,12 @@
         "Stop as soon as they protest and try again later: several short moments are perfectly fine."
       ],
       "why": "The WHO recommends at least 30 minutes a day, spread across the day, while awake, on the tummy for babies who are not yet mobile. A systematic review (Hewitt 2020) associates it with better motor development and less flattening of the back of the head.",
-      "tip": "For sleep, though, always place your baby on their back."
+      "tip": "For sleep, the infant should be placed on the back (AAP 2022)."
     }
   },
   {
     "id": "botta-e-risposta",
-    "from": 0,
+    "from": 9,
     "to": 18,
     "mode": "insieme",
     "minutes": "5",
@@ -79,13 +80,12 @@
         "Niente: bastate voi due"
       ],
       "steps": [
-        "Mettiti faccia a faccia, a 20–30 cm da lui.",
+        "Mettiti faccia a faccia con lui.",
         "Aspetta che faccia un verso, un sorriso o un gesto.",
         "Rispondi subito imitandolo o dando un nome a ciò che guarda (\"Sì, la palla!\").",
         "Lascia una pausa: tocca di nuovo a lui."
       ],
-      "why": "In uno studio longitudinale (Tamis-LeMonda 2001) le risposte pronte e pertinenti delle mamme a 9 e 13 mesi predicevano un raggiungimento più precoce delle tappe del linguaggio. È un'associazione, non una prova di causa.",
-      "tip": "Spegni la TV in sottofondo: lascia più spazio agli scambi."
+      "why": "In uno studio longitudinale (Tamis-LeMonda 2001) le risposte pronte e pertinenti delle mamme a 9 e 13 mesi predicevano un raggiungimento più precoce delle tappe del linguaggio. È un'associazione, non una prova di causa."
     },
     "ru": {
       "title": "Разговор звуками и улыбками",
@@ -94,13 +94,12 @@
         "Ничего: только вы вдвоём"
       ],
       "steps": [
-        "Расположитесь лицом к лицу, на расстоянии 20–30 см.",
+        "Расположитесь лицом к лицу с ним.",
         "Подождите, пока он издаст звук, улыбнётся или сделает жест.",
         "Сразу ответьте: повторите за ним или назовите то, на что он смотрит («Да, мячик!»).",
         "Сделайте паузу: теперь снова его очередь."
       ],
-      "why": "В лонгитюдном исследовании (Tamis-LeMonda, 2001) быстрые и уместные ответы мам в 9 и 13 месяцев предсказывали более раннее достижение речевых этапов. Это связь, а не доказательство причины.",
-      "tip": "Выключите фоновый телевизор: останется больше места для общения."
+      "why": "В лонгитюдном исследовании (Tamis-LeMonda, 2001) быстрые и уместные ответы мам в 9 и 13 месяцев предсказывали более раннее достижение речевых этапов. Это связь, а не доказательство причины."
     },
     "en": {
       "title": "Back and forth with sounds and smiles",
@@ -109,19 +108,18 @@
         "Nothing: the two of you are enough"
       ],
       "steps": [
-        "Face your baby, about 20–30 cm (8–12 inches) away.",
+        "Get face to face with your baby.",
         "Wait for a sound, a smile or a gesture.",
         "Answer right away by imitating, or by naming what they are looking at (\"Yes, the ball!\").",
         "Leave a pause: it's their turn again."
       ],
-      "why": "In a longitudinal study (Tamis-LeMonda 2001), mothers' prompt and relevant responses at 9 and 13 months predicted earlier achievement of language milestones. It is an association, not proof of cause.",
-      "tip": "Turn off the background TV: it leaves more room for back-and-forth exchanges."
+      "why": "In a longitudinal study (Tamis-LeMonda 2001), mothers' prompt and relevant responses at 9 and 13 months predicted earlier achievement of language milestones. It is an association, not proof of cause."
     }
   },
   {
     "id": "cucu",
-    "from": 6,
-    "to": 18,
+    "from": 7,
+    "to": 12,
     "mode": "insieme",
     "minutes": "5",
     "scene": "peekaboo",
@@ -142,8 +140,7 @@
         "Ricompari dicendo \"Cucù!\" con un grande sorriso.",
         "Ripeti, cambiando un po' i tempi: l'attesa è il bello."
       ],
-      "why": "L'AAP (Yogman 2018) consiglia il cucù tra 7 e 12 mesi: i giochi ripetitivi danno al bambino la gioia di prevedere cosa succederà. Uno studio (Parrott e Gleitman 1989) mostra che i lattanti si aspettano la ricomparsa della stessa persona. È un gioco consigliato e piacevole, non un \"allenamento\" con benefici dimostrati.",
-      "tip": "Quando sarà più grande, sarà lui a nascondersi."
+      "why": "L'AAP (Yogman 2018) consiglia il cucù tra 7 e 12 mesi. Uno studio (Parrott e Gleitman 1989) mostra che i lattanti si aspettano la ricomparsa della stessa persona. È un gioco consigliato e piacevole, non un \"allenamento\" con benefici dimostrati."
     },
     "ru": {
       "title": "Ку-ку!",
@@ -157,8 +154,7 @@
         "Появитесь со словами «Ку-ку!» и широкой улыбкой.",
         "Повторяйте, немного меняя паузы: всё удовольствие — в ожидании."
       ],
-      "why": "AAP (Yogman, 2018) советует «ку-ку» в 7–12 месяцев: повторяющиеся игры дарят ребёнку радость предсказывать, что будет дальше. Исследование (Parrott, Gleitman, 1989) показывает, что младенцы ожидают появления того же человека. Это рекомендуемая приятная игра, а не «тренировка» с доказанной пользой.",
-      "tip": "Когда подрастёт, прятаться будет он сам."
+      "why": "AAP (Yogman, 2018) советует «ку-ку» в возрасте 7–12 месяцев. Исследование (Parrott, Gleitman, 1989) показывает, что младенцы ожидают повторного появления того же человека. Это рекомендуемая приятная игра, а не «тренировка» с доказанной пользой."
     },
     "en": {
       "title": "Peekaboo!",
@@ -172,8 +168,7 @@
         "Reappear saying \"Peekaboo!\" with a big smile.",
         "Repeat, changing the timing a little: the wait is the fun part."
       ],
-      "why": "The AAP (Yogman 2018) recommends peekaboo between 7 and 12 months: repetitive games give a baby the joy of predicting what will happen. A study (Parrott and Gleitman 1989) shows that infants expect the same person to reappear. It is a recommended, enjoyable game, not \"training\" with proven benefits.",
-      "tip": "When your child is older, they will be the one to hide."
+      "why": "The AAP (Yogman 2018) recommends peekaboo between 7 and 12 months. A study (Parrott and Gleitman 1989) shows that infants expect the same person to reappear. It is a recommended and enjoyable game, not \"training\" with proven benefits."
     }
   },
   {
@@ -201,11 +196,10 @@
         "Lascia che lo scopra da solo e festeggia.",
         "Quando ci riesce, coprilo del tutto; poi prova con due panni."
       ],
-      "why": "In questi mesi i bambini scoprono che le cose esistono anche quando non si vedono: uno studio longitudinale (Diamond 1985) mostra che la capacità di ricordare dove è nascosto un oggetto cresce mese dopo mese. Il gioco segue questa tappa; non ci sono prove che la acceleri.",
-      "tip": "Usa oggetti grandi: niente pezzi piccoli che possa mettere in bocca."
+      "why": "In questi mesi i bambini scoprono che le cose esistono anche quando non si vedono: uno studio longitudinale (Diamond 1985) mostra che la capacità di ricordare dove è nascosto un oggetto cresce mese dopo mese. Il gioco segue questa tappa; non ci sono prove che la acceleri."
     },
     "ru": {
-      "title": "Где же мишка?",
+      "title": "Куда делась игрушка?",
       "intro": "Прячьте игрушку под платок, пока малыш смотрит.",
       "materials": [
         "Любимая игрушка",
@@ -217,8 +211,7 @@
         "Дайте ему самому её найти и порадуйтесь вместе.",
         "Когда получится, накройте полностью; потом попробуйте с двумя платками."
       ],
-      "why": "В эти месяцы дети открывают, что предметы существуют, даже когда их не видно: лонгитюдное исследование (Diamond, 1985) показывает, что способность помнить, где спрятан предмет, растёт с каждым месяцем. Игра следует за этим этапом; доказательств, что она его ускоряет, нет.",
-      "tip": "Берите крупные предметы: никаких мелких деталей, которые можно взять в рот."
+      "why": "В эти месяцы дети открывают, что предметы существуют, даже когда их не видно: лонгитюдное исследование (Diamond, 1985) показывает, что способность помнить, где спрятан предмет, растёт с каждым месяцем. Игра следует за этим этапом; доказательств, что она его ускоряет, нет."
     },
     "en": {
       "title": "Where did the stuffed toy go?",
@@ -233,18 +226,17 @@
         "Let them discover it on their own and celebrate.",
         "When they manage it, cover it completely; then try with two cloths."
       ],
-      "why": "In these months babies discover that things exist even when they can't be seen: a longitudinal study (Diamond 1985) shows that the ability to remember where an object is hidden grows month by month. The game follows this milestone; there is no evidence that it speeds it up.",
-      "tip": "Use large objects: no small pieces your baby could put in the mouth."
+      "why": "In these months babies discover that things exist even when they can't be seen: a longitudinal study (Diamond 1985) shows that the ability to remember where an object is hidden grows month by month. The game follows this milestone; there is no evidence that it speeds it up."
     }
   },
   {
     "id": "lettura-dialogica",
-    "from": 18,
+    "from": 21,
     "to": 72,
     "mode": "insieme",
     "minutes": "10",
     "scene": "reading",
-    "evidence": "forte",
+    "evidence": "media",
     "sources": [
       "G2a",
       "G2b"
@@ -261,8 +253,7 @@
         "Arricchiscila: se dice \"cane\", rispondi \"Sì, un cane marrone che corre!\".",
         "Chiedigli di ripetere la frase più lunga, poi passate alla pagina dopo."
       ],
-      "why": "Uno studio controllato (Whitehurst 1988, bimbi di 21–35 mesi) e una meta-analisi di 16 studi (Mol 2008) mostrano che questo modo di leggere migliora il vocabolario espressivo più della lettura semplice. L'effetto è più forte a 2–3 anni e si riduce verso i 4–5.",
-      "tip": "Bastano pochi minuti al giorno, sempre nello stesso momento."
+      "why": "Uno studio controllato (Whitehurst 1988, bimbi di 21–35 mesi) e una meta-analisi di 16 studi (Mol 2008) mostrano che questo modo di leggere migliora il vocabolario espressivo più della lettura semplice. L'effetto è più forte a 2–3 anni e si riduce verso i 4–5."
     },
     "ru": {
       "title": "Читать, задавая вопросы",
@@ -276,8 +267,7 @@
         "Расширьте его: если говорит «собака», ответьте «Да, коричневая собака бежит!»",
         "Попросите повторить фразу подлиннее и переходите к следующей странице."
       ],
-      "why": "Контролируемое исследование (Whitehurst, 1988, дети 21–35 месяцев) и метаанализ 16 исследований (Mol, 2008) показывают, что такое чтение улучшает активный словарь сильнее, чем простое чтение. Эффект сильнее в 2–3 года и уменьшается к 4–5.",
-      "tip": "Достаточно нескольких минут в день, в одно и то же время."
+      "why": "Контролируемое исследование (Whitehurst, 1988, дети 21–35 месяцев) и метаанализ 16 исследований (Mol, 2008) показывают, что такое чтение улучшает активный словарь сильнее, чем простое чтение. Эффект сильнее в 2–3 года и уменьшается к 4–5."
     },
     "en": {
       "title": "Reading by asking questions",
@@ -291,8 +281,7 @@
         "Expand on it: if your child says \"dog\", answer \"Yes, a brown dog running!\".",
         "Ask your child to repeat the longer sentence, then move on to the next page."
       ],
-      "why": "A controlled study (Whitehurst 1988, children aged 21–35 months) and a meta-analysis of 16 studies (Mol 2008) show that this way of reading improves expressive vocabulary more than simple reading. The effect is stronger at 2–3 years and gets smaller toward 4–5.",
-      "tip": "A few minutes a day are enough, always at the same time."
+      "why": "A controlled study (Whitehurst 1988, children aged 21–35 months) and a meta-analysis of 16 studies (Mol 2008) show that this way of reading improves expressive vocabulary more than simple reading. The effect is stronger at 2–3 years and gets smaller toward 4–5."
     }
   },
   {
@@ -310,7 +299,7 @@
       "title": "Puzzle a misura",
       "intro": "Dai puzzle a incastro di 2–4 pezzi fino a quelli più grandi.",
       "materials": [
-        "Puzzle adatti all'età (pezzi grandi, senza parti piccole sotto i 3 anni)"
+        "Puzzle adatti all'età"
       ],
       "steps": [
         "Scegli un puzzle facile: deve riuscirci quasi da solo.",
@@ -318,14 +307,13 @@
         "Usa parole di spazio: \"sopra\", \"girato\", \"accanto\".",
         "Quando è sicuro, passate a un puzzle un po' più difficile."
       ],
-      "why": "Uno studio longitudinale (Levine 2012) ha trovato che i bambini che giocavano più spesso con i puzzle tra 2 e 4 anni avevano a 4 anni e mezzo migliori abilità di ruotare mentalmente le forme. È un'associazione: gli autori non la considerano ancora una prova di causa.",
-      "tip": "Le parole di spazio che usi contano quanto il puzzle."
+      "why": "Uno studio longitudinale (Levine 2012) ha trovato che i bambini che giocavano più spesso con i puzzle tra 2 e 4 anni avevano a 4 anni e mezzo migliori abilità di ruotare mentalmente le forme. È un'associazione: gli autori non la considerano ancora una prova di causa."
     },
     "ru": {
       "title": "Пазлы по возрасту",
       "intro": "От рамок-вкладышей на 2–4 детали до пазлов побольше.",
       "materials": [
-        "Пазлы по возрасту (крупные детали, без мелких частей до 3 лет)"
+        "Пазлы по возрасту"
       ],
       "steps": [
         "Выберите лёгкий пазл: ребёнок должен справляться почти сам.",
@@ -333,14 +321,13 @@
         "Используйте слова о пространстве: «сверху», «повернуть», «рядом».",
         "Когда станет уверенно, переходите к пазлу чуть сложнее."
       ],
-      "why": "Лонгитюдное исследование (Levine, 2012): дети, которые чаще собирали пазлы в 2–4 года, в 4,5 года лучше мысленно вращали фигуры. Это связь: авторы пока не считают её доказательством причины.",
-      "tip": "Слова о пространстве, которые вы произносите, так же важны, как сам пазл."
+      "why": "Лонгитюдное исследование (Levine, 2012): дети, которые чаще собирали пазлы в 2–4 года, в 4,5 года лучше мысленно вращали фигуры. Это связь: авторы пока не считают её доказательством причины."
     },
     "en": {
       "title": "Just-right puzzles",
       "intro": "From 2–4-piece inset puzzles to bigger ones.",
       "materials": [
-        "Age-appropriate puzzles (large pieces, no small parts under age 3)"
+        "Age-appropriate puzzles"
       ],
       "steps": [
         "Choose an easy puzzle: your child should almost manage it alone.",
@@ -348,13 +335,12 @@
         "Use spatial words: \"on top\", \"turned\", \"next to\".",
         "When your child feels sure, move on to a slightly harder puzzle."
       ],
-      "why": "A longitudinal study (Levine 2012) found that children who played with puzzles more often between ages 2 and 4 had better skills at mentally rotating shapes at age 4 and a half. It is an association: the authors do not yet consider it proof of cause.",
-      "tip": "The spatial words you use matter as much as the puzzle."
+      "why": "A longitudinal study (Levine 2012) found that children who played with puzzles more often between ages 2 and 4 had better skills at mentally rotating shapes at age 4 and a half. It is an association: the authors do not yet consider it proof of cause."
     }
   },
   {
     "id": "costruzioni-modello",
-    "from": 30,
+    "from": 36,
     "to": 72,
     "mode": "entrambi",
     "minutes": "10–20",
@@ -376,8 +362,7 @@
         "Confrontate i due modelli insieme: \"Il rosso va sopra o sotto?\".",
         "Scambiatevi i ruoli: ora costruisce lui e tu copi."
       ],
-      "why": "Uno studio su bimbi di 3 anni (Verdine 2014) ha trovato che chi sa copiare costruzioni con i mattoncini ha anche migliori abilità matematiche iniziali. Una meta-analisi (Uttal 2013) mostra che le abilità spaziali si possono allenare. Il legame diretto tra costruzioni a casa e matematica non è dimostrato.",
-      "tip": "Con meno pezzi a disposizione il gioco dura di più."
+      "why": "Uno studio su bimbi di 3 anni (Verdine 2014) ha trovato che chi sa copiare costruzioni con i mattoncini ha anche migliori abilità matematiche iniziali. Una meta-analisi (Uttal 2013) mostra che le abilità spaziali si possono allenare. Il legame diretto tra costruzioni a casa e matematica non è dimostrato."
     },
     "ru": {
       "title": "Построй как я",
@@ -391,8 +376,7 @@
         "Сравните модели вместе: «Красный сверху или снизу?»",
         "Поменяйтесь ролями: теперь строит он, а вы повторяете."
       ],
-      "why": "Исследование трёхлеток (Verdine, 2014): кто умеет копировать постройки из конструктора, тот лучше справляется и с начальной математикой. Метаанализ (Uttal, 2013) показывает, что пространственные навыки можно тренировать. Прямая связь между домашним конструктором и математикой не доказана.",
-      "tip": "Чем меньше деталей под рукой, тем дольше игра."
+      "why": "Исследование трёхлеток (Verdine, 2014): кто умеет копировать постройки из конструктора, тот лучше справляется и с начальной математикой. Метаанализ (Uttal, 2013) показывает, что пространственные навыки можно тренировать. Прямая связь между домашним конструктором и математикой не доказана."
     },
     "en": {
       "title": "Build like me",
@@ -406,21 +390,19 @@
         "Compare the two models together: \"Does the red one go on top or underneath?\".",
         "Swap roles: now your child builds and you copy."
       ],
-      "why": "A study of 3-year-olds (Verdine 2014) found that children who can copy brick constructions also have better early math skills. A meta-analysis (Uttal 2013) shows that spatial skills can be trained. A direct link between building at home and math has not been proven.",
-      "tip": "With fewer pieces available, the game lasts longer."
+      "why": "A study of 3-year-olds (Verdine 2014) found that children who can copy brick constructions also have better early math skills. A meta-analysis (Uttal 2013) shows that spatial skills can be trained. A direct link between building at home and math has not been proven."
     }
   },
   {
     "id": "rime-sillabe",
-    "from": 24,
+    "from": 36,
     "to": 72,
     "mode": "insieme",
     "minutes": "5–10",
     "scene": "rhymes",
     "evidence": "media",
     "sources": [
-      "G9a",
-      "G9b"
+      "G9a"
     ],
     "it": {
       "title": "Filastrocche, rime e battimani",
@@ -433,10 +415,9 @@
         "Recitate una filastrocca con i gesti.",
         "Fermati prima della parola in rima e lascia che la completi lui.",
         "Battete le mani sulle sillabe del suo nome: \"Lu-ca\", \"So-fi-a\".",
-        "Dai 4 anni: \"Cosa fa rima con gatto? Matto, piatto…\"."
+        "Chiedi: \"Cosa fa rima con gatto?\""
       ],
-      "why": "Uno studio longitudinale (Bryant 1989) ha trovato che conoscere le filastrocche a 3 anni predice la lettura e la scrittura anni dopo, attraverso la capacità di sentire i suoni delle parole. Una meta-analisi (Ehri 2001) mostra che allenare la consapevolezza dei singoli suoni (fonemi) aiuta a imparare a leggere.",
-      "tip": "Anche in russo o in altre lingue: i suoni allenano la stessa abilità."
+      "why": "Uno studio longitudinale (Bryant 1989) ha trovato che la conoscenza delle filastrocche a 3 anni è fortemente legata alla lettura e all'ortografia nei tre anni successivi; secondo gli autori, attraverso la sensibilità ai suoni delle parole."
     },
     "ru": {
       "title": "Потешки, рифмы и хлопки",
@@ -449,10 +430,9 @@
         "Расскажите потешку с жестами.",
         "Остановитесь перед рифмой и дайте ребёнку договорить.",
         "Прохлопайте по слогам его имя: «Лу-ка», «Со-фи-я».",
-        "С 4 лет: «Что рифмуется с “кот”? Рот, торт…»"
+        "Спросите: «Что рифмуется со словом “кот”?»"
       ],
-      "why": "Лонгитюдное исследование (Bryant, 1989): знание потешек в 3 года предсказывает чтение и письмо через годы — через умение слышать звуки слов. Метаанализ (Ehri, 2001): тренировка фонематического восприятия (отдельных звуков) помогает научиться читать.",
-      "tip": "Подойдут и итальянские, и русские стихи: звуки тренируют один и тот же навык."
+      "why": "Лонгитюдное исследование (Bryant, 1989) показало, что знание потешек в 3 года тесно связано с чтением и правописанием в последующие три года; по мнению авторов, — через чувствительность к звукам слов."
     },
     "en": {
       "title": "Nursery rhymes, rhymes and clapping",
@@ -465,10 +445,9 @@
         "Recite a rhyme with gestures.",
         "Stop before the rhyming word and let your child complete it.",
         "Clap out the syllables of your child's name: \"Lu-ca\", \"So-fi-a\".",
-        "From age 4: \"What rhymes with cat? Hat, mat…\"."
+        "Ask: \"What rhymes with cat?\""
       ],
-      "why": "A longitudinal study (Bryant 1989) found that knowing nursery rhymes at age 3 predicts reading and writing years later, through the ability to hear the sounds of words. A meta-analysis (Ehri 2001) shows that training awareness of individual sounds (phonemes) helps with learning to read.",
-      "tip": "In other languages too (Italian, Russian…): the sounds train the same skill."
+      "why": "A longitudinal study (Bryant 1989) found that knowledge of nursery rhymes at age 3 is strongly linked to reading and spelling over the following three years; according to the authors, through sensitivity to the sounds of words."
     }
   },
   {
@@ -495,8 +474,8 @@
         "Fai parlare i personaggi e dai nome alle loro emozioni.",
         "Lascia che sia lui a guidare la storia."
       ],
-      "why": "L'AAP (Yogman 2018) consiglia di lasciare tempo e spazio al gioco di finzione. Una grande revisione (Lillard 2013) però avverte che le prove che il \"far finta\" migliori da solo intelligenza, creatività o autocontrollo sono deboli: è prezioso soprattutto come gioco naturale e occasione di dialogo e racconto.",
-      "tip": "Oggetti semplici stimolano più idee dei giocattoli che fanno tutto da soli."
+      "why": "L'AAP (Yogman 2018) consiglia di lasciare tempo e spazio al gioco di finzione. Una grande revisione (Lillard 2013) non ha trovato buone prove che il far finta contribuisca a creatività, intelligenza o capacità di risolvere problemi; per linguaggio, racconto, sviluppo sociale e autoregolazione le prove sono incerte.",
+      "tip": "Oggetti semplici e poco costosi sono tra i modi migliori per sostenere la creatività (AAP)."
     },
     "ru": {
       "title": "Давай понарошку…",
@@ -510,8 +489,8 @@
         "Говорите за персонажей и называйте их эмоции.",
         "Пусть историю ведёт он."
       ],
-      "why": "AAP (Yogman, 2018) советует оставлять время и место для игры понарошку. Но большой обзор (Lillard, 2013) предупреждает: доказательства, что такая игра сама по себе улучшает интеллект, творчество или самоконтроль, слабые. Она ценна прежде всего как естественная игра и повод для разговора и рассказа.",
-      "tip": "Простые предметы рождают больше идей, чем игрушки, которые всё делают сами."
+      "why": "AAP (Yogman, 2018) советует оставлять время и пространство для игры понарошку. Большой обзор (Lillard, 2013) не нашёл убедительных доказательств того, что игра понарошку способствует творчеству, интеллекту или умению решать задачи; для речи, рассказа, социального развития и саморегуляции доказательства неопределённы.",
+      "tip": "Простые и недорогие предметы — одни из лучших способов поддержать творчество (AAP)."
     },
     "en": {
       "title": "Let's pretend that…",
@@ -525,13 +504,13 @@
         "Give the characters a voice and put names to their emotions.",
         "Let your child lead the story."
       ],
-      "why": "The AAP (Yogman 2018) recommends leaving time and space for pretend play. A large review (Lillard 2013), however, warns that the evidence that pretending on its own improves intelligence, creativity or self-control is weak: it is valuable mainly as natural play and an opportunity for dialogue and storytelling.",
-      "tip": "Simple objects spark more ideas than toys that do everything on their own."
+      "why": "The AAP (Yogman 2018) recommends leaving time and space for pretend play. A large review (Lillard 2013) did not find good evidence that pretending contributes to creativity, intelligence or problem-solving ability; for language, storytelling, social development and self-regulation the evidence is uncertain.",
+      "tip": "Simple, inexpensive objects are among the best ways to support creativity (AAP)."
     }
   },
   {
     "id": "statue-musicali",
-    "from": 30,
+    "from": 36,
     "to": 72,
     "mode": "insieme",
     "minutes": "5–10",
@@ -554,8 +533,8 @@
         "Ripartite; ogni tanto cambiate regola: \"quando si ferma, si salta\".",
         "Più avanti invertite le regole: si balla nel silenzio e ci si ferma con la musica."
       ],
-      "why": "Giochi di stop e via come questo fanno parte di programmi che, in studi controllati nella scuola dell'infanzia (Tominey e McClelland 2011; Schmitt 2015), hanno migliorato l'autoregolazione, soprattutto nei bambini che partivano più indietro. Le prove riguardano i programmi completi in classe, non il singolo gioco a casa.",
-      "tip": "Aumenta la difficoltà piano piano: è così che si allena l'autocontrollo (Diamond e Lee 2011)."
+      "why": "In uno studio controllato (Schmitt 2015) un programma di giochi in classe ha migliorato l'autoregolazione; nello studio pilota (Tominey e McClelland 2011) solo nei bambini che all'inizio ne avevano meno. Le prove riguardano i programmi completi in classe, non il singolo gioco a casa.",
+      "tip": "Secondo una revisione (Diamond e Lee 2011, 4–12 anni), i programmi efficaci prevedono pratica ripetuta e difficoltà crescente per le funzioni esecutive."
     },
     "ru": {
       "title": "Музыкальные статуи",
@@ -569,8 +548,8 @@
         "Продолжайте; иногда меняйте правило: «когда стоп — прыгаем».",
         "Позже поменяйте правила местами: танцуем в тишине и замираем под музыку."
       ],
-      "why": "Игры «стоп — вперёд» входят в программы, которые в контролируемых исследованиях в детском саду (Tominey, McClelland, 2011; Schmitt, 2015) улучшили саморегуляцию, особенно у детей, начинавших с низкого уровня. Доказательства касаются полных программ в группе, а не одной игры дома.",
-      "tip": "Повышайте сложность постепенно — так тренируется самоконтроль (Diamond, Lee, 2011)."
+      "why": "В контролируемом исследовании (Schmitt, 2015) программа игр в группе улучшила саморегуляцию; в пилотном исследовании (Tominey, McClelland, 2011) — только у детей, у которых она изначально была ниже. Доказательства относятся к полным программам в группе, а не к отдельной игре дома.",
+      "tip": "По данным обзора (Diamond, Lee, 2011, 4–12 лет), эффективные программы предусматривают повторяющуюся практику и возрастающую сложность для исполнительных функций."
     },
     "en": {
       "title": "Musical statues",
@@ -584,8 +563,8 @@
         "Start again; every so often change the rule: \"when it stops, we jump\".",
         "Later, reverse the rules: dance in silence and stop when the music plays."
       ],
-      "why": "Stop-and-go games like this are part of programs that, in controlled studies in preschool (Tominey and McClelland 2011; Schmitt 2015), improved self-regulation, especially in children who started out behind. The evidence concerns the complete classroom programs, not the single game at home.",
-      "tip": "Raise the difficulty gradually: that is how self-control is trained (Diamond and Lee 2011)."
+      "why": "In a controlled study (Schmitt 2015) a program of classroom games improved self-regulation; in the pilot study (Tominey and McClelland 2011) only in children who had less of it at the start. The evidence concerns complete classroom programs, not the single game at home.",
+      "tip": "According to a review (Diamond and Lee 2011, ages 4–12), effective programs involve repeated practice and increasing difficulty for executive functions."
     }
   },
   {
@@ -612,8 +591,7 @@
         "Testa–piedi: quando dici \"tocca la testa\" deve toccarsi i piedi, e viceversa.",
         "Aggiungi ginocchia e spalle quando diventa facile."
       ],
-      "why": "In uno studio controllato su 276 bambini di famiglie a basso reddito (Head Start) (Schmitt 2015) 8 settimane di giochi come questi in classe hanno migliorato l'autoregolazione rispetto al gruppo di controllo. Nello studio pilota (Tominey e McClelland 2011) i miglioramenti dell'autoregolazione si vedevano solo nei bambini che all'inizio ne avevano meno.",
-      "tip": "Ridete degli errori: sbagliare fa parte del gioco."
+      "why": "In uno studio controllato su 276 bambini di famiglie a basso reddito (Head Start) (Schmitt 2015) 8 settimane di giochi come questi in classe hanno migliorato l'autoregolazione rispetto al gruppo di controllo. Nello studio pilota (Tominey e McClelland 2011, 65 bambini) non c'era effetto nel complesso; in analisi post hoc i miglioramenti si vedevano nei bambini che all'inizio ne avevano meno."
     },
     "ru": {
       "title": "Светофор и «голова — ноги»",
@@ -627,8 +605,7 @@
         "«Голова — ноги»: когда вы говорите «дотронься до головы», он трогает ноги, и наоборот.",
         "Добавьте колени и плечи, когда станет легко."
       ],
-      "why": "В контролируемом исследовании 276 детей из малообеспеченных семей (Head Start) (Schmitt, 2015) 8 недель таких игр в группе улучшили саморегуляцию по сравнению с контрольной группой. В пилотном исследовании (Tominey, McClelland, 2011) улучшение саморегуляции наблюдалось только у детей, у которых она изначально была слабее.",
-      "tip": "Смейтесь над ошибками: ошибаться — часть игры."
+      "why": "В контролируемом исследовании 276 детей из семей с низким доходом (Head Start) (Schmitt, 2015) 8 недель подобных игр в группе улучшили саморегуляцию по сравнению с контрольной группой. В пилотном исследовании (Tominey, McClelland, 2011, 65 детей) в целом эффекта не было; в post hoc анализе улучшения наблюдались у детей, у которых саморегуляция изначально была ниже."
     },
     "en": {
       "title": "Traffic light and \"head–toes\"",
@@ -642,8 +619,7 @@
         "Head–toes: when you say \"touch your head\" your child has to touch their toes, and vice versa.",
         "Add knees and shoulders when it gets easy."
       ],
-      "why": "In a controlled study of 276 children from low-income families (Head Start) (Schmitt 2015), 8 weeks of games like these in the classroom improved self-regulation compared with the control group. In the pilot study (Tominey and McClelland 2011), the improvements in self-regulation were seen only in children who had less of it at the start.",
-      "tip": "Laugh at mistakes: getting it wrong is part of the game."
+      "why": "In a controlled study of 276 children from low-income families (Head Start) (Schmitt 2015), 8 weeks of games like these in the classroom improved self-regulation compared with the control group. In the pilot study (Tominey and McClelland 2011, 65 children) there was no overall effect; in post hoc analyses, improvements were seen in children who had less of it at the start."
     }
   },
   {
@@ -674,8 +650,7 @@
         "Mentre muove la pedina dice ad alta voce i numeri: \"4, 5\".",
         "Vince chi arriva al 10: poi si ricomincia."
       ],
-      "why": "In studi controllati (Siegler e Ramani 2008; Ramani e Siegler 2008) bambini di 4–5 anni di famiglie a basso reddito che hanno giocato circa un'ora in tutto a un percorso lineare numerato hanno migliorato confronto tra numeri, conteggio e stima, con effetti ancora presenti dopo 9 settimane. Con un percorso di soli colori i benefici non c'erano. Una meta-analisi (Nelson 2025; 18 studi, da prescolare alla seconda elementare) trova un effetto piccolo dei giochi lineari di numeri (g = 0,21), con studi che in media soddisfano il 61% degli indicatori di qualità del reporting. In uno studio sperimentale (Laski e Siegler 2014) con bambini di circa 6 anni, contare partendo dalla casella in cui ci si trova ha migliorato la stima sulla linea dei numeri, contare da 1 no. Non ci sono dati oltre gli 8 anni circa.",
-      "tip": "La chiave è la fila dritta e il dire i numeri ad alta voce."
+      "why": "In studi controllati (Siegler e Ramani 2008; Ramani e Siegler 2008) bambini di 4–5 anni di famiglie a basso reddito che hanno giocato circa un'ora in tutto a un percorso lineare numerato hanno migliorato confronto tra numeri, conteggio e stima, con effetti ancora presenti dopo 9 settimane. Con un percorso di soli colori i benefici non c'erano. Una meta-analisi (Nelson 2025; 18 studi, da prescolare alla seconda elementare) trova un effetto piccolo dei giochi lineari di numeri (g = 0,21), con studi che in media soddisfano il 61% degli indicatori di qualità del reporting. In uno studio sperimentale (Laski e Siegler 2014) con bambini di circa 6 anni, contare partendo dalla casella in cui ci si trova ha migliorato la stima sulla linea dei numeri, contare da 1 no."
     },
     "ru": {
       "title": "Числовая дорожка от 1 до 10",
@@ -691,8 +666,7 @@
         "Передвигая фишку, ребёнок вслух называет числа: «4, 5».",
         "Побеждает тот, кто дойдёт до 10, — и начинаем снова."
       ],
-      "why": "В контролируемых исследованиях (Siegler, Ramani, 2008; Ramani, Siegler, 2008) дети 4–5 лет из малообеспеченных семей, сыгравшие в сумме около часа в линейную числовую дорожку, улучшили сравнение чисел, счёт и оценку, и эффект сохранялся через 9 недель. С дорожкой из одних цветов пользы не было. Метаанализ (Nelson, 2025; 18 исследований, от дошкольного возраста до 2-го класса американской школы (около 7–8 лет)) показывает небольшой эффект линейных числовых игр (g = 0,21); исследования в среднем соответствуют 61% показателей качества отчётности. В экспериментальном исследовании (Laski, Siegler, 2014) с детьми около 6 лет счёт от текущей клетки улучшил оценку на числовой прямой, а счёт с 1 — нет. Данных старше примерно 8 лет нет.",
-      "tip": "Главное — прямой ряд и проговаривание чисел вслух."
+      "why": "В контролируемых исследованиях (Siegler, Ramani, 2008; Ramani, Siegler, 2008) дети 4–5 лет из семей с низким доходом, которые в общей сложности около часа играли в пронумерованную линейную дорожку, улучшили сравнение чисел, счёт и оценку, и эффекты сохранялись через 9 недель. С дорожкой только из цветов пользы не было. Метаанализ (Nelson, 2025; 18 исследований, от дошкольного возраста до второго класса начальной школы) выявил небольшой эффект линейных числовых игр (g = 0,21); исследования в среднем соответствуют 61% показателей качества отчётности. В экспериментальном исследовании (Laski, Siegler, 2014) с детьми около 6 лет счёт, начиная с клетки, на которой находишься, улучшил оценку на числовой прямой, счёт с 1 — нет."
     },
     "en": {
       "title": "The number path from 1 to 10",
@@ -708,13 +682,12 @@
         "While moving the pawn, your child says the numbers out loud: \"4, 5\".",
         "Whoever reaches 10 wins: then you start again."
       ],
-      "why": "In controlled studies (Siegler and Ramani 2008; Ramani and Siegler 2008), 4–5-year-olds from low-income families who played about one hour in total on a numbered linear path improved at comparing numbers, counting and estimation, with effects still present after 9 weeks. With a path of colors only, there were no benefits. A meta-analysis (Nelson 2025; 18 studies, from preschool to second grade) finds a small effect of linear number games (g = 0.21), with studies that on average meet 61% of the reporting quality indicators. In an experimental study (Laski and Siegler 2014) with children of about 6 years, counting on from the square you are on improved number line estimation, while counting from 1 did not. There are no data beyond about 8 years.",
-      "tip": "The key is the straight row and saying the numbers out loud."
+      "why": "In controlled studies (Siegler and Ramani 2008; Ramani and Siegler 2008), 4–5-year-olds from low-income families who played about one hour in total on a numbered linear path improved at comparing numbers, counting and estimation, with effects still present after 9 weeks. With a path of colors only, there were no benefits. A meta-analysis (Nelson 2025; 18 studies, from preschool to second grade) finds a small effect of linear number games (g = 0.21), with studies that on average meet 61% of the reporting quality indicators. In an experimental study (Laski and Siegler 2014) with children of about 6 years, counting on from the square you are on improved number line estimation, while counting from 1 did not."
     }
   },
   {
     "id": "natura-libera",
-    "from": 12,
+    "from": 24,
     "to": 72,
     "mode": "entrambi",
     "minutes": "30+",
@@ -736,8 +709,7 @@
         "Lascia spazio anche a giochi inventati da lui.",
         "A casa guardate insieme i \"tesori\" e raccontate la giornata."
       ],
-      "why": "Una revisione sistematica (Dankiw 2020) collega il gioco libero nella natura a più attività fisica e a giochi di immaginazione più ricchi (studi su bambini dai 2 anni); la qualità degli studi è però variabile.",
-      "tip": "Sorveglianza attenta vicino all'acqua; niente frutti, funghi, sassolini o ghiande in bocca."
+      "why": "Una revisione sistematica (Dankiw 2020) collega il gioco libero nella natura a più attività fisica e a giochi di immaginazione più ricchi (studi su bambini dai 2 anni); la qualità degli studi è però variabile."
     },
     "ru": {
       "title": "Исследователи на природе",
@@ -752,8 +724,7 @@
         "Оставляйте место и для игр, которые он придумает сам.",
         "Дома рассмотрите вместе «сокровища» и расскажите о дне."
       ],
-      "why": "Систематический обзор (Dankiw, 2020) связывает свободную игру на природе с большей физической активностью и более богатой игрой воображения (исследования детей от 2 лет); качество исследований, однако, разное.",
-      "tip": "Внимательный присмотр у воды; никаких ягод, грибов, камешков и желудей в рот."
+      "why": "Систематический обзор (Dankiw, 2020) связывает свободную игру на природе с большей физической активностью и более богатой игрой воображения (исследования детей от 2 лет); качество исследований, однако, разное."
     },
     "en": {
       "title": "Outdoor explorers",
@@ -768,13 +739,12 @@
         "Leave room for games your child invents too.",
         "At home, look at the \"treasures\" together and talk about the day."
       ],
-      "why": "A systematic review (Dankiw 2020) links free play in nature to more physical activity and richer imaginative play (studies of children from age 2); the quality of the studies, however, varies.",
-      "tip": "Watch closely near water; no wild berries, mushrooms, pebbles or acorns in the mouth."
+      "why": "A systematic review (Dankiw 2020) links free play in nature to more physical activity and richer imaginative play (studies of children from age 2); the quality of the studies, however, varies."
     }
   },
   {
     "id": "copia-forme",
-    "from": 36,
+    "from": 60,
     "to": 72,
     "mode": "entrambi",
     "minutes": "10",
@@ -796,8 +766,7 @@
         "Passate a croce, quadrato, triangolo man mano che cresce.",
         "Poi componete figure: una casetta, un sole, un pupazzo."
       ],
-      "why": "Uno studio longitudinale (Cameron 2012) ha trovato che la capacità di copiare forme a 3–4 anni predice i risultati scolastici all'ingresso nel kindergarten americano (circa 5–6 anni) e i progressi durante quell'anno, indipendentemente dalle funzioni esecutive. È un'associazione, non una prova che esercitarsi a casa migliori i risultati.",
-      "tip": "Lodate l'impegno, non la perfezione del disegno."
+      "why": "In uno studio (Cameron 2012) su 213 bambini americani all'inizio del kindergarten (età media circa 5 anni e mezzo), sia le funzioni esecutive sia la capacità di copiare figure erano associate a migliori risultati scolastici all'ingresso e a maggiori progressi fino alla primavera. È un'associazione, non una prova che esercitarsi a casa migliori i risultati."
     },
     "ru": {
       "title": "Повтори фигуру",
@@ -812,8 +781,7 @@
         "По мере роста переходите к крестику, квадрату, треугольнику.",
         "Потом составляйте картинки: домик, солнце, человечка."
       ],
-      "why": "Лонгитюдное исследование (Cameron, 2012): умение копировать фигуры в 3–4 года предсказывает успеваемость при поступлении в американский kindergarten (около 5–6 лет) и прогресс за этот год независимо от исполнительных функций. Это связь, а не доказательство, что домашние упражнения улучшают результаты.",
-      "tip": "Хвалите старание, а не идеальность рисунка."
+      "why": "В исследовании (Cameron, 2012) 213 американских детей в начале kindergarten (средний возраст около 5,5 лет) и исполнительные функции, и умение копировать фигуры были связаны с лучшими результатами при поступлении и большим прогрессом к весне. Это связь, а не доказательство пользы домашних упражнений."
     },
     "en": {
       "title": "Copy the shape",
@@ -828,8 +796,7 @@
         "Move on to a cross, a square, a triangle as your child grows.",
         "Then put shapes together: a little house, a sun, a stick figure."
       ],
-      "why": "A longitudinal study (Cameron 2012) found that the ability to copy shapes at 3–4 years predicts school results at entry into American kindergarten (about 5–6 years) and progress during that year, independently of executive functions. It is an association, not proof that practicing at home improves results.",
-      "tip": "Praise the effort, not how perfect the drawing is."
+      "why": "In a study (Cameron 2012) of 213 US children starting kindergarten (mean age about 5½), both executive function and the ability to copy designs were associated with better school results at entry and more progress by spring. It is an association, not proof that practicing at home improves results."
     }
   },
   {
@@ -846,7 +813,7 @@
     ],
     "it": {
       "title": "Movimento ogni giorno",
-      "intro": "Un po' di movimento vivace ogni giorno, scelto insieme tra le cose che gli piacciono.",
+      "intro": "In media almeno 60 minuti al giorno di movimento da moderato a intenso, scelto insieme tra le cose che gli piacciono.",
       "materials": [
         "Scarpe comode",
         "Uno spazio sicuro: parco, cortile, palestra o salotto",
@@ -855,16 +822,16 @@
       "steps": [
         "Chiedetegli quali attività gli piacciono: correre, bici, palla, salto con la corda, ballo.",
         "Fate un piccolo programma della settimana con attività diverse.",
-        "Includete almeno 3 giorni con giochi che fanno correre o saltare e con forza (arrampicarsi, saltelli, flessioni facili).",
+        "Includete almeno 3 giorni con attività intense e attività che rafforzano muscoli e ossa.",
         "Segnate i giorni con un adesivo.",
         "Unitevi a lui quando potete: camminare, giocare a palla, ballare insieme."
       ],
-      "why": "Le linee guida dell'OMS (Bull 2020) per i 5–17 anni raccomandano in media almeno 60 minuti al giorno di attività fisica da moderata a intensa, in gran parte aerobica, nell'arco della settimana (raccomandazione forte, certezza moderata), con attività intense e di rafforzamento di muscoli e ossa almeno 3 giorni a settimana, e raccomandano di limitare il tempo sedentario, in particolare quello di svago davanti agli schermi (senza soglia indicata). Fare un po' di attività fisica è meglio di niente; le attività dovrebbero essere piacevoli, varie e adatte a età e capacità. È una linea guida, non la prova di un beneficio specifico.",
-      "tip": "Vicino a strade o acqua serve la supervisione di un adulto (indicazione generale di prudenza, non tratta dalla ricerca). In bici sempre il casco."
+      "why": "Le linee guida dell'OMS (Bull 2020) per i 5–17 anni raccomandano in media almeno 60 minuti al giorno di attività fisica da moderata a intensa, in gran parte aerobica, nell'arco della settimana (raccomandazione forte, certezza moderata), con attività intense e di rafforzamento di muscoli e ossa almeno 3 giorni a settimana, e raccomandano di limitare il tempo sedentario, in particolare quello di svago davanti agli schermi (senza soglia indicata). Un po' di attività fisica è meglio di niente; è importante offrire a tutti i bambini e ragazzi opportunità sicure e incoraggiamento a praticare attività piacevoli, varie e adatte a età e capacità.",
+      "tip": "In bici, l'uso del casco è associato a meno traumi alla testa (meta-analisi Olivier 2017)."
     },
     "ru": {
       "title": "Движение каждый день",
-      "intro": "Немного активного движения каждый день, выбранного вместе из того, что ребёнку нравится.",
+      "intro": "В среднем не менее 60 минут в день умеренной или интенсивной двигательной активности, выбранной вместе из того, что ребёнку нравится.",
       "materials": [
         "Удобная обувь",
         "Безопасное место: парк, двор, спортзал или гостиная",
@@ -873,16 +840,16 @@
       "steps": [
         "Спросите, какие занятия ему нравятся: бег, велосипед, мяч, скакалка, танцы.",
         "Составьте вместе небольшой план на неделю с разными занятиями.",
-        "Включите минимум 3 дня с играми, где нужно бегать или прыгать, и с силовыми упражнениями (лазание, прыжки, лёгкие отжимания).",
+        "Включите минимум 3 дня с интенсивной активностью и активностью, укрепляющей мышцы и кости.",
         "Отмечайте дни наклейкой.",
         "Присоединяйтесь, когда можете: гуляйте, играйте в мяч, танцуйте вместе."
       ],
-      "why": "Рекомендации ВОЗ (Bull, 2020) для возраста 5–17 лет: в среднем не менее 60 минут в день умеренной или интенсивной, преимущественно аэробной физической активности в течение недели (сильная рекомендация, умеренная достоверность), интенсивные нагрузки и упражнения для мышц и костей минимум 3 дня в неделю, а также ограничение малоподвижного времени, особенно развлекательного экранного (порог не указан). Немного активности лучше, чем никакой; занятия должны быть приятными, разнообразными и подходить по возрасту и возможностям. Это рекомендация, а не доказательство конкретной пользы.",
-      "tip": "Рядом с дорогой или водой нужен присмотр взрослого (общая мера осторожности, не вывод исследований). На велосипеде — всегда шлем."
+      "why": "Рекомендации ВОЗ (Bull, 2020) для возраста 5–17 лет: в среднем не менее 60 минут в день физической активности умеренной или высокой интенсивности, в основном аэробной, в течение недели (сильная рекомендация, умеренная достоверность), с интенсивной активностью и активностью, укрепляющей мышцы и кости, не менее 3 дней в неделю; рекомендуют также ограничивать малоподвижное время, в особенности развлекательное время перед экранами (порог не указан). Немного физической активности лучше, чем никакой; важно давать всем детям и подросткам безопасные возможности и поддержку для приятных, разнообразных занятий, соответствующих возрасту и способностям.",
+      "tip": "На велосипеде использование шлема связано с меньшим числом травм головы (метаанализ Olivier, 2017)."
     },
     "en": {
       "title": "Movement every day",
-      "intro": "A little energetic movement every day, chosen together from things your child enjoys.",
+      "intro": "On average at least 60 minutes a day of moderate to vigorous movement, chosen together from things your child likes.",
       "materials": [
         "Comfortable shoes",
         "A safe space: park, yard, gym or living room",
@@ -891,12 +858,12 @@
       "steps": [
         "Ask your child which activities they like: running, biking, ball games, jumping rope, dancing.",
         "Make a small plan for the week with different activities.",
-        "Include at least 3 days with games that involve running or jumping and strength (climbing, hopping, easy push-ups).",
+        "Include at least 3 days with vigorous activities and activities that strengthen muscles and bones.",
         "Mark the days with a sticker.",
         "Join in when you can: walking, playing ball, dancing together."
       ],
-      "why": "The WHO guidelines (Bull 2020) for ages 5–17 recommend an average of at least 60 minutes a day of moderate to vigorous physical activity, mostly aerobic, across the week (strong recommendation, moderate certainty), with vigorous and muscle- and bone-strengthening activities at least 3 days a week, and recommend limiting sedentary time, in particular recreational screen time (no threshold given). Some physical activity is better than none; activities should be enjoyable, varied and suited to age and abilities. It is a guideline, not proof of a specific benefit.",
-      "tip": "Near roads or water, adult supervision is needed (a general precaution, not drawn from research). Always wear a helmet on a bike."
+      "why": "The WHO guidelines (Bull 2020) for ages 5–17 recommend an average of at least 60 minutes a day of moderate to vigorous physical activity, mostly aerobic, across the week (strong recommendation, moderate certainty), with vigorous and muscle- and bone-strengthening activities at least 3 days a week, and recommend limiting sedentary time, in particular recreational screen time (no threshold given). Some physical activity is better than none; it is important to give all children and adolescents safe opportunities and encouragement to take part in activities that are enjoyable, varied and suited to their age and ability.",
+      "tip": "On a bike, wearing a helmet is associated with fewer head injuries (meta-analysis Olivier 2017)."
     }
   },
   {
@@ -925,8 +892,7 @@
         "Aumentate la difficoltà poco alla volta: più pezzi, modelli da ruotare.",
         "Alla fine confrontate e raccontate come avete fatto."
       ],
-      "why": "Una meta-analisi di 217 studi (Uttal 2013) ha trovato che l'allenamento delle abilità spaziali migliora le abilità spaziali rispetto ai gruppi di controllo (g = 0,47), con effetti duraturi e trasferiti a compiti spaziali non allenati; anche i gruppi di controllo sono migliorati (0,45 contro 0,62 nei gruppi allenati). I bambini sotto i 13 anni non differivano in modo significativo dagli adulti e il tipo di allenamento (corsi, videogiochi, compiti spaziali) non dava risultati significativamente diversi. L'evidenza riguarda l'allenamento spaziale in generale, non specificamente mattoncini o tangram, e non dimostra benefici in matematica.",
-      "tip": "Lasciate che sbagli e riprovi: la sfida deve essere un gioco, non una verifica."
+      "why": "Una meta-analisi di 217 studi (Uttal 2013) ha trovato che l'allenamento delle abilità spaziali migliora le abilità spaziali rispetto ai gruppi di controllo (g = 0,47), con effetti duraturi e trasferiti a compiti spaziali non allenati; anche i gruppi di controllo sono migliorati (0,45 contro 0,62 nei gruppi allenati). I bambini sotto i 13 anni non differivano in modo significativo dagli adulti e il tipo di allenamento (corsi, videogiochi, compiti spaziali) non dava risultati significativamente diversi. L'evidenza riguarda l'allenamento spaziale in generale, non specificamente mattoncini o tangram, e non dimostra benefici in matematica."
     },
     "ru": {
       "title": "Строительные задачки",
@@ -943,8 +909,7 @@
         "Усложняйте понемногу: больше деталей, модели с поворотом.",
         "В конце сравните и расскажите, как вы это делали."
       ],
-      "why": "Метаанализ 217 исследований (Uttal, 2013) показал, что тренировка пространственных навыков улучшает пространственные навыки по сравнению с контрольными группами (g = 0,47), эффекты долговременны и переносятся на нетренированные пространственные задачи; контрольные группы тоже улучшились (0,45 против 0,62 у тренированных). Дети младше 13 лет значимо не отличались от взрослых, а тип тренировки (курсы, видеоигры, пространственные задания) не давал значимо разных результатов. Данные относятся к пространственной тренировке в целом, а не именно к конструктору или танграму, и не доказывают пользы для математики.",
-      "tip": "Позвольте ошибаться и пробовать снова: задача должна быть игрой, а не проверкой."
+      "why": "Метаанализ 217 исследований (Uttal, 2013) показал, что тренировка пространственных навыков улучшает пространственные навыки по сравнению с контрольными группами (g = 0,47), эффекты долговременны и переносятся на нетренированные пространственные задачи; контрольные группы тоже улучшились (0,45 против 0,62 у тренированных). Дети младше 13 лет значимо не отличались от взрослых, а тип тренировки (курсы, видеоигры, пространственные задания) не давал значимо разных результатов. Данные относятся к пространственной тренировке в целом, а не именно к конструктору или танграму, и не доказывают пользы для математики."
     },
     "en": {
       "title": "Building challenges",
@@ -961,8 +926,7 @@
         "Increase the difficulty little by little: more pieces, models to rotate.",
         "At the end, compare and talk about how you did it."
       ],
-      "why": "A meta-analysis of 217 studies (Uttal 2013) found that spatial skills training improves spatial skills compared with control groups (g = 0.47), with lasting effects that transfer to untrained spatial tasks; control groups improved too (0.45 versus 0.62 in the trained groups). Children under 13 did not differ significantly from adults, and the type of training (courses, video games, spatial tasks) did not give significantly different results. The evidence concerns spatial training in general, not specifically bricks or tangrams, and does not show benefits in math.",
-      "tip": "Let your child make mistakes and try again: the challenge should be a game, not a test."
+      "why": "A meta-analysis of 217 studies (Uttal 2013) found that spatial skills training improves spatial skills compared with control groups (g = 0.47), with lasting effects that transfer to untrained spatial tasks; control groups improved too (0.45 versus 0.62 in the trained groups). Children under 13 did not differ significantly from adults, and the type of training (courses, video games, spatial tasks) did not give significantly different results. The evidence concerns spatial training in general, not specifically bricks or tangrams, and does not show benefits in math."
     }
   },
   {
@@ -991,8 +955,7 @@
         "Fate le 2–3 domande sul significato del testo: chi, che cosa, perché.",
         "Segnate il giorno sul quaderno e lodate l'impegno."
       ],
-      "why": "Una meta-analisi di 22 studi (Dahl-Leonard 2025) ha trovato che interventi di lettura svolti in famiglia, cioè brevi attività strutturate guidate dal genitore, di solito dopo una formazione e spesso con copioni e testi, negli studi con gruppo di confronto sono associati a un effetto medio di g = 0,36 (più centrati sul significato 0,41, più centrati sul codice 0,28). Le sessioni duravano 10–20 minuti, 3–5 giorni a settimana; gli studi riguardano soprattutto le classi dalla K alla 2ª della scuola americana (circa 5–8 anni), solo 4 su 22 le classi 3ª–5ª (circa 8–11 anni) e nessuno oltre la primaria. La qualità degli studi non è stata valutata formalmente e gli autori avvertono che non tutti sarebbero di alta qualità.",
-      "tip": "Se diventa una lotta, accorciate e riprovate un altro giorno."
+      "why": "Una meta-analisi di 22 studi (Dahl-Leonard 2025) ha trovato che interventi di lettura svolti in famiglia, cioè brevi attività strutturate guidate dal genitore, di solito dopo una formazione e spesso con copioni e testi, negli studi con gruppo di confronto sono associati a un effetto medio di g = 0,36 (più centrati sul significato 0,41, più centrati sul codice 0,28). Le sessioni duravano 10–20 minuti (da 2 a 7 volte a settimana negli studi con gruppo di confronto); gli autori suggeriscono 10–20 minuti, 3–5 giorni a settimana; gli studi riguardano soprattutto le classi dalla K alla 2ª della scuola americana (circa 5–8 anni), solo 4 su 22 le classi 3ª–5ª (circa 8–11 anni) e nessuno principalmente su scuola media o superiore. La qualità degli studi non è stata valutata formalmente e gli autori avvertono che non tutti sarebbero di alta qualità."
     },
     "ru": {
       "title": "Чтение с родителем дома",
@@ -1009,8 +972,7 @@
         "Задайте 2–3 вопроса о смысле текста: кто, что, почему.",
         "Отметьте день в тетради и похвалите старание."
       ],
-      "why": "Метаанализ 22 исследований (Dahl-Leonard, 2025) показал, что семейные вмешательства по чтению, то есть короткие структурированные занятия чтением под руководством родителя, обычно после обучения и часто со сценариями и текстами, в исследованиях с контрольной группой связаны со средним эффектом g = 0,36 (с упором на смысл 0,41, с упором на код 0,28). Занятия длились 10–20 минут, 3–5 дней в неделю; в основном это классы K–2 американской школы (примерно 5–8 лет), лишь 4 из 22 — 3–5-е классы (примерно 8–11 лет), а исследований старше начальной школы нет. Качество исследований формально не оценивалось, и авторы предупреждают, что не все они высокого качества.",
-      "tip": "Если превращается в борьбу, сократите занятие и попробуйте в другой день."
+      "why": "Метаанализ 22 исследований (Dahl-Leonard, 2025) показал, что вмешательства по чтению в семье, то есть короткие структурированные занятия под руководством родителя, как правило после обучения и часто со сценариями и текстами, в исследованиях с группой сравнения связаны со средним эффектом g = 0,36 (с большим упором на смысл 0,41, с большим упором на код 0,28). Занятия длились 10–20 минут (от 2 до 7 раз в неделю в исследованиях с группой сравнения); авторы предлагают 10–20 минут, 3–5 дней в неделю; исследования касаются главным образом классов от K до 2-го американской школы (примерно 5–8 лет), только 4 из 22 — классов 3–5-го (примерно 8–11 лет), и ни одно не было посвящено главным образом средней или старшей школе. Качество исследований формально не оценивалось, и авторы предупреждают, что не все они были бы высокого качества."
     },
     "en": {
       "title": "Guided reading at home",
@@ -1027,8 +989,7 @@
         "Ask the 2–3 questions about the meaning of the text: who, what, why.",
         "Mark the day in the notebook and praise the effort."
       ],
-      "why": "A meta-analysis of 22 studies (Dahl-Leonard 2025) found that home-based reading interventions, that is, short structured activities led by a parent, usually after training and often with scripts and texts, are associated in studies with a comparison group with a mean effect of g = 0.36 (more meaning-focused 0.41, more code-focused 0.28). Sessions lasted 10–20 minutes, 3–5 days a week; the studies mostly involve grades K to 2 of the US school system (about 5–8 years), only 4 of 22 involve grades 3–5 (about 8–11 years) and none go beyond elementary school. The quality of the studies was not formally assessed and the authors warn that not all of the studies may be of high quality.",
-      "tip": "If it turns into a struggle, shorten it and try again another day."
+      "why": "A meta-analysis of 22 studies (Dahl-Leonard 2025) found that reading interventions carried out at home, that is, short structured activities led by a parent, usually after training and often with scripts and texts, are associated, in studies with a comparison group, with a mean effect of g = 0.36 (more meaning-focused 0.41, more code-focused 0.28). Sessions lasted 10–20 minutes (2 to 7 times a week in studies with a comparison group); the authors suggest 10–20 minutes, 3–5 days a week; the studies mostly involve grades K to 2 of the US school system (about 5–8 years), only 4 of 22 involve grades 3–5 (about 8–11 years) and none mainly involve middle or high school. The quality of the studies was not formally assessed and the authors warn that not all of them may be of high quality."
     }
   }
 ]

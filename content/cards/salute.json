@@ -3,7 +3,7 @@
     "id": "febbre",
     "category": "salute",
     "ageFrom": 0,
-    "ageTo": 72,
+    "ageTo": 60,
     "alert": "urgente",
     "evidence": "alta",
     "sources": [
@@ -12,7 +12,7 @@
     ],
     "it": {
       "title": "Febbre: quando preoccuparsi",
-      "summary": "La febbre di solito è una reazione utile dell'organismo alle infezioni. Conta di più l'età del bimbo e come sta, rispetto al numero sul termometro.",
+      "summary": "Secondo il NICE, la febbre di solito indica un'infezione sottostante. Sopra i 6 mesi il NICE indica di non usare solo il valore della temperatura per riconoscere una malattia grave.",
       "keywords": [
         "febbre",
         "temperatura",
@@ -37,14 +37,14 @@
           "from": 3,
           "to": 6
         },
-        "Le linee guida della Società Italiana di Pediatria (Chiappini 2017) ricordano che l'obiettivo è il benessere del bambino, non abbassare a tutti i costi la temperatura.",
-        "Colorito, reattività, respiro e quanto beve aiutano a capire la gravità più del valore della febbre."
+        "Secondo la SIP (Chiappini 2017), gli antipiretici si danno per controllare il malessere del bambino.",
+        "Il NICE valuta il rischio da colorito, attività, respiro, circolazione e idratazione. Sopra i 6 mesi indica di non usare solo il valore della temperatura per riconoscere una malattia grave."
       ],
       "tips": [
-        "Misura la temperatura con un termometro elettronico (ascellare nei più piccoli).",
-        "Offri spesso da bere o il seno: la disidratazione è il rischio principale.",
-        "Vestilo in modo leggero; spugnature e bagni freddi non sono raccomandati.",
-        "Osserva come sta quando la febbre scende: se gioca e beve, è un buon segno."
+        "Sotto le 4 settimane: termometro elettronico all'ascella. Da 4 settimane a 5 anni: elettronico o a viraggio chimico all'ascella, oppure a infrarossi nell'orecchio. Di routine non in bocca né nel retto (NICE).",
+        "Offri liquidi con regolarità. Se è allattato al seno, il liquido più adatto è il latte materno (NICE).",
+        "Non vestirlo troppo poco e non coprirlo troppo. Le spugnature con acqua tiepida non sono raccomandate (NICE).",
+        "Secondo il NICE, dopo un antipiretico il calo o il mancato calo della temperatura non serve a distinguere una malattia grave da una non grave."
       ],
       "redFlags": [
         {
@@ -52,9 +52,9 @@
           "from": 3,
           "to": 6
         },
-        "Febbre che dura più di 3 giorni.",
-        "Beve poco, fa meno pipì, è insolitamente irritabile o sonnolento.",
-        "Febbre con macchie sulla pelle, dolore all'orecchio, tosse insistente o pianto mentre fa la pipì."
+        "Febbre che dura 5 giorni o più.",
+        "Mangia poco (lattante), fa meno pipì, è meno attivo o si sveglia solo se stimolato a lungo.",
+        "Segni di disidratazione: fontanella infossata, bocca secca, occhi infossati, assenza di lacrime, aspetto generale scadente. Offri più liquidi e valuta di chiedere consiglio (NICE)."
       ],
       "urgent": [
         {
@@ -62,20 +62,14 @@
           "from": 0,
           "to": 3
         },
-        "Macchie rosso-violacee che non scompaiono premendo con un bicchiere.",
-        "Difficoltà a respirare, colorito grigio, pallido o bluastro.",
-        "Bimbo molto abbattuto, difficile da svegliare, rigidità del collo o convulsioni.",
-        "Segni di disidratazione importante: niente pipì per molte ore, bocca secca, pianto senza lacrime.",
-        {
-          "t": "Fontanella (la parte morbida della testa) infossata.",
-          "from": 0,
-          "to": 18
-        }
+        "Macchie sulla pelle che non scompaiono alla pressione (NICE).",
+        "Colorito pallido, marezzato, grigio o bluastro. Gemito respiratorio, respiro oltre 60 al minuto o rientramenti marcati del torace (NICE).",
+        "Non risponde agli stimoli, non si sveglia o non resta sveglio, ha un pianto debole, acuto o continuo, rigidità del collo, fontanella tesa o convulsioni (NICE)."
       ]
     },
     "ru": {
       "title": "Температура: когда волноваться",
-      "summary": "Повышенная температура обычно полезная реакция организма на инфекцию. Важнее возраст малыша и его состояние, чем цифра на градуснике.",
+      "summary": "По данным NICE, повышенная температура обычно указывает на лежащую в основе инфекцию. У детей старше 6 месяцев NICE указывает не опираться только на значение температуры, чтобы распознать тяжёлую болезнь.",
       "keywords": [
         "температура",
         "жар",
@@ -100,14 +94,14 @@
           "from": 3,
           "to": 6
         },
-        "Рекомендации Итальянского общества педиатрии (Chiappini, 2017): цель — самочувствие ребёнка, а не снижение температуры любой ценой.",
-        "Цвет кожи, активность, дыхание и количество выпитого лучше говорят о тяжести, чем цифра на термометре."
+        "По данным SIP (Chiappini, 2017), жаропонижающие дают для контроля недомогания ребёнка.",
+        "NICE оценивает риск по цвету кожи, активности, дыханию, кровообращению и гидратации. У детей старше 6 месяцев указывает не опираться только на значение температуры, чтобы распознать тяжёлую болезнь."
       ],
       "tips": [
-        "Измеряйте температуру электронным термометром (у малышей — в подмышке).",
-        "Часто предлагайте питьё или грудь: главный риск — обезвоживание.",
-        "Одевайте легко; обтирания и прохладные ванны не рекомендуются.",
-        "Смотрите, как малыш себя чувствует, когда температура снижается: если играет и пьёт — это хороший знак."
+        "До 4 недель: электронный термометр в подмышке. От 4 недель до 5 лет: электронный или с химической индикацией в подмышке либо инфракрасный в ухе. Как правило, не во рту и не в прямой кишке (NICE).",
+        "Регулярно предлагайте жидкость. Если ребёнок на грудном вскармливании, наиболее подходящая жидкость — грудное молоко (NICE).",
+        "Не одевайте ребёнка слишком легко и не укутывайте слишком сильно. Обтирания тёплой водой не рекомендуются (NICE).",
+        "По данным NICE, после жаропонижающего снижение или отсутствие снижения температуры не помогает отличить тяжёлую болезнь от нетяжёлой."
       ],
       "redFlags": [
         {
@@ -115,9 +109,9 @@
           "from": 3,
           "to": 6
         },
-        "Температура держится дольше 3 дней.",
-        "Мало пьёт, реже писает, необычно раздражителен или сонлив.",
-        "Температура с сыпью, болью в ухе, упорным кашлем или плачем при мочеиспускании."
+        "Температура держится 5 дней и дольше.",
+        "Мало ест (младенец), реже мочится, менее активен или просыпается только при длительной стимуляции.",
+        "Признаки обезвоживания: впавший родничок, сухой рот, запавшие глаза, отсутствие слёз, плохой общий вид. Предложите больше жидкости и рассмотрите возможность обратиться за советом (NICE)."
       ],
       "urgent": [
         {
@@ -125,20 +119,14 @@
           "from": 0,
           "to": 3
         },
-        "Красно-фиолетовые пятна, которые не бледнеют при надавливании стаканом.",
-        "Затруднённое дыхание, серый, бледный или синюшный цвет кожи.",
-        "Малыш очень вялый, его трудно разбудить, ригидность шеи или судороги.",
-        "Признаки сильного обезвоживания: нет мочи много часов, сухой рот, плач без слёз.",
-        {
-          "t": "Запавший родничок (мягкое место на голове).",
-          "from": 0,
-          "to": 18
-        }
+        "Пятна на коже, которые не исчезают при надавливании (NICE).",
+        "Бледный, мраморный, серый или синюшный цвет кожи. Стонущее дыхание, дыхание более 60 в минуту или выраженное втяжение грудной клетки (NICE).",
+        "Не реагирует на стимулы, не просыпается или не остаётся бодрствующим, слабый, высокий или непрерывный плач, ригидность шеи, напряжённый родничок или судороги (NICE)."
       ]
     },
     "en": {
       "title": "Fever: when to worry",
-      "summary": "Fever is usually a helpful reaction of the body to infection. Your child's age and how they are doing matter more than the number on the thermometer.",
+      "summary": "According to NICE, fever usually indicates an underlying infection. Above 6 months, NICE advises not using the temperature value alone to recognize a serious illness.",
       "keywords": [
         "fever",
         "temperature",
@@ -163,14 +151,14 @@
           "from": 3,
           "to": 6
         },
-        "The guideline of the Italian Society of Pediatrics (Chiappini 2017) reminds us that the goal is the child's comfort, not bringing the temperature down at all costs.",
-        "Skin color, alertness, breathing and how much your child drinks help you judge how serious things are better than the fever reading does."
+        "According to the SIP (Chiappini 2017), antipyretics are given to control the child's discomfort.",
+        "NICE assesses risk from skin color, activity, breathing, circulation and hydration. Above 6 months it advises not using the temperature value alone to recognize a serious illness."
       ],
       "tips": [
-        "Take the temperature with an electronic thermometer (under the arm in the youngest children).",
-        "Offer fluids or the breast often: dehydration is the main risk.",
-        "Dress your child lightly; sponging and cold baths are not recommended.",
-        "Watch how your child is when the fever comes down: if they play and drink, that is a good sign."
+        "Under 4 weeks: electronic thermometer in the armpit. From 4 weeks to 5 years: electronic or chemical dot thermometer in the armpit, or infrared thermometer in the ear. Routinely not in the mouth or rectum (NICE).",
+        "Offer fluids regularly. If breastfed, the most suitable fluid is breast milk (NICE).",
+        "Do not dress your child too little or cover them too much. Tepid sponging is not recommended (NICE).",
+        "According to NICE, after an antipyretic, whether or not the temperature comes down does not help to distinguish serious illness from non-serious illness."
       ],
       "redFlags": [
         {
@@ -178,9 +166,9 @@
           "from": 3,
           "to": 6
         },
-        "Fever lasting more than 3 days.",
-        "Drinks little, pees less (fewer wet diapers), is unusually irritable or sleepy.",
-        "Fever with a rash, ear pain, a persistent cough or crying when peeing."
+        "Fever lasting 5 days or more.",
+        "Eats little (infant), pees less, is less active or wakes only if stimulated for a long time.",
+        "Signs of dehydration: sunken fontanelle, dry mouth, sunken eyes, no tears, poor general appearance. Offer more fluids and consider asking for advice (NICE)."
       ],
       "urgent": [
         {
@@ -188,15 +176,9 @@
           "from": 0,
           "to": 3
         },
-        "Red-purple spots that do not fade when you press a glass against them.",
-        "Difficulty breathing, or gray, pale or bluish skin color.",
-        "Child who is very listless or hard to wake, has a stiff neck, or is having seizures.",
-        "Signs of severe dehydration: no pee for many hours, dry mouth, crying without tears.",
-        {
-          "t": "Sunken fontanelle (the soft spot on the head).",
-          "from": 0,
-          "to": 18
-        }
+        "Spots on the skin that do not fade on pressure (NICE).",
+        "Pale, mottled, gray or bluish skin color. Grunting, breathing faster than 60 per minute or marked chest indrawing (NICE).",
+        "Does not respond to stimuli, does not wake or does not stay awake, has a weak, high-pitched or continuous cry, neck stiffness, bulging fontanelle or seizures (NICE)."
       ]
     }
   },
@@ -204,16 +186,17 @@
     "id": "antipiretici",
     "category": "salute",
     "ageFrom": 0,
-    "ageTo": 72,
+    "ageTo": 60,
     "alert": "pediatra",
     "evidence": "alta",
     "sources": [
       "B1",
-      "M8"
+      "M8",
+      "SF6"
     ],
     "it": {
       "title": "Paracetamolo e ibuprofene: come usarli",
-      "summary": "Si usano per far stare meglio il bimbo, non per abbassare la temperatura a ogni costo. La dose dipende dal peso e va confermata dal pediatra.",
+      "summary": "Si usano se il bimbo appare sofferente, non con il solo scopo di abbassare la temperatura (NICE, SIP).",
       "keywords": [
         "paracetamolo",
         "ibuprofene",
@@ -228,30 +211,28 @@
         "farmaci febbre"
       ],
       "research": [
-        "NICE (2019) sconsiglia di usare gli antipiretici con il solo obiettivo di abbassare la temperatura; vanno usati se il bimbo è sofferente.",
+        "NICE (2019) sconsiglia di usare gli antipiretici con il solo obiettivo di abbassare la temperatura; si può considerare paracetamolo o ibuprofene se il bimbo appare sofferente.",
         "Il NICE suggerisce di valutare l'altro farmaco se il malessere non si attenua, di valutare l'alternanza solo se il malessere persiste o ritorna prima della dose successiva, e di non darli mai insieme.",
-        "La Società Italiana di Pediatria (Chiappini 2017) sconsiglia l'uso combinato di paracetamolo e ibuprofene.",
+        "La SIP (Chiappini 2017) sconsiglia l'uso combinato o alternato di paracetamolo e ibuprofene.",
         "Gli antipiretici non prevengono le convulsioni febbrili."
       ],
       "tips": [
-        "Calcola la dose sul peso, non sull'età, usando il dosatore della confezione.",
-        "Rispetta l'intervallo minimo tra le dosi e il numero massimo di dosi al giorno indicato.",
-        "Non dare mai aspirina ai bambini.",
-        "Se il bimbo vomita molto o beve pochissimo, chiedi al pediatra prima di dare ibuprofene."
+        "Continua il farmaco solo finché il bimbo appare sofferente (NICE 1.6.6).",
+        "Secondo la SIP (Chiappini 2017) il paracetamolo si può usare anche in caso di disidratazione. L'ibuprofene non è raccomandato in varicella e malattia di Kawasaki."
       ],
       "redFlags": [
         {
-          "t": "Bimbo sotto i 3 mesi: chiedi sempre al pediatra prima di qualsiasi farmaco.",
+          "t": "Sotto i 3 mesi una febbre di 38 °C o più è considerata ad alto rischio (NICE).",
           "from": 0,
           "to": 3
         },
-        "Il bimbo resta molto sofferente nonostante il farmaco alla dose corretta.",
-        "Dubbi sulla dose, o sospetto di aver dato una dose troppo alta: contatta subito il pediatra o un Centro Antiveleni."
+        "Chiedi consiglio se il bimbo sta meno bene o se sei più preoccupato di prima (NICE 1.7.3).",
+        "Se hai dato al bambino più paracetamolo di quanto indicato su confezione, foglietto o prescrizione, chiedi subito un consiglio medico (NHS)."
       ]
     },
     "ru": {
       "title": "Парацетамол и ибупрофен: как применять",
-      "summary": "Их дают, чтобы малышу стало легче, а не чтобы любой ценой сбить температуру. Доза зависит от веса и должна быть согласована с педиатром.",
+      "summary": "Их применяют, если ребёнку плохо, а не с единственной целью снизить температуру (NICE, SIP).",
       "keywords": [
         "парацетамол",
         "ибупрофен",
@@ -265,30 +246,28 @@
         "лекарство от температуры"
       ],
       "research": [
-        "NICE (2019) не рекомендует давать жаропонижающие только ради снижения температуры; их применяют, если ребёнку плохо.",
-        "NICE предлагает рассмотреть другое средство, если дискомфорт не уменьшается, рассматривать чередование, только если дискомфорт сохраняется или возвращается до следующего приёма, и никогда не давать оба одновременно.",
-        "Итальянское общество педиатрии (Chiappini, 2017) не рекомендует совместное применение парацетамола и ибупрофена.",
+        "NICE (2019) не рекомендует применять жаропонижающие с единственной целью снизить температуру; можно рассмотреть парацетамол или ибупрофен, если ребёнку плохо.",
+        "NICE предлагает рассмотреть другое средство, если недомогание не уменьшается, рассматривать чередование только если недомогание сохраняется или возвращается до следующей дозы, и никогда не давать их вместе.",
+        "SIP (Chiappini, 2017) не рекомендует совместное или чередующееся применение парацетамола и ибупрофена.",
         "Жаропонижающие не предотвращают фебрильные судороги."
       ],
       "tips": [
-        "Рассчитывайте дозу по весу, а не по возрасту, используя дозатор из упаковки.",
-        "Соблюдайте минимальный интервал между приёмами и максимальное число доз в сутки.",
-        "Никогда не давайте детям аспирин.",
-        "Если малыш часто рвёт или почти не пьёт, спросите педиатра, прежде чем давать ибупрофен."
+        "Продолжайте давать лекарство, только пока ребёнку плохо (NICE 1.6.6).",
+        "По данным SIP (Chiappini, 2017), парацетамол можно применять и при обезвоживании. Ибупрофен не рекомендуется при ветряной оспе и болезни Кавасаки."
       ],
       "redFlags": [
         {
-          "t": "Малыш младше 3 месяцев: всегда консультируйтесь с педиатром перед любым лекарством.",
+          "t": "У детей младше 3 месяцев температура 38 °C и выше считается состоянием высокого риска (NICE).",
           "from": 0,
           "to": 3
         },
-        "Ребёнку по-прежнему очень плохо, несмотря на правильную дозу.",
-        "Сомнения в дозе или подозрение на передозировку: сразу свяжитесь с педиатром или токсикологическим центром."
+        "Обратитесь за советом, если ребёнку стало хуже или вы беспокоитесь больше, чем раньше (NICE 1.7.3).",
+        "Если вы дали ребёнку больше парацетамола, чем указано на упаковке, в листке-вкладыше или в назначении, немедленно обратитесь за медицинской консультацией (NHS)."
       ]
     },
     "en": {
       "title": "Paracetamol (acetaminophen) and ibuprofen: how to use them",
-      "summary": "They are used to make your child feel better, not to bring the temperature down at all costs. The dose depends on weight and should be confirmed by your pediatrician.",
+      "summary": "They are used if your child appears distressed, not with the sole aim of lowering the temperature (NICE, SIP).",
       "keywords": [
         "paracetamol",
         "ibuprofen",
@@ -303,25 +282,23 @@
         "fever medications"
       ],
       "research": [
-        "NICE (2019) advises against using antipyretics with the sole aim of lowering the temperature; they should be used if the child is distressed.",
+        "NICE (2019) advises against using antipyretics with the sole aim of lowering the temperature; paracetamol or ibuprofen may be considered if the child appears distressed.",
         "NICE suggests considering the other medicine if distress is not relieved, considering alternating only if distress persists or returns before the next dose is due, and not giving both at the same time.",
-        "The Italian Society of Pediatrics (Chiappini 2017) advises against combining paracetamol and ibuprofen.",
+        "The SIP (Chiappini 2017) advises against the combined or alternating use of paracetamol and ibuprofen.",
         "Antipyretics do not prevent febrile seizures."
       ],
       "tips": [
-        "Work out the dose by weight, not by age, using the dosing device that comes in the package.",
-        "Respect the minimum interval between doses and the maximum number of doses per day stated.",
-        "Never give aspirin to children.",
-        "If your child is vomiting a lot or drinking very little, ask your pediatrician before giving ibuprofen."
+        "Continue the medicine only as long as the child appears distressed (NICE 1.6.6).",
+        "According to the SIP (Chiappini 2017), paracetamol can also be used in case of dehydration. Ibuprofen is not recommended in chickenpox and Kawasaki disease."
       ],
       "redFlags": [
         {
-          "t": "Child under 3 months: always ask your pediatrician before giving any medicine.",
+          "t": "Under 3 months, a fever of 38 °C or higher is considered high risk (NICE).",
           "from": 0,
           "to": 3
         },
-        "Your child remains very distressed despite the medicine at the correct dose.",
-        "Unsure about the dose, or you suspect you gave too much: contact your pediatrician or a poison control center (Centro Antiveleni in Italy) right away."
+        "Ask for advice if your child is less well or if you are more worried than before (NICE 1.7.3).",
+        "If you have given your child more paracetamol than stated on the package, leaflet or prescription, get medical advice right away (NHS)."
       ]
     }
   },
@@ -334,11 +311,13 @@
     "evidence": "alta",
     "sources": [
       "B3",
-      "B4"
+      "B4",
+      "SF1",
+      "E27"
     ],
     "it": {
       "title": "Convulsioni con la febbre",
-      "summary": "Le convulsioni febbrili colpiscono il 2–5% dei bambini tra 6 mesi e 5 anni. Spaventano molto, ma quelle semplici di solito non lasciano conseguenze.",
+      "summary": "Le convulsioni febbrili colpiscono il 2–5% dei bambini tra 6 mesi e 5 anni. Secondo l'AAP le convulsioni febbrili semplici sono eventi benigni con prognosi eccellente.",
       "keywords": [
         "convulsioni",
         "convulsione febbrile",
@@ -355,25 +334,23 @@
         "Una revisione Cochrane (Offringa 2021) non ha trovato benefici degli antipiretici nel prevenire le ricadute."
       ],
       "tips": [
-        "Mantieni la calma e guarda l'orologio: la durata è un'informazione importante.",
-        "Metti il bimbo sul fianco, su una superficie sicura, lontano da oggetti pericolosi.",
-        "Non mettergli niente in bocca e non cercare di trattenere i movimenti.",
-        "Dopo la crisi è normale che sia stanco e confuso per un po'."
+        "Segna l'ora in cui la convulsione inizia e finisce (NHS).",
+        "Proteggigli la testa con le mani o con qualcosa di morbido come un cuscino e allontana gli oggetti pericolosi vicini; a crisi finita, controlla che il respiro sia tornato normale, mettilo su un fianco (posizione di sicurezza) e controlla che nulla in bocca o in gola ostacoli il respiro (NHS).",
+        "Non mettergli nulla in bocca, non spostarlo né cercare di tenerlo fermo e non cercare di abbassargli la temperatura spogliandolo o raffreddandolo con acqua fredda (NHS)."
       ],
       "redFlags": [
-        "Dopo ogni convulsione, anche se breve e già passata, fai valutare il bimbo dal pediatra.",
-        "Se è già successo in passato, chiedi al pediatra un piano su cosa fare."
+        "Dopo la prima convulsione febbrile il bambino deve essere visitato in ospedale (NHS)."
       ],
       "urgent": [
-        "Prima convulsione in assoluto: chiama il 112.",
-        "La crisi dura più di 5 minuti o si ripete.",
-        "Il bimbo fa fatica a respirare o resta poco reattivo dopo la crisi.",
-        "Rigidità del collo, macchie sulla pelle o vomito ripetuto."
+        "Pensi che stia avendo una convulsione ed è la prima volta: chiama il 112 (NHS).",
+        "La convulsione dura più di 5 minuti o ci sono più convulsioni nelle 24 ore: chiama il 112 (NHS). Di solito le convulsioni febbrili durano meno di 5 minuti.",
+        "Rigidità e scosse solo su un lato del corpo, o dopo la crisi è più assonnato del solito per più di 1 ora: chiama il 112 (NHS).",
+        "Rigidità del collo o altri segni meningei (AAP 2011)."
       ]
     },
     "ru": {
       "title": "Судороги при температуре",
-      "summary": "Фебрильные судороги бывают у 2–5% детей от 6 месяцев до 5 лет. Они очень пугают, но простые судороги обычно проходят без последствий.",
+      "summary": "Фебрильные судороги бывают у 2–5% детей от 6 месяцев до 5 лет. По данным AAP, простые фебрильные судороги — доброкачественные события с отличным прогнозом.",
       "keywords": [
         "судороги",
         "фебрильные судороги",
@@ -390,25 +367,23 @@
         "Кокрейновский обзор (Offringa, 2021) не нашёл пользы жаропонижающих в предотвращении повторных судорог."
       ],
       "tips": [
-        "Сохраняйте спокойствие и засеките время: длительность — важная информация.",
-        "Положите малыша на бок на безопасную поверхность, уберите опасные предметы.",
-        "Ничего не кладите ему в рот и не удерживайте движения.",
-        "После приступа нормально, что ребёнок какое-то время сонный и растерянный."
+        "Запишите время начала и окончания судорог (NHS).",
+        "Защитите голову руками или чем-то мягким, например подушкой, и уберите опасные предметы рядом; после окончания приступа проверьте, что дыхание стало нормальным, положите ребёнка на бок (безопасное положение) и убедитесь, что во рту или горле нет ничего, что мешает дышать (NHS).",
+        "Ничего не кладите ребёнку в рот, не перемещайте его и не пытайтесь удерживать, а также не пытайтесь снизить ему температуру, раздевая его или охлаждая холодной водой (NHS)."
       ],
       "redFlags": [
-        "После любых судорог, даже коротких и уже прошедших, покажите ребёнка педиатру.",
-        "Если такое уже было, попросите педиатра о плане действий."
+        "После первых фебрильных судорог ребёнка должен осмотреть врач в больнице (NHS)."
       ],
       "urgent": [
-        "Первые в жизни судороги: звоните 112.",
-        "Приступ длится больше 5 минут или повторяется.",
-        "Ребёнку трудно дышать или он плохо реагирует после приступа.",
-        "Ригидность шеи, пятна на коже или повторная рвота."
+        "Вы думаете, что у ребёнка судороги, и это впервые: звоните 112 (NHS).",
+        "Судороги длятся больше 5 минут или повторяются в течение 24 часов: звоните 112 (NHS). Обычно фебрильные судороги длятся меньше 5 минут.",
+        "Ригидность и подёргивания только с одной стороны тела или после приступа ребёнок сонливее обычного дольше 1 часа: звоните 112 (NHS).",
+        "Ригидность шеи или другие менингеальные признаки (AAP, 2011)."
       ]
     },
     "en": {
       "title": "Seizures with fever",
-      "summary": "Febrile seizures affect 2–5% of children between 6 months and 5 years. They are very frightening, but simple ones usually leave no lasting effects.",
+      "summary": "Febrile seizures affect 2–5% of children between 6 months and 5 years. According to the AAP, simple febrile seizures are benign events with an excellent prognosis.",
       "keywords": [
         "seizures",
         "febrile seizure",
@@ -425,20 +400,18 @@
         "A Cochrane review (Offringa 2021) found no benefit of antipyretics in preventing recurrences."
       ],
       "tips": [
-        "Stay calm and look at the clock: the duration is important information.",
-        "Place your child on their side, on a safe surface, away from dangerous objects.",
-        "Do not put anything in their mouth and do not try to restrain their movements.",
-        "After the seizure it is normal for your child to be tired and confused for a while."
+        "Note the time the seizure starts and ends (NHS).",
+        "Protect their head with your hands or something soft like a cushion and move any dangerous objects nearby; after the seizure ends, check their breathing is back to normal, turn them onto their side (the recovery position) and make sure nothing in their mouth or throat is affecting their breathing (NHS).",
+        "Do not put anything in their mouth, do not move them or try to hold them still, and do not try to lower their temperature by undressing them or cooling them with cold water (NHS)."
       ],
       "redFlags": [
-        "After any seizure, even a brief one that has already passed, have your pediatrician evaluate your child.",
-        "If it has happened before, ask your pediatrician for a plan on what to do."
+        "After a first febrile seizure, your child needs to be checked in hospital (NHS)."
       ],
       "urgent": [
-        "Very first seizure: call 112 (in Italy; elsewhere, your local emergency number).",
-        "The seizure lasts more than 5 minutes or repeats.",
-        "Your child has trouble breathing or stays poorly responsive after the seizure.",
-        "Stiff neck, a rash or repeated vomiting."
+        "You think your child is having a seizure and it is the first time: call 112 (NHS).",
+        "The seizure lasts more than 5 minutes or there is more than one seizure within 24 hours: call 112 (NHS). Febrile seizures usually last less than 5 minutes.",
+        "Stiffness and twitching on only one side of the body, or after the seizure your child is sleepier than usual for more than 1 hour: call 112 (NHS).",
+        "Stiff neck or other meningeal signs (AAP 2011)."
       ]
     }
   },
@@ -456,7 +429,7 @@
     ],
     "it": {
       "title": "Pianto inconsolabile e coliche",
-      "summary": "Le coliche sono lunghi periodi di pianto in un bimbo sano, che iniziano e finiscono entro i 5 mesi. Sono faticose ma passano: è normale avere bisogno di aiuto.",
+      "summary": "Le coliche sono lunghi periodi di pianto in un bimbo sano, che iniziano e finiscono entro i 5 mesi.",
       "keywords": [
         "coliche",
         "colichette",
@@ -473,27 +446,22 @@
       "research": [
         "I criteri Roma IV (Benninga 2016) definiscono le coliche come pianto prolungato e ricorrente, senza causa evidente, in un bimbo che cresce bene, con inizio e fine prima dei 5 mesi.",
         "Una meta-analisi (Sung 2018) ha trovato che il probiotico L. reuteri DSM 17938 riduce il pianto nei bimbi allattati al seno; nei bimbi con formula le prove non bastano.",
-        "Il programma \"Period of PURPLE Crying\" (Barr 2009) ha mostrato che informare i genitori sul pianto normale migliora le conoscenze sui rischi dello scuotimento."
+        "Lo studio PURPLE (Barr 2009, madri di neonati) ha aumentato le conoscenze sul pianto e, di poco, quelle sui rischi dello scuotimento."
       ],
       "tips": [
-        "Prova contatto pelle a pelle, fascia, ninna nanna, rumore bianco o una passeggiata.",
-        "Se senti di perdere la pazienza, metti il bimbo al sicuro nel lettino, esci dalla stanza e respira per qualche minuto.",
-        "Chiedi il cambio a un'altra persona: il riposo dei genitori è importante.",
-        "Chiedi al pediatra prima di provare probiotici, gocce o cambi di latte."
+        "Portalo in braccio, consolalo, cammina e parlagli (materiali PURPLE, Barr 2009).",
+        "Se ti senti frustrato, metti il bimbo al sicuro nel lettino, allontanati, calmati e poi torna a controllarlo (PURPLE)."
       ],
       "redFlags": [
-        "Pianto con febbre, vomito ripetuto, diarrea o sangue nelle feci.",
-        "Non cresce, mangia poco o il pianto è molto diverso dal solito (acuto, lamentoso).",
-        "Il pianto continua dopo i 4–5 mesi o ti senti allo stremo."
+        "Secondo i criteri Roma IV si parla di coliche solo se il bimbo cresce bene, non ha febbre né malattie e il pianto inizia e finisce prima dei 5 mesi."
       ],
       "urgent": [
-        "Mai scuotere il bambino: può causare danni cerebrali gravi. Se è successo, chiama subito il 112.",
-        "Pianto con difficoltà a respirare, colorito grigio o bluastro o bimbo che non risponde."
+        "Non scuotere mai un bambino (programma PURPLE, Barr 2009)."
       ]
     },
     "ru": {
       "title": "Неутешный плач и колики",
-      "summary": "Колики — это долгие периоды плача у здорового малыша, которые начинаются и заканчиваются до 5 месяцев. Это изматывает, но проходит; нуждаться в помощи нормально.",
+      "summary": "Колики — это долгие периоды плача у здорового малыша, которые начинаются и заканчиваются до 5 месяцев.",
       "keywords": [
         "колики",
         "плач",
@@ -509,27 +477,22 @@
       "research": [
         "Римские критерии IV (Benninga, 2016): колики — длительный повторяющийся плач без видимой причины у хорошо растущего малыша, начало и окончание до 5 месяцев.",
         "Метаанализ (Sung, 2018): пробиотик L. reuteri DSM 17938 уменьшает плач у детей на грудном вскармливании; для детей на смеси доказательств недостаточно.",
-        "Программа «Period of PURPLE Crying» (Barr, 2009) показала, что рассказ родителям о нормальном плаче улучшает понимание опасности встряхивания."
+        "Исследование PURPLE (Barr, 2009, матери новорождённых) повысило знания о плаче и, незначительно, знания о рисках встряхивания."
       ],
       "tips": [
-        "Попробуйте контакт кожа к коже, слинг, колыбельную, белый шум или прогулку.",
-        "Если чувствуете, что теряете терпение, положите малыша в кроватку, выйдите из комнаты и подышите несколько минут.",
-        "Просите вас подменить: отдых родителей важен.",
-        "Спросите педиатра, прежде чем пробовать пробиотики, капли или смену смеси."
+        "Носите малыша на руках, утешайте его, ходите и разговаривайте с ним (материалы PURPLE, Barr, 2009).",
+        "Если вы чувствуете фрустрацию, положите малыша в безопасное место в кроватку, отойдите, успокойтесь, а затем вернитесь проверить его (PURPLE)."
       ],
       "redFlags": [
-        "Плач с температурой, повторной рвотой, поносом или кровью в стуле.",
-        "Плохо растёт, мало ест или плач сильно отличается от обычного (пронзительный, стонущий).",
-        "Плач продолжается после 4–5 месяцев или вы на пределе сил."
+        "По критериям Рим IV о коликах говорят, только если малыш хорошо растёт, у него нет температуры и болезней, а плач начинается и заканчивается до 5 месяцев."
       ],
       "urgent": [
-        "Никогда не трясите ребёнка: это может вызвать тяжёлое повреждение мозга. Если это случилось, сразу звоните 112.",
-        "Плач с затруднённым дыханием, серым или синюшным цветом кожи или ребёнок не реагирует."
+        "Никогда не трясите ребёнка (программа PURPLE, Barr, 2009)."
       ]
     },
     "en": {
       "title": "Inconsolable crying and colic",
-      "summary": "Colic means long periods of crying in a healthy baby, starting and ending within 5 months. It is exhausting but it passes: it is normal to need help.",
+      "summary": "Colic is long periods of crying in a healthy baby, starting and ending within 5 months.",
       "keywords": [
         "colic",
         "colicky baby",
@@ -546,22 +509,17 @@
       "research": [
         "The Rome IV criteria (Benninga 2016) define colic as prolonged, recurrent crying with no obvious cause in a baby who is growing well, starting and ending before 5 months.",
         "A meta-analysis (Sung 2018) found that the probiotic L. reuteri DSM 17938 reduces crying in breastfed babies; in formula-fed babies the evidence is not sufficient.",
-        "The \"Period of PURPLE Crying\" program (Barr 2009) showed that informing parents about normal crying improves their knowledge of the risks of shaking."
+        "The PURPLE study (Barr 2009, mothers of newborns) increased knowledge about crying and, slightly, about the risks of shaking."
       ],
       "tips": [
-        "Try skin-to-skin contact, a baby carrier, lullabies, white noise or a walk.",
-        "If you feel you are losing your patience, put the baby safely in the crib, leave the room and breathe for a few minutes.",
-        "Ask someone else to take over: parents' rest matters.",
-        "Ask your pediatrician before trying probiotics, drops or switching formula."
+        "Pick your baby up, comfort them, walk and talk to them (PURPLE materials, Barr 2009).",
+        "If you feel frustrated, put your baby safely in the crib, step away, calm down and then go back to check on them (PURPLE)."
       ],
       "redFlags": [
-        "Crying with fever, repeated vomiting, diarrhea or blood in the stool.",
-        "Not growing, eating little, or the crying is very different from usual (high-pitched, moaning).",
-        "The crying continues after 4–5 months or you feel at the end of your rope."
+        "According to the Rome IV criteria, the term colic applies only if the baby is growing well, has no fever or illness, and the crying starts and ends before 5 months."
       ],
       "urgent": [
-        "Never shake a baby: it can cause serious brain damage. If it has happened, call 112 (in Italy; elsewhere, your local emergency number) right away.",
-        "Crying with difficulty breathing, gray or bluish skin color, or a baby who does not respond."
+        "Never shake a baby (PURPLE program, Barr 2009)."
       ]
     }
   },
@@ -592,27 +550,23 @@
       "research": [
         "Le linee guida NASPGHAN/ESPGHAN (Rosen 2018) sconsigliano i farmaci antiacidi per il solo pianto o il rigurgito visibile in lattanti altrimenti sani.",
         "Tra i segnali che richiedono una valutazione: vomito verde (biliare), sangue, vomito sempre violento, inizio dopo i 6 mesi e scarsa crescita.",
-        "Nei bimbi con formula il pediatra può valutare latti addensati e pasti più piccoli."
+        "Nei lattanti con reflusso Rosen 2018 suggerisce pasti addensati e di adattare volume e frequenza dei pasti a età e peso per evitare di sovralimentarli."
       ],
       "tips": [
-        "Evita di sovralimentarlo: pasti più piccoli e frequenti possono aiutare.",
-        "Fai fare il ruttino durante e dopo la poppata.",
-        "Tienilo in braccio in posizione verticale per un po' dopo il pasto.",
-        "Per dormire resta sempre a pancia in su: i cuscini o i materassi inclinati non sono sicuri."
+        "Per dormire sempre a pancia in su. Sollevare la testa o metterlo su un fianco o a pancia in giù non è raccomandato (Rosen 2018)."
       ],
       "redFlags": [
-        "Non prende peso, rifiuta i pasti o piange molto durante la poppata.",
-        "Il rigurgito inizia dopo i 6 mesi o peggiora dopo i 12–18 mesi.",
-        "Tosse insistente o respiro rumoroso legati ai pasti."
+        "Calo di peso, letargia, febbre, irritabilità o dolore eccessivi (segnali d'allarme, Rosen 2018).",
+        "Il rigurgito inizia dopo i 6 mesi o peggiora dopo i 12–18 mesi."
       ],
       "urgent": [
         "Vomito verde o con sangue (rosso o color fondo di caffè).",
         {
-          "t": "Vomito sempre a getto nelle prime settimane di vita.",
+          "t": "Vomito a getto persistente nei primi 2 mesi.",
           "from": 0,
-          "to": 3
+          "to": 2
         },
-        "Pancia gonfia e dura, bimbo molto abbattuto o segni di disidratazione."
+        "Pancia gonfia o bimbo letargico."
       ]
     },
     "ru": {
@@ -631,27 +585,23 @@
       "research": [
         "Рекомендации NASPGHAN/ESPGHAN (Rosen, 2018) не советуют кислотоподавляющие препараты только из-за плача или видимых срыгиваний у в остальном здоровых младенцев.",
         "Признаки, требующие осмотра: зелёная (желчная) рвота, кровь, постоянно сильная рвота, начало после 6 месяцев и плохая прибавка веса.",
-        "Детям на смеси педиатр может предложить загущённую смесь и меньшие порции."
+        "Для младенцев с рефлюксом Rosen (2018) предлагает загущённое питание и подбор объёма и частоты кормлений по возрасту и весу, чтобы не перекармливать."
       ],
       "tips": [
-        "Не перекармливайте: помогают меньшие и более частые кормления.",
-        "Давайте срыгнуть воздух во время и после кормления.",
-        "Подержите малыша вертикально некоторое время после еды.",
-        "Спать — всегда на спине: подушки и наклонные матрасы небезопасны."
+        "Для сна — всегда на спине. Приподнимание головы, укладывание на бок или на живот не рекомендуется (Rosen, 2018)."
       ],
       "redFlags": [
-        "Не прибавляет в весе, отказывается от еды или сильно плачет при кормлении.",
-        "Срыгивания начались после 6 месяцев или усиливаются после 12–18 месяцев.",
-        "Упорный кашель или шумное дыхание, связанные с едой."
+        "Потеря веса, вялость, температура, чрезмерные раздражительность или боль (тревожные признаки, Rosen, 2018).",
+        "Срыгивания начались после 6 месяцев или усиливаются после 12–18 месяцев."
       ],
       "urgent": [
         "Рвота зелёного цвета или с кровью (красная или цвета кофейной гущи).",
         {
-          "t": "Постоянная рвота фонтаном в первые недели жизни.",
+          "t": "Постоянная рвота фонтаном в первые 2 месяца.",
           "from": 0,
-          "to": 3
+          "to": 2
         },
-        "Вздутый твёрдый живот, сильная вялость или признаки обезвоживания."
+        "Вздутый живот или вялый ребёнок."
       ]
     },
     "en": {
@@ -671,27 +621,23 @@
       "research": [
         "The NASPGHAN/ESPGHAN guideline (Rosen 2018) advises against acid-suppressing medicines for crying alone or visible spit-up in otherwise healthy infants.",
         "Signs that call for evaluation include: green (bilious) vomit, blood, consistently forceful vomiting, onset after 6 months and poor growth.",
-        "In formula-fed babies the pediatrician may consider thickened formulas and smaller feeds."
+        "In infants with reflux, Rosen 2018 suggests thickened feeds and adapting the volume and frequency of feeds to age and weight to avoid overfeeding."
       ],
       "tips": [
-        "Avoid overfeeding: smaller, more frequent feeds may help.",
-        "Burp your baby during and after the feed.",
-        "Hold your baby upright in your arms for a while after the feed.",
-        "For sleep, always place your baby on their back: pillows and inclined mattresses are not safe."
+        "For sleep, always place your baby on their back. Raising the head or placing them on their side or tummy is not recommended (Rosen 2018)."
       ],
       "redFlags": [
-        "Not gaining weight, refusing feeds or crying a lot during the feed.",
-        "The spit-up starts after 6 months or gets worse after 12–18 months.",
-        "Persistent cough or noisy breathing linked to feeds."
+        "Weight loss, lethargy, fever, excessive irritability or pain (alarm signs, Rosen 2018).",
+        "The spit-up starts after 6 months or gets worse after 12–18 months."
       ],
       "urgent": [
         "Green vomit or vomit with blood (red or coffee-ground colored).",
         {
-          "t": "Projectile vomiting after every feed in the first weeks of life.",
+          "t": "Persistent projectile vomiting in the first 2 months.",
           "from": 0,
-          "to": 3
+          "to": 2
         },
-        "Swollen, hard belly, a very listless baby or signs of dehydration."
+        "Swollen belly or a lethargic baby."
       ]
     }
   },
@@ -707,7 +653,7 @@
     ],
     "it": {
       "title": "Stitichezza: non fa la cacca",
-      "summary": "Nei lattanti allattati al seno è normale anche andare di corpo raramente se le feci sono morbide. Nei più grandi la stitichezza è spesso funzionale e si tratta bene.",
+      "summary": "Nella maggior parte dei bambini con stitichezza non si trova una malattia sottostante (Tabbers 2014).",
       "keywords": [
         "stitichezza",
         "stitico",
@@ -722,31 +668,24 @@
         "lassativo"
       ],
       "research": [
-        "Le linee guida ESPGHAN/NASPGHAN (Tabbers 2014) indicano che nella grande maggioranza dei bambini la stitichezza è funzionale, cioè senza una malattia sottostante.",
-        "Quando serve un trattamento, il pediatra sceglie il farmaco più adatto; non è consigliato l'uso fai-da-te di clisteri o rimedi frequenti.",
-        "Nei bimbi più grandi la paura del dolore porta a trattenere: per questo è importante intervenire presto."
+        "Le linee guida ESPGHAN/NASPGHAN (Tabbers 2014) indicano che nella maggior parte dei bambini la stitichezza è funzionale, cioè senza una malattia sottostante.",
+        "Tabbers 2014 indica il PEG (macrogol) come prima scelta, il lattulosio se il PEG non è disponibile, e non raccomanda di aggiungere di routine un clistere."
       ],
       "tips": [
         {
-          "t": "Dopo lo svezzamento offri acqua, frutta, verdura e legumi.",
+          "t": "Tabbers 2014: apporto normale di fibre e liquidi. Non ci sono prove di beneficio di fibre o liquidi in più.",
           "from": 6,
           "to": 48
         },
         {
-          "t": "Durante lo spannolinamento non forzare: proponi il vasino dopo i pasti, con calma e senza fretta.",
-          "from": 18,
-          "to": 48
-        },
-        {
-          "t": "Un appoggio sotto i piedi aiuta la posizione sul vasino o sul water.",
-          "from": 18,
-          "to": 48
-        },
-        "Evita rimedi come stimolazioni con termometro o bastoncini."
+          "t": "Tabbers 2014: dall'età di sviluppo di 4 anni raccomanda di spiegare e demistificare la stitichezza e di dare indicazioni sull'uso del bagno.",
+          "from": 48,
+          "to": 72
+        }
       ],
       "redFlags": [
-        "Feci dure e dolorose per più di 2 settimane, o il bimbo trattiene per paura.",
-        "Sangue nelle feci o ragadi.",
+        "Feci dure e dolorose o trattenimento per almeno 1 mese (sotto i 4 anni) o 2 mesi (dai 4 anni).",
+        "Sangue nelle feci in assenza di ragadi.",
         {
           "t": "Stitichezza nelle prime settimane di vita, o primo meconio emesso dopo 48 ore dalla nascita.",
           "from": 0,
@@ -757,7 +696,7 @@
     },
     "ru": {
       "title": "Запор: малыш не какает",
-      "summary": "У детей на грудном вскармливании редкий стул нормален, если он мягкий. У детей постарше запор обычно функциональный и хорошо лечится.",
+      "summary": "У большинства детей с запором не находят основного заболевания (Tabbers, 2014).",
       "keywords": [
         "запор",
         "не какает",
@@ -771,31 +710,24 @@
         "стул"
       ],
       "research": [
-        "Рекомендации ESPGHAN/NASPGHAN (Tabbers, 2014): у подавляющего большинства детей запор функциональный, то есть без основного заболевания.",
-        "Если нужно лечение, препарат подбирает педиатр; частые клизмы и средства без назначения не рекомендуются.",
-        "Дети постарше из-за страха боли начинают сдерживаться, поэтому важно действовать рано."
+        "Рекомендации ESPGHAN/NASPGHAN (Tabbers, 2014): у большинства детей запор функциональный, то есть без основного заболевания.",
+        "Tabbers (2014) указывает PEG (макрогол) как средство первого выбора, лактулозу — если PEG недоступен, и не рекомендует рутинно добавлять клизму."
       ],
       "tips": [
         {
-          "t": "После начала прикорма предлагайте воду, фрукты, овощи и бобовые.",
+          "t": "Tabbers (2014): нормальное потребление клетчатки и жидкости. Нет доказательств пользы дополнительной клетчатки или жидкости.",
           "from": 6,
           "to": 48
         },
         {
-          "t": "При приучении к горшку не давите: предлагайте горшок после еды, спокойно и без спешки.",
-          "from": 18,
-          "to": 48
-        },
-        {
-          "t": "Подставка под ноги улучшает позу на горшке или унитазе.",
-          "from": 18,
-          "to": 48
-        },
-        "Избегайте стимуляции термометром или палочками."
+          "t": "Tabbers (2014): начиная с уровня развития 4 лет рекомендует объяснять ребёнку, что такое запор, развеивать страхи вокруг него и давать указания по пользованию туалетом.",
+          "from": 48,
+          "to": 72
+        }
       ],
       "redFlags": [
-        "Твёрдый болезненный стул дольше 2 недель или малыш сдерживается из-за страха.",
-        "Кровь в стуле или трещины.",
+        "Твёрдый и болезненный стул или удержание стула не менее 1 месяца (до 4 лет) или 2 месяцев (с 4 лет).",
+        "Кровь в стуле при отсутствии трещин.",
         {
           "t": "Запор в первые недели жизни или первый меконий позже 48 часов после рождения.",
           "from": 0,
@@ -806,7 +738,7 @@
     },
     "en": {
       "title": "Constipation: not pooping",
-      "summary": "In breastfed infants it is also normal to have bowel movements only rarely if the stools are soft. In older children constipation is often functional and responds well to treatment.",
+      "summary": "In most children with constipation no underlying disease is found (Tabbers 2014).",
       "keywords": [
         "constipation",
         "constipated",
@@ -821,31 +753,24 @@
         "laxative"
       ],
       "research": [
-        "The ESPGHAN/NASPGHAN guideline (Tabbers 2014) states that in the vast majority of children constipation is functional, meaning there is no underlying disease.",
-        "When treatment is needed, the pediatrician chooses the most suitable medicine; do-it-yourself use of enemas or frequent remedies is not recommended.",
-        "In older children fear of pain leads to holding it in: that is why it is important to act early."
+        "The ESPGHAN/NASPGHAN guideline (Tabbers 2014) states that in most children constipation is functional, meaning there is no underlying disease.",
+        "Tabbers 2014 indicates PEG (macrogol) as first choice, lactulose if PEG is not available, and does not recommend routinely adding an enema."
       ],
       "tips": [
         {
-          "t": "After starting solid foods, offer water, fruit, vegetables and legumes.",
+          "t": "Tabbers 2014: normal intake of fiber and fluids. There is no evidence of benefit from extra fiber or fluids.",
           "from": 6,
           "to": 48
         },
         {
-          "t": "During potty training do not force it: offer the potty after meals, calmly and without hurry.",
-          "from": 18,
-          "to": 48
-        },
-        {
-          "t": "A footstool under the feet helps with position on the potty or toilet.",
-          "from": 18,
-          "to": 48
-        },
-        "Avoid rectal stimulation with a thermometer or cotton swabs."
+          "t": "Tabbers 2014: from a developmental age of 4 years, it recommends explaining and demystifying constipation and giving guidance on toilet use.",
+          "from": 48,
+          "to": 72
+        }
       ],
       "redFlags": [
-        "Hard, painful stools for more than 2 weeks, or your child holds it in out of fear.",
-        "Blood in the stool or anal fissures.",
+        "Hard, painful stools or withholding for at least 1 month (under 4 years) or 2 months (from 4 years).",
+        "Blood in the stool without anal fissures.",
         {
           "t": "Constipation in the first weeks of life, or first meconium passed more than 48 hours after birth.",
           "from": 0,
@@ -859,7 +784,7 @@
     "id": "diarrea",
     "category": "salute",
     "ageFrom": 0,
-    "ageTo": 72,
+    "ageTo": 60,
     "alert": "urgente",
     "evidence": "alta",
     "sources": [
@@ -887,10 +812,7 @@
         "Bevande zuccherate, succhi e bibite non sono adatti per reidratare."
       ],
       "tips": [
-        "Dai la soluzione reidratante a piccoli sorsi o con il cucchiaino ogni pochi minuti, soprattutto se vomita.",
-        "Conta i pannolini bagnati: sono un buon indicatore di idratazione.",
-        "Lava bene le mani e le superfici: i virus intestinali si trasmettono facilmente.",
-        "Non dare farmaci antidiarroici senza indicazione del pediatra."
+        "Dai la soluzione reidratante a piccoli sorsi o con il cucchiaino ogni pochi minuti, soprattutto se vomita."
       ],
       "redFlags": [
         {
@@ -929,10 +851,7 @@
         "Сладкие напитки, соки и газировка не подходят для восполнения жидкости."
       ],
       "tips": [
-        "Давайте раствор маленькими глотками или с ложечки каждые несколько минут, особенно при рвоте.",
-        "Считайте мокрые подгузники — это хороший показатель гидратации.",
-        "Тщательно мойте руки и поверхности: кишечные вирусы легко передаются.",
-        "Не давайте противодиарейные средства без назначения педиатра."
+        "Давайте раствор маленькими глотками или с ложечки каждые несколько минут, особенно при рвоте."
       ],
       "redFlags": [
         {
@@ -971,10 +890,7 @@
         "Sugary drinks, juices and sodas are not suitable for rehydration."
       ],
       "tips": [
-        "Give the rehydration solution in small sips or by teaspoon every few minutes, especially if your child is vomiting.",
-        "Count wet diapers: they are a good indicator of hydration.",
-        "Wash hands and surfaces well: stomach viruses spread easily.",
-        "Do not give antidiarrheal medicines unless your pediatrician advises it."
+        "Give the rehydration solution in small sips or by teaspoon every few minutes, especially if your child is vomiting."
       ],
       "redFlags": [
         {
@@ -1007,7 +923,7 @@
     ],
     "it": {
       "title": "Tosse, raffreddore e bronchiolite",
-      "summary": "La maggior parte delle tossi e dei raffreddori è virale e passa da sola. Sotto i 2 anni la bronchiolite può rendere difficile respirare e mangiare: va osservata con attenzione.",
+      "summary": "La tosse della bronchiolite si risolve nel 90% dei lattanti entro 3 settimane (NICE). Sotto i 2 anni la bronchiolite può rendere difficile respirare e mangiare: va osservata con attenzione.",
       "keywords": [
         "tosse",
         "raffreddore",
@@ -1025,7 +941,7 @@
       ],
       "research": [
         {
-          "t": "Le linee guida NICE (aggiornate 2021) e AAP (Ralston 2014) per la bronchiolite, tipica sotto i 2 anni, non raccomandano di routine antibiotici, broncodilatatori o cortisonici.",
+          "t": "Le linee guida NICE (aggiornate 2021) e AAP (Ralston 2014) per la bronchiolite, tipica sotto i 2 anni, sconsigliano antibiotici, broncodilatatori (salbutamolo, adrenalina) e cortisonici.",
           "from": 0,
           "to": 24
         },
@@ -1048,35 +964,28 @@
         }
       ],
       "tips": [
-        "Pulisci il naso con soluzione fisiologica prima dei pasti e della nanna.",
-        "Offri pasti più piccoli e frequenti se fa fatica a mangiare.",
-        {
-          "t": "Un cucchiaino di miele prima della nanna può calmare la tosse.",
-          "from": 12,
-          "to": 48,
-          "strict": true
-        },
-        "Tieni la casa libera dal fumo e lava spesso le mani."
+        "Gocce o spray di soluzione fisiologica mantengono umido il naso e aiutano contro il naso chiuso (FDA).",
+        "Non fumare in casa: aumenta il rischio di sintomi più gravi (NICE)."
       ],
       "redFlags": [
-        "Mangia o beve meno della metà del solito.",
-        "Febbre alta, tosse che dura più di 3 settimane o mal d'orecchio.",
-        "Respiro affannoso o sibilante.",
+        "Beve il 50–75% del solito o meno, oppure nessun pannolino bagnato da 12 ore (NICE).",
+        "Febbre sopra i 39 °C (il NICE indica di considerare una polmonite).",
+        "Respiro sempre più faticoso (gemito, alitamento delle narici, rientramenti marcati).",
         {
-          "t": "Qualsiasi tosse in un bimbo sotto i 3 mesi.",
+          "t": "Sotto i 3 mesi il rischio di bronchiolite grave è maggiore (NICE).",
           "from": 0,
           "to": 3
         }
       ],
       "urgent": [
         "Pause nel respiro (apnee) o colorito bluastro delle labbra.",
-        "Respiro molto veloce, gemito a ogni respiro, rientramenti marcati tra le costole o sotto lo sterno.",
-        "Bimbo molto abbattuto, che non si sveglia bene o non beve."
+        "Respiro oltre 70 al minuto, gemito a ogni respiro, rientramenti marcati tra le costole o sotto lo sterno.",
+        "Non risponde normalmente o si sveglia solo se stimolato a lungo."
       ]
     },
     "ru": {
       "title": "Кашель, насморк и бронхиолит",
-      "summary": "Большинство кашлей и простуд вирусные и проходят сами. До 2 лет бронхиолит может затруднять дыхание и питание — за малышом нужно внимательно наблюдать.",
+      "summary": "Кашель при бронхиолите проходит у 90% младенцев в течение 3 недель (NICE). До 2 лет бронхиолит может затруднять дыхание и питание: за ребёнком нужно внимательно наблюдать.",
       "keywords": [
         "кашель",
         "насморк",
@@ -1094,7 +1003,7 @@
       ],
       "research": [
         {
-          "t": "Рекомендации NICE (обновлены в 2021) и AAP (Ralston, 2014) по бронхиолиту, типичному до 2 лет, не советуют рутинно назначать антибиотики, бронхолитики или кортикостероиды.",
+          "t": "Рекомендации NICE (обновлены в 2021) и AAP (Ralston, 2014) по бронхиолиту, типичному до 2 лет, не рекомендуют антибиотики, бронхолитики (сальбутамол, адреналин) и кортикостероиды.",
           "from": 0,
           "to": 24
         },
@@ -1117,35 +1026,28 @@
         }
       ],
       "tips": [
-        "Очищайте нос физраствором перед едой и сном.",
-        "Предлагайте еду меньшими порциями и чаще, если малышу тяжело есть.",
-        {
-          "t": "Ложка мёда перед сном может смягчить кашель.",
-          "from": 12,
-          "to": 48,
-          "strict": true
-        },
-        "Не курите дома и часто мойте руки."
+        "Капли или спрей с физиологическим раствором поддерживают влажность носа и помогают при заложенности (FDA).",
+        "Не курите дома: это повышает риск более тяжёлых симптомов (NICE)."
       ],
       "redFlags": [
-        "Ест или пьёт меньше половины обычного.",
-        "Высокая температура, кашель дольше 3 недель или боль в ухе.",
-        "Тяжёлое или свистящее дыхание.",
+        "Пьёт 50–75% от обычного или меньше, либо нет мокрых подгузников в течение 12 часов (NICE).",
+        "Температура выше 39 °C (NICE указывает рассмотреть пневмонию).",
+        "Всё более затруднённое дыхание (стон, раздувание крыльев носа, выраженное втяжение).",
         {
-          "t": "Любой кашель у малыша младше 3 месяцев.",
+          "t": "У детей младше 3 месяцев риск тяжёлого бронхиолита выше (NICE).",
           "from": 0,
           "to": 3
         }
       ],
       "urgent": [
         "Остановки дыхания (апноэ) или синюшность губ.",
-        "Очень частое дыхание, кряхтение на каждом вдохе, выраженное втяжение между рёбрами или под грудиной.",
-        "Малыш очень вялый, плохо просыпается или не пьёт."
+        "Дыхание более 70 в минуту, стон при каждом вдохе, выраженное втяжение между рёбрами или под грудиной.",
+        "Не реагирует нормально или просыпается только при длительной стимуляции."
       ]
     },
     "en": {
       "title": "Cough, colds and bronchiolitis",
-      "summary": "Most coughs and colds are viral and go away on their own. Under 2 years, bronchiolitis can make breathing and eating difficult: it should be watched carefully.",
+      "summary": "The cough of bronchiolitis resolves in 90% of infants within 3 weeks (NICE). Under 2 years bronchiolitis can make breathing and eating difficult: it should be watched carefully.",
       "keywords": [
         "cough",
         "cold",
@@ -1163,7 +1065,7 @@
       ],
       "research": [
         {
-          "t": "The NICE guideline (updated 2021) and the AAP guideline (Ralston 2014) for bronchiolitis, typical under 2 years, do not routinely recommend antibiotics, bronchodilators or corticosteroids.",
+          "t": "The NICE guideline (updated 2021) and the AAP guideline (Ralston 2014) for bronchiolitis, typical under 2 years, advise against antibiotics, bronchodilators (salbutamol, epinephrine) and corticosteroids.",
           "from": 0,
           "to": 24
         },
@@ -1186,30 +1088,23 @@
         }
       ],
       "tips": [
-        "Clean the nose with saline before meals and before sleep.",
-        "Offer smaller, more frequent meals if eating is hard for your child.",
-        {
-          "t": "A teaspoon of honey before bedtime can soothe the cough.",
-          "from": 12,
-          "to": 48,
-          "strict": true
-        },
-        "Keep your home smoke-free and wash hands often."
+        "Saline drops or spray keep the nose moist and help with a blocked nose (FDA).",
+        "Do not smoke in the house: it increases the risk of more severe symptoms (NICE)."
       ],
       "redFlags": [
-        "Eats or drinks less than half of the usual amount.",
-        "High fever, a cough lasting more than 3 weeks or an earache.",
-        "Labored or wheezy breathing.",
+        "Drinks 50–75% of the usual amount or less, or no wet diaper for 12 hours (NICE).",
+        "Fever above 39 °C (NICE advises considering pneumonia).",
+        "Increasingly labored breathing (grunting, nasal flaring, marked indrawing).",
         {
-          "t": "Any cough in a child under 3 months.",
+          "t": "Under 3 months the risk of severe bronchiolitis is higher (NICE).",
           "from": 0,
           "to": 3
         }
       ],
       "urgent": [
         "Pauses in breathing (apnea) or bluish lips.",
-        "Very fast breathing, grunting with every breath, marked chest retractions between the ribs or below the breastbone.",
-        "Child who is very listless, is hard to wake or does not drink."
+        "Breathing faster than 70 per minute, grunting with every breath, marked indrawing between the ribs or below the breastbone.",
+        "Does not respond normally or wakes only if stimulated for a long time."
       ]
     }
   },
@@ -1222,11 +1117,13 @@
     "evidence": "alta",
     "sources": [
       "B15",
-      "B16"
+      "B16",
+      "SF4",
+      "SF5"
     ],
     "it": {
       "title": "Pelle secca e dermatite atopica",
-      "summary": "La dermatite atopica è frequente nei primi anni. Emollienti ogni giorno e, quando serve, le creme prescritte dal pediatra la tengono sotto controllo.",
+      "summary": "La dermatite atopica è più frequente nei bambini, ma colpisce anche molti adulti. Gli idratanti sono un cardine della terapia; i corticosteroidi topici sono efficaci, con rischi bassi se applicati correttamente (Eichenfield 2014).",
       "keywords": [
         "dermatite",
         "dermatite atopica",
@@ -1242,32 +1139,28 @@
         "puntini rossi"
       ],
       "research": [
-        "Le linee guida dell'American Academy of Dermatology (Eichenfield 2014) indicano gli emollienti come base del trattamento e i corticosteroidi topici come terapia efficace e sicura se usati come prescritto.",
+        "Le linee guida dell'American Academy of Dermatology (Eichenfield 2014) indicano gli idratanti come cardine del trattamento e i corticosteroidi topici come terapia efficace, con rischi bassi se applicati correttamente e con la potenza adatta.",
         {
-          "t": "Lo studio BEEP (Chalmers 2020) ha mostrato che applicare emollienti ogni giorno nel primo anno non previene la comparsa della dermatite, e potrebbe aumentare le infezioni cutanee.",
+          "t": "Nei bambini ad alto rischio (familiarità), l'emolliente quotidiano nel primo anno non ha prevenuto l'eczema a 2 anni e si sono viste più infezioni cutanee (BEEP, Chalmers 2020).",
           "from": 0,
           "to": 12
-        },
-        "La dermatite tende a migliorare con la crescita in molti bambini."
+        }
       ],
       "tips": [
-        "Bagnetti brevi in acqua tiepida, con detergenti delicati e senza profumo.",
-        "Applica l'emolliente subito dopo il bagno, sulla pelle ancora un po' umida.",
-        "Preferisci vestiti di cotone e taglia corta le unghie per ridurre i danni da grattamento.",
-        "Non avere paura del cortisone prescritto: usato bene, è sicuro."
+        "Eichenfield 2014: bagni brevi (5–10 minuti) in acqua tiepida, con un uso limitato di detergenti non saponi, a pH neutro o basso, ipoallergenici e senza profumo.",
+        "Applica l'idratante subito dopo il bagno (Eichenfield 2014).",
+        "Eichenfield 2014: con applicazione e potenza adeguate i rischi dei corticosteroidi topici sono bassi; la paura del cortisone può portare a curare troppo poco."
       ],
       "redFlags": [
-        "Le chiazze non migliorano con gli emollienti o il prurito disturba il sonno.",
-        "Croste giallastre, pus o zone che si allargano rapidamente (possibile infezione).",
-        "Dermatite associata a scarsa crescita o reazioni dopo i pasti."
+        "Pelle con vescicole o croste, che secerne liquido o con puntini pieni di pus, che peggiora o si estende all'improvviso, oppure febbre o malessere generale: possibili segni di infezione, chiedi un appuntamento urgente dal medico (NHS)."
       ],
       "urgent": [
-        "Comparsa improvvisa di vescicole o piccole ulcere dolorose sulla dermatite, con febbre o bimbo abbattuto (possibile infezione da herpes): va visto in giornata o in Pronto Soccorso."
+        "Eruzione con vescicole acquose e pruriginose, con febbre, stanchezza o linfonodi ingrossati: chi potrebbe avere un eczema erpetico ha bisogno di cure mediche immediate (AAD)."
       ]
     },
     "ru": {
       "title": "Сухая кожа и атопический дерматит",
-      "summary": "Атопический дерматит часто встречается в первые годы. Ежедневные эмоленты и, при необходимости, назначенные педиатром кремы помогают держать его под контролем.",
+      "summary": "Атопический дерматит чаще всего встречается у детей, но бывает и у многих взрослых. Увлажняющие средства — основа лечения; местные кортикостероиды эффективны, а риски при правильном применении низкие (Eichenfield, 2014).",
       "keywords": [
         "дерматит",
         "атопический дерматит",
@@ -1283,32 +1176,28 @@
         "сыпь"
       ],
       "research": [
-        "Рекомендации Американской академии дерматологии (Eichenfield, 2014): основа лечения — эмоленты, а местные кортикостероиды эффективны и безопасны при применении по назначению.",
+        "Рекомендации Американской академии дерматологии (Eichenfield, 2014): увлажняющие средства — основа лечения, а местные кортикостероиды — эффективная терапия с низкими рисками при правильном применении и подходящей силе действия.",
         {
-          "t": "Исследование BEEP (Chalmers, 2020): ежедневные эмоленты на первом году не предотвращают дерматит и, возможно, повышают риск кожных инфекций.",
+          "t": "У детей высокого риска (семейная предрасположенность) ежедневный эмолент в первый год не предотвратил экзему к 2 годам, и наблюдалось больше кожных инфекций (BEEP, Chalmers, 2020).",
           "from": 0,
           "to": 12
-        },
-        "У многих детей дерматит с возрастом ослабевает."
+        }
       ],
       "tips": [
-        "Короткие купания в тёплой воде с мягкими средствами без отдушек.",
-        "Наносите эмолент сразу после купания на ещё слегка влажную кожу.",
-        "Выбирайте хлопковую одежду и коротко стригите ногти, чтобы расчёсы меньше повреждали кожу.",
-        "Не бойтесь назначенного гормонального крема: при правильном применении он безопасен."
+        "Eichenfield (2014): короткие ванны (5–10 минут) в тёплой воде с ограниченным использованием несмыльных моющих средств с нейтральным или низким pH, гипоаллергенных и без отдушек.",
+        "Наносите увлажняющее средство сразу после купания (Eichenfield, 2014).",
+        "Eichenfield (2014): при правильном применении и подходящей силе действия риски местных кортикостероидов низкие; страх перед гормонами может привести к недостаточному лечению."
       ],
       "redFlags": [
-        "Пятна не проходят от эмолентов или зуд мешает спать.",
-        "Желтоватые корки, гной или быстро расширяющиеся участки (возможна инфекция).",
-        "Дерматит вместе с плохим ростом или реакциями после еды."
+        "Кожа с пузырьками или корками, из которой выделяется жидкость или на которой есть гнойные точки, которая внезапно ухудшается или распространяется, либо лихорадка или общее недомогание: возможные признаки инфекции, срочно запишитесь на приём к врачу (NHS)."
       ],
       "urgent": [
-        "Внезапное появление пузырьков или болезненных язвочек на дерматите с температурой или вялостью (возможна герпетическая инфекция): нужен осмотр в тот же день или в приёмном покое."
+        "Высыпание с водянистыми зудящими пузырьками, с лихорадкой, усталостью или увеличенными лимфоузлами: у того, у кого может быть герпетическая экзема, есть потребность в немедленной медицинской помощи (AAD)."
       ]
     },
     "en": {
       "title": "Dry skin and atopic dermatitis",
-      "summary": "Atopic dermatitis is common in the early years. Daily emollients and, when needed, creams prescribed by the pediatrician keep it under control.",
+      "summary": "Atopic dermatitis is most frequent in children but also affects many adults. Moisturizers are a cornerstone of treatment; topical corticosteroids are effective, with low risks when applied appropriately (Eichenfield 2014).",
       "keywords": [
         "dermatitis",
         "atopic dermatitis",
@@ -1324,27 +1213,23 @@
         "red spots"
       ],
       "research": [
-        "The American Academy of Dermatology guideline (Eichenfield 2014) indicates emollients as the basis of treatment and topical corticosteroids as an effective and safe therapy when used as prescribed.",
+        "The American Academy of Dermatology guideline (Eichenfield 2014) indicates moisturizers as a cornerstone of treatment and topical corticosteroids as an effective therapy, with low risks when applied appropriately and at a suitable potency.",
         {
-          "t": "The BEEP study (Chalmers 2020) showed that applying emollients every day in the first year does not prevent dermatitis from appearing, and may increase skin infections.",
+          "t": "In high-risk children (family history), daily emollient in the first year did not prevent eczema at 2 years and more skin infections were seen (BEEP, Chalmers 2020).",
           "from": 0,
           "to": 12
-        },
-        "In many children dermatitis tends to improve as they grow."
+        }
       ],
       "tips": [
-        "Short baths in lukewarm water, with gentle, fragrance-free cleansers.",
-        "Apply the emollient right after the bath, on skin that is still slightly damp.",
-        "Choose cotton clothes and keep nails short to reduce damage from scratching.",
-        "Do not be afraid of prescribed corticosteroid cream: used as prescribed, it is safe."
+        "Eichenfield 2014: short baths (5–10 minutes) in lukewarm water, with limited use of non-soap cleansers that are neutral or low pH, hypoallergenic and fragrance-free.",
+        "Apply the moisturizer right after the bath (Eichenfield 2014).",
+        "Eichenfield 2014: with appropriate application and potency, the risks of topical corticosteroids are low; fear of steroids can lead to undertreatment."
       ],
       "redFlags": [
-        "The patches do not improve with emollients or the itching disturbs sleep.",
-        "Yellowish crusts, pus or areas spreading quickly (possible infection).",
-        "Dermatitis together with poor growth or reactions after meals."
+        "Skin that is blistered or crusty, leaking fluid or with spots filled with pus, that suddenly gets worse or spreads, or fever or feeling generally unwell: possible signs of infection, ask for an urgent appointment with a doctor (NHS)."
       ],
       "urgent": [
-        "Sudden appearance of blisters or small painful sores on the dermatitis, with fever or a listless child (possible herpes infection): needs to be seen the same day or at the emergency room (Pronto Soccorso in Italy)."
+        "A rash with itchy, watery blisters, with fever, tiredness or swollen lymph nodes: anyone who might have eczema herpeticum needs immediate medical care (AAD)."
       ]
     }
   },
@@ -1353,7 +1238,7 @@
     "category": "salute",
     "ageFrom": 4,
     "ageTo": 72,
-    "alert": "pediatra",
+    "alert": "none",
     "evidence": "alta",
     "sources": [
       "B18",
@@ -1393,19 +1278,9 @@
       ],
       "tips": [
         "Lava i denti due volte al giorno, l'ultima volta dopo l'ultimo pasto prima della nanna.",
-        "Per il fastidio alle gengive: massaggio con un dito pulito o un anello da dentizione freddo (non congelato).",
-        "Evita biberon con latte o bevande zuccherate durante la notte.",
-        "Prima visita dal dentista indicativamente entro il primo-secondo anno, o come consiglia il pediatra."
+        "Massaggia le gengive con un dito pulito o offri un massaggiagengive in gomma rigida, non riempito di liquido e non congelato, sotto sorveglianza (FDA)."
       ],
-      "redFlags": [
-        "Febbre di 38 °C o più: non attribuirla ai denti, valuta altre cause con il pediatra.",
-        "Macchie bianche o scure sui denti, o gengive gonfie con pus.",
-        {
-          "t": "Nessun dente a 18 mesi.",
-          "from": 12,
-          "to": 24
-        }
-      ]
+      "redFlags": []
     },
     "ru": {
       "title": "Зубки: прорезывание и гигиена",
@@ -1440,19 +1315,9 @@
       ],
       "tips": [
         "Чистите зубы два раза в день, второй раз — после последней еды перед сном.",
-        "При дискомфорте в дёснах: массаж чистым пальцем или охлаждённый (не замороженный) прорезыватель.",
-        "Избегайте бутылочки с молоком или сладкими напитками ночью.",
-        "Первый визит к стоматологу — ориентировочно на первом-втором году или по совету педиатра."
+        "Массируйте дёсны чистым пальцем или предложите прорезыватель из жёсткой резины, не наполненный жидкостью и не замороженный, под присмотром (FDA)."
       ],
-      "redFlags": [
-        "Температура 38 °C и выше: не списывайте её на зубы, обсудите другие причины с педиатром.",
-        "Белые или тёмные пятна на зубах, отёчные дёсны с гноем.",
-        {
-          "t": "Ни одного зуба к 18 месяцам.",
-          "from": 12,
-          "to": 24
-        }
-      ]
+      "redFlags": []
     },
     "en": {
       "title": "Baby teeth: teething and oral hygiene",
@@ -1487,19 +1352,9 @@
       ],
       "tips": [
         "Brush teeth twice a day, the last time after the last meal before bed.",
-        "For gum discomfort: massage with a clean finger or a cold (not frozen) teething ring.",
-        "Avoid bottles with milk or sweetened drinks during the night.",
-        "First dentist visit around age 1–2, or as your pediatrician advises."
+        "Massage the gums with a clean finger or offer a teether made of firm rubber, not filled with liquid and not frozen, under supervision (FDA)."
       ],
-      "redFlags": [
-        "Fever of 38 °C or higher: do not blame it on teeth, look into other causes with your pediatrician.",
-        "White or dark spots on the teeth, or swollen gums with pus.",
-        {
-          "t": "No teeth by 18 months.",
-          "from": 12,
-          "to": 24
-        }
-      ]
+      "redFlags": []
     }
   },
   {
@@ -1507,7 +1362,7 @@
     "category": "salute",
     "ageFrom": 0,
     "ageTo": 72,
-    "alert": "pediatra",
+    "alert": "none",
     "evidence": "alta",
     "sources": [
       "B37",
@@ -1516,7 +1371,7 @@
     ],
     "it": {
       "title": "Vaccinazioni: dubbi frequenti",
-      "summary": "I vaccini proteggono da malattie gravi. In Italia 10 vaccinazioni sono obbligatorie da 0 a 16 anni, altre sono raccomandate e gratuite. Gli studi escludono un legame con l'autismo.",
+      "summary": "I vaccini proteggono da malattie gravi. In Italia 10 vaccinazioni sono obbligatorie da 0 a 16 anni, altre sono raccomandate e gratuite. Una meta-analisi (Taylor 2014) non ha trovato associazione tra vaccini e autismo.",
       "keywords": [
         "vaccini",
         "vaccinazioni",
@@ -1536,21 +1391,12 @@
         "La Legge 119/2017 rende obbligatorie 10 vaccinazioni da 0 a 16 anni: polio, difterite, tetano, epatite B, pertosse, Haemophilus influenzae b, morbillo, parotite, rosolia e varicella.",
         "Il Piano Nazionale di Prevenzione Vaccinale raccomanda e offre gratuitamente anche altri vaccini, come pneumococco, meningococchi e rotavirus."
       ],
-      "tips": [
-        "Segui il calendario della tua ASL: rispettare i tempi protegge nei mesi più delicati.",
-        "Dopo il vaccino sono comuni febbricola, gonfiore nel punto dell'iniezione e irritabilità per 1–2 giorni.",
-        "Prepara le domande da fare al pediatra o al centro vaccinale prima dell'appuntamento.",
-        "Tieni a portata di mano il libretto delle vaccinazioni."
-      ],
-      "redFlags": [
-        "Febbre alta che dura più di 48 ore dopo il vaccino.",
-        "Gonfiore molto esteso o che peggiora dopo alcuni giorni.",
-        "Pianto inconsolabile per ore."
-      ]
+      "tips": [],
+      "redFlags": []
     },
     "ru": {
       "title": "Прививки: частые вопросы",
-      "summary": "Вакцины защищают от тяжёлых болезней. В Италии 10 прививок обязательны с 0 до 16 лет, другие рекомендованы и бесплатны. Исследования исключают связь с аутизмом.",
+      "summary": "Вакцины защищают от тяжёлых болезней. В Италии 10 прививок обязательны с 0 до 16 лет, другие рекомендованы и бесплатны. Метаанализ (Taylor, 2014) не выявил связи между вакцинами и аутизмом.",
       "keywords": [
         "прививки",
         "вакцинация",
@@ -1570,21 +1416,12 @@
         "Закон 119/2017 делает обязательными 10 прививок с 0 до 16 лет: полиомиелит, дифтерия, столбняк, гепатит B, коклюш, гемофильная инфекция типа b, корь, паротит, краснуха и ветряная оспа.",
         "Национальный план вакцинопрофилактики также рекомендует и бесплатно предлагает другие вакцины, например против пневмококка, менингококков и ротавируса."
       ],
-      "tips": [
-        "Следуйте календарю вашей ASL (местной службы здравоохранения): соблюдение сроков защищает в самые уязвимые месяцы.",
-        "После прививки часто бывают небольшая температура, припухлость в месте укола и капризность на 1–2 дня.",
-        "Подготовьте вопросы педиатру или в прививочный центр заранее.",
-        "Держите прививочный сертификат под рукой."
-      ],
-      "redFlags": [
-        "Высокая температура дольше 48 часов после прививки.",
-        "Очень обширный отёк или отёк, который усиливается через несколько дней.",
-        "Неутешный плач в течение нескольких часов."
-      ]
+      "tips": [],
+      "redFlags": []
     },
     "en": {
       "title": "Vaccinations: common questions",
-      "summary": "Vaccines protect against serious diseases. In Italy 10 vaccinations are mandatory from 0 to 16 years; others are recommended and free. Studies rule out a link with autism.",
+      "summary": "Vaccines protect against serious diseases. In Italy 10 vaccinations are mandatory from 0 to 16 years; others are recommended and free of charge. A meta-analysis (Taylor 2014) found no association between vaccines and autism.",
       "keywords": [
         "vaccines",
         "vaccinations",
@@ -1604,24 +1441,15 @@
         "Law 119/2017 makes 10 vaccinations mandatory from 0 to 16 years in Italy: polio, diphtheria, tetanus, hepatitis B, pertussis, Haemophilus influenzae b, measles, mumps, rubella and chickenpox.",
         "The National Vaccine Prevention Plan (Piano Nazionale di Prevenzione Vaccinale) in Italy also recommends and offers free of charge other vaccines, such as those against pneumococcus, meningococci and rotavirus."
       ],
-      "tips": [
-        "Follow the schedule of your local health authority (ASL): keeping to the timing protects in the most delicate months.",
-        "After the vaccine, a mild fever, swelling at the injection site and irritability for 1–2 days are common.",
-        "Prepare your questions for the pediatrician or the vaccination center before the appointment.",
-        "Keep the vaccination record book at hand."
-      ],
-      "redFlags": [
-        "High fever lasting more than 48 hours after the vaccine.",
-        "Very extensive swelling or swelling that gets worse after a few days.",
-        "Inconsolable crying for hours."
-      ]
+      "tips": [],
+      "redFlags": []
     }
   },
   {
     "id": "pipi-a-letto",
     "category": "salute",
     "ageFrom": 36,
-    "ageTo": 72,
+    "ageTo": 144,
     "alert": "pediatra",
     "evidence": "alta",
     "sources": [
@@ -1642,25 +1470,24 @@
         "allarme enuresi"
       ],
       "research": [
-        "Secondo la International Children's Continence Society (Austin 2016) si parla di enuresi notturna solo dai 5 anni: prima è parte del normale sviluppo.",
+        "Secondo l'ICCS (Austin 2016) si parla di enuresi notturna dai 5 anni.",
         "In uno studio su 1129 bambini (Forsythe 1974) ogni anno circa il 14–16% dei bambini con enuresi smetteva spontaneamente.",
-        "Le linee guida ICCS (Nevéus 2020) indicano come trattamenti di prima scelta l'allarme notturno o la desmopressina, in genere dai 6 anni, dopo una valutazione del pediatra."
+        "L'ICCS (Nevéus 2020) raccomanda il trattamento attivo dai 6 anni: prima scelta allarme o desmopressina."
       ],
       "tips": [
-        "Non punire e non rimproverare: il bambino non lo fa apposta e non riesce a controllarlo.",
-        "Fai bere bene durante il giorno e meno nell'ora prima della nanna; pipì prima di dormire.",
-        "Usa una traversa o un coprimaterasso per ridurre lo stress di tutti.",
+        "L'ICCS (Nevéus 2020): il bambino deve sapere che non è colpa sua.",
+        "L'ICCS indica consigli di base (fare pipì regolarmente, circa 6 volte al giorno; bere a sufficienza soprattutto al mattino e a pranzo) soprattutto se ci sono sintomi anche di giorno; senza sintomi diurni le prove non li supportano.",
         {
-          "t": "Se ha già 5 anni e la cosa lo fa soffrire, parlane col pediatra: esistono trattamenti efficaci.",
-          "from": 60,
-          "to": 72
+          "t": "Dai 6 anni l'ICCS raccomanda un trattamento attivo (allarme o desmopressina): parlane col pediatra.",
+          "from": 72,
+          "to": 144
         }
       ],
       "redFlags": [
         "Si bagna anche di giorno o fa fatica a fare la pipì.",
         "Stitichezza frequente.",
-        "Ha sempre molta sete o beve moltissimo.",
-        "Torna a bagnarsi dopo essere stato asciutto a lungo, o la cosa lo fa soffrire molto."
+        "Sete eccessiva, con bisogno di bere di notte.",
+        "Torna a bagnarsi da poco dopo almeno 6 mesi asciutto (enuresi secondaria)."
       ]
     },
     "ru": {
@@ -1675,25 +1502,24 @@
         "будильник от энуреза"
       ],
       "research": [
-        "По данным Международного общества детской континенции (Austin, 2016), о ночном энурезе говорят только с 5 лет: до этого это часть нормального развития.",
+        "По данным ICCS (Austin, 2016), о ночном энурезе говорят с 5 лет.",
         "В исследовании 1129 детей (Forsythe, 1974) каждый год примерно 14–16% детей с энурезом переставали писаться сами.",
-        "Рекомендации ICCS (Nevéus, 2020): методы первого выбора — ночной будильник-сигнализатор или десмопрессин, обычно с 6 лет, после осмотра педиатра."
+        "ICCS (Nevéus, 2020) рекомендует активное лечение с 6 лет: первый выбор — сигнализатор или десмопрессин."
       ],
       "tips": [
-        "Не наказывайте и не ругайте: ребёнок делает это не нарочно и не может это контролировать.",
-        "Пусть хорошо пьёт днём и меньше за час до сна; перед сном — в туалет.",
-        "Используйте впитывающую пелёнку или наматрасник, чтобы всем было спокойнее.",
+        "ICCS (Nevéus, 2020): ребёнок должен знать, что он не виноват.",
+        "ICCS даёт базовые советы (регулярно мочиться, около 6 раз в день; достаточно пить, особенно утром и в обед), прежде всего если есть и дневные симптомы; без дневных симптомов доказательства их не подтверждают.",
         {
-          "t": "Если ребёнку уже 5 лет и он из-за этого переживает, обсудите с педиатром: есть эффективное лечение.",
-          "from": 60,
-          "to": 72
+          "t": "С 6 лет ICCS рекомендует активное лечение (сигнализатор или десмопрессин): поговорите с педиатром.",
+          "from": 72,
+          "to": 144
         }
       ],
       "redFlags": [
         "Мочится и днём или с трудом мочится.",
         "Частые запоры.",
-        "Постоянно хочет пить или пьёт очень много.",
-        "Снова начал писаться после долгого «сухого» периода или очень переживает."
+        "Чрезмерная жажда с потребностью пить ночью.",
+        "Недавно снова начал мочиться после как минимум 6 месяцев сухих ночей (вторичный энурез)."
       ]
     },
     "en": {
@@ -1709,25 +1535,24 @@
         "enuresis alarm"
       ],
       "research": [
-        "According to the International Children's Continence Society (Austin 2016), nocturnal enuresis is diagnosed only from age 5: before that it is part of normal development.",
+        "According to the ICCS (Austin 2016), nocturnal enuresis is diagnosed from age 5.",
         "In a study of 1129 children (Forsythe 1974), about 14–16% of children with enuresis stopped spontaneously each year.",
-        "The ICCS guideline (Nevéus 2020) indicates the night alarm or desmopressin as first-line treatments, generally from age 6, after evaluation by the pediatrician."
+        "The ICCS (Nevéus 2020) recommends active treatment from age 6: first choice alarm or desmopressin."
       ],
       "tips": [
-        "Do not punish or scold: your child does not do it on purpose and cannot control it.",
-        "Make sure your child drinks well during the day and less in the hour before bed; pee before sleeping.",
-        "Use a bed pad or mattress protector to reduce stress for everyone.",
+        "ICCS (Nevéus 2020): the child needs to know it is not their fault.",
+        "The ICCS gives basic advice (urinate regularly, about 6 times a day; drink enough, especially in the morning and at lunch), above all if there are daytime symptoms too; without daytime symptoms the evidence does not support it.",
         {
-          "t": "If your child is already 5 and it bothers them, talk to your pediatrician: effective treatments exist.",
-          "from": 60,
-          "to": 72
+          "t": "From age 6 the ICCS recommends active treatment (alarm or desmopressin): talk to your pediatrician.",
+          "from": 72,
+          "to": 144
         }
       ],
       "redFlags": [
         "Wets during the day too or has trouble peeing.",
         "Frequent constipation.",
-        "Always very thirsty or drinks a great deal.",
-        "Starts wetting again after being dry for a long time, or it upsets your child a lot."
+        "Excessive thirst, with a need to drink at night.",
+        "Has recently started wetting again after at least 6 months dry (secondary enuresis)."
       ]
     }
   },
@@ -1769,7 +1594,7 @@
         "Se trovi pidocchi vivi, parlane con il pediatra o il farmacista prima di scegliere un trattamento.",
         "Evita prodotti non approvati o rimedi improvvisati.",
         "Se informi la scuola o altre famiglie, fallo con discrezione: l'AAP sottolinea la riservatezza per evitare lo stigma.",
-        "Lavarsi spesso non basta a evitarli: non è questione di igiene."
+        "I pidocchi non sono un segno di scarsa igiene (AAP)."
       ]
     },
     "ru": {
@@ -1799,7 +1624,7 @@
         "Если нашли живых вшей, обсудите это с педиатром или фармацевтом, прежде чем выбирать средство.",
         "Избегайте неодобренных средств и самодельных рецептов.",
         "Если сообщаете школе или другим семьям, делайте это деликатно: AAP подчёркивает важность конфиденциальности, чтобы избежать стигмы.",
-        "Частое мытьё не защищает от вшей: дело не в гигиене."
+        "Вши не признак плохой гигиены (AAP)."
       ]
     },
     "en": {
@@ -1830,7 +1655,7 @@
         "If you find live lice, talk to your pediatrician or pharmacist before choosing a treatment.",
         "Avoid unapproved products or improvised remedies.",
         "If you inform the school or other families, do it discreetly: the AAP stresses confidentiality to avoid stigma.",
-        "Washing often is not enough to prevent them: it is not a matter of hygiene."
+        "Head lice are not a sign of poor hygiene (AAP)."
       ]
     }
   },
@@ -1872,11 +1697,9 @@
         "Le stesse società (AAP, AAPOS, AACO, AAO 2016) indicano di inviare allo specialista se un controllo non è superato o se si trova un'anomalia, e di considerare familiari di primo grado con ambliopia o strabismo."
       ],
       "tips": [
-        "Chiedi al pediatra che la vista sia controllata alle visite di routine.",
-        "Se noti che fatica a vedere (per esempio la lavagna o leggendo), parlane con il pediatra.",
-        "Se un controllo non è superato, fissa la visita con lo specialista senza aspettare.",
-        "Segnala al pediatra se in famiglia ci sono casi di strabismo o occhio pigro.",
-        "Se usa occhiali, parlane con lo specialista per i controlli successivi."
+        "Secondo AAP e società oculistiche, la vista va valutata durante le visite pediatriche di routine.",
+        "Se un controllo non è superato, fissa la visita con lo specialista.",
+        "Segnala al pediatra se in famiglia ci sono casi di strabismo o occhio pigro."
       ],
       "redFlags": [
         "Lacrimazione con fastidio alla luce o cornea opaca o ingrandita: valutazione specialistica tempestiva.",
@@ -1914,11 +1737,9 @@
         "Те же общества (AAP, AAPOS, AACO, AAO, 2016) указывают направлять к специалисту, если проверка не пройдена или найдена аномалия, и учитывать родственников первой степени с амблиопией или косоглазием."
       ],
       "tips": [
-        "Просите педиатра проверять зрение на плановых визитах.",
-        "Если замечаете, что ребёнку трудно видеть (например, доску или при чтении), поговорите с педиатром.",
-        "Если проверка не пройдена, запишитесь к специалисту, не откладывая.",
-        "Сообщите педиатру, если в семье были случаи косоглазия или ленивого глаза.",
-        "Если ребёнок носит очки, обсудите со специалистом дальнейшие проверки."
+        "По данным AAP и офтальмологических обществ, зрение следует оценивать во время плановых педиатрических осмотров.",
+        "Если проверка не пройдена, назначьте визит к специалисту.",
+        "Сообщите педиатру, если в семье были случаи косоглазия или ленивого глаза."
       ],
       "redFlags": [
         "Слезотечение со светобоязнью или мутная либо увеличенная роговица: своевременная консультация специалиста.",
@@ -1956,11 +1777,9 @@
         "The same societies (AAP, AAPOS, AACO, AAO 2016) indicate referring to a specialist if a screening is not passed or an abnormality is found, and considering first-degree relatives with amblyopia or strabismus."
       ],
       "tips": [
-        "Ask your pediatrician to have your child's vision checked at routine visits.",
-        "If you notice your child struggling to see (for example the board or when reading), talk to your pediatrician.",
-        "If a screening is not passed, book the specialist visit without waiting.",
-        "Tell your pediatrician if there are cases of strabismus or lazy eye in the family.",
-        "If your child wears glasses, talk to the specialist about follow-up checks."
+        "According to the AAP and eye-care societies, vision should be assessed during routine pediatric visits.",
+        "If a screening is not passed, schedule the visit with the specialist.",
+        "Tell your pediatrician if there are cases of strabismus or lazy eye in the family."
       ],
       "redFlags": [
         "Tearing with sensitivity to light, or a cloudy or enlarged cornea: prompt specialist evaluation.",
@@ -2001,19 +1820,14 @@
       ],
       "research": [
         "Il NICE (QS198) elenca i segnali per cui un bambino sotto i 12 anni con mal di testa va inviato subito a valutazione: cefalea che lo sveglia dal sonno, presente al risveglio, che peggiora progressivamente, scatenata o peggiorata da tosse, starnuto o dal chinarsi, con febbre e segni di meningismo, con vomito, difficoltà di equilibrio, di coordinazione o nel parlare (atassia), alterazione della coscienza o letargia, entro 5 giorni da un trauma cranico, con strabismo o mancata deviazione dello sguardo verso l'alto.",
-        "Le linee guida AAN/AHS sul trattamento dell'emicrania in bambini e adolescenti (Oskoui 2019) indicano che i comuni antidolorifici hanno prove di efficacia nei bambini (può consigliarne uno il pediatra), che conviene trattare presto durante l'attacco e che servono indicazioni sui fattori scatenanti e sull'evitare l'uso eccessivo di farmaci."
+        "Le linee guida AAN/AHS sul trattamento dell'emicrania in bambini e adolescenti (Oskoui 2019) indicano che i comuni antidolorifici hanno prove di efficacia nei bambini, che conviene trattare presto durante l'attacco e che servono indicazioni sui fattori scatenanti e sull'evitare l'uso eccessivo di farmaci."
       ],
       "tips": [
-        "Fai riposare il bambino in un ambiente tranquillo e poco luminoso; offri da bere.",
-        "Tieni un breve diario: quando compare, quanto dura, cosa è successo prima (sonno, pasti, stress, schermi).",
         "Per i farmaci chiedi al pediatra quale usare e come: qui non diamo indicazioni.",
-        "Evita di ricorrere ai farmaci troppo spesso: parlane con il pediatra se servono di frequente.",
-        "Porta il diario alla visita se il mal di testa si ripete."
+        "Evita di ricorrere ai farmaci troppo spesso: parlane con il pediatra se servono di frequente."
       ],
       "redFlags": [
-        "Mal di testa frequente che interferisce con scuola, gioco o sonno.",
-        "Bisogno di antidolorifici molto spesso: parlane con il pediatra.",
-        "Hai dubbi sul mal di testa o sulle sue cause: parlane con il pediatra."
+        "Bisogno di antidolorifici molto spesso: parlane con il pediatra."
       ],
       "urgent": [
         "Il mal di testa lo sveglia dal sonno o è presente al risveglio.",
@@ -2045,19 +1859,14 @@
       ],
       "research": [
         "NICE (QS198) перечисляет признаки, при которых ребёнка младше 12 лет с головной болью нужно сразу направить на оценку: боль будит ребёнка ото сна, присутствует при пробуждении, постепенно усиливается, возникает или усиливается от кашля, чихания или наклона, сопровождается температурой и признаками менингизма, рвотой, нарушением равновесия, координации или речи (атаксией), нарушением сознания или вялостью, появилась в течение 5 дней после травмы головы, сопровождается косоглазием или невозможностью взгляда вверх.",
-        "Рекомендации AAN/AHS по лечению мигрени у детей и подростков (Oskoui, 2019) указывают, что у распространённых обезболивающих есть доказательства эффективности у детей (какое-либо из них может посоветовать педиатр), что лечить лучше рано во время приступа и что нужны советы по провоцирующим факторам и по недопущению чрезмерного применения лекарств."
+        "Рекомендации AAN/AHS по лечению мигрени у детей и подростков (Oskoui, 2019) указывают, что у распространённых обезболивающих есть доказательства эффективности у детей, что лечить лучше рано, во время приступа, и что нужны рекомендации по провоцирующим факторам и по недопущению чрезмерного применения лекарств."
       ],
       "tips": [
-        "Дайте ребёнку отдохнуть в тихом и неярком месте; предложите попить.",
-        "Ведите короткий дневник: когда появляется, сколько длится, что было до этого (сон, еда, стресс, экраны).",
         "По поводу лекарств спросите педиатра, что и как использовать: здесь мы не даём указаний.",
-        "Не прибегайте к лекарствам слишком часто: поговорите с педиатром, если они нужны часто.",
-        "Возьмите дневник на приём, если боль повторяется."
+        "Не прибегайте к лекарствам слишком часто: поговорите с педиатром, если они нужны часто."
       ],
       "redFlags": [
-        "Частая головная боль, которая мешает школе, играм или сну.",
-        "Очень частая потребность в обезболивающих: поговорите с педиатром.",
-        "Есть сомнения насчёт головной боли или её причин: обсудите это с педиатром."
+        "Очень частая потребность в обезболивающих: поговорите с педиатром."
       ],
       "urgent": [
         "Головная боль будит ребёнка ото сна или есть при пробуждении.",
@@ -2089,20 +1898,15 @@
         "head injury"
       ],
       "research": [
-        "NICE (QS198) lists the signs for which a child under 12 with a headache should be referred for immediate evaluation: headache that wakes them from sleep, is present on waking, gets progressively worse, is triggered or worsened by coughing, sneezing or bending over, comes with fever and signs of meningism, with vomiting, difficulty with balance, coordination or speech (ataxia), altered consciousness or lethargy, within 5 days of a head injury, with a squint (misaligned eyes) or failure of upward gaze ('sunsetting').",
-        "The AAN/AHS guideline on migraine treatment in children and adolescents (Oskoui 2019) indicates that common pain relievers have evidence of effectiveness in children (the pediatrician can advise one), that it is best to treat early during the attack, and that guidance is needed on triggers and on avoiding medication overuse."
+        "NICE (QS198) lists the signs for which a child under 12 with a headache should be referred for immediate evaluation: headache that wakes them from sleep, present on waking, progressively worsening, triggered or worsened by coughing, sneezing or bending over, with fever and signs of meningism, with vomiting, difficulty with balance, coordination or speech (ataxia), altered consciousness or lethargy, within 5 days of a head injury, with strabismus or failure of upward gaze.",
+        "The AAN/AHS guidelines on migraine treatment in children and adolescents (Oskoui 2019) indicate that common pain relievers have evidence of effectiveness in children, that it is best to treat early during the attack, and that guidance is needed on triggers and on avoiding medication overuse."
       ],
       "tips": [
-        "Let your child rest in a quiet, dimly lit place; offer something to drink.",
-        "Keep a short diary: when it appears, how long it lasts, what happened beforehand (sleep, meals, stress, screens).",
         "For medicines ask your pediatrician which to use and how: we give no guidance here.",
-        "Avoid turning to medicines too often: talk to your pediatrician if they are needed frequently.",
-        "Bring the diary to the visit if the headache keeps coming back."
+        "Avoid turning to medicines too often: talk to your pediatrician if they are needed frequently."
       ],
       "redFlags": [
-        "Frequent headache that interferes with school, play or sleep.",
-        "Needing pain relievers very often: talk to your pediatrician.",
-        "You have doubts about the headache or its causes: talk to your pediatrician."
+        "Needing pain relievers very often: talk to your pediatrician."
       ],
       "urgent": [
         "The headache wakes your child from sleep or is present on waking.",
@@ -2113,7 +1917,7 @@
         "Difficulty with balance, coordination or speech (ataxia).",
         "Altered consciousness or unusual sleepiness (lethargy).",
         "Headache within 5 days of a blow to the head.",
-        "A squint (eyes not lined up / crossed eyes) or inability to look upward ('sunsetting' eyes)."
+        "Strabismus or inability to look upward."
       ]
     }
   },

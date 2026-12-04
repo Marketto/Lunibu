@@ -5,7 +5,7 @@
     "ageFrom": 0,
     "ageTo": 72,
     "alert": "none",
-    "evidence": "alta",
+    "evidence": "bassa",
     "sources": [
       "A3",
       "B25",
@@ -15,7 +15,7 @@
     ],
     "it": {
       "title": "Schermi, TV e tablet: quanto e quando",
-      "summary": "L'OMS sconsiglia gli schermi prima dei 2 anni e indica al massimo 1 ora al giorno tra 2 e 4 anni, e meno è meglio. L'AAP fa un'eccezione per le videochiamate con la famiglia.",
+      "summary": "L'OMS sconsiglia gli schermi prima dei 2 anni e indica al massimo 1 ora al giorno tra 2 e 4 anni, e meno è meglio. L'AAP fa un'eccezione per le videochiamate.",
       "keywords": [
         "schermi",
         "tablet",
@@ -34,7 +34,8 @@
         {
           "t": "Linee guida OMS (2019): prima dei 2 anni il tempo davanti agli schermi non è raccomandato.",
           "from": 0,
-          "to": 24
+          "to": 24,
+          "strict": true
         },
         {
           "t": "Linee guida OMS (2019): a 2 anni non più di 1 ora al giorno, e meno è meglio.",
@@ -49,9 +50,10 @@
           "strict": true
         },
         {
-          "t": "L'AAP (2016) sconsiglia gli schermi sotto i 18 mesi, salvo le videochiamate con i familiari.",
+          "t": "L'AAP (2016) sconsiglia i media digitali sotto i 18–24 mesi, salvo le videochiamate.",
           "from": 0,
-          "to": 18
+          "to": 18,
+          "strict": true
         },
         {
           "t": "AAP (2016): tra 18 e 24 mesi, se si usano, contenuti di qualità guardati insieme a un adulto.",
@@ -71,11 +73,11 @@
         }
       ],
       "tips": [
-        "Niente schermi durante i pasti e nell'ora prima della nanna.",
-        "Se guardate qualcosa, fatelo insieme e parlatene: così diventa un'occasione di linguaggio.",
-        "Spegni la TV in sottofondo quando nessuno la guarda.",
-        "Scegli contenuti lenti e adatti all'età, senza pubblicità e senza riproduzione automatica.",
-        "Anche il tuo uso del telefono davanti a lui conta: prova momenti \"senza schermi\" per tutti.",
+        "Niente schermi durante i pasti e nell'ora prima della nanna (AAP).",
+        "Guardate insieme, aiutatelo a capire cosa vede e a collegarlo al mondo intorno a lui (AAP).",
+        "Spegni la TV in sottofondo quando nessuno la guarda (AAP).",
+        "Evita programmi dal ritmo veloce, app con molti contenuti che distraggono e ogni contenuto violento (AAP).",
+        "Tieni camera, pasti e momenti di gioco insieme senza schermi, anche per i genitori; puoi attivare 'non disturbare' sul telefono (AAP).",
         {
           "t": "Dai 5 anni (AAP): fate un piano familiare con regole su tempi e contenuti, niente dispositivi nell'ora prima di dormire e niente schermi in camera da letto.",
           "from": 60,
@@ -85,7 +87,7 @@
     },
     "ru": {
       "title": "Экраны, телевизор и планшет: сколько и когда",
-      "summary": "ВОЗ не рекомендует экраны до 2 лет и советует не больше 1 часа в день с 2 до 4 лет, и чем меньше, тем лучше. AAP делает исключение для видеозвонков с семьёй.",
+      "summary": "ВОЗ не рекомендует экраны до 2 лет и устанавливает максимум 1 час в день для возраста от 2 до 4 лет, причём чем меньше, тем лучше. AAP делает исключение для видеозвонков.",
       "keywords": [
         "экраны",
         "планшет",
@@ -102,7 +104,8 @@
         {
           "t": "Рекомендации ВОЗ (2019): до 2 лет экранное время не рекомендуется.",
           "from": 0,
-          "to": 24
+          "to": 24,
+          "strict": true
         },
         {
           "t": "Рекомендации ВОЗ (2019): в 2 года — не больше 1 часа в день, и чем меньше, тем лучше.",
@@ -117,9 +120,10 @@
           "strict": true
         },
         {
-          "t": "AAP (2016) не рекомендует экраны до 18 месяцев, кроме видеозвонков с родными.",
+          "t": "AAP (2016) не рекомендует цифровые медиа до 18–24 месяцев, за исключением видеозвонков.",
           "from": 0,
-          "to": 18
+          "to": 18,
+          "strict": true
         },
         {
           "t": "AAP (2016): в 18–24 месяца, если используются, — качественный контент вместе со взрослым.",
@@ -139,11 +143,11 @@
         }
       ],
       "tips": [
-        "Без экранов во время еды и за час до сна.",
-        "Если смотрите что-то — вместе и обсуждайте: так это становится поводом для разговора.",
-        "Выключайте фоновый телевизор, когда его никто не смотрит.",
-        "Выбирайте спокойный контент по возрасту, без рекламы и автовоспроизведения.",
-        "Ваше собственное использование телефона при малыше тоже важно: попробуйте время «без экранов» для всех.",
+        "Без экранов во время еды и за час до сна (AAP).",
+        "Смотрите вместе, помогайте ребёнку понять, что он видит, и связывать это с окружающим миром (AAP).",
+        "Выключайте фоновый телевизор, когда его никто не смотрит (AAP).",
+        "Избегайте программ с быстрым темпом, приложений со множеством отвлекающих элементов и любого контента с насилием (AAP).",
+        "Сохраняйте спальню, приёмы пищи и время игры вместе без экранов, в том числе для родителей; на телефоне можно включить режим «не беспокоить» (AAP).",
         {
           "t": "С 5 лет (AAP): составьте семейный план с правилами по времени и содержанию, никаких устройств за час до сна и в спальне.",
           "from": 60,
@@ -153,7 +157,7 @@
     },
     "en": {
       "title": "Screens, TV and tablets: how much and when",
-      "summary": "The WHO advises against screens before age 2 and sets a maximum of 1 hour a day between ages 2 and 4, and less is better. The AAP makes an exception for video calls with family.",
+      "summary": "The WHO advises against screens before age 2 and sets a maximum of 1 hour a day between ages 2 and 4, and less is better. The AAP makes an exception for video calls.",
       "keywords": [
         "screens",
         "tablet",
@@ -172,7 +176,8 @@
         {
           "t": "WHO guidelines (2019): before age 2, screen time is not recommended.",
           "from": 0,
-          "to": 24
+          "to": 24,
+          "strict": true
         },
         {
           "t": "WHO guidelines (2019): at age 2, no more than 1 hour a day, and less is better.",
@@ -187,9 +192,10 @@
           "strict": true
         },
         {
-          "t": "The AAP (2016) advises against screens under 18 months, except for video calls with family.",
+          "t": "The AAP (2016) advises against digital media under 18–24 months, except for video calls.",
           "from": 0,
-          "to": 18
+          "to": 18,
+          "strict": true
         },
         {
           "t": "AAP (2016): between 18 and 24 months, if screens are used, choose quality content and watch it together with an adult.",
@@ -209,11 +215,11 @@
         }
       ],
       "tips": [
-        "No screens during meals or in the hour before bedtime.",
-        "If you watch something, do it together and talk about it: it becomes a chance to build language.",
-        "Turn off the background TV when nobody is watching it.",
-        "Choose slow, age-appropriate content, without ads and without autoplay.",
-        "Your own phone use in front of your child counts too: try \"screen-free\" moments for everyone.",
+        "No screens during meals or in the hour before bedtime (AAP).",
+        "Watch together, help your child understand what they see and connect it to the world around them (AAP).",
+        "Turn off the background TV when nobody is watching it (AAP).",
+        "Avoid fast-paced programs, apps with many distracting features, and any violent content (AAP).",
+        "Keep bedrooms, mealtimes and play time screen-free together, for parents too; you can turn on \"do not disturb\" on your phone (AAP).",
         {
           "t": "From age 5 (AAP): make a family plan with rules on time and content, no devices in the hour before sleep and no screens in the bedroom.",
           "from": 60,
@@ -237,7 +243,7 @@
     ],
     "it": {
       "title": "Il potere del gioco",
-      "summary": "Il gioco libero e il gioco insieme all'adulto sostengono lo sviluppo del cervello, del linguaggio, delle emozioni e del corpo. Non servono giocattoli costosi.",
+      "summary": "Il gioco con genitori e coetanei promuove competenze socio-emotive, cognitive, linguistiche e di autoregolazione (AAP).",
       "keywords": [
         "gioco",
         "giocare",
@@ -253,14 +259,13 @@
       ],
       "research": [
         "Il report AAP \"The Power of Play\" (Yogman 2018) descrive il gioco come essenziale per lo sviluppo delle funzioni esecutive, del linguaggio e delle abilità sociali, e per ridurre lo stress.",
-        "Il gioco guidato dal bambino, con un adulto disponibile e partecipe, è particolarmente efficace.",
         {
           "t": "L'OMS (2019) raccomanda per i bimbi di 1–2 anni almeno 180 minuti al giorno di attività fisica di qualsiasi intensità.",
           "from": 12,
           "to": 36
         },
         {
-          "t": "OMS (2019): a 3–4 anni almeno 180 minuti di attività fisica al giorno, di cui almeno 60 di movimento vivace.",
+          "t": "OMS (2019): a 3–4 anni almeno 180 minuti di attività fisica al giorno, di cui almeno 60 minuti di attività moderata o vivace.",
           "from": 36,
           "to": 60
         },
@@ -271,20 +276,17 @@
         }
       ],
       "tips": [
-        "Segui il suo interesse: lascia che sia lui a guidare il gioco e tu commenta e partecipa.",
-        "Oggetti semplici funzionano benissimo: scatole, pentole, cucchiai, cuscini, acqua.",
-        "Ogni giorno un po' di gioco all'aperto, quando possibile.",
+        "Oggetti semplici ed economici: blocchi, contenitori vuoti, cucchiai di legno, incastri e puzzle (AAP).",
         {
-          "t": "Il gioco del \"far finta\" (cucinare, telefonare, accudire una bambola) è molto prezioso dai 18 mesi in su.",
-          "from": 18,
+          "t": "1–3 anni: offri occasioni di gioco del far finta (AAP).",
+          "from": 12,
           "to": 48
-        },
-        "Annoiarsi un po' va bene: stimola l'inventiva."
+        }
       ]
     },
     "ru": {
       "title": "Сила игры",
-      "summary": "Свободная игра и игра со взрослым поддерживают развитие мозга, речи, эмоций и тела. Дорогие игрушки не нужны.",
+      "summary": "Игра с родителями и сверстниками развивает социально-эмоциональные, когнитивные, речевые навыки и навыки саморегуляции (AAP).",
       "keywords": [
         "игра",
         "играть",
@@ -300,14 +302,13 @@
       ],
       "research": [
         "Отчёт AAP «The Power of Play» (Yogman, 2018) называет игру необходимой для развития исполнительных функций, речи и социальных навыков, а также для снижения стресса.",
-        "Особенно эффективна игра, которую ведёт ребёнок, при доступном и вовлечённом взрослом.",
         {
           "t": "ВОЗ (2019) рекомендует детям 1–2 лет не меньше 180 минут физической активности любой интенсивности в день.",
           "from": 12,
           "to": 36
         },
         {
-          "t": "ВОЗ (2019): в 3–4 года — не меньше 180 минут физической активности в день, из них не меньше 60 минут активного движения.",
+          "t": "ВОЗ (2019): в 3–4 года — не меньше 180 минут физической активности в день, из них не меньше 60 минут умеренной или интенсивной активности.",
           "from": 36,
           "to": 60
         },
@@ -318,20 +319,17 @@
         }
       ],
       "tips": [
-        "Следуйте за его интересом: пусть игру ведёт он, а вы комментируйте и участвуйте.",
-        "Простые предметы отлично подходят: коробки, кастрюли, ложки, подушки, вода.",
-        "Каждый день немного игры на улице, если возможно.",
+        "Простые недорогие предметы: кубики, пустые ёмкости, деревянные ложки, сортеры и пазлы (AAP).",
         {
-          "t": "Игра «понарошку» (готовить, звонить, заботиться о кукле) очень ценна с 18 месяцев.",
-          "from": 18,
+          "t": "1–3 года: предоставляйте возможности для игры «понарошку» (AAP).",
+          "from": 12,
           "to": 48
-        },
-        "Немного поскучать — нормально: это развивает фантазию."
+        }
       ]
     },
     "en": {
       "title": "The power of play",
-      "summary": "Free play and play with an adult support the development of the brain, language, emotions and body. You don't need expensive toys.",
+      "summary": "Play with parents and peers promotes social-emotional, cognitive, language and self-regulation skills (AAP).",
       "keywords": [
         "play",
         "playing",
@@ -347,14 +345,13 @@
       ],
       "research": [
         "The AAP report \"The Power of Play\" (Yogman 2018) describes play as essential for the development of executive functions, language and social skills, and for reducing stress.",
-        "Child-led play, with an available and engaged adult, is particularly effective.",
         {
           "t": "The WHO (2019) recommends at least 180 minutes a day of physical activity of any intensity for 1–2-year-olds.",
           "from": 12,
           "to": 36
         },
         {
-          "t": "WHO (2019): at 3–4 years, at least 180 minutes of physical activity a day, including at least 60 minutes of energetic movement.",
+          "t": "WHO (2019): at 3–4 years, at least 180 minutes of physical activity a day, including at least 60 minutes of moderate- to vigorous-intensity activity.",
           "from": 36,
           "to": 60
         },
@@ -365,15 +362,12 @@
         }
       ],
       "tips": [
-        "Follow your child's interest: let them lead the play while you comment and join in.",
-        "Simple objects work very well: boxes, pots, spoons, cushions, water.",
-        "A little outdoor play every day, when possible.",
+        "Simple, inexpensive objects: blocks, empty containers, wooden spoons, shape sorters and puzzles (AAP).",
         {
-          "t": "Pretend play (cooking, talking on the phone, caring for a doll) is very valuable from 18 months onward.",
-          "from": 18,
+          "t": "Ages 1–3 years: offer opportunities for pretend play (AAP).",
+          "from": 12,
           "to": 48
-        },
-        "A little boredom is fine: it stimulates inventiveness."
+        }
       ]
     }
   },
@@ -383,14 +377,14 @@
     "ageFrom": 36,
     "ageTo": 72,
     "alert": "none",
-    "evidence": "alta",
+    "evidence": "bassa",
     "sources": [
       "D3",
       "D4"
     ],
     "it": {
       "title": "Quanto movimento serve tra 3 e 6 anni",
-      "summary": "A 3–4 anni l'OMS consiglia almeno 3 ore di movimento al giorno, di cui un'ora vivace; dai 5 anni almeno un'ora al giorno di attività moderata o intensa.",
+      "summary": "A 3–4 anni l'OMS consiglia almeno 3 ore di movimento al giorno, di cui almeno un'ora di attività moderata o vivace; dai 5 anni almeno un'ora al giorno di attività moderata o intensa.",
       "keywords": [
         "movimento",
         "attività fisica",
@@ -413,21 +407,16 @@
           "to": 60
         },
         {
-          "t": "OMS (2020): dai 5 anni una media di almeno 60 minuti al giorno di attività moderata o intensa, e almeno 3 giorni a settimana giochi più intensi che rinforzano muscoli e ossa.",
+          "t": "OMS (2020): dai 5 anni una media di almeno 60 minuti al giorno di attività moderata o intensa, e almeno 3 giorni a settimana attività intense e attività che rinforzano muscoli e ossa.",
           "from": 60,
           "to": 72
         }
       ],
-      "tips": [
-        "Non serve uno sport organizzato: correre, saltare, arrampicarsi, andare in bicicletta e ballare contano tutti.",
-        "Ogni giorno un po' di tempo all'aperto, anche con il brutto tempo se vestiti bene.",
-        "Usa le gambe nella vita di tutti i giorni: andare a piedi all'asilo, fare le scale.",
-        "Muoviti con lui: i bambini imitano gli adulti."
-      ]
+      "tips": []
     },
     "ru": {
       "title": "Сколько движения нужно с 3 до 6 лет",
-      "summary": "В 3–4 года ВОЗ советует не меньше 3 часов движения в день, из них час активного; с 5 лет — не меньше часа в день умеренной или интенсивной активности.",
+      "summary": "В 3–4 года ВОЗ советует не меньше 3 часов движения в день, из них не меньше часа умеренной или интенсивной активности; с 5 лет — не меньше часа в день умеренной или интенсивной активности.",
       "keywords": [
         "движение",
         "физическая активность",
@@ -450,21 +439,16 @@
           "to": 60
         },
         {
-          "t": "ВОЗ (2020): с 5 лет в среднем не меньше 60 минут умеренной или интенсивной активности в день и не меньше 3 дней в неделю более интенсивные игры для мышц и костей.",
+          "t": "ВОЗ (2020): с 5 лет в среднем не менее 60 минут в день умеренной или интенсивной активности и не менее 3 дней в неделю интенсивной активности и активности, укрепляющей мышцы и кости.",
           "from": 60,
           "to": 72
         }
       ],
-      "tips": [
-        "Организованный спорт не обязателен: бег, прыжки, лазание, велосипед и танцы — всё считается.",
-        "Каждый день немного на улице, даже в плохую погоду, если тепло одеты.",
-        "Двигайтесь в повседневной жизни: пешком в садик, по лестнице.",
-        "Двигайтесь вместе: дети подражают взрослым."
-      ]
+      "tips": []
     },
     "en": {
       "title": "How much movement between ages 3 and 6",
-      "summary": "At 3–4 years the WHO advises at least 3 hours of movement a day, including one hour of energetic activity; from age 5, at least one hour a day of moderate or vigorous activity.",
+      "summary": "At 3–4 years the WHO advises at least 3 hours of movement a day, including at least one hour of moderate- to vigorous-intensity activity; from age 5, at least one hour a day of moderate or vigorous activity.",
       "keywords": [
         "movement",
         "physical activity",
@@ -487,17 +471,12 @@
           "to": 60
         },
         {
-          "t": "WHO (2020): from age 5, an average of at least 60 minutes a day of moderate or vigorous activity, and at least 3 days a week of more vigorous play that strengthens muscles and bones.",
+          "t": "WHO (2020): from age 5, an average of at least 60 minutes a day of moderate or vigorous activity, and at least 3 days a week of vigorous activities and activities that strengthen muscles and bones.",
           "from": 60,
           "to": 72
         }
       ],
-      "tips": [
-        "You don't need an organized sport: running, jumping, climbing, riding a bike and dancing all count.",
-        "A little time outdoors every day, even in bad weather, if dressed for it.",
-        "Use your legs in everyday life: walk to preschool, take the stairs.",
-        "Move with your child: children imitate adults."
-      ]
+      "tips": []
     }
   },
   {
@@ -522,7 +501,7 @@
     ],
     "it": {
       "title": "Giochi sì e giochi no: 0–12 mesi",
-      "summary": "Nel primo anno il gioco migliore sei tu: facce, voci, cucù e oggetti sicuri da toccare e mettere in bocca. Alcuni oggetti sono pericolosi o inutili.",
+      "summary": "I giocattoli migliori sono quelli che aiutano genitori e bambini a giocare e interagire insieme (AAP). Alcuni oggetti sono pericolosi.",
       "keywords": [
         "giochi neonato",
         "giocattoli",
@@ -535,24 +514,17 @@
         "giochi primo anno"
       ],
       "research": [
-        "L'AAP (Yogman 2018) indica per il primo anno giochi di sguardi e sorrisi, cucù e oggetti sicuri da esplorare anche con la bocca.",
+        "L'AAP indica per il primo anno sorrisi, cucù e un ambiente sicuro per esplorare.",
         "L'AAP (Healey 2019) ricorda che i giocattoli servono soprattutto a giocare insieme: quelli elettronici da soli non danno l'interazione di cui il bambino ha bisogno."
       ],
       "tips": [
-        "Controlla l'etichetta CE e l'avviso \"non adatto a bambini sotto i 36 mesi\".",
-        "Pochi giochi alla volta, da ruotare, valgono più di tanti tutti insieme."
+        "Controlla l'etichetta CE e l'avviso \"non adatto a bambini sotto i 36 mesi\"."
       ],
       "guide": [
         {
           "t": "Cucù, canzoncine, facce e smorfie",
           "v": "si",
-          "why": "Il gioco di scambio con l'adulto è la base dello sviluppo sociale e del linguaggio (AAP).",
-          "src": "B27"
-        },
-        {
-          "t": "Sonagli, anelli, oggetti morbidi da afferrare e mordere",
-          "v": "si",
-          "why": "A questa età si esplora con mani e bocca: servono oggetti grandi, robusti e lavabili.",
+          "why": "Il gioco con i genitori promuove competenze socio-emotive e linguistiche (AAP).",
           "src": "B27"
         },
         {
@@ -564,7 +536,7 @@
         {
           "t": "Tempo libero sul tappeto, a pancia in giù",
           "v": "si",
-          "why": "L'OMS consiglia almeno 30 minuti al giorno a pancia in giù per i bimbi che non si spostano ancora.",
+          "why": "L'OMS consiglia almeno 30 minuti al giorno a pancia in giù, da sveglio e distribuiti nella giornata, per i bimbi che non si spostano ancora.",
           "src": "A3"
         },
         {
@@ -590,13 +562,13 @@
         {
           "t": "Giochi con piccole parti, cordini lunghi, giocattoli per bimbi più grandi",
           "v": "no",
-          "why": "Rischio di soffocamento e strangolamento: la normativa UE li vieta sotto i 36 mesi.",
+          "why": "La direttiva UE richiede che i giochi destinati ai bambini sotto i 36 mesi non abbiano parti così piccole da essere ingerite o inalate e che i giocattoli non presentino rischio di strangolamento.",
           "src": "T2"
         },
         {
-          "t": "Oggetti con batterie a bottone accessibili, magneti",
+          "t": "Oggetti con batterie a bottone accessibili",
           "v": "no",
-          "why": "Se ingeriti possono causare lesioni gravissime in poche ore.",
+          "why": "Se ingerite possono causare danni gravi entro 2 ore (ESPGHAN).",
           "src": "T3"
         },
         {
@@ -609,7 +581,7 @@
     },
     "ru": {
       "title": "Игрушки: можно и нельзя, 0–12 месяцев",
-      "summary": "На первом году лучшая игрушка — вы: лица, голос, «ку-ку» и безопасные предметы, которые можно трогать и брать в рот. Некоторые вещи опасны или бесполезны.",
+      "summary": "Лучшие игрушки — те, которые помогают родителям и детям играть и взаимодействовать вместе (AAP). Некоторые предметы опасны.",
       "keywords": [
         "игрушки для новорождённого",
         "игрушки",
@@ -622,24 +594,17 @@
         "игрушки первого года"
       ],
       "research": [
-        "AAP (Yogman, 2018): на первом году — игры взглядами и улыбками, «ку-ку» и безопасные предметы, которые можно исследовать и ртом.",
+        "Для первого года AAP указывает улыбки, «ку-ку» и безопасную среду для исследования.",
         "AAP (Healey, 2019): игрушки нужны прежде всего для совместной игры; электронные сами по себе не дают нужного ребёнку общения."
       ],
       "tips": [
-        "Проверяйте маркировку CE и предупреждение «не для детей младше 36 месяцев».",
-        "Несколько игрушек, которые меняются по очереди, лучше, чем много сразу."
+        "Проверяйте маркировку CE и предупреждение «не для детей младше 36 месяцев»."
       ],
       "guide": [
         {
           "t": "«Ку-ку», песенки, рожицы",
           "v": "si",
-          "why": "Игра-общение со взрослым — основа социального и речевого развития (AAP).",
-          "src": "B27"
-        },
-        {
-          "t": "Погремушки, кольца, мягкие предметы, чтобы хватать и грызть",
-          "v": "si",
-          "why": "В этом возрасте мир исследуют руками и ртом: нужны крупные, прочные, моющиеся предметы.",
+          "why": "Игра с родителями развивает социально-эмоциональные и речевые навыки (AAP).",
           "src": "B27"
         },
         {
@@ -651,7 +616,7 @@
         {
           "t": "Свободное время на коврике, на животе",
           "v": "si",
-          "why": "ВОЗ советует не меньше 30 минут в день на животе для детей, которые ещё не ползают.",
+          "why": "ВОЗ советует не менее 30 минут в день на животе, в бодрствовании и распределяя в течение дня, для детей, которые ещё не передвигаются.",
           "src": "A3"
         },
         {
@@ -677,13 +642,13 @@
         {
           "t": "Игрушки с мелкими деталями, длинными шнурками, игрушки для старших детей",
           "v": "no",
-          "why": "Риск удушья и удушения: законодательство ЕС запрещает их детям до 36 месяцев.",
+          "why": "Директива ЕС требует, чтобы в играх, предназначенных для детей младше 36 месяцев, не было деталей, достаточно малых, чтобы их можно было проглотить или вдохнуть, и чтобы игрушки не создавали риска удушения.",
           "src": "T2"
         },
         {
-          "t": "Предметы с доступными батарейками-таблетками, магниты",
+          "t": "Предметы с доступными батарейками-таблетками",
           "v": "no",
-          "why": "При проглатывании могут вызвать тяжелейшие повреждения за несколько часов.",
+          "why": "При проглатывании могут вызвать серьёзный вред в течение 2 часов (ESPGHAN).",
           "src": "T3"
         },
         {
@@ -696,7 +661,7 @@
     },
     "en": {
       "title": "Toys: yes and no, 0–12 months",
-      "summary": "In the first year the best toy is you: faces, voices, peekaboo and safe objects to touch and put in the mouth. Some objects are dangerous or useless.",
+      "summary": "The best toys are those that help parents and children play and interact together (AAP). Some objects are dangerous.",
       "keywords": [
         "newborn toys",
         "toys",
@@ -709,24 +674,17 @@
         "first year toys"
       ],
       "research": [
-        "For the first year, the AAP (Yogman 2018) suggests games of eye contact and smiles, peekaboo, and safe objects to explore, including with the mouth.",
+        "For the first year, the AAP indicates smiles, peekaboo and a safe environment to explore.",
         "The AAP (Healey 2019) reminds us that toys are mainly for playing together: electronic toys alone don't give the interaction a child needs."
       ],
       "tips": [
-        "Check for the CE mark (EU) and the warning \"not suitable for children under 36 months\".",
-        "A few toys at a time, rotated, are worth more than many all at once."
+        "Check for the CE mark (EU) and the warning \"not suitable for children under 36 months\"."
       ],
       "guide": [
         {
           "t": "Peekaboo, songs, faces and funny expressions",
           "v": "si",
-          "why": "Back-and-forth play with an adult is the basis of social and language development (AAP).",
-          "src": "B27"
-        },
-        {
-          "t": "Rattles, rings, soft objects to grasp and chew",
-          "v": "si",
-          "why": "At this age babies explore with hands and mouth: you need large, sturdy, washable objects.",
+          "why": "Play with parents promotes social-emotional and language skills (AAP).",
           "src": "B27"
         },
         {
@@ -738,7 +696,7 @@
         {
           "t": "Free time on the mat, tummy down",
           "v": "si",
-          "why": "The WHO advises at least 30 minutes a day on the tummy for babies who are not yet mobile.",
+          "why": "The WHO advises at least 30 minutes a day on the tummy, while awake and spread throughout the day, for babies who are not yet mobile.",
           "src": "A3"
         },
         {
@@ -764,13 +722,13 @@
         {
           "t": "Toys with small parts, long cords, toys for older children",
           "v": "no",
-          "why": "Choking and strangulation risk: EU rules ban them under 36 months.",
+          "why": "The EU directive requires that toys intended for children under 36 months have no parts small enough to be swallowed or inhaled, and that toys present no strangulation risk.",
           "src": "T2"
         },
         {
-          "t": "Objects with accessible button batteries, magnets",
+          "t": "Objects with accessible button batteries",
           "v": "no",
-          "why": "If swallowed they can cause very serious injuries within a few hours.",
+          "why": "If swallowed they can cause serious harm within 2 hours (ESPGHAN).",
           "src": "T3"
         },
         {
@@ -803,7 +761,7 @@
     ],
     "it": {
       "title": "Giochi sì e giochi no: 1–3 anni",
-      "summary": "Costruzioni, incastri, giochi di finzione e tanto movimento. Pochi giochi semplici e un adulto presente valgono più di tanti giochi elettronici.",
+      "summary": "Costruzioni, incastri, giochi di finzione e tanto movimento. I giocattoli elettronici da soli non danno l'interazione con il genitore di cui il bambino ha bisogno (AAP).",
       "keywords": [
         "giochi 2 anni",
         "giocattoli",
@@ -818,17 +776,16 @@
       ],
       "research": [
         "L'AAP (Yogman 2018) consiglia per 1–3 anni cubi, contenitori, cucchiai di legno, puzzle e occasioni di far finta.",
-        "In uno studio (Dauch 2018) bimbi di 18–30 mesi con 4 giochi giocavano più a lungo e in modi più vari rispetto a quando ne avevano 16."
+        "In uno studio (Dauch 2018) bimbi di 18–30 mesi con 4 giochi giocavano più a lungo con ciascuno e in modi più vari che con 16."
       ],
       "tips": [
-        "Tieni a disposizione pochi giochi e ruotali ogni tanto.",
-        "Siediti a terra e segui il suo gioco: commenta, imita, proponi."
+        "Tieni a disposizione pochi giochi alla volta (Dauch 2018)."
       ],
       "guide": [
         {
           "t": "Cubi, incastri, contenitori, puzzle semplici",
           "v": "si",
-          "why": "Allenano mani, pensiero e pazienza; l'AAP li indica proprio per questa età.",
+          "why": "L'AAP li indica per 1–3 anni.",
           "src": "B27"
         },
         {
@@ -840,13 +797,13 @@
         {
           "t": "Palla, spingere e tirare, giochi di movimento",
           "v": "si",
-          "why": "Correre, arrampicarsi e la lotta per gioco crescono con il camminare e fanno bene.",
+          "why": "Correre, arrampicarsi e la lotta per gioco crescono con il camminare.",
           "src": "B27"
         },
         {
           "t": "Libri da sfogliare insieme",
           "v": "si",
-          "why": "Con i libri gli adulti usano più parole e più specifiche (Sosa 2016).",
+          "why": "In uno studio su bimbi di 10–16 mesi (Sosa 2016), con i libri gli adulti usavano più parole e più specifiche.",
           "src": "T12"
         },
         {
@@ -864,7 +821,7 @@
         {
           "t": "Tablet e telefono per giocare da solo sotto i 2 anni",
           "v": "no",
-          "why": "L'AAP sconsiglia i media digitali sotto i 18 mesi, salvo le videochiamate.",
+          "why": "L'AAP sconsiglia i media digitali sotto i 18–24 mesi, salvo le videochiamate; tra 18 e 24 mesi niente uso da solo.",
           "src": "B25",
           "from": 12,
           "to": 24,
@@ -898,7 +855,7 @@
     },
     "ru": {
       "title": "Игрушки: можно и нельзя, 1–3 года",
-      "summary": "Конструкторы, сортеры, сюжетные игры и много движения. Несколько простых игрушек и взрослый рядом лучше множества электронных.",
+      "summary": "Конструкторы, сортеры, игры «понарошку» и много движения. Одни электронные игрушки не дают того взаимодействия с родителем, которое нужно ребёнку (AAP).",
       "keywords": [
         "игрушки в 2 года",
         "игрушки",
@@ -913,17 +870,16 @@
       ],
       "research": [
         "AAP (Yogman, 2018) советует в 1–3 года кубики, контейнеры, деревянные ложки, пазлы и возможность играть понарошку.",
-        "В исследовании (Dauch, 2018) дети 18–30 месяцев с 4 игрушками играли дольше и разнообразнее, чем с 16."
+        "В одном исследовании (Dauch, 2018) дети 18–30 месяцев с 4 игрушками играли с каждой дольше и более разнообразно, чем с 16."
       ],
       "tips": [
-        "Держите в доступе немного игрушек и иногда меняйте их.",
-        "Сядьте на пол и следуйте за его игрой: комментируйте, повторяйте, предлагайте."
+        "Оставляйте в доступе лишь немного игрушек одновременно (Dauch, 2018)."
       ],
       "guide": [
         {
           "t": "Кубики, сортеры, контейнеры, простые пазлы",
           "v": "si",
-          "why": "Развивают руки, мышление и терпение; AAP рекомендует их именно в этом возрасте.",
+          "why": "AAP указывает их для возраста 1–3 лет.",
           "src": "B27"
         },
         {
@@ -935,13 +891,13 @@
         {
           "t": "Мяч, каталки, подвижные игры",
           "v": "si",
-          "why": "Бег, лазание и игровая возня развиваются вместе с ходьбой и полезны.",
+          "why": "Бег, лазание и игровая возня развиваются вместе с ходьбой.",
           "src": "B27"
         },
         {
           "t": "Книжки, чтобы листать вместе",
           "v": "si",
-          "why": "С книгами взрослые используют больше слов, и более точных (Sosa, 2016).",
+          "why": "В исследовании детей 10–16 месяцев (Sosa, 2016) с книгами взрослые использовали больше слов, и более конкретных.",
           "src": "T12"
         },
         {
@@ -959,7 +915,7 @@
         {
           "t": "Планшет и телефон для самостоятельной игры до 2 лет",
           "v": "no",
-          "why": "AAP не рекомендует цифровые медиа до 18 месяцев, кроме видеозвонков.",
+          "why": "AAP не рекомендует цифровые медиа до 18–24 месяцев, за исключением видеозвонков; между 18 и 24 месяцами — без самостоятельного использования.",
           "src": "B25",
           "from": 12,
           "to": 24,
@@ -974,7 +930,7 @@
         {
           "t": "Маленькие сильные магниты, магнитные игрушки со съёмными деталями",
           "v": "no",
-          "why": "Если проглотить несколько, они притягиваются через стенки кишечника и вызывают тяжёлые повреждения.",
+          "why": "Если проглотить несколько, они могут притягиваться через стенки кишечника и вызвать тяжёлые повреждения.",
           "src": "T3b"
         },
         {
@@ -993,7 +949,7 @@
     },
     "en": {
       "title": "Toys: yes and no, 1–3 years",
-      "summary": "Building blocks, shape sorters, pretend play and lots of movement. A few simple toys and a present adult are worth more than many electronic toys.",
+      "summary": "Building blocks, shape sorters, pretend play and lots of movement. Electronic toys alone do not provide the interaction with a parent that a child needs (AAP).",
       "keywords": [
         "toys for 2 year olds",
         "toys",
@@ -1008,17 +964,16 @@
       ],
       "research": [
         "The AAP (Yogman 2018) suggests for 1–3 years blocks, containers, wooden spoons, puzzles and chances to pretend.",
-        "In one study (Dauch 2018), toddlers aged 18–30 months with 4 toys played longer and in more varied ways than when they had 16."
+        "In one study (Dauch 2018), children aged 18–30 months with 4 toys played longer with each one and in more varied ways than with 16."
       ],
       "tips": [
-        "Keep a few toys available and rotate them now and then.",
-        "Sit on the floor and follow your child's play: comment, imitate, suggest."
+        "Keep only a few toys available at a time (Dauch 2018)."
       ],
       "guide": [
         {
           "t": "Blocks, shape sorters, containers, simple puzzles",
           "v": "si",
-          "why": "They train hands, thinking and patience; the AAP lists them for exactly this age.",
+          "why": "The AAP lists them for ages 1–3 years.",
           "src": "B27"
         },
         {
@@ -1030,13 +985,13 @@
         {
           "t": "Ball, pushing and pulling, movement games",
           "v": "si",
-          "why": "Running, climbing and rough-and-tumble play grow along with walking and are good for children.",
+          "why": "Running, climbing and rough-and-tumble play grow with walking.",
           "src": "B27"
         },
         {
           "t": "Books to look through together",
           "v": "si",
-          "why": "With books, adults use more words, and more specific ones (Sosa 2016).",
+          "why": "In a study of children aged 10–16 months (Sosa 2016), with books adults used more words and more specific ones.",
           "src": "T12"
         },
         {
@@ -1054,7 +1009,7 @@
         {
           "t": "Tablet and phone for playing alone under age 2",
           "v": "no",
-          "why": "The AAP advises against digital media under 18 months, except for video calls.",
+          "why": "The AAP advises against digital media under 18–24 months, except for video calls; between 18 and 24 months, no solo use.",
           "src": "B25",
           "from": 12,
           "to": 24,
@@ -1121,47 +1076,42 @@
       ],
       "research": [
         "L'AAP (Yogman 2018) consiglia tra 4 e 6 anni tempo e spazio per inventare scene e ruoli, giocare con gli amici e all'aperto.",
-        "Una revisione sistematica (Brussoni 2015) conclude, pur con prove di bassa qualità, che il gioco all'aperto con un po' di rischio favorisce la salute dei bambini."
+        "Una revisione sistematica (Brussoni 2015, 3–12 anni) trova effetti complessivamente positivi del gioco rischioso all'aperto, soprattutto sull'attività fisica, ma anche su salute sociale e comportamento; prove da molto deboli a moderate."
       ],
       "tips": [
-        "Lascia del tempo non organizzato: la noia fa nascere giochi nuovi.",
-        "Nel \"gioco guidato\" tu prepari l'occasione e lui guida: è un ottimo modo per imparare giocando."
+        "Nel gioco guidato l'adulto dà un sostegno mirato mantenendo gli elementi di gioco; il gioco sostiene l'apprendimento sociale e scolastico (Zosh 2018)."
       ],
       "guide": [
         {
           "t": "Travestimenti, pupazzi, teatrini, giochi di ruolo",
           "v": "si",
-          "why": "Inventare scene e ruoli sviluppa linguaggio, regole sociali e autocontrollo (AAP).",
+          "why": "Il far finta permette di sperimentare ruoli sociali e imparare a cooperare; favorisce creatività, negoziazione e linguaggio (AAP).",
           "src": "B27"
         },
         {
           "t": "Gioco all'aperto: correre, arrampicarsi, esplorare",
           "v": "si",
-          "why": "Favorisce attività fisica, abilità sociali e comportamento (Brussoni 2015).",
+          "why": "Una revisione sistematica (Brussoni 2015, 3–12 anni) trova effetti complessivamente positivi del gioco rischioso all'aperto, soprattutto sull'attività fisica, ma anche su salute sociale e comportamento; prove da molto deboli a moderate.",
           "src": "T11"
-        },
-        {
-          "t": "Giochi da tavolo semplici, costruzioni, disegno e lavoretti",
-          "v": "si",
-          "why": "Allenano attenzione, turni, regole e manualità; con l'adulto diventano \"gioco guidato\".",
-          "src": "T9"
         },
         {
           "t": "Giocare con altri bambini",
           "v": "si",
-          "why": "L'AAP consiglia di programmare tempo con gli amici: si impara a condividere e negoziare.",
+          "why": "L'AAP consiglia di programmare tempo con gli amici.",
           "src": "B27"
         },
         {
           "t": "Videogiochi e app",
           "v": "limita",
-          "why": "Solo contenuti adatti all'età, con regole chiare su tempi e luoghi e mai nell'ora prima di dormire (AAP).",
-          "src": "D12"
+          "why": "Dai 5 anni (AAP): limiti costanti su tempo e tipo di media, mai nell'ora prima di dormire.",
+          "src": "D12",
+          "from": 60,
+          "to": 72
         },
         {
           "t": "Trampolino elastico in giardino",
           "v": "no",
-          "why": "L'AAP lo sconsiglia fortemente; sotto i 6 anni il rischio di fratture è più alto. Se si usa: un bambino alla volta, niente capriole, adulto che guarda.",
+          "why": "L'AAP lo sconsiglia fortemente; sotto i 6 anni il rischio di fratture è più alto. Se si usa: un bambino alla volta, niente capriole, un adulto che sorveglia attivamente (la sola presenza non basta).",
           "src": "T5"
         },
         {
@@ -1200,47 +1150,42 @@
       ],
       "research": [
         "AAP (Yogman, 2018) советует в 4–6 лет время и место, чтобы придумывать сцены и роли, играть с друзьями и на улице.",
-        "Систематический обзор (Brussoni, 2015) при доказательствах низкого качества заключает, что игра на улице с долей риска полезна для здоровья детей."
+        "Систематический обзор (Brussoni, 2015, 3–12 лет) выявил в целом положительное влияние рискованной игры на улице, прежде всего на физическую активность, а также на социальное здоровье и поведение; доказательства от очень низкого до умеренного качества."
       ],
       "tips": [
-        "Оставляйте неорганизованное время: из скуки рождаются новые игры.",
-        "В «направляемой игре» вы создаёте возможность, а ведёт ребёнок — отличный способ учиться играя."
+        "В направляемой игре взрослый оказывает целенаправленную поддержку, сохраняя элементы игры; игра поддерживает социальное и школьное обучение (Zosh, 2018)."
       ],
       "guide": [
         {
           "t": "Переодевания, куклы, кукольный театр, ролевые игры",
           "v": "si",
-          "why": "Придумывать сцены и роли — значит развивать речь, социальные правила и самоконтроль (AAP).",
+          "why": "Игра «понарошку» позволяет пробовать социальные роли и учиться сотрудничать; она поддерживает творчество, умение договариваться и речь (AAP).",
           "src": "B27"
         },
         {
           "t": "Игры на улице: бегать, лазать, исследовать",
           "v": "si",
-          "why": "Способствуют физической активности, социальным навыкам и поведению (Brussoni, 2015).",
+          "why": "Систематический обзор (Brussoni, 2015, 3–12 лет) выявил в целом положительное влияние рискованной игры на улице, прежде всего на физическую активность, а также на социальное здоровье и поведение; доказательства от очень низкого до умеренного качества.",
           "src": "T11"
-        },
-        {
-          "t": "Простые настольные игры, конструкторы, рисование и поделки",
-          "v": "si",
-          "why": "Тренируют внимание, очерёдность, правила и моторику; со взрослым — «направляемая игра».",
-          "src": "T9"
         },
         {
           "t": "Игры с другими детьми",
           "v": "si",
-          "why": "AAP советует планировать время с друзьями: так учатся делиться и договариваться.",
+          "why": "AAP советует планировать время с друзьями.",
           "src": "B27"
         },
         {
           "t": "Видеоигры и приложения",
           "v": "limita",
-          "why": "Только по возрасту, с понятными правилами времени и места и никогда за час до сна (AAP).",
-          "src": "D12"
+          "why": "С 5 лет (AAP): постоянные ограничения по времени и типу медиа, никогда в последний час перед сном.",
+          "src": "D12",
+          "from": 60,
+          "to": 72
         },
         {
           "t": "Батут во дворе",
           "v": "no",
-          "why": "AAP настоятельно не рекомендует; до 6 лет выше риск переломов. Если всё же используется: по одному, без сальто, взрослый внимательно следит.",
+          "why": "AAP настоятельно не рекомендует; до 6 лет риск переломов выше. Если используется: один ребёнок за раз, без кувырков, взрослый активно присматривает (одного присутствия недостаточно).",
           "src": "T5"
         },
         {
@@ -1279,47 +1224,42 @@
       ],
       "research": [
         "For ages 4–6, the AAP (Yogman 2018) suggests time and space to invent scenes and roles, play with friends and play outdoors.",
-        "A systematic review (Brussoni 2015) concludes, although with low-quality evidence, that outdoor play with a little risk supports children's health."
+        "A systematic review (Brussoni 2015, ages 3–12) finds overall positive effects of risky outdoor play, mostly on physical activity but also on social health and behavior; very low- to moderate-quality evidence."
       ],
       "tips": [
-        "Leave some unstructured time: boredom gives rise to new games.",
-        "In \"guided play\" you set up the opportunity and your child leads: it is a great way to learn through play."
+        "In guided play, the adult gives targeted support while keeping the elements of play; play supports social and school learning (Zosh 2018)."
       ],
       "guide": [
         {
           "t": "Dress-up, puppets, puppet theaters, role-play",
           "v": "si",
-          "why": "Inventing scenes and roles develops language, social rules and self-control (AAP).",
+          "why": "Pretend play lets children try out social roles and learn to cooperate; it supports creativity, negotiation and language (AAP).",
           "src": "B27"
         },
         {
           "t": "Outdoor play: running, climbing, exploring",
           "v": "si",
-          "why": "It supports physical activity, social skills and behavior (Brussoni 2015).",
+          "why": "A systematic review (Brussoni 2015, ages 3–12) finds overall positive effects of risky outdoor play, mostly on physical activity but also on social health and behavior; very low- to moderate-quality evidence.",
           "src": "T11"
-        },
-        {
-          "t": "Simple board games, building sets, drawing and crafts",
-          "v": "si",
-          "why": "They train attention, turn-taking, rules and manual skills; with an adult they become \"guided play\".",
-          "src": "T9"
         },
         {
           "t": "Playing with other children",
           "v": "si",
-          "why": "The AAP advises scheduling time with friends: children learn to share and negotiate.",
+          "why": "The AAP advises scheduling time with friends.",
           "src": "B27"
         },
         {
           "t": "Video games and apps",
           "v": "limita",
-          "why": "Only age-appropriate content, with clear rules on time and place and never in the hour before bed (AAP).",
-          "src": "D12"
+          "why": "From age 5 (AAP): consistent limits on time and type of media, never in the hour before bed.",
+          "src": "D12",
+          "from": 60,
+          "to": 72
         },
         {
           "t": "Backyard trampoline",
           "v": "no",
-          "why": "The AAP strongly advises against it; under age 6 the risk of fractures is higher. If used: one child at a time, no somersaults, an adult watching.",
+          "why": "The AAP strongly advises against it; under age 6 the risk of fractures is higher. If used: one child at a time, no somersaults, an adult actively supervising (just being present is not enough).",
           "src": "T5"
         },
         {
@@ -1378,18 +1318,15 @@
       ],
       "research": [
         "L'AAP (Logan e Cuff 2019) indica i 6 anni come età adatta per iniziare la maggior parte degli sport organizzati: prima molti bambini non hanno ancora abilità e attenzione sufficienti, e serve tanto gioco libero.",
-        "Per 2–5 anni l'AAP suggerisce attività di base come correre, nuotare, capriole, lanciare e afferrare, senza competizione.",
-        "Due meta-analisi (Logan 2012; Wick 2017) mostrano che programmi di movimento ben strutturati nella prima infanzia migliorano le abilità motorie di base, più del solo gioco libero; la qualità delle prove è però molto bassa.",
-        "Una revisione (Robinson 2015) associa una buona competenza motoria da piccoli a più attività fisica e a un peso sano negli anni successivi.",
+        "Due meta-analisi mostrano che programmi di movimento strutturati migliorano le abilità motorie di base: in Logan 2012 più del solo gioco libero; in Wick 2017 (2–6 anni) rispetto all'attività abituale del nido, con prove di qualità molto bassa.",
+        "Una revisione (Robinson 2015) indica che la competenza motoria è associata ad attività fisica e peso sano; servono studi su come queste associazioni cambiano nel tempo.",
         "L'AAP (Brenner 2016) sconsiglia di specializzarsi in un solo sport prima dei 15–16 anni: la specializzazione precoce si associa a più infortuni da sovraccarico e abbandoni.",
         "Una revisione sull'abbandono dello sport (Crane e Temple 2015) indica come cause principali la mancanza di divertimento, il sentirsi poco capaci e le pressioni."
       ],
       "tips": [
-        "Prima dei 6 anni: corsi di movimento o psicomotricità, nuoto, danza, giochi con la palla, bici: varietà e divertimento.",
-        "Scegli in base a ciò che gli piace e al suo carattere: c'è chi ama il gruppo e chi preferisce attività individuali.",
-        "Tieni conto anche di orari, distanza e costi: lo sport che dura è quello sostenibile per la famiglia.",
-        "Più sport diversi sono meglio di uno solo: allenano abilità diverse e riducono il rischio di stancarsi.",
-        "Niente pressioni sui risultati: chiedigli se si è divertito, non se ha vinto."
+        "L'interesse per lo sport deve venire dal bambino, non dal genitore (AAP).",
+        "Praticare più sport favorisce il divertimento e riduce infortuni e burnout (AAP).",
+        "La pressione a vincere può aumentare lo stress del bambino (AAP)."
       ]
     },
     "ru": {
@@ -1409,18 +1346,15 @@
       ],
       "research": [
         "AAP (Logan, Cuff, 2019) называет 6 лет подходящим возрастом для начала большинства организованных видов спорта: до этого у многих детей недостаточно навыков и внимания, и нужно много свободной игры.",
-        "Для 2–5 лет AAP предлагает базовые занятия: бег, плавание, кувырки, бросание и ловля — без соревнований.",
-        "Два метаанализа (Logan, 2012; Wick, 2017): хорошо организованные программы движения в раннем возрасте улучшают базовые двигательные навыки лучше, чем только свободная игра; однако качество доказательств очень низкое.",
-        "Обзор (Robinson, 2015) связывает хорошую двигательную компетентность в детстве с большей физической активностью и здоровым весом в дальнейшем.",
-        "AAP (Brenner, 2016) не рекомендует специализироваться в одном виде спорта до 15–16 лет: ранняя специализация связана с травмами от перегрузки и уходом из спорта.",
+        "Два метаанализа показывают, что структурированные программы движения улучшают базовые двигательные навыки: в Logan, 2012 — больше, чем одна лишь свободная игра; в Wick, 2017 (2–6 лет) — по сравнению с обычной активностью в яслях, при доказательствах очень низкого качества.",
+        "Обзор (Robinson, 2015) указывает, что двигательная компетентность связана с физической активностью и здоровым весом; нужны исследования того, как эти связи меняются со временем.",
+        "AAP (Brenner, 2016) не рекомендует специализироваться в одном виде спорта до 15–16 лет: ранняя специализация связана с большим числом травм от перегрузки и уходов из спорта.",
         "Обзор причин ухода из спорта (Crane, Temple, 2015): главные причины — отсутствие удовольствия, ощущение, что не получается, и давление."
       ],
       "tips": [
-        "До 6 лет: занятия по развитию движений, плавание, танцы, игры с мячом, велосипед — разнообразие и удовольствие.",
-        "Выбирайте по интересам и характеру: кто-то любит группу, кто-то — индивидуальные занятия.",
-        "Учитывайте расписание, расстояние и стоимость: долго продолжается тот спорт, который посилен семье.",
-        "Несколько видов спорта лучше одного: развиваются разные навыки и меньше риск устать.",
-        "Без давления на результат: спрашивайте, было ли весело, а не победил ли он."
+        "Интерес к спорту должен исходить от ребёнка, а не от родителя (AAP).",
+        "Занятия несколькими видами спорта способствуют удовольствию и снижают травмы и выгорание (AAP).",
+        "Давление ради победы может усиливать стресс ребёнка (AAP)."
       ]
     },
     "en": {
@@ -1441,18 +1375,15 @@
       ],
       "research": [
         "The AAP (Logan and Cuff 2019) points to age 6 as a suitable age to start most organized sports: before that, many children don't yet have enough skills and attention, and they need lots of free play.",
-        "For ages 2–5 the AAP suggests basic activities such as running, swimming, somersaults, throwing and catching, without competition.",
-        "Two meta-analyses (Logan 2012; Wick 2017) show that well-structured movement programs in early childhood improve basic motor skills, more than free play alone; the quality of the evidence, however, is very low.",
-        "A review (Robinson 2015) links good motor competence in early childhood to more physical activity and a healthy weight in later years.",
+        "Two meta-analyses show that structured movement programs improve basic motor skills: in Logan 2012 more than free play alone; in Wick 2017 (ages 2–6) compared with the usual daycare activity, with very low-quality evidence.",
+        "A review (Robinson 2015) indicates that motor competence is associated with physical activity and a healthy weight; studies are needed on how these associations change over time.",
         "The AAP (Brenner 2016) advises against specializing in a single sport before age 15–16: early specialization is associated with more overuse injuries and dropout.",
         "A review on dropping out of sport (Crane and Temple 2015) identifies the main causes as lack of enjoyment, not feeling competent enough, and pressure."
       ],
       "tips": [
-        "Before age 6: movement classes (psychomotricity, common in Italy), swimming, dance, ball games, biking: variety and fun.",
-        "Choose based on what your child likes and their personality: some love a group, others prefer individual activities.",
-        "Consider schedules, distance and costs too: the sport that lasts is the one that is sustainable for your family.",
-        "Several different sports are better than just one: they train different skills and reduce the risk of getting tired of it.",
-        "No pressure on results: ask your child whether they had fun, not whether they won."
+        "Interest in sports should come from the child, not the parent (AAP).",
+        "Playing multiple sports promotes enjoyment and reduces injuries and burnout (AAP).",
+        "Pressure to win can increase a child's stress (AAP)."
       ]
     }
   },
