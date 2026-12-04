@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposte · Lunibù: checklist nascita, nidi e scuole, mascotte Luna</title>
+<style>
+:root { --bg:#fff7fb; --card:#fff; --ink:#3a2e4a; --muted:#6a5d7a; --line:#efd9e4; --accent:#c2416b; --on:#fff; --soft:#fde7ef;
+  --ok:#2f7d4f; --mid:#9a5b00; --no:#b3261e; --r:20px; color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root { --bg:#1d1a2b; --card:#2b2540; --ink:#f6eefc; --muted:#c9bddc; --line:#3d3456; --accent:#ff9cbd; --on:#2b1530; --soft:#3b2f52;
+  --ok:#7ad3a0; --mid:#f3c46b; --no:#ff9b8f; color-scheme: dark; } }
+:root{--bg:#edf0f7;--card:#ffffff;--ink:#2e2f57;--muted:#5d6090;--line:#e4e8f3;--accent:#6f66c4;--on:#ffffff;--soft:#ece9fb}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 ui-rounded,"SF Pro Rounded","Nunito","Segoe UI",system-ui,sans-serif; }
+:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+header, main, footer { max-width:1100px; margin:0 auto; padding:16px; }
+header h1 { margin:0 0 4px; font-size:clamp(1.3rem,4vw,1.8rem); }
+.muted { color:var(--muted); }
+.ctx { background:var(--card); border:2px solid var(--line); border-radius:var(--r); padding:12px 16px; margin-top:12px; white-space:pre-line; }
+.bar { position:sticky; top:0; z-index:5; background:var(--bg); border-bottom:2px solid var(--line); }
+.bar-in { max-width:1100px; margin:0 auto; padding:8px 16px; display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+.bar progress { flex:1; min-width:120px; height:10px; accent-color:var(--accent); }
+.card { background:var(--card); border:2px solid var(--line); border-radius:var(--r); padding:16px; margin:16px 0; box-shadow:0 6px 18px rgb(120 60 100 / .1); }
+.card h2 { margin:0; font-size:1.2rem; }
+.tags { display:flex; flex-wrap:wrap; gap:6px; margin:6px 0; }
+.tag { font-size:.75rem; font-weight:700; padding:2px 8px; border-radius:999px; background:var(--soft); }
+.tag.alt { background:var(--card); color:var(--ink); border:2px solid var(--accent); }
+.pc { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:8px; margin:8px 0; }
+.pc div { border-radius:14px; padding:8px 12px; background:var(--bg); }
+.pc ul { margin:4px 0 0; padding-left:1.1em; }
+.seg { display:inline-flex; flex-wrap:wrap; gap:6px; margin:8px 0; }
+.seg button, .dev button { min-height:44px; padding:0 14px; border-radius:12px; border:2px solid var(--line); background:var(--card); color:var(--ink); font:inherit; cursor:pointer; }
+.seg button[aria-pressed=true], .dev button[aria-pressed=true] { background:var(--accent); color:var(--on); border-color:var(--accent); }
+.dev { display:inline-flex; gap:6px; margin-left:8px; }
+.views { display:grid; gap:12px; }
+.views.side { grid-template-columns:1fr 1fr; }
+@media (max-width:800px) { .views.side { grid-template-columns:1fr; } }
+.view h3 { margin:0 0 6px; font-size:.95rem; }
+.frame { border:2px solid var(--line); border-radius:16px; overflow:hidden; background:#fff; margin:0 auto; width:100%; }
+.frame.phone { max-width:390px; }
+.frame iframe { display:block; width:100%; height:560px; border:0; background:transparent; }
+.frame img { display:block; width:100%; height:auto; }
+.frame .txt { padding:12px; color:#3a2e4a; white-space:pre-line; }
+fieldset { border:0; padding:0; margin:12px 0 0; }
+legend { font-weight:700; margin-bottom:6px; }
+.choices { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:8px; }
+.choices label { display:flex; gap:10px; align-items:flex-start; min-height:44px; padding:10px 12px; border:2px solid var(--line); border-radius:14px; cursor:pointer; }
+.choices input { width:22px; height:22px; margin:2px 0 0; accent-color:var(--accent); flex:none; }
+.choices label:has(input:checked) { border-color:var(--accent); background:var(--soft); }
+.vlab { margin:10px 0 0; font-weight:700; font-size:.9rem; }
+.ready { font-weight:700; color:var(--ok); }
+.card.ask { border-color:var(--accent); }
+.hint { display:block; margin-top:12px; font-weight:700; font-size:.95rem; }
+textarea { width:100%; min-height:84px; margin-top:6px; padding:10px 12px; border-radius:14px; border:2px solid var(--line); background:var(--bg); color:var(--ink); font:inherit; resize:vertical; }
+.btn { min-height:48px; padding:0 22px; border-radius:999px; border:2px solid var(--accent); background:var(--accent); color:var(--on); font:inherit; font-weight:700; cursor:pointer; }
+.btn.ghost { background:transparent; color:var(--ink); border-color:var(--line); }
+.btns { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+#out { min-height:220px; font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.9rem; }
+.st-si { color:var(--ok); } .st-mod { color:var(--mid); } .st-no { color:var(--no); }
+.toast { position:fixed; left:50%; bottom:20px; transform:translateX(-50%); background:var(--ink); color:var(--bg); padding:10px 16px; border-radius:12px; }
+@media (prefers-reduced-motion: reduce) { * { transition:none !important; animation:none !important; } }
+</style>
+</head>
+<body>
+<header>
+  <p class="muted" id="meta"></p>
+  <h1 id="title"></h1>
+  <div class="ctx" id="ctx" hidden></div>
+</header>
+<div class="bar"><div class="bar-in">
+  <span id="count" aria-live="polite"></span>
+  <progress id="prog" max="1" value="0" aria-label="Proposte decise"></progress>
+  <a href="#finale">Vai al prompt ↓</a>
+</div></div>
+<main id="list"></main>
+<footer>
+  <section class="card" id="finale">
+    <h2>Prompt di risposta</h2>
+    <p class="muted">Per ogni proposta scegli sì o no; tra proposte alternative ne scegli una sola. Con «sì» puoi aggiungere migliorie; con «no» puoi dire cosa riprovare (senza indicazioni si scarta). Appena hai fatto tutte le scelte il prompt compare qui da solo e si aggiorna se cambi qualcosa.</p>
+    <p class="ready" id="ready" hidden>✓ Tutte le scelte fatte: copia il prompt e incollalo a Claude.</p>
+    <label for="general"><strong>Note generali</strong> <span class="muted">(facoltative)</span></label>
+    <textarea id="general" placeholder="Indicazioni che valgono per tutte le proposte…"></textarea>
+    <div class="btns"><button class="btn ghost" id="gen" type="button">Genera ora</button></div>
+    <textarea id="out" readonly hidden aria-label="Prompt generato"></textarea>
+    <div class="btns" id="outBtns" hidden>
+      <button class="btn" id="copy" type="button">Copia</button>
+      <button class="btn ghost" id="share" type="button">Condividi</button>
+      <button class="btn ghost" id="reset" type="button">Ricomincia</button>
+    </div>
+  </section>
+</footer>
+<script id="data" type="application/json">{"id":"lunibu-2026-12-01-nascita-scuole","titolo":"Lunibù: checklist nascita, nidi e scuole, mascotte Luna","app":"Lunibù","colori":{"chiaro":{"--bg":"#edf0f7","--card":"#ffffff","--ink":"#2e2f57","--muted":"#5d6090","--line":"#e4e8f3","--accent":"#6f66c4","--on":"#ffffff","--soft":"#ece9fb"}},"contesto":"Obiettivo: portare in Lunibù la «Checklist nascita» (Empoli, Roma, altro comune) e aggiungere la ricerca di nidi e scuole dell'infanzia, solo se si rispettano le regole d'oro di Lunibù (ogni frase detta da una fonte autorevole, verificata da evidence-verifier). Nei riquadri nomi, orari e importi sono esempi inventati per mostrare l'aspetto. Analisi: 1) Checklist: delle 18 fonti attuali, 10 sono giornali o siti di consulenza; vanno sostituite con le fonti primarie (INPS circolari e messaggi, Ministero della Giustizia, Agenzia delle Entrate, Regione, Comune, ASL). Le voci che nessuna fonte ufficiale dice (lista Amazon, «chiedere ai vicini», «tre domande al punto nascita») si tolgono. 2) Scuole dell'infanzia: anagrafe nazionale statali e paritarie del ministero (open data, IODL 2.0), coordinate ricavate una volta in GitHub Actions e salvate in un file statico: l'app resta offline e senza server. 3) Nidi: nessun elenco nazionale; si parte dagli elenchi ufficiali di Lazio (accreditati) e Toscana/Comune di Empoli, poi altre Regioni. 4) Orari, costi, approcci, servizi, corsi: scheda curata solo da pagine ufficiali (sito della scuola, PTOF su Scuola in Chiaro, carta dei servizi, delibere delle rette), con fonte e data su ogni campo; più le note private del genitore; recensioni solo come link esterno a Google Maps, etichettato «opinioni non verificate». La distanza si calcola sul telefono (posizione o indirizzo scelto), niente servizi esterni. Revisione: Lunibù ha già 5 schede in basso (R12): una sesta non si aggiunge. Cambio d'età e app per 0–12: la ricerca copre nidi (0–3) e infanzia (3–6); primaria in un secondo tempo.","css":".lb-phone{background:#edf0f7;color:#2e2f57;font:15px/1.4 system-ui,sans-serif;padding:14px 14px 70px;min-height:100%;position:relative;box-sizing:border-box}\n.lb-h{font-family:Georgia,serif;font-size:1.4rem;margin:4px 0 10px}\n.lb-card{background:#fff;border-radius:18px;padding:12px 14px;margin:0 0 10px;box-shadow:0 10px 30px -18px rgba(46,47,87,.45)}\n.lb-row{display:flex;justify-content:space-between;gap:8px;align-items:baseline}\n.lb-meta{margin:4px 0 0;color:#5d6090;font-size:.85rem}\n.lb-dist{font-size:.8rem;font-weight:700;color:#5d6090;white-space:nowrap}\n.lb-bar{height:8px;border-radius:9px;background:#e4e8f3;margin:8px 0}.lb-bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#a8d0be,#f7c48f)}\n.lb-check{list-style:none;margin:0;padding:0}.lb-check li{padding:7px 0;border-top:1px solid #e4e8f3;font-size:.88rem}.lb-check li.done{color:#8a8db0;text-decoration:line-through}\n.lb-src{display:inline-block;font-size:.68rem;font-weight:700;padding:1px 7px;border-radius:9px;background:#e0edfa;color:#2c5a8c;text-decoration:none;white-space:nowrap}\n.lb-src.own{background:#fff3dc;color:#82500a}.lb-src.ext{background:#ffe4e8;color:#9b2139}.lb-src.off{background:#dcf5e8;color:#17694a}\n.lb-facts{list-style:none;margin:8px 0 0;padding:0}.lb-facts li{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-top:1px solid #e4e8f3;font-size:.82rem}.lb-facts li span:first-child{color:#5d6090}\n.lb-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.lb-chips span{padding:6px 12px;border-radius:99px;background:#fff;border:2px solid #e4e8f3;font-size:.8rem;font-weight:700}.lb-chips span.on{background:#6f66c4;border-color:#6f66c4;color:#fff}\n.lb-cta{background:linear-gradient(135deg,#ece9fb,#fff)}\n.lb-seg{display:flex;background:#e4e8f3;border-radius:99px;padding:3px;margin:0 0 10px}.lb-seg span{flex:1;text-align:center;padding:7px;border-radius:99px;font-size:.82rem;font-weight:700;color:#5d6090}.lb-seg span.on{background:#fff;color:#2e2f57}\n.lb-nav{position:absolute;left:10px;right:10px;bottom:10px;display:grid;grid-template-columns:repeat(5,1fr);background:rgba(255,255,255,.92);border-radius:22px;padding:8px 4px;font-size:.7rem;text-align:center;color:#6b6e96}.lb-nav span.on{color:#2e2f57;font-weight:800}\n.lb-cmp{display:grid;grid-template-columns:1fr 1fr;gap:8px}.lb-cmp .lb-card{margin:0}\n.lb-stage{background:radial-gradient(120% 70% at 50% 0,#dfe7fb,#edf0f7);height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px;box-sizing:border-box}\n.lb-cap{margin:0;font-weight:700;color:#2e2f57;text-align:center}\n.m-wrap{width:190px;height:200px}.m-svg{width:100%;height:100%;overflow:visible}\n.m-bubble{background:#fff;border-radius:16px;padding:8px 14px;font-size:.88rem;color:#2e2f57;box-shadow:0 6px 18px -10px rgba(46,47,87,.5);max-width:240px;text-align:center}\n.m-float{animation:mFloat 4.2s cubic-bezier(.45,0,.55,1) infinite}\n.m-breath{transform-box:fill-box;transform-origin:50% 90%;animation:mBreath 3.4s cubic-bezier(.45,0,.55,1) infinite}\n.m-shadow{transform-box:fill-box;transform-origin:center;animation:mShadow 4.2s cubic-bezier(.45,0,.55,1) infinite}\n.m-eye{transform-box:fill-box;transform-origin:center;animation:mBlink 5.5s infinite}\n.m-ear{transform-box:fill-box;transform-origin:20% 90%;animation:mSway 3.6s cubic-bezier(.45,0,.55,1) .4s infinite}\n.m-pom,.m-star2{transform-box:fill-box;transform-origin:center;animation:mTwinkle 2.8s ease-in-out infinite}\n@keyframes mFloat{50%{transform:translateY(-7px)}}\n@keyframes mBreath{50%{transform:scale(1.025,.985)}}\n@keyframes mShadow{50%{transform:scale(.86);opacity:.7}}\n@keyframes mBlink{0%,90%,100%{transform:scaleY(1)}92%{transform:scaleY(.08)}94%{transform:scaleY(1)}96%{transform:scaleY(.08)}98%{transform:scaleY(1)}}\n@keyframes mSway{50%{transform:rotate(-5deg)}}\n@keyframes mTwinkle{50%{transform:scale(1.12) rotate(8deg)}}\n@media (prefers-reduced-motion:reduce){.m-float,.m-breath,.m-shadow,.m-eye,.m-ear,.m-pom,.m-star2{animation:none}}","gruppi":{"posto":"Dove mettere checklist e ricerca (Lunibù ha già 5 schede)?"},"proposte":[{"id":"P1","gruppo":"posto","titolo":"Dentro «Bimbi», nella scheda di ogni figlio","descrizione":"Ogni bimbo ha la sua checklist con le scadenze calcolate dalla sua data di nascita e, sotto, «Nidi e scuole» filtrati per la sua età.","regole":["R12","R13"],"lavoro":"medio","pro":["Nessuna scheda in più","Scadenze già legate alla data di nascita salvata","Con due figli ognuno ha la sua lista"],"contro":["Prima della nascita serve un bimbo «in arrivo» con data presunta"],"prima":{"html":"\u003cdiv class=\"lb-phone\">\u003ch3 class=\"lb-h\">Bimbi\u003c/h3>\u003carticle class=\"lb-card\">\u003cb>Sofia\u003c/b>\u003cp class=\"lb-meta\">4 mesi · crescita, medicine, febbre\u003c/p>\u003c/article>\u003cp class=\"lb-meta\" style=\"margin-top:12px\">Oggi la checklist nascita è una pagina separata, fuori da Lunibù, con fonti in parte giornalistiche. La ricerca di nidi e scuole non esiste.\u003c/p>\u003cnav class=\"lb-nav\">\u003cspan class=\"\">Domande\u003c/span>\u003cspan class=\"\">Giochi\u003c/span>\u003cspan class=\"\">Suoni\u003c/span>\u003cspan class=\"\">Diario\u003c/span>\u003cspan class=\"on\">Bimbi\u003c/span>\u003c/nav>\u003c/div>","altezza":420},"dopo":{"html":"\u003cdiv class=\"lb-phone\">\u003ch3 class=\"lb-h\">Sofia · 4 mesi\u003c/h3>\u003cdiv class=\"lb-seg\">\u003cspan>Diario\u003c/span>\u003cspan class=\"on\">Pratiche\u003c/span>\u003cspan>Nidi e scuole\u003c/span>\u003c/div>\u003carticle class=\"lb-card\">\u003cdiv class=\"lb-row\">\u003cb>Pratiche dopo la nascita\u003c/b>\u003cspan class=\"lb-dist\">12 di 31\u003c/span>\u003c/div>\u003cdiv class=\"lb-bar\">\u003ci style=\"width:39%\">\u003c/i>\u003c/div>\n\u003cul class=\"lb-check\">\u003cli class=\"done\">Dichiarazione di nascita \u003cspan class=\"lb-src \">Min. Giustizia\u003c/span>\u003c/li>\u003cli>Assegno unico · entro il 14 apr 2027 \u003cspan class=\"lb-src \">INPS\u003c/span>\u003c/li>\u003cli>Bonus nido, quando il posto è assegnato \u003cspan class=\"lb-src \">INPS circ. 29/2026\u003c/span>\u003c/li>\u003c/ul>\u003c/article>\u003carticle class=\"lb-card lb-cta\">\u003cb>Nidi e scuole vicino a te\u003c/b>\u003cp class=\"lb-meta\">Elenchi ufficiali: ministero e Regione\u003c/p>\u003c/article>\u003cnav class=\"lb-nav\">\u003cspan class=\"\">Domande\u003c/span>\u003cspan class=\"\">Giochi\u003c/span>\u003cspan class=\"\">Suoni\u003c/span>\u003cspan class=\"\">Diario\u003c/span>\u003cspan class=\"on\">Bimbi\u003c/span>\u003c/nav>\u003c/div>","altezza":520}},{"id":"P2","gruppo":"posto","titolo":"«Giochi» e «Suoni» uniti in «Gioca», nuova scheda «Pratiche»","descrizione":"Si libera una scheda in basso per checklist e ricerca nidi e scuole, sempre a un tocco.","regole":["R12"],"lavoro":"grande","pro":["Le pratiche si trovano subito","Spazio per crescere (primaria, bonus)"],"contro":["Cambia un'abitudine di chi già usa Lunibù","Più lavoro e nuovo giro del wizard"],"prima":{"html":"\u003cdiv class=\"lb-phone\">\u003ch3 class=\"lb-h\">Bimbi\u003c/h3>\u003carticle class=\"lb-card\">\u003cb>Sofia\u003c/b>\u003cp class=\"lb-meta\">4 mesi · crescita, medicine, febbre\u003c/p>\u003c/article>\u003cp class=\"lb-meta\" style=\"margin-top:12px\">Oggi la checklist nascita è una pagina separata, fuori da Lunibù, con fonti in parte giornalistiche. La ricerca di nidi e scuole non esiste.\u003c/p>\u003cnav class=\"lb-nav\">\u003cspan class=\"\">Domande\u003c/span>\u003cspan class=\"\">Giochi\u003c/span>\u003cspan class=\"\">Suoni\u003c/span>\u003cspan class=\"\">Diario\u003c/span>\u003cspan class=\"on\">Bimbi\u003c/span>\u003c/nav>\u003c/div>","altezza":420},"dopo":{"html":"\u003cdiv class=\"lb-phone\">\u003ch3 class=\"lb-h\">Pratiche\u003c/h3>\u003carticle class=\"lb-card\">\u003cdiv class=\"lb-row\">\u003cb>Pratiche dopo la nascita\u003c/b>\u003cspan class=\"lb-dist\">12 di 31\u003c/span>\u003c/div>\u003cdiv class=\"lb-bar\">\u003ci style=\"width:39%\">\u003c/i>\u003c/div>\n\u003cul class=\"lb-check\">\u003cli class=\"done\">Dichiarazione di nascita \u003cspan class=\"lb-src \">Min. Giustizia\u003c/span>\u003c/li>\u003cli>Assegno unico · entro il 14 apr 2027 \u003cspan class=\"lb-src \">INPS\u003c/span>\u003c/li>\u003cli>Bonus nido, quando il posto è assegnato \u003cspan class=\"lb-src \">INPS circ. 29/2026\u003c/span>\u003c/li>\u003c/ul>\u003c/article>\u003carticle class=\"lb-card lb-cta\">\u003cb>Nidi e scuole vicino a te\u003c/b>\u003cp class=\"lb-meta\">Elenchi ufficiali: ministero e Regione\u003c/p>\u003c/article>\u003cnav class=\"lb-nav\">\u003cspan class=\"\">Domande\u003c/span>\u003cspan class=\"\">Gioca\u003c/span>\u003cspan class=\"on\">Pratiche\u003c/span>\u003cspan class=\"\">Diario\u003c/span>\u003cspan class=\"\">Bimbi\u003c/span>\u003c/nav>\u003c/div>","altezza":520}},{"id":"P3","gruppo":"posto","titolo":"Due riquadri in cima a «Domande»","descrizione":"In apertura, sopra la ricerca, «Pratiche dopo la nascita» e «Nidi e scuole vicino a te».","regole":["R12"],"lavoro":"piccolo","pro":["Si vede al primo avvio","Pochissimo lavoro"],"contro":["«Domande» diventa più affollata","Le pratiche non sono domande sulla ricerca scientifica"],"prima":{"html":"\u003cdiv class=\"lb-phone\">\u003ch3 class=\"lb-h\">Bimbi\u003c/h3>\u003carticle class=\"lb-card\">\u003cb>Sofia\u003c/b>\u003cp class=\"lb-meta\">4 mesi · crescita, medicine, febbre\u003c/p>\u003c/article>\u003cp class=\"lb-meta\" style=\"margin-top:12px\">Oggi la checklist nascita è una pagina separata, fuori da Lunibù, con fonti in parte giornalistiche. La ricerca di nidi e scuole non esiste.\u003c/p>\u003cnav class=\"lb-nav\">\u003cspan class=\"\">Domande\u003c/span>\u003cspan class=\"\">Giochi\u003c/span>\u003cspan class=\"\">Suoni\u003c/span>\u003cspan class=\"\">Diario\u003c/span>\u003cspan class=\"on\">Bimbi\u003c/span>\u003c/nav>\u003c/div>","altezza":420},"dopo":{"html":"\u003cdiv class=\"lb-phone\">\u003ch3 class=\"lb-h\">Cosa vuoi sapere?\u003c/h3>\u003cdiv class=\"lb-card lb-meta\">Cerca: sonno, pappa, febbre…\u003c/div>\u003carticle class=\"lb-card lb-cta\">\u003cb>Nidi e scuole vicino a te\u003c/b>\u003cp class=\"lb-meta\">Elenchi ufficiali: ministero e Regione\u003c/p>\u003c/article>\u003carticle class=\"lb-card\">\u003cdiv class=\"lb-row\">\u003cb>Pratiche dopo la nascita\u003c/b>\u003cspan class=\"lb-dist\">12 di 31\u003c/span>\u003c/div>\u003cdiv class=\"lb-bar\">\u003ci style=\"width:39%\">\u003c/i>\u003c/div>\n\u003cul class=\"lb-check\">\u003cli class=\"done\">Dichiarazione di nascita \u003cspan class=\"lb-src \">Min. Giustizia\u003c/span>\u003c/li>\u003cli>Assegno unico · entro il 14 apr 2027 \u003cspan class=\"lb-src \">INPS\u003c/span>\u003c/li>\u003cli>Bonus nido, quando il posto è assegnato \u003cspan class=\"lb-src \">INPS circ. 29/2026\u003c/span>\u003c/li>\u003c/ul>\u003c/article>\u003cnav class=\"lb-nav\">\u003cspan class=\"on\">Domande\u003c/span>\u003cspan class=\"\">Giochi\u003c/span>\u003cspan class=\"\">Suoni\u003c/span>\u003cspan class=\"\">Diario\u003c/span>\u003cspan class=\"\">Bimbi\u003c/span>\u003c/nav>\u003c/div>","altezza":520}},{"id":"P4","titolo":"Scheda di nido o scuola: ogni dato con la sua fonte","descrizione":"Distanza calcolata sul telefono; ogni campo ha un'etichetta: verde = elenco ufficiale, blu = pagina ufficiale della scuola con data, giallo = tua nota, rosa = link esterno non verificato.","regole":["R09","R12"],"lavoro":"grande","pro":["Rispetta le regole d'oro: niente dato senza fonte","Le note restano solo sul telefono (e nella sync già esistente)"],"contro":["Le schede curate coprono all'inizio solo Empoli e Roma","Dove manca un dato si legge «non pubblicato», non una stima"],"prima":{"html":"\u003cdiv class=\"lb-phone\">\u003ch3 class=\"lb-h\">Bimbi\u003c/h3>\u003carticle class=\"lb-card\">\u003cb>Sofia\u003c/b>\u003cp class=\"lb-meta\">4 mesi · crescita, medicine, febbre\u003c/p>\u003c/article>\u003cp class=\"lb-meta\" style=\"margin-top:12px\">Oggi la checklist nascita è una pagina separata, fuori da Lunibù, con fonti in parte giornalistiche. La ricerca di nidi e scuole non esiste.\u003c/p>\u003cnav class=\"lb-nav\">\u003cspan class=\"\">Domande\u003c/span>\u003cspan class=\"\">Giochi\u003c/span>\u003cspan class=\"\">Suoni\u003c/span>\u003cspan class=\"\">Diario\u003c/span>\u003cspan class=\"on\">Bimbi\u003c/span>\u003c/nav>\u003c/div>","altezza":420},"varianti":[{"id":"A","titolo":"Elenco per distanza con filtri","dopo":{"html":"\u003cdiv class=\"lb-phone\">\u003ch3 class=\"lb-h\">Nidi e scuole · Empoli\u003c/h3>\u003cdiv class=\"lb-chips\">\u003cspan class=\"on\">Nido 0–3\u003c/span>\u003cspan>Infanzia 3–6\u003c/span>\u003cspan>Entro 2 km\u003c/span>\u003cspan>Tempo pieno\u003c/span>\u003c/div>\u003carticle class=\"lb-card\">\n \u003cdiv class=\"lb-row\">\u003cb>Nido «Il Melograno»\u003c/b>\u003cspan class=\"lb-dist\">0,8 km\u003c/span>\u003c/div>\n \u003cp class=\"lb-meta\">Nido comunale · gestione diretta\u003c/p>\n \u003cul class=\"lb-facts\">\u003cli>\u003cspan>Presente in elenco\u003c/span>\u003cspan>\u003cspan class=\"lb-src off\">Regione Toscana\u003c/span> \u003c/span>\u003c/li>\u003cli>\u003cspan>Orario\u003c/span>\u003cspan>7:30–16:30 \u003cspan class=\"lb-src \">Comune, 09/2026\u003c/span> \u003c/span>\u003c/li>\u003cli>\u003cspan>Retta\u003c/span>\u003cspan>in base all'ISEE \u003cspan class=\"lb-src \">Delibera 2026\u003c/span> \u003c/span>\u003c/li>\u003cli>\u003cspan>Mia nota\u003c/span>\u003cspan>★★★★ open day ok \u003cspan class=\"lb-src own\">tua\u003c/span> \u003c/span>\u003c/li>\u003c/ul>\u003cp class=\"lb-meta\">Recensioni: \u003cspan class=\"lb-src ext\">apri Google Maps ↗ non verificate\u003c/span>\u003c/p>\u003c/article>\u003carticle class=\"lb-card\">\n \u003cdiv class=\"lb-row\">\u003cb>Scuola dell'infanzia «Rodari»\u003c/b>\u003cspan class=\"lb-dist\">1,4 km\u003c/span>\u003c/div>\n \u003cp class=\"lb-meta\">Statale · IC Empoli Est\u003c/p>\n \u003cul class=\"lb-facts\">\u003cli>\u003cspan>Presente in elenco\u003c/span>\u003cspan>\u003cspan class=\"lb-src off\">Ministero\u003c/span> \u003c/span>\u003c/li>\u003cli>\u003cspan>Tempo scuola\u003c/span>\u003cspan>40 ore \u003cspan class=\"lb-src \">PTOF 2025-28\u003c/span> \u003c/span>\u003c/li>\u003cli>\u003cspan>Mensa\u003c/span>\u003cspan>sì \u003cspan class=\"lb-src \">PTOF 2025-28\u003c/span> \u003c/span>\u003c/li>\u003c/ul>\u003c/article>\u003cnav class=\"lb-nav\">\u003cspan class=\"\">Domande\u003c/span>\u003cspan class=\"\">Giochi\u003c/span>\u003cspan class=\"\">Suoni\u003c/span>\u003cspan class=\"\">Diario\u003c/span>\u003cspan class=\"on\">Bimbi\u003c/span>\u003c/nav>\u003c/div>","altezza":700}},{"id":"B","titolo":"Confronto affiancato delle preferite","dopo":{"html":"\u003cdiv class=\"lb-phone\">\u003ch3 class=\"lb-h\">Confronta (2 salvate)\u003c/h3>\u003cdiv class=\"lb-cmp\">\u003carticle class=\"lb-card\">\n \u003cdiv class=\"lb-row\">\u003cb>Il Melograno\u003c/b>\u003cspan class=\"lb-dist\">0,8 km\u003c/span>\u003c/div>\n \u003cp class=\"lb-meta\">Nido comunale\u003c/p>\n \u003cul class=\"lb-facts\">\u003cli>\u003cspan>Orario\u003c/span>\u003cspan>7:30–16:30 \u003c/span>\u003c/li>\u003cli>\u003cspan>Retta\u003c/span>\u003cspan>ISEE \u003c/span>\u003c/li>\u003cli>\u003cspan>Inglese\u003c/span>\u003cspan>non pubblicato \u003c/span>\u003c/li>\u003cli>\u003cspan>Mia nota\u003c/span>\u003cspan>★★★★ \u003c/span>\u003c/li>\u003c/ul>\u003c/article>\u003carticle class=\"lb-card\">\n \u003cdiv class=\"lb-row\">\u003cb>Coccinella\u003c/b>\u003cspan class=\"lb-dist\">2,1 km\u003c/span>\u003c/div>\n \u003cp class=\"lb-meta\">Nido privato accreditato\u003c/p>\n \u003cul class=\"lb-facts\">\u003cli>\u003cspan>Orario\u003c/span>\u003cspan>7:45–18:00 \u003c/span>\u003c/li>\u003cli>\u003cspan>Retta\u003c/span>\u003cspan>480 €/mese \u003c/span>\u003c/li>\u003cli>\u003cspan>Inglese\u003c/span>\u003cspan>sì \u003c/span>\u003c/li>\u003cli>\u003cspan>Mia nota\u003c/span>\u003cspan>★★★ \u003c/span>\u003c/li>\u003c/ul>\u003c/article>\u003c/div>\u003cp class=\"lb-meta\">Ogni valore ha la sua fonte: toccalo per vederla. \u003cspan class=\"lb-src off\">Regione\u003c/span> \u003cspan class=\"lb-src \">sito struttura\u003c/span> \u003cspan class=\"lb-src own\">tua\u003c/span>\u003c/p>\u003cnav class=\"lb-nav\">\u003cspan class=\"\">Domande\u003c/span>\u003cspan class=\"\">Giochi\u003c/span>\u003cspan class=\"\">Suoni\u003c/span>\u003cspan class=\"\">Diario\u003c/span>\u003cspan class=\"on\">Bimbi\u003c/span>\u003c/nav>\u003c/div>","altezza":600}}]},{"id":"P5","titolo":"La Luna di Lunibù diventa una mascotte","descrizione":"Kawaii anni '90/2000, animata: respira, galleggia, sbatte le ciglia, la stellina oscilla; al tocco salta e dice una frase gentile.","regole":["R01","R02","R04"],"lavoro":"medio","pro":["Riprende la luna già presente tra i personaggi","Diventa anche l'icona dell'app"],"contro":["Le frasi vanno tradotte in IT/RU/EN","Nessuna frase può dare consigli (regola 0)"],"prima":{"html":"\u003cdiv class=\"lb-stage\">\u003csvg viewBox=\"-40 -40 80 80\" width=\"120\" height=\"120\">\u003cpath d=\"M8 -28a28 28 0 1 0 20 46A23 23 0 0 1 8 -28z\" fill=\"#f7d79a\" stroke=\"#e0b45e\" stroke-width=\"2\"/>\u003ccircle cx=\"-10\" cy=\"0\" r=\"2.5\" fill=\"#2e2f57\"/>\u003ccircle cx=\"2\" cy=\"0\" r=\"2.5\" fill=\"#2e2f57\"/>\u003c/svg>\u003cp class=\"lb-cap\">Oggi: personaggio piatto di carta, senza animazioni\u003c/p>\u003c/div>","altezza":400},"varianti":[{"id":"A","titolo":"Falce con cuffietta e pompon a stella","dopo":{"html":"\u003cdiv class=\"lb-stage\">\u003cdiv class=\"m-wrap\">\u003csvg viewBox=\"0 0 160 170\" class=\"m-svg\" role=\"img\" aria-label=\"Lunibù falce con cuffietta\">\u003cdefs>\n \u003cradialGradient id=\"vAbody\" cx=\"38%\" cy=\"30%\" r=\"75%\">\u003cstop offset=\"0\" stop-color=\"#fff6d8\"/>\u003cstop offset=\".55\" stop-color=\"#f9dc93\"/>\u003cstop offset=\"1\" stop-color=\"#e4b45a\"/>\u003c/radialGradient>\n \u003cradialGradient id=\"vArim\" cx=\"70%\" cy=\"75%\" r=\"60%\">\u003cstop offset=\".6\" stop-color=\"#e4b45a\" stop-opacity=\"0\"/>\u003cstop offset=\"1\" stop-color=\"#c88f3a\" stop-opacity=\".55\"/>\u003c/radialGradient>\n \u003cradialGradient id=\"vAblush\">\u003cstop offset=\"0\" stop-color=\"#f59ab0\"/>\u003cstop offset=\"1\" stop-color=\"#f59ab0\" stop-opacity=\"0\"/>\u003c/radialGradient>\n \u003cradialGradient id=\"vAshadow\">\u003cstop offset=\"0\" stop-color=\"#2e2f57\" stop-opacity=\".28\"/>\u003cstop offset=\"1\" stop-color=\"#2e2f57\" stop-opacity=\"0\"/>\u003c/radialGradient>\n \u003clinearGradient id=\"vAcap\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\u003cstop offset=\"0\" stop-color=\"#c9c2f5\"/>\u003cstop offset=\"1\" stop-color=\"#8f86d6\"/>\u003c/linearGradient>\n \u003cradialGradient id=\"vAstar\" cx=\"40%\" cy=\"35%\">\u003cstop offset=\"0\" stop-color=\"#fffbe8\"/>\u003cstop offset=\"1\" stop-color=\"#f5c95c\"/>\u003c/radialGradient>\n\u003c/defs>\n \u003cellipse class=\"m-shadow\" cx=\"80\" cy=\"158\" rx=\"38\" ry=\"7\" fill=\"url(#vAshadow)\"/>\n \u003cg class=\"m-float\">\u003cg class=\"m-breath\">\n  \u003cpath d=\"M96 22a62 62 0 1 0 34 104A50 50 0 0 1 96 22z\" fill=\"url(#vAbody)\" stroke=\"#d9a548\" stroke-width=\"2\"/>\n  \u003cpath d=\"M96 22a62 62 0 1 0 34 104A50 50 0 0 1 96 22z\" fill=\"url(#vArim)\"/>\n  \u003cellipse cx=\"46\" cy=\"58\" rx=\"9\" ry=\"14\" fill=\"#fff\" opacity=\".55\" transform=\"rotate(30 46 58)\"/>\n  \u003ccircle cx=\"44\" cy=\"108\" r=\"5\" fill=\"#e8c072\" opacity=\".5\"/>\u003ccircle cx=\"58\" cy=\"124\" r=\"3\" fill=\"#e8c072\" opacity=\".5\"/>\n  \u003cg class=\"m-ear\">\u003cpath d=\"M44 40c6-22 34-30 52-18 6 4 2 10-4 10-14-2-30 4-36 14z\" fill=\"url(#vAcap)\" stroke=\"#7d74c7\" stroke-width=\"1.5\"/>\n  \u003cpath d=\"M92 26c10 4 18 14 20 26\" stroke=\"#7d74c7\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/>\n  \u003cpath class=\"m-pom\" transform=\"translate(113 56) scale(0.9)\" d=\"M0-10 2.9-3.1 10.3-3.1 4.3 1.6 6.6 9 0 4.6-6.6 9-4.3 1.6-10.3-3.1-2.9-3.1Z\" fill=\"url(#vAstar)\" stroke=\"#e0ad45\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/>\u003c/g>\n  \u003cellipse cx=\"50\" cy=\"96\" rx=\"7\" ry=\"4.2\" fill=\"url(#vAblush)\" opacity=\".85\"/>\u003cellipse cx=\"86\" cy=\"96\" rx=\"7\" ry=\"4.2\" fill=\"url(#vAblush)\" opacity=\".85\"/>\n  \n\u003cg class=\"m-eyes\">\n \u003cg class=\"m-eye\">\u003cellipse cx=\"56\" cy=\"84\" rx=\"5.2\" ry=\"6.5\" fill=\"#2e2f57\"/>\u003ccircle cx=\"57.8\" cy=\"81.6\" r=\"2.184\" fill=\"#fff\"/>\u003ccircle cx=\"54.4\" cy=\"86.2\" r=\"1.04\" fill=\"#fff\"/>\u003c/g>\n \u003cg class=\"m-eye\">\u003cellipse cx=\"80\" cy=\"84\" rx=\"5.2\" ry=\"6.5\" fill=\"#2e2f57\"/>\u003ccircle cx=\"81.8\" cy=\"81.6\" r=\"2.184\" fill=\"#fff\"/>\u003ccircle cx=\"78.4\" cy=\"86.2\" r=\"1.04\" fill=\"#fff\"/>\u003c/g>\n\u003c/g>\n  \u003cpath d=\"M62 98q6 6 12 0\" stroke=\"#2e2f57\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/>\n \u003c/g>\u003c/g>\u003c/svg>\u003c/div>\u003cdiv class=\"m-bubble\">Un passo alla volta: ce la fate!\u003c/div>\u003cp class=\"lb-cap\">Lunibù falce, cuffietta lilla\u003c/p>\u003c/div>","altezza":400}},{"id":"B","titolo":"Luna piena tonda tipo mochi","dopo":{"html":"\u003cdiv class=\"lb-stage\">\u003cdiv class=\"m-wrap\">\u003csvg viewBox=\"0 0 160 170\" class=\"m-svg\" role=\"img\" aria-label=\"Lunibù luna piena mochi\">\u003cdefs>\n \u003cradialGradient id=\"vBbody\" cx=\"38%\" cy=\"30%\" r=\"75%\">\u003cstop offset=\"0\" stop-color=\"#fff6d8\"/>\u003cstop offset=\".55\" stop-color=\"#f9dc93\"/>\u003cstop offset=\"1\" stop-color=\"#e4b45a\"/>\u003c/radialGradient>\n \u003cradialGradient id=\"vBrim\" cx=\"70%\" cy=\"75%\" r=\"60%\">\u003cstop offset=\".6\" stop-color=\"#e4b45a\" stop-opacity=\"0\"/>\u003cstop offset=\"1\" stop-color=\"#c88f3a\" stop-opacity=\".55\"/>\u003c/radialGradient>\n \u003cradialGradient id=\"vBblush\">\u003cstop offset=\"0\" stop-color=\"#f59ab0\"/>\u003cstop offset=\"1\" stop-color=\"#f59ab0\" stop-opacity=\"0\"/>\u003c/radialGradient>\n \u003cradialGradient id=\"vBshadow\">\u003cstop offset=\"0\" stop-color=\"#2e2f57\" stop-opacity=\".28\"/>\u003cstop offset=\"1\" stop-color=\"#2e2f57\" stop-opacity=\"0\"/>\u003c/radialGradient>\n \u003clinearGradient id=\"vBcap\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\u003cstop offset=\"0\" stop-color=\"#c9c2f5\"/>\u003cstop offset=\"1\" stop-color=\"#8f86d6\"/>\u003c/linearGradient>\n \u003cradialGradient id=\"vBstar\" cx=\"40%\" cy=\"35%\">\u003cstop offset=\"0\" stop-color=\"#fffbe8\"/>\u003cstop offset=\"1\" stop-color=\"#f5c95c\"/>\u003c/radialGradient>\n\u003c/defs>\n \u003cellipse class=\"m-shadow\" cx=\"80\" cy=\"158\" rx=\"44\" ry=\"8\" fill=\"url(#vBshadow)\"/>\n \u003cg class=\"m-float\">\u003cg class=\"m-breath\">\n  \u003cellipse cx=\"80\" cy=\"88\" rx=\"58\" ry=\"54\" fill=\"url(#vBbody)\" stroke=\"#d9a548\" stroke-width=\"2\"/>\n  \u003cellipse cx=\"80\" cy=\"88\" rx=\"58\" ry=\"54\" fill=\"url(#vBrim)\"/>\n  \u003cellipse cx=\"54\" cy=\"56\" rx=\"14\" ry=\"8\" fill=\"#fff\" opacity=\".6\" transform=\"rotate(-25 54 56)\"/>\n  \u003ccircle cx=\"112\" cy=\"66\" r=\"7\" fill=\"#e8c072\" opacity=\".45\"/>\u003ccircle cx=\"118\" cy=\"112\" r=\"4.5\" fill=\"#e8c072\" opacity=\".45\"/>\u003ccircle cx=\"40\" cy=\"116\" r=\"5\" fill=\"#e8c072\" opacity=\".4\"/>\n  \u003cg class=\"m-ear\">\u003cpath class=\"m-pom\" transform=\"translate(112 40) scale(1.25)\" d=\"M0-10 2.9-3.1 10.3-3.1 4.3 1.6 6.6 9 0 4.6-6.6 9-4.3 1.6-10.3-3.1-2.9-3.1Z\" fill=\"url(#vBstar)\" stroke=\"#e0ad45\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/>\u003ccircle cx=\"112\" cy=\"40\" r=\"2\" fill=\"#f59ab0\"/>\u003c/g>\n  \u003cellipse cx=\"52\" cy=\"102\" rx=\"7\" ry=\"4.2\" fill=\"url(#vBblush)\" opacity=\".85\"/>\u003cellipse cx=\"108\" cy=\"102\" rx=\"7\" ry=\"4.2\" fill=\"url(#vBblush)\" opacity=\".85\"/>\n  \n\u003cg class=\"m-eyes\">\n \u003cg class=\"m-eye\">\u003cellipse cx=\"62\" cy=\"88\" rx=\"6\" ry=\"7.5\" fill=\"#2e2f57\"/>\u003ccircle cx=\"63.8\" cy=\"85.6\" r=\"2.52\" fill=\"#fff\"/>\u003ccircle cx=\"60.4\" cy=\"90.2\" r=\"1.2000000000000002\" fill=\"#fff\"/>\u003c/g>\n \u003cg class=\"m-eye\">\u003cellipse cx=\"98\" cy=\"88\" rx=\"6\" ry=\"7.5\" fill=\"#2e2f57\"/>\u003ccircle cx=\"99.8\" cy=\"85.6\" r=\"2.52\" fill=\"#fff\"/>\u003ccircle cx=\"96.4\" cy=\"90.2\" r=\"1.2000000000000002\" fill=\"#fff\"/>\u003c/g>\n\u003c/g>\n  \u003cpath d=\"M73 104q7 7 14 0\" stroke=\"#2e2f57\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/>\n  \u003cpath d=\"M78 106q2 6 4 0\" fill=\"#f17f9b\"/>\n \u003c/g>\u003c/g>\u003c/svg>\u003c/div>\u003cdiv class=\"m-bubble\">Che bello vedervi qui!\u003c/div>\u003cp class=\"lb-cap\">Lunibù luna piena, stellina tra i capelli\u003c/p>\u003c/div>","altezza":400}},{"id":"C","titolo":"Falce a culla con amica stellina","dopo":{"html":"\u003cdiv class=\"lb-stage\">\u003cdiv class=\"m-wrap\">\u003csvg viewBox=\"0 0 160 170\" class=\"m-svg\" role=\"img\" aria-label=\"Lunibù falce culla con stellina\">\u003cdefs>\n \u003cradialGradient id=\"vCbody\" cx=\"38%\" cy=\"30%\" r=\"75%\">\u003cstop offset=\"0\" stop-color=\"#fff6d8\"/>\u003cstop offset=\".55\" stop-color=\"#f9dc93\"/>\u003cstop offset=\"1\" stop-color=\"#e4b45a\"/>\u003c/radialGradient>\n \u003cradialGradient id=\"vCrim\" cx=\"70%\" cy=\"75%\" r=\"60%\">\u003cstop offset=\".6\" stop-color=\"#e4b45a\" stop-opacity=\"0\"/>\u003cstop offset=\"1\" stop-color=\"#c88f3a\" stop-opacity=\".55\"/>\u003c/radialGradient>\n \u003cradialGradient id=\"vCblush\">\u003cstop offset=\"0\" stop-color=\"#f59ab0\"/>\u003cstop offset=\"1\" stop-color=\"#f59ab0\" stop-opacity=\"0\"/>\u003c/radialGradient>\n \u003cradialGradient id=\"vCshadow\">\u003cstop offset=\"0\" stop-color=\"#2e2f57\" stop-opacity=\".28\"/>\u003cstop offset=\"1\" stop-color=\"#2e2f57\" stop-opacity=\"0\"/>\u003c/radialGradient>\n \u003clinearGradient id=\"vCcap\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\u003cstop offset=\"0\" stop-color=\"#c9c2f5\"/>\u003cstop offset=\"1\" stop-color=\"#8f86d6\"/>\u003c/linearGradient>\n \u003cradialGradient id=\"vCstar\" cx=\"40%\" cy=\"35%\">\u003cstop offset=\"0\" stop-color=\"#fffbe8\"/>\u003cstop offset=\"1\" stop-color=\"#f5c95c\"/>\u003c/radialGradient>\n\u003c/defs>\n \u003cellipse class=\"m-shadow\" cx=\"80\" cy=\"158\" rx=\"46\" ry=\"7\" fill=\"url(#vCshadow)\"/>\n \u003cg class=\"m-float\">\u003cg class=\"m-breath\">\n  \u003cpath d=\"M18 70A62 62 0 0 0 142 70A62 26 0 0 1 18 70Z\" fill=\"url(#vCbody)\" stroke=\"#d9a548\" stroke-width=\"2\"/>\n  \u003cpath d=\"M18 70A62 62 0 0 0 142 70A62 26 0 0 1 18 70Z\" fill=\"url(#vCrim)\"/>\n  \u003cellipse cx=\"34\" cy=\"88\" rx=\"5\" ry=\"10\" fill=\"#fff\" opacity=\".5\" transform=\"rotate(-40 40 96)\"/>\n  \u003cellipse cx=\"54\" cy=\"113\" rx=\"7\" ry=\"4.2\" fill=\"url(#vCblush)\" opacity=\".85\"/>\u003cellipse cx=\"106\" cy=\"113\" rx=\"7\" ry=\"4.2\" fill=\"url(#vCblush)\" opacity=\".85\"/>\n  \n\u003cg class=\"m-eyes\">\n \u003cg class=\"m-eye\">\u003cellipse cx=\"66\" cy=\"105\" rx=\"4.8\" ry=\"6\" fill=\"#2e2f57\"/>\u003ccircle cx=\"67.8\" cy=\"102.6\" r=\"2.016\" fill=\"#fff\"/>\u003ccircle cx=\"64.4\" cy=\"107.2\" r=\"0.96\" fill=\"#fff\"/>\u003c/g>\n \u003cg class=\"m-eye\">\u003cellipse cx=\"94\" cy=\"105\" rx=\"4.8\" ry=\"6\" fill=\"#2e2f57\"/>\u003ccircle cx=\"95.8\" cy=\"102.6\" r=\"2.016\" fill=\"#fff\"/>\u003ccircle cx=\"92.4\" cy=\"107.2\" r=\"0.96\" fill=\"#fff\"/>\u003c/g>\n\u003c/g>\n  \u003cpath d=\"M74 116q6 5 12 0\" stroke=\"#2e2f57\" stroke-width=\"2.3\" fill=\"none\" stroke-linecap=\"round\"/>\n  \u003cg class=\"m-ear\">\u003cg transform=\"translate(80 80)\">\n   \u003cg class=\"m-star2\">\u003cpath transform=\"scale(2)\" d=\"M0-10 2.9-3.1 10.3-3.1 4.3 1.6 6.6 9 0 4.6-6.6 9-4.3 1.6-10.3-3.1-2.9-3.1Z\" fill=\"url(#vCstar)\" stroke=\"#e0ad45\" stroke-width=\".7\" stroke-linejoin=\"round\"/>\n   \u003ccircle cx=\"-4\" cy=\"0\" r=\"1.8\" fill=\"#2e2f57\"/>\u003ccircle cx=\"4\" cy=\"0\" r=\"1.8\" fill=\"#2e2f57\"/>\u003ccircle cx=\"-3.4\" cy=\"-.7\" r=\".6\" fill=\"#fff\"/>\u003ccircle cx=\"4.6\" cy=\"-.7\" r=\".6\" fill=\"#fff\"/>\u003c/g>\u003c/g>\u003c/g>\n \u003c/g>\u003c/g>\u003c/svg>\u003c/div>\u003cdiv class=\"m-bubble\">Avete fatto tanta strada oggi.\u003c/div>\u003cp class=\"lb-cap\">Lunibù culla, con la stellina che dorme dentro\u003c/p>\u003c/div>","altezza":400}}]}],"appCss":".lb-phone{background:#edf0f7;color:#2e2f57;font:15px/1.4 system-ui,sans-serif;padding:14px 14px 70px;min-height:100%;position:relative;box-sizing:border-box}\n.lb-h{font-family:Georgia,serif;font-size:1.4rem;margin:4px 0 10px}\n.lb-card{background:#fff;border-radius:18px;padding:12px 14px;margin:0 0 10px;box-shadow:0 10px 30px -18px rgba(46,47,87,.45)}\n.lb-row{display:flex;justify-content:space-between;gap:8px;align-items:baseline}\n.lb-meta{margin:4px 0 0;color:#5d6090;font-size:.85rem}\n.lb-dist{font-size:.8rem;font-weight:700;color:#5d6090;white-space:nowrap}\n.lb-bar{height:8px;border-radius:9px;background:#e4e8f3;margin:8px 0}.lb-bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#a8d0be,#f7c48f)}\n.lb-check{list-style:none;margin:0;padding:0}.lb-check li{padding:7px 0;border-top:1px solid #e4e8f3;font-size:.88rem}.lb-check li.done{color:#8a8db0;text-decoration:line-through}\n.lb-src{display:inline-block;font-size:.68rem;font-weight:700;padding:1px 7px;border-radius:9px;background:#e0edfa;color:#2c5a8c;text-decoration:none;white-space:nowrap}\n.lb-src.own{background:#fff3dc;color:#82500a}.lb-src.ext{background:#ffe4e8;color:#9b2139}.lb-src.off{background:#dcf5e8;color:#17694a}\n.lb-facts{list-style:none;margin:8px 0 0;padding:0}.lb-facts li{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-top:1px solid #e4e8f3;font-size:.82rem}.lb-facts li span:first-child{color:#5d6090}\n.lb-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.lb-chips span{padding:6px 12px;border-radius:99px;background:#fff;border:2px solid #e4e8f3;font-size:.8rem;font-weight:700}.lb-chips span.on{background:#6f66c4;border-color:#6f66c4;color:#fff}\n.lb-cta{background:linear-gradient(135deg,#ece9fb,#fff)}\n.lb-seg{display:flex;background:#e4e8f3;border-radius:99px;padding:3px;margin:0 0 10px}.lb-seg span{flex:1;text-align:center;padding:7px;border-radius:99px;font-size:.82rem;font-weight:700;color:#5d6090}.lb-seg span.on{background:#fff;color:#2e2f57}\n.lb-nav{position:absolute;left:10px;right:10px;bottom:10px;display:grid;grid-template-columns:repeat(5,1fr);background:rgba(255,255,255,.92);border-radius:22px;padding:8px 4px;font-size:.7rem;text-align:center;color:#6b6e96}.lb-nav span.on{color:#2e2f57;font-weight:800}\n.lb-cmp{display:grid;grid-template-columns:1fr 1fr;gap:8px}.lb-cmp .lb-card{margin:0}\n.lb-stage{background:radial-gradient(120% 70% at 50% 0,#dfe7fb,#edf0f7);height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px;box-sizing:border-box}\n.lb-cap{margin:0;font-weight:700;color:#2e2f57;text-align:center}\n.m-wrap{width:190px;height:200px}.m-svg{width:100%;height:100%;overflow:visible}\n.m-bubble{background:#fff;border-radius:16px;padding:8px 14px;font-size:.88rem;color:#2e2f57;box-shadow:0 6px 18px -10px rgba(46,47,87,.5);max-width:240px;text-align:center}\n.m-float{animation:mFloat 4.2s cubic-bezier(.45,0,.55,1) infinite}\n.m-breath{transform-box:fill-box;transform-origin:50% 90%;animation:mBreath 3.4s cubic-bezier(.45,0,.55,1) infinite}\n.m-shadow{transform-box:fill-box;transform-origin:center;animation:mShadow 4.2s cubic-bezier(.45,0,.55,1) infinite}\n.m-eye{transform-box:fill-box;transform-origin:center;animation:mBlink 5.5s infinite}\n.m-ear{transform-box:fill-box;transform-origin:20% 90%;animation:mSway 3.6s cubic-bezier(.45,0,.55,1) .4s infinite}\n.m-pom,.m-star2{transform-box:fill-box;transform-origin:center;animation:mTwinkle 2.8s ease-in-out infinite}\n@keyframes mFloat{50%{transform:translateY(-7px)}}\n@keyframes mBreath{50%{transform:scale(1.025,.985)}}\n@keyframes mShadow{50%{transform:scale(.86);opacity:.7}}\n@keyframes mBlink{0%,90%,100%{transform:scaleY(1)}92%{transform:scaleY(.08)}94%{transform:scaleY(1)}96%{transform:scaleY(.08)}98%{transform:scaleY(1)}}\n@keyframes mSway{50%{transform:rotate(-5deg)}}\n@keyframes mTwinkle{50%{transform:scale(1.12) rotate(8deg)}}\n@media (prefers-reduced-motion:reduce){.m-float,.m-breath,.m-shadow,.m-eye,.m-ear,.m-pom,.m-star2{animation:none}}\n","creata":"2026-12-01"}</script>
+<script>
+(() => {
+  const S = JSON.parse(document.getElementById("data").textContent);
+  const KEY = "proposte:" + (S.id || S.titolo);
+  const $ = s => document.querySelector(s);
+  const el = (tag, attrs = {}, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs)) { if (k === "text") e.textContent = v; else if (k.startsWith("on")) e[k] = v; else e.setAttribute(k, v); } e.append(...kids.filter(Boolean)); return e; };
+  // Stato salvato: solo voci valide (pagine vecchie usavano «mod» o il sì per proposta anche nei gruppi).
+  const st = Object.create(null);
+  try {
+    const old = JSON.parse(localStorage.getItem(KEY)) || {};
+    if (typeof old._generali === "string") st._generali = old._generali;
+    const ok = (key, v) => {
+      if (!v || typeof v !== "object") return null;
+      const s = { scelta: v.scelta === "si" || v.scelta === "no" ? v.scelta : "", variante: typeof v.variante === "string" ? v.variante : "", nota: typeof v.nota === "string" ? v.nota : "", prop: typeof v.prop === "string" ? v.prop : "" };
+      if (v.scelta === "mod") s.scelta = "si"; // «sì con modifiche» di prima = sì con migliorie
+      return s;
+    };
+    for (const p of S.proposte) {
+      if (p.gruppo == null) { const s = ok(p.id, old[p.id]); if (s) st[p.id] = s; continue; }
+      const k = "g:" + p.gruppo; let s = ok(k, old[k]);
+      if (!s && old[p.id]?.scelta === "si") s = { scelta: "si", prop: p.id, variante: old[p.id].variante || "", nota: old[p.id].nota || "" }; // vecchio sì per proposta
+      if (s && !st[k]) st[k] = s;
+    }
+  } catch {}
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch {} refresh(); };
+  const one = id => (st[id] ||= { scelta: "", variante: "", nota: "", prop: "" });
+  let touched = false; // per il messaggio «prompt pronto» solo dopo una scelta dell'utente
+
+  $("#title").textContent = S.titolo;
+  $("#meta").textContent = [S.app, S.creata].filter(Boolean).join(" · ");
+  if (S.contesto) { $("#ctx").hidden = false; $("#ctx").textContent = S.contesto; }
+
+  // Contenuto di un «prima»/«dopo»: html (in un iframe isolato con gli stili dell'app), immagine o testo.
+  function frame(c, mode) {
+    const box = el("div", { class: "frame" + (mode === "phone" ? " phone" : "") });
+    if (!c) { box.append(el("div", { class: "txt", text: "—" })); return box; }
+    if (c.img) box.append(el("img", { src: c.img, alt: c.alt || "" }));
+    else if (c.html != null) {
+      const f = el("iframe", { title: c.alt || "anteprima", loading: "lazy", sandbox: "allow-same-origin" });
+      f.srcdoc = '<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><style>' + (S.appCss || "") + (c.css || "") + "</style><body>" + c.html;
+      if (c.altezza) f.style.height = c.altezza + "px";
+      box.append(f);
+    } else box.append(el("div", { class: "txt", text: c.testo || "" }));
+    return box;
+  }
+
+  const toast = t => { const d = el("div", { class: "toast", role: "status", text: t }); document.body.append(d); setTimeout(() => d.remove(), 2500); };
+  const showVar = Object.create(null);
+  const HINT = {
+    "": ["Indicazioni (facoltative)", "Scegli, poi aggiungi indicazioni se vuoi…"],
+    si: ["Indicazioni per migliorarla (facoltative)", "Es. «più spazio sopra», «colore più tenue»…"],
+    no: ["Cosa provare invece (facoltativo: se lo lasci vuoto si scarta)", "Es. «prova con una lista a schede»…"],
+  };
+  // Domanda unica per proposte alternative: radio con lo stesso name, quindi se ne sceglie una sola.
+  function groupCard(g, membri) {
+    const key = "g:" + g, s = one(key), name = "g-" + g;
+    const titolo = (S.gruppi && Object.hasOwn(S.gruppi, g) && S.gruppi[g]) || "Quale tieni tra " + membri.map(q => q.id).join(", ") + "?";
+    const card = el("section", { class: "card ask", id: "g-" + g });
+    const fs = el("fieldset", {}, el("legend", { text: titolo + (membri.every(q => q.facoltativa) ? " (facoltativa)" : "") }));
+    const choices = el("div", { class: "choices" });
+    const opt = (val, label, prop, variante) => {
+      const i = el("input", { type: "radio", name, value: val + ":" + (prop || "") + ":" + (variante || "") });
+      i.checked = s.scelta === val && (s.prop || "") === (prop || "") && (s.variante || "") === (variante || "");
+      i.onchange = () => { touched = true; s.scelta = val; s.prop = prop || ""; s.variante = variante || ""; save(); if (prop && variante) showVar[prop]?.(variante); };
+      return el("label", {}, i, el("span", { text: label }));
+    };
+    for (const q of membri) {
+      if ((q.varianti || []).length) q.varianti.forEach(v => choices.append(opt("si", q.id + " · " + q.titolo + " — variante «" + v.titolo + "»", q.id, v.id)));
+      else choices.append(opt("si", q.id + " · " + q.titolo, q.id));
+    }
+    choices.append(opt("no", "Nessuna di queste"));
+    fs.append(choices, ...noteField(key, s, choices));
+    card.append(fs);
+    return card;
+  }
+  // Campo indicazioni: cambia senso con la scelta (migliorie se sì, nuovo tentativo se no).
+  function noteField(id, s, choices) {
+    const lab = el("label", { for: "t-" + id, class: "hint" });
+    const ta = el("textarea", { id: "t-" + id });
+    const hint = () => { const [l, ph] = HINT[s.scelta] || HINT[""]; lab.textContent = l; ta.placeholder = ph; };
+    ta.value = s.nota || ""; ta.oninput = () => { touched = true; s.nota = ta.value; save(); };
+    choices.addEventListener("change", hint); hint();
+    return [lab, ta];
+  }
+
+  S.proposte.forEach((p, n) => {
+    const s = one(p.id);
+    const card = el("section", { class: "card", id: "p-" + p.id, "aria-labelledby": "h-" + p.id });
+    card.append(el("p", { class: "muted", text: "Proposta " + (n + 1) + " di " + S.proposte.length }), el("h2", { id: "h-" + p.id, text: p.titolo }));
+    const tags = el("div", { class: "tags" });
+    const alt = p.gruppo != null ? S.proposte.filter(q => q.gruppo === p.gruppo && q.id !== p.id).map(q => q.id) : [];
+    if (alt.length) tags.append(el("span", { class: "tag alt", text: "alternativa a " + alt.join(", ") + ": scegli sotto, una sola" }));
+    for (const t of [...(p.regole || []), p.lavoro && "lavoro: " + p.lavoro].filter(Boolean)) tags.append(el("span", { class: "tag", text: t }));
+    card.append(tags);
+    if (p.descrizione) card.append(el("p", { text: p.descrizione }));
+    if ((p.pro || []).length || (p.contro || []).length) {
+      const list = arr => el("ul", {}, ...(arr || []).map(x => el("li", { text: x })));
+      card.append(el("div", { class: "pc" }, el("div", {}, el("strong", { text: "Pro" }), list(p.pro)), el("div", {}, el("strong", { text: "Contro" }), list(p.contro))));
+    }
+    // Vista prima/dopo
+    const variants = p.varianti || [];
+    let view = matchMedia("(min-width: 801px)").matches && p.prima ? "side" : "dopo", dev = p.dispositivo || "phone";
+    const views = el("div", { class: "views" });
+    // Variante mostrata: si sfoglia con i pulsanti (senza scegliere); scegliendola diventa quella mostrata.
+    let shown = s.variante || variants[0]?.id;
+    if (p.gruppo != null) { const g = st["g:" + p.gruppo]; if (g && g.prop === p.id && g.variante) shown = g.variante; }
+    const draw = () => {
+      const v = variants.find(x => x.id === shown) || variants[0];
+      const after = v ? v.dopo : p.dopo;
+      views.className = "views" + (view === "side" ? " side" : "");
+      views.replaceChildren();
+      if ((view === "prima" || view === "side") && p.prima) views.append(el("div", { class: "view" }, el("h3", { text: "Prima" }), frame(p.prima, dev)));
+      if (view === "dopo" || view === "side" || !p.prima) views.append(el("div", { class: "view" }, el("h3", { text: "Dopo" + (v ? " · " + v.titolo : "") }), frame(after, dev)));
+    };
+    const tabs = el("div", { class: "seg", role: "group", "aria-label": "Vista" });
+    const mk = (id, label, group, get, set) => { const b = el("button", { type: "button", "aria-pressed": String(get() === id), text: label }); b.onclick = () => { set(id); [...group.children].forEach(x => x.setAttribute("aria-pressed", String(x === b))); draw(); }; return b; };
+    if (p.prima) for (const [id, label] of [["prima", "Prima"], ["dopo", "Dopo"], ["side", "Affiancate"]]) tabs.append(mk(id, label, tabs, () => view, x => { view = x; }));
+    const devs = el("div", { class: "dev", role: "group", "aria-label": "Dispositivo" });
+    for (const [id, label] of [["phone", "Telefono"], ["pc", "Computer"]]) devs.append(mk(id, label, devs, () => dev, x => { dev = x; }));
+    if (variants.length > 1) {
+      const vt = el("div", { class: "seg", role: "group", "aria-label": "Varianti" });
+      variants.forEach((v, k) => vt.append(mk(v.id, String.fromCharCode(65 + k) + " · " + v.titolo, vt, () => shown, x => { shown = x; })));
+      card.append(el("p", { class: "vlab", text: variants.length + " varianti: toccale per vederle" }), vt);
+    }
+    card.append(el("div", {}, tabs, devs), views);
+    if (p.gruppo != null) { // la variante scelta nella domanda del gruppo diventa quella mostrata
+      showVar[p.id] = v => { shown = v; card.querySelectorAll('[aria-label="Varianti"] button').forEach((b, k) => b.setAttribute("aria-pressed", String(variants[k].id === v))); draw(); };
+    }
+    $("#list").append(card);
+    draw();
+    // Alternative (stesso «gruppo»): una sola domanda dopo l'ultima, con un solo gruppo di pulsanti.
+    if (p.gruppo != null) {
+      const membri = S.proposte.filter(q => q.gruppo === p.gruppo);
+      if (membri[membri.length - 1] === p) $("#list").append(groupCard(p.gruppo, membri));
+      return;
+    }
+    // Scelta (sì con le varianti e no: un solo gruppo di pulsanti per proposta)
+    const name = "c-" + p.id, fs = el("fieldset", {}, el("legend", { text: "La tua scelta" + (p.facoltativa ? " (facoltativa)" : "") }));
+    const choices = el("div", { class: "choices" });
+    const opt = (val, label, extra) => {
+      const i = el("input", { type: "radio", name, value: val });
+      i.checked = s.scelta === val && (!extra || s.variante === extra);
+      i.onchange = () => {
+        touched = true; s.scelta = val; s.variante = extra || "";
+        save();
+        if (extra) { shown = extra; card.querySelectorAll('[aria-label="Varianti"] button').forEach((b, k) => b.setAttribute("aria-pressed", String(variants[k].id === extra))); }
+        draw();
+      };
+      return el("label", {}, i, el("span", { text: label }));
+    };
+    if (variants.length) variants.forEach(v => choices.append(opt("si", "Sì, variante «" + v.titolo + "»", v.id)));
+    else choices.append(opt("si", "Sì"));
+    choices.append(opt("no", "No"));
+    fs.append(choices);
+    fs.append(...noteField(p.id, s, choices));
+    card.append(fs);
+  });
+
+  const general = $("#general");
+  general.value = st._generali || ""; general.oninput = () => { touched = true; st._generali = general.value; save(); };
+  // Unità da decidere: ogni proposta senza gruppo e ogni gruppo (domanda unica).
+  const units = [];
+  for (const p of S.proposte) {
+    if (p.gruppo == null) units.push({ key: p.id, req: !p.facoltativa, p });
+    else if (!units.some(u => u.key === "g:" + p.gruppo)) {
+      const membri = S.proposte.filter(q => q.gruppo === p.gruppo);
+      units.push({ key: "g:" + p.gruppo, req: !membri.every(q => q.facoltativa), g: p.gruppo, membri });
+    }
+  }
+  // Decisa: no, oppure sì con una proposta/variante valida.
+  const decided = u => {
+    const s = st[u.key]; if (!s || !s.scelta) return false;
+    if (s.scelta === "no") return true;
+    const p = u.g != null ? u.membri.find(q => q.id === s.prop) : u.p;
+    return !!p && (!(p.varianti || []).length || p.varianti.some(v => v.id === s.variante));
+  };
+  let ready = false;
+  function refresh() {
+    if (!units.length) return; // ancora in costruzione
+    const done = units.filter(decided).length, miss = units.filter(u => u.req && !decided(u)).length;
+    $("#count").textContent = done + " di " + units.length + " scelte" + (miss ? " · " + (miss === 1 ? "ne manca 1" : "ne mancano " + miss) : " · prompt pronto");
+    $("#prog").max = units.length; $("#prog").value = done;
+    $("#gen").hidden = !miss;
+    $("#gen").textContent = "Genera ora (" + (miss === 1 ? "manca 1 scelta" : "mancano " + miss + " scelte") + ")";
+    // Appena tutte le scelte obbligatorie ci sono, il prompt si scrive da solo e si aggiorna a ogni modifica.
+    if (!miss && (done || touched)) {
+      show();
+      if (!ready) { ready = true; $("#ready").hidden = false; if (touched) toast("Prompt pronto in fondo alla pagina"); }
+    } else if (miss) { ready = false; $("#ready").hidden = true; if (!$("#out").hidden) $("#out").value = prompt(); }
+  }
+
+  function prompt() {
+    const L = [];
+    L.push("Risposte alle proposte «" + S.titolo + "»" + (S.app ? " per " + S.app : "") + (S.id ? " (" + S.id + ")" : "") + ".");
+    L.push("Procedi con la skill «proposte» dal passo 7: SÌ = realizza (con le migliorie, se ci sono); RIPROVA = nuova proposta secondo le indicazioni; SCARTA e NON DECISA = non fare.", "");
+    units.forEach((u, n) => {
+      const s = st[u.key] || {};
+      const nota = (s.nota || "").trim().replace(/\n+/g, " / ");
+      let r;
+      if (u.g != null) {
+        const tit = (S.gruppi && Object.hasOwn(S.gruppi, u.g) && S.gruppi[u.g]) || "alternative " + u.membri.map(q => q.id).join("/");
+        const q = u.membri.find(x => x.id === s.prop), v = q && (q.varianti || []).find(x => x.id === s.variante);
+        r = (n + 1) + ". [" + u.g + "] " + tit + ": " + (s.scelta === "si" && q ? "SÌ a [" + q.id + "] " + q.titolo + (v ? " — variante «" + v.titolo + "» (" + v.id + ")" : "") + " (le altre: no)" : s.scelta === "no" ? "NESSUNA, " + (nota ? "RIPROVA" : "SCARTA") : "NON DECISA");
+      } else {
+        const p = u.p, v = (p.varianti || []).find(x => x.id === s.variante);
+        r = (n + 1) + ". [" + p.id + "] " + p.titolo + ": " + (s.scelta === "si" ? "SÌ" : s.scelta === "no" ? (nota ? "RIPROVA" : "SCARTA") : "NON DECISA");
+        if (v && s.scelta === "si") r += " — variante «" + v.titolo + "» (" + v.id + ")";
+      }
+      if (nota && s.scelta) r += "\n   " + (s.scelta === "si" ? "Migliorie: " : "Prova invece: ") + nota;
+      L.push(r);
+    });
+    if (st._generali && st._generali.trim()) L.push("", "Note generali: " + st._generali.trim());
+    return L.join("\n");
+  }
+  function show() { const out = $("#out"); out.value = prompt(); out.hidden = false; $("#outBtns").hidden = false; }
+  $("#gen").onclick = () => { show(); $("#out").focus(); $("#out").select(); };
+  refresh();
+  $("#copy").onclick = async () => {
+    const out = $("#out");
+    try { await navigator.clipboard.writeText(out.value); toast("Prompt copiato"); }
+    catch { out.focus(); out.select(); try { document.execCommand("copy"); toast("Prompt copiato"); } catch { toast("Seleziona il testo e copialo"); } }
+  };
+  // Dove la condivisione di sistema non c'è o è bloccata (pagine pubblicate su claude.ai) si copia il testo.
+  $("#share").onclick = async () => {
+    try { if (!navigator.share) throw 0; await navigator.share({ title: S.titolo, text: $("#out").value }); }
+    catch (e) { if (e?.name !== "AbortError") $("#copy").click(); }
+  };
+  // Conferma dentro la pagina (confirm() è bloccato in alcune viste): secondo tocco entro 4 s.
+  let armed = 0;
+  $("#reset").onclick = () => {
+    if (Date.now() - armed > 4000) { armed = Date.now(); $("#reset").textContent = "Tocca di nuovo per cancellare tutto"; setTimeout(() => { $("#reset").textContent = "Ricomincia"; }, 4000); return; }
+    for (const k of Object.keys(st)) delete st[k]; save(); location.reload();
+  };
+})();
+</script>
+</body>
+</html>

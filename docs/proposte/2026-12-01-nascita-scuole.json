@@ -1,0 +1,192 @@
+{
+ "id": "lunibu-2026-12-01-nascita-scuole",
+ "titolo": "Lunibù: checklist nascita, nidi e scuole, mascotte Luna",
+ "app": "Lunibù",
+ "colori": {
+  "chiaro": {
+   "--bg": "#edf0f7",
+   "--card": "#ffffff",
+   "--ink": "#2e2f57",
+   "--muted": "#5d6090",
+   "--line": "#e4e8f3",
+   "--accent": "#6f66c4",
+   "--on": "#ffffff",
+   "--soft": "#ece9fb"
+  }
+ },
+ "contesto": "Obiettivo: portare in Lunibù la «Checklist nascita» (Empoli, Roma, altro comune) e aggiungere la ricerca di nidi e scuole dell'infanzia, solo se si rispettano le regole d'oro di Lunibù (ogni frase detta da una fonte autorevole, verificata da evidence-verifier). Nei riquadri nomi, orari e importi sono esempi inventati per mostrare l'aspetto. Analisi: 1) Checklist: delle 18 fonti attuali, 10 sono giornali o siti di consulenza; vanno sostituite con le fonti primarie (INPS circolari e messaggi, Ministero della Giustizia, Agenzia delle Entrate, Regione, Comune, ASL). Le voci che nessuna fonte ufficiale dice (lista Amazon, «chiedere ai vicini», «tre domande al punto nascita») si tolgono. 2) Scuole dell'infanzia: anagrafe nazionale statali e paritarie del ministero (open data, IODL 2.0), coordinate ricavate una volta in GitHub Actions e salvate in un file statico: l'app resta offline e senza server. 3) Nidi: nessun elenco nazionale; si parte dagli elenchi ufficiali di Lazio (accreditati) e Toscana/Comune di Empoli, poi altre Regioni. 4) Orari, costi, approcci, servizi, corsi: scheda curata solo da pagine ufficiali (sito della scuola, PTOF su Scuola in Chiaro, carta dei servizi, delibere delle rette), con fonte e data su ogni campo; più le note private del genitore; recensioni solo come link esterno a Google Maps, etichettato «opinioni non verificate». La distanza si calcola sul telefono (posizione o indirizzo scelto), niente servizi esterni. Revisione: Lunibù ha già 5 schede in basso (R12): una sesta non si aggiunge. Cambio d'età e app per 0–12: la ricerca copre nidi (0–3) e infanzia (3–6); primaria in un secondo tempo.",
+ "css": ".lb-phone{background:#edf0f7;color:#2e2f57;font:15px/1.4 system-ui,sans-serif;padding:14px 14px 70px;min-height:100%;position:relative;box-sizing:border-box}\n.lb-h{font-family:Georgia,serif;font-size:1.4rem;margin:4px 0 10px}\n.lb-card{background:#fff;border-radius:18px;padding:12px 14px;margin:0 0 10px;box-shadow:0 10px 30px -18px rgba(46,47,87,.45)}\n.lb-row{display:flex;justify-content:space-between;gap:8px;align-items:baseline}\n.lb-meta{margin:4px 0 0;color:#5d6090;font-size:.85rem}\n.lb-dist{font-size:.8rem;font-weight:700;color:#5d6090;white-space:nowrap}\n.lb-bar{height:8px;border-radius:9px;background:#e4e8f3;margin:8px 0}.lb-bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#a8d0be,#f7c48f)}\n.lb-check{list-style:none;margin:0;padding:0}.lb-check li{padding:7px 0;border-top:1px solid #e4e8f3;font-size:.88rem}.lb-check li.done{color:#8a8db0;text-decoration:line-through}\n.lb-src{display:inline-block;font-size:.68rem;font-weight:700;padding:1px 7px;border-radius:9px;background:#e0edfa;color:#2c5a8c;text-decoration:none;white-space:nowrap}\n.lb-src.own{background:#fff3dc;color:#82500a}.lb-src.ext{background:#ffe4e8;color:#9b2139}.lb-src.off{background:#dcf5e8;color:#17694a}\n.lb-facts{list-style:none;margin:8px 0 0;padding:0}.lb-facts li{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-top:1px solid #e4e8f3;font-size:.82rem}.lb-facts li span:first-child{color:#5d6090}\n.lb-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.lb-chips span{padding:6px 12px;border-radius:99px;background:#fff;border:2px solid #e4e8f3;font-size:.8rem;font-weight:700}.lb-chips span.on{background:#6f66c4;border-color:#6f66c4;color:#fff}\n.lb-cta{background:linear-gradient(135deg,#ece9fb,#fff)}\n.lb-seg{display:flex;background:#e4e8f3;border-radius:99px;padding:3px;margin:0 0 10px}.lb-seg span{flex:1;text-align:center;padding:7px;border-radius:99px;font-size:.82rem;font-weight:700;color:#5d6090}.lb-seg span.on{background:#fff;color:#2e2f57}\n.lb-nav{position:absolute;left:10px;right:10px;bottom:10px;display:grid;grid-template-columns:repeat(5,1fr);background:rgba(255,255,255,.92);border-radius:22px;padding:8px 4px;font-size:.7rem;text-align:center;color:#6b6e96}.lb-nav span.on{color:#2e2f57;font-weight:800}\n.lb-cmp{display:grid;grid-template-columns:1fr 1fr;gap:8px}.lb-cmp .lb-card{margin:0}\n.lb-stage{background:radial-gradient(120% 70% at 50% 0,#dfe7fb,#edf0f7);height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px;box-sizing:border-box}\n.lb-cap{margin:0;font-weight:700;color:#2e2f57;text-align:center}\n.m-wrap{width:190px;height:200px}.m-svg{width:100%;height:100%;overflow:visible}\n.m-bubble{background:#fff;border-radius:16px;padding:8px 14px;font-size:.88rem;color:#2e2f57;box-shadow:0 6px 18px -10px rgba(46,47,87,.5);max-width:240px;text-align:center}\n.m-float{animation:mFloat 4.2s cubic-bezier(.45,0,.55,1) infinite}\n.m-breath{transform-box:fill-box;transform-origin:50% 90%;animation:mBreath 3.4s cubic-bezier(.45,0,.55,1) infinite}\n.m-shadow{transform-box:fill-box;transform-origin:center;animation:mShadow 4.2s cubic-bezier(.45,0,.55,1) infinite}\n.m-eye{transform-box:fill-box;transform-origin:center;animation:mBlink 5.5s infinite}\n.m-ear{transform-box:fill-box;transform-origin:20% 90%;animation:mSway 3.6s cubic-bezier(.45,0,.55,1) .4s infinite}\n.m-pom,.m-star2{transform-box:fill-box;transform-origin:center;animation:mTwinkle 2.8s ease-in-out infinite}\n@keyframes mFloat{50%{transform:translateY(-7px)}}\n@keyframes mBreath{50%{transform:scale(1.025,.985)}}\n@keyframes mShadow{50%{transform:scale(.86);opacity:.7}}\n@keyframes mBlink{0%,90%,100%{transform:scaleY(1)}92%{transform:scaleY(.08)}94%{transform:scaleY(1)}96%{transform:scaleY(.08)}98%{transform:scaleY(1)}}\n@keyframes mSway{50%{transform:rotate(-5deg)}}\n@keyframes mTwinkle{50%{transform:scale(1.12) rotate(8deg)}}\n@media (prefers-reduced-motion:reduce){.m-float,.m-breath,.m-shadow,.m-eye,.m-ear,.m-pom,.m-star2{animation:none}}",
+ "gruppi": {
+  "posto": "Dove mettere checklist e ricerca (Lunibù ha già 5 schede)?"
+ },
+ "proposte": [
+  {
+   "id": "P1",
+   "gruppo": "posto",
+   "titolo": "Dentro «Bimbi», nella scheda di ogni figlio",
+   "descrizione": "Ogni bimbo ha la sua checklist con le scadenze calcolate dalla sua data di nascita e, sotto, «Nidi e scuole» filtrati per la sua età.",
+   "regole": [
+    "R12",
+    "R13"
+   ],
+   "lavoro": "medio",
+   "pro": [
+    "Nessuna scheda in più",
+    "Scadenze già legate alla data di nascita salvata",
+    "Con due figli ognuno ha la sua lista"
+   ],
+   "contro": [
+    "Prima della nascita serve un bimbo «in arrivo» con data presunta"
+   ],
+   "prima": {
+    "html": "<div class=\"lb-phone\"><h3 class=\"lb-h\">Bimbi</h3><article class=\"lb-card\"><b>Sofia</b><p class=\"lb-meta\">4 mesi · crescita, medicine, febbre</p></article><p class=\"lb-meta\" style=\"margin-top:12px\">Oggi la checklist nascita è una pagina separata, fuori da Lunibù, con fonti in parte giornalistiche. La ricerca di nidi e scuole non esiste.</p><nav class=\"lb-nav\"><span class=\"\">Domande</span><span class=\"\">Giochi</span><span class=\"\">Suoni</span><span class=\"\">Diario</span><span class=\"on\">Bimbi</span></nav></div>",
+    "altezza": 420
+   },
+   "dopo": {
+    "html": "<div class=\"lb-phone\"><h3 class=\"lb-h\">Sofia · 4 mesi</h3><div class=\"lb-seg\"><span>Diario</span><span class=\"on\">Pratiche</span><span>Nidi e scuole</span></div><article class=\"lb-card\"><div class=\"lb-row\"><b>Pratiche dopo la nascita</b><span class=\"lb-dist\">12 di 31</span></div><div class=\"lb-bar\"><i style=\"width:39%\"></i></div>\n<ul class=\"lb-check\"><li class=\"done\">Dichiarazione di nascita <span class=\"lb-src \">Min. Giustizia</span></li><li>Assegno unico · entro il 14 apr 2027 <span class=\"lb-src \">INPS</span></li><li>Bonus nido, quando il posto è assegnato <span class=\"lb-src \">INPS circ. 29/2026</span></li></ul></article><article class=\"lb-card lb-cta\"><b>Nidi e scuole vicino a te</b><p class=\"lb-meta\">Elenchi ufficiali: ministero e Regione</p></article><nav class=\"lb-nav\"><span class=\"\">Domande</span><span class=\"\">Giochi</span><span class=\"\">Suoni</span><span class=\"\">Diario</span><span class=\"on\">Bimbi</span></nav></div>",
+    "altezza": 520
+   }
+  },
+  {
+   "id": "P2",
+   "gruppo": "posto",
+   "titolo": "«Giochi» e «Suoni» uniti in «Gioca», nuova scheda «Pratiche»",
+   "descrizione": "Si libera una scheda in basso per checklist e ricerca nidi e scuole, sempre a un tocco.",
+   "regole": [
+    "R12"
+   ],
+   "lavoro": "grande",
+   "pro": [
+    "Le pratiche si trovano subito",
+    "Spazio per crescere (primaria, bonus)"
+   ],
+   "contro": [
+    "Cambia un'abitudine di chi già usa Lunibù",
+    "Più lavoro e nuovo giro del wizard"
+   ],
+   "prima": {
+    "html": "<div class=\"lb-phone\"><h3 class=\"lb-h\">Bimbi</h3><article class=\"lb-card\"><b>Sofia</b><p class=\"lb-meta\">4 mesi · crescita, medicine, febbre</p></article><p class=\"lb-meta\" style=\"margin-top:12px\">Oggi la checklist nascita è una pagina separata, fuori da Lunibù, con fonti in parte giornalistiche. La ricerca di nidi e scuole non esiste.</p><nav class=\"lb-nav\"><span class=\"\">Domande</span><span class=\"\">Giochi</span><span class=\"\">Suoni</span><span class=\"\">Diario</span><span class=\"on\">Bimbi</span></nav></div>",
+    "altezza": 420
+   },
+   "dopo": {
+    "html": "<div class=\"lb-phone\"><h3 class=\"lb-h\">Pratiche</h3><article class=\"lb-card\"><div class=\"lb-row\"><b>Pratiche dopo la nascita</b><span class=\"lb-dist\">12 di 31</span></div><div class=\"lb-bar\"><i style=\"width:39%\"></i></div>\n<ul class=\"lb-check\"><li class=\"done\">Dichiarazione di nascita <span class=\"lb-src \">Min. Giustizia</span></li><li>Assegno unico · entro il 14 apr 2027 <span class=\"lb-src \">INPS</span></li><li>Bonus nido, quando il posto è assegnato <span class=\"lb-src \">INPS circ. 29/2026</span></li></ul></article><article class=\"lb-card lb-cta\"><b>Nidi e scuole vicino a te</b><p class=\"lb-meta\">Elenchi ufficiali: ministero e Regione</p></article><nav class=\"lb-nav\"><span class=\"\">Domande</span><span class=\"\">Gioca</span><span class=\"on\">Pratiche</span><span class=\"\">Diario</span><span class=\"\">Bimbi</span></nav></div>",
+    "altezza": 520
+   }
+  },
+  {
+   "id": "P3",
+   "gruppo": "posto",
+   "titolo": "Due riquadri in cima a «Domande»",
+   "descrizione": "In apertura, sopra la ricerca, «Pratiche dopo la nascita» e «Nidi e scuole vicino a te».",
+   "regole": [
+    "R12"
+   ],
+   "lavoro": "piccolo",
+   "pro": [
+    "Si vede al primo avvio",
+    "Pochissimo lavoro"
+   ],
+   "contro": [
+    "«Domande» diventa più affollata",
+    "Le pratiche non sono domande sulla ricerca scientifica"
+   ],
+   "prima": {
+    "html": "<div class=\"lb-phone\"><h3 class=\"lb-h\">Bimbi</h3><article class=\"lb-card\"><b>Sofia</b><p class=\"lb-meta\">4 mesi · crescita, medicine, febbre</p></article><p class=\"lb-meta\" style=\"margin-top:12px\">Oggi la checklist nascita è una pagina separata, fuori da Lunibù, con fonti in parte giornalistiche. La ricerca di nidi e scuole non esiste.</p><nav class=\"lb-nav\"><span class=\"\">Domande</span><span class=\"\">Giochi</span><span class=\"\">Suoni</span><span class=\"\">Diario</span><span class=\"on\">Bimbi</span></nav></div>",
+    "altezza": 420
+   },
+   "dopo": {
+    "html": "<div class=\"lb-phone\"><h3 class=\"lb-h\">Cosa vuoi sapere?</h3><div class=\"lb-card lb-meta\">Cerca: sonno, pappa, febbre…</div><article class=\"lb-card lb-cta\"><b>Nidi e scuole vicino a te</b><p class=\"lb-meta\">Elenchi ufficiali: ministero e Regione</p></article><article class=\"lb-card\"><div class=\"lb-row\"><b>Pratiche dopo la nascita</b><span class=\"lb-dist\">12 di 31</span></div><div class=\"lb-bar\"><i style=\"width:39%\"></i></div>\n<ul class=\"lb-check\"><li class=\"done\">Dichiarazione di nascita <span class=\"lb-src \">Min. Giustizia</span></li><li>Assegno unico · entro il 14 apr 2027 <span class=\"lb-src \">INPS</span></li><li>Bonus nido, quando il posto è assegnato <span class=\"lb-src \">INPS circ. 29/2026</span></li></ul></article><nav class=\"lb-nav\"><span class=\"on\">Domande</span><span class=\"\">Giochi</span><span class=\"\">Suoni</span><span class=\"\">Diario</span><span class=\"\">Bimbi</span></nav></div>",
+    "altezza": 520
+   }
+  },
+  {
+   "id": "P4",
+   "titolo": "Scheda di nido o scuola: ogni dato con la sua fonte",
+   "descrizione": "Distanza calcolata sul telefono; ogni campo ha un'etichetta: verde = elenco ufficiale, blu = pagina ufficiale della scuola con data, giallo = tua nota, rosa = link esterno non verificato.",
+   "regole": [
+    "R09",
+    "R12"
+   ],
+   "lavoro": "grande",
+   "pro": [
+    "Rispetta le regole d'oro: niente dato senza fonte",
+    "Le note restano solo sul telefono (e nella sync già esistente)"
+   ],
+   "contro": [
+    "Le schede curate coprono all'inizio solo Empoli e Roma",
+    "Dove manca un dato si legge «non pubblicato», non una stima"
+   ],
+   "prima": {
+    "html": "<div class=\"lb-phone\"><h3 class=\"lb-h\">Bimbi</h3><article class=\"lb-card\"><b>Sofia</b><p class=\"lb-meta\">4 mesi · crescita, medicine, febbre</p></article><p class=\"lb-meta\" style=\"margin-top:12px\">Oggi la checklist nascita è una pagina separata, fuori da Lunibù, con fonti in parte giornalistiche. La ricerca di nidi e scuole non esiste.</p><nav class=\"lb-nav\"><span class=\"\">Domande</span><span class=\"\">Giochi</span><span class=\"\">Suoni</span><span class=\"\">Diario</span><span class=\"on\">Bimbi</span></nav></div>",
+    "altezza": 420
+   },
+   "varianti": [
+    {
+     "id": "A",
+     "titolo": "Elenco per distanza con filtri",
+     "dopo": {
+      "html": "<div class=\"lb-phone\"><h3 class=\"lb-h\">Nidi e scuole · Empoli</h3><div class=\"lb-chips\"><span class=\"on\">Nido 0–3</span><span>Infanzia 3–6</span><span>Entro 2 km</span><span>Tempo pieno</span></div><article class=\"lb-card\">\n <div class=\"lb-row\"><b>Nido «Il Melograno»</b><span class=\"lb-dist\">0,8 km</span></div>\n <p class=\"lb-meta\">Nido comunale · gestione diretta</p>\n <ul class=\"lb-facts\"><li><span>Presente in elenco</span><span><span class=\"lb-src off\">Regione Toscana</span> </span></li><li><span>Orario</span><span>7:30–16:30 <span class=\"lb-src \">Comune, 09/2026</span> </span></li><li><span>Retta</span><span>in base all'ISEE <span class=\"lb-src \">Delibera 2026</span> </span></li><li><span>Mia nota</span><span>★★★★ open day ok <span class=\"lb-src own\">tua</span> </span></li></ul><p class=\"lb-meta\">Recensioni: <span class=\"lb-src ext\">apri Google Maps ↗ non verificate</span></p></article><article class=\"lb-card\">\n <div class=\"lb-row\"><b>Scuola dell'infanzia «Rodari»</b><span class=\"lb-dist\">1,4 km</span></div>\n <p class=\"lb-meta\">Statale · IC Empoli Est</p>\n <ul class=\"lb-facts\"><li><span>Presente in elenco</span><span><span class=\"lb-src off\">Ministero</span> </span></li><li><span>Tempo scuola</span><span>40 ore <span class=\"lb-src \">PTOF 2025-28</span> </span></li><li><span>Mensa</span><span>sì <span class=\"lb-src \">PTOF 2025-28</span> </span></li></ul></article><nav class=\"lb-nav\"><span class=\"\">Domande</span><span class=\"\">Giochi</span><span class=\"\">Suoni</span><span class=\"\">Diario</span><span class=\"on\">Bimbi</span></nav></div>",
+      "altezza": 700
+     }
+    },
+    {
+     "id": "B",
+     "titolo": "Confronto affiancato delle preferite",
+     "dopo": {
+      "html": "<div class=\"lb-phone\"><h3 class=\"lb-h\">Confronta (2 salvate)</h3><div class=\"lb-cmp\"><article class=\"lb-card\">\n <div class=\"lb-row\"><b>Il Melograno</b><span class=\"lb-dist\">0,8 km</span></div>\n <p class=\"lb-meta\">Nido comunale</p>\n <ul class=\"lb-facts\"><li><span>Orario</span><span>7:30–16:30 </span></li><li><span>Retta</span><span>ISEE </span></li><li><span>Inglese</span><span>non pubblicato </span></li><li><span>Mia nota</span><span>★★★★ </span></li></ul></article><article class=\"lb-card\">\n <div class=\"lb-row\"><b>Coccinella</b><span class=\"lb-dist\">2,1 km</span></div>\n <p class=\"lb-meta\">Nido privato accreditato</p>\n <ul class=\"lb-facts\"><li><span>Orario</span><span>7:45–18:00 </span></li><li><span>Retta</span><span>480 €/mese </span></li><li><span>Inglese</span><span>sì </span></li><li><span>Mia nota</span><span>★★★ </span></li></ul></article></div><p class=\"lb-meta\">Ogni valore ha la sua fonte: toccalo per vederla. <span class=\"lb-src off\">Regione</span> <span class=\"lb-src \">sito struttura</span> <span class=\"lb-src own\">tua</span></p><nav class=\"lb-nav\"><span class=\"\">Domande</span><span class=\"\">Giochi</span><span class=\"\">Suoni</span><span class=\"\">Diario</span><span class=\"on\">Bimbi</span></nav></div>",
+      "altezza": 600
+     }
+    }
+   ]
+  },
+  {
+   "id": "P5",
+   "titolo": "La Luna di Lunibù diventa una mascotte",
+   "descrizione": "Kawaii anni '90/2000, animata: respira, galleggia, sbatte le ciglia, la stellina oscilla; al tocco salta e dice una frase gentile.",
+   "regole": [
+    "R01",
+    "R02",
+    "R04"
+   ],
+   "lavoro": "medio",
+   "pro": [
+    "Riprende la luna già presente tra i personaggi",
+    "Diventa anche l'icona dell'app"
+   ],
+   "contro": [
+    "Le frasi vanno tradotte in IT/RU/EN",
+    "Nessuna frase può dare consigli (regola 0)"
+   ],
+   "prima": {
+    "html": "<div class=\"lb-stage\"><svg viewBox=\"-40 -40 80 80\" width=\"120\" height=\"120\"><path d=\"M8 -28a28 28 0 1 0 20 46A23 23 0 0 1 8 -28z\" fill=\"#f7d79a\" stroke=\"#e0b45e\" stroke-width=\"2\"/><circle cx=\"-10\" cy=\"0\" r=\"2.5\" fill=\"#2e2f57\"/><circle cx=\"2\" cy=\"0\" r=\"2.5\" fill=\"#2e2f57\"/></svg><p class=\"lb-cap\">Oggi: personaggio piatto di carta, senza animazioni</p></div>",
+    "altezza": 400
+   },
+   "varianti": [
+    {
+     "id": "A",
+     "titolo": "Falce con cuffietta e pompon a stella",
+     "dopo": {
+      "html": "<div class=\"lb-stage\"><div class=\"m-wrap\"><svg viewBox=\"0 0 160 170\" class=\"m-svg\" role=\"img\" aria-label=\"Lunibù falce con cuffietta\"><defs>\n <radialGradient id=\"vAbody\" cx=\"38%\" cy=\"30%\" r=\"75%\"><stop offset=\"0\" stop-color=\"#fff6d8\"/><stop offset=\".55\" stop-color=\"#f9dc93\"/><stop offset=\"1\" stop-color=\"#e4b45a\"/></radialGradient>\n <radialGradient id=\"vArim\" cx=\"70%\" cy=\"75%\" r=\"60%\"><stop offset=\".6\" stop-color=\"#e4b45a\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#c88f3a\" stop-opacity=\".55\"/></radialGradient>\n <radialGradient id=\"vAblush\"><stop offset=\"0\" stop-color=\"#f59ab0\"/><stop offset=\"1\" stop-color=\"#f59ab0\" stop-opacity=\"0\"/></radialGradient>\n <radialGradient id=\"vAshadow\"><stop offset=\"0\" stop-color=\"#2e2f57\" stop-opacity=\".28\"/><stop offset=\"1\" stop-color=\"#2e2f57\" stop-opacity=\"0\"/></radialGradient>\n <linearGradient id=\"vAcap\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c9c2f5\"/><stop offset=\"1\" stop-color=\"#8f86d6\"/></linearGradient>\n <radialGradient id=\"vAstar\" cx=\"40%\" cy=\"35%\"><stop offset=\"0\" stop-color=\"#fffbe8\"/><stop offset=\"1\" stop-color=\"#f5c95c\"/></radialGradient>\n</defs>\n <ellipse class=\"m-shadow\" cx=\"80\" cy=\"158\" rx=\"38\" ry=\"7\" fill=\"url(#vAshadow)\"/>\n <g class=\"m-float\"><g class=\"m-breath\">\n  <path d=\"M96 22a62 62 0 1 0 34 104A50 50 0 0 1 96 22z\" fill=\"url(#vAbody)\" stroke=\"#d9a548\" stroke-width=\"2\"/>\n  <path d=\"M96 22a62 62 0 1 0 34 104A50 50 0 0 1 96 22z\" fill=\"url(#vArim)\"/>\n  <ellipse cx=\"46\" cy=\"58\" rx=\"9\" ry=\"14\" fill=\"#fff\" opacity=\".55\" transform=\"rotate(30 46 58)\"/>\n  <circle cx=\"44\" cy=\"108\" r=\"5\" fill=\"#e8c072\" opacity=\".5\"/><circle cx=\"58\" cy=\"124\" r=\"3\" fill=\"#e8c072\" opacity=\".5\"/>\n  <g class=\"m-ear\"><path d=\"M44 40c6-22 34-30 52-18 6 4 2 10-4 10-14-2-30 4-36 14z\" fill=\"url(#vAcap)\" stroke=\"#7d74c7\" stroke-width=\"1.5\"/>\n  <path d=\"M92 26c10 4 18 14 20 26\" stroke=\"#7d74c7\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/>\n  <path class=\"m-pom\" transform=\"translate(113 56) scale(0.9)\" d=\"M0-10 2.9-3.1 10.3-3.1 4.3 1.6 6.6 9 0 4.6-6.6 9-4.3 1.6-10.3-3.1-2.9-3.1Z\" fill=\"url(#vAstar)\" stroke=\"#e0ad45\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/></g>\n  <ellipse cx=\"50\" cy=\"96\" rx=\"7\" ry=\"4.2\" fill=\"url(#vAblush)\" opacity=\".85\"/><ellipse cx=\"86\" cy=\"96\" rx=\"7\" ry=\"4.2\" fill=\"url(#vAblush)\" opacity=\".85\"/>\n  \n<g class=\"m-eyes\">\n <g class=\"m-eye\"><ellipse cx=\"56\" cy=\"84\" rx=\"5.2\" ry=\"6.5\" fill=\"#2e2f57\"/><circle cx=\"57.8\" cy=\"81.6\" r=\"2.184\" fill=\"#fff\"/><circle cx=\"54.4\" cy=\"86.2\" r=\"1.04\" fill=\"#fff\"/></g>\n <g class=\"m-eye\"><ellipse cx=\"80\" cy=\"84\" rx=\"5.2\" ry=\"6.5\" fill=\"#2e2f57\"/><circle cx=\"81.8\" cy=\"81.6\" r=\"2.184\" fill=\"#fff\"/><circle cx=\"78.4\" cy=\"86.2\" r=\"1.04\" fill=\"#fff\"/></g>\n</g>\n  <path d=\"M62 98q6 6 12 0\" stroke=\"#2e2f57\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\"/>\n </g></g></svg></div><div class=\"m-bubble\">Un passo alla volta: ce la fate!</div><p class=\"lb-cap\">Lunibù falce, cuffietta lilla</p></div>",
+      "altezza": 400
+     }
+    },
+    {
+     "id": "B",
+     "titolo": "Luna piena tonda tipo mochi",
+     "dopo": {
+      "html": "<div class=\"lb-stage\"><div class=\"m-wrap\"><svg viewBox=\"0 0 160 170\" class=\"m-svg\" role=\"img\" aria-label=\"Lunibù luna piena mochi\"><defs>\n <radialGradient id=\"vBbody\" cx=\"38%\" cy=\"30%\" r=\"75%\"><stop offset=\"0\" stop-color=\"#fff6d8\"/><stop offset=\".55\" stop-color=\"#f9dc93\"/><stop offset=\"1\" stop-color=\"#e4b45a\"/></radialGradient>\n <radialGradient id=\"vBrim\" cx=\"70%\" cy=\"75%\" r=\"60%\"><stop offset=\".6\" stop-color=\"#e4b45a\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#c88f3a\" stop-opacity=\".55\"/></radialGradient>\n <radialGradient id=\"vBblush\"><stop offset=\"0\" stop-color=\"#f59ab0\"/><stop offset=\"1\" stop-color=\"#f59ab0\" stop-opacity=\"0\"/></radialGradient>\n <radialGradient id=\"vBshadow\"><stop offset=\"0\" stop-color=\"#2e2f57\" stop-opacity=\".28\"/><stop offset=\"1\" stop-color=\"#2e2f57\" stop-opacity=\"0\"/></radialGradient>\n <linearGradient id=\"vBcap\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c9c2f5\"/><stop offset=\"1\" stop-color=\"#8f86d6\"/></linearGradient>\n <radialGradient id=\"vBstar\" cx=\"40%\" cy=\"35%\"><stop offset=\"0\" stop-color=\"#fffbe8\"/><stop offset=\"1\" stop-color=\"#f5c95c\"/></radialGradient>\n</defs>\n <ellipse class=\"m-shadow\" cx=\"80\" cy=\"158\" rx=\"44\" ry=\"8\" fill=\"url(#vBshadow)\"/>\n <g class=\"m-float\"><g class=\"m-breath\">\n  <ellipse cx=\"80\" cy=\"88\" rx=\"58\" ry=\"54\" fill=\"url(#vBbody)\" stroke=\"#d9a548\" stroke-width=\"2\"/>\n  <ellipse cx=\"80\" cy=\"88\" rx=\"58\" ry=\"54\" fill=\"url(#vBrim)\"/>\n  <ellipse cx=\"54\" cy=\"56\" rx=\"14\" ry=\"8\" fill=\"#fff\" opacity=\".6\" transform=\"rotate(-25 54 56)\"/>\n  <circle cx=\"112\" cy=\"66\" r=\"7\" fill=\"#e8c072\" opacity=\".45\"/><circle cx=\"118\" cy=\"112\" r=\"4.5\" fill=\"#e8c072\" opacity=\".45\"/><circle cx=\"40\" cy=\"116\" r=\"5\" fill=\"#e8c072\" opacity=\".4\"/>\n  <g class=\"m-ear\"><path class=\"m-pom\" transform=\"translate(112 40) scale(1.25)\" d=\"M0-10 2.9-3.1 10.3-3.1 4.3 1.6 6.6 9 0 4.6-6.6 9-4.3 1.6-10.3-3.1-2.9-3.1Z\" fill=\"url(#vBstar)\" stroke=\"#e0ad45\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><circle cx=\"112\" cy=\"40\" r=\"2\" fill=\"#f59ab0\"/></g>\n  <ellipse cx=\"52\" cy=\"102\" rx=\"7\" ry=\"4.2\" fill=\"url(#vBblush)\" opacity=\".85\"/><ellipse cx=\"108\" cy=\"102\" rx=\"7\" ry=\"4.2\" fill=\"url(#vBblush)\" opacity=\".85\"/>\n  \n<g class=\"m-eyes\">\n <g class=\"m-eye\"><ellipse cx=\"62\" cy=\"88\" rx=\"6\" ry=\"7.5\" fill=\"#2e2f57\"/><circle cx=\"63.8\" cy=\"85.6\" r=\"2.52\" fill=\"#fff\"/><circle cx=\"60.4\" cy=\"90.2\" r=\"1.2000000000000002\" fill=\"#fff\"/></g>\n <g class=\"m-eye\"><ellipse cx=\"98\" cy=\"88\" rx=\"6\" ry=\"7.5\" fill=\"#2e2f57\"/><circle cx=\"99.8\" cy=\"85.6\" r=\"2.52\" fill=\"#fff\"/><circle cx=\"96.4\" cy=\"90.2\" r=\"1.2000000000000002\" fill=\"#fff\"/></g>\n</g>\n  <path d=\"M73 104q7 7 14 0\" stroke=\"#2e2f57\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\"/>\n  <path d=\"M78 106q2 6 4 0\" fill=\"#f17f9b\"/>\n </g></g></svg></div><div class=\"m-bubble\">Che bello vedervi qui!</div><p class=\"lb-cap\">Lunibù luna piena, stellina tra i capelli</p></div>",
+      "altezza": 400
+     }
+    },
+    {
+     "id": "C",
+     "titolo": "Falce a culla con amica stellina",
+     "dopo": {
+      "html": "<div class=\"lb-stage\"><div class=\"m-wrap\"><svg viewBox=\"0 0 160 170\" class=\"m-svg\" role=\"img\" aria-label=\"Lunibù falce culla con stellina\"><defs>\n <radialGradient id=\"vCbody\" cx=\"38%\" cy=\"30%\" r=\"75%\"><stop offset=\"0\" stop-color=\"#fff6d8\"/><stop offset=\".55\" stop-color=\"#f9dc93\"/><stop offset=\"1\" stop-color=\"#e4b45a\"/></radialGradient>\n <radialGradient id=\"vCrim\" cx=\"70%\" cy=\"75%\" r=\"60%\"><stop offset=\".6\" stop-color=\"#e4b45a\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#c88f3a\" stop-opacity=\".55\"/></radialGradient>\n <radialGradient id=\"vCblush\"><stop offset=\"0\" stop-color=\"#f59ab0\"/><stop offset=\"1\" stop-color=\"#f59ab0\" stop-opacity=\"0\"/></radialGradient>\n <radialGradient id=\"vCshadow\"><stop offset=\"0\" stop-color=\"#2e2f57\" stop-opacity=\".28\"/><stop offset=\"1\" stop-color=\"#2e2f57\" stop-opacity=\"0\"/></radialGradient>\n <linearGradient id=\"vCcap\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c9c2f5\"/><stop offset=\"1\" stop-color=\"#8f86d6\"/></linearGradient>\n <radialGradient id=\"vCstar\" cx=\"40%\" cy=\"35%\"><stop offset=\"0\" stop-color=\"#fffbe8\"/><stop offset=\"1\" stop-color=\"#f5c95c\"/></radialGradient>\n</defs>\n <ellipse class=\"m-shadow\" cx=\"80\" cy=\"158\" rx=\"46\" ry=\"7\" fill=\"url(#vCshadow)\"/>\n <g class=\"m-float\"><g class=\"m-breath\">\n  <path d=\"M18 70A62 62 0 0 0 142 70A62 26 0 0 1 18 70Z\" fill=\"url(#vCbody)\" stroke=\"#d9a548\" stroke-width=\"2\"/>\n  <path d=\"M18 70A62 62 0 0 0 142 70A62 26 0 0 1 18 70Z\" fill=\"url(#vCrim)\"/>\n  <ellipse cx=\"34\" cy=\"88\" rx=\"5\" ry=\"10\" fill=\"#fff\" opacity=\".5\" transform=\"rotate(-40 40 96)\"/>\n  <ellipse cx=\"54\" cy=\"113\" rx=\"7\" ry=\"4.2\" fill=\"url(#vCblush)\" opacity=\".85\"/><ellipse cx=\"106\" cy=\"113\" rx=\"7\" ry=\"4.2\" fill=\"url(#vCblush)\" opacity=\".85\"/>\n  \n<g class=\"m-eyes\">\n <g class=\"m-eye\"><ellipse cx=\"66\" cy=\"105\" rx=\"4.8\" ry=\"6\" fill=\"#2e2f57\"/><circle cx=\"67.8\" cy=\"102.6\" r=\"2.016\" fill=\"#fff\"/><circle cx=\"64.4\" cy=\"107.2\" r=\"0.96\" fill=\"#fff\"/></g>\n <g class=\"m-eye\"><ellipse cx=\"94\" cy=\"105\" rx=\"4.8\" ry=\"6\" fill=\"#2e2f57\"/><circle cx=\"95.8\" cy=\"102.6\" r=\"2.016\" fill=\"#fff\"/><circle cx=\"92.4\" cy=\"107.2\" r=\"0.96\" fill=\"#fff\"/></g>\n</g>\n  <path d=\"M74 116q6 5 12 0\" stroke=\"#2e2f57\" stroke-width=\"2.3\" fill=\"none\" stroke-linecap=\"round\"/>\n  <g class=\"m-ear\"><g transform=\"translate(80 80)\">\n   <g class=\"m-star2\"><path transform=\"scale(2)\" d=\"M0-10 2.9-3.1 10.3-3.1 4.3 1.6 6.6 9 0 4.6-6.6 9-4.3 1.6-10.3-3.1-2.9-3.1Z\" fill=\"url(#vCstar)\" stroke=\"#e0ad45\" stroke-width=\".7\" stroke-linejoin=\"round\"/>\n   <circle cx=\"-4\" cy=\"0\" r=\"1.8\" fill=\"#2e2f57\"/><circle cx=\"4\" cy=\"0\" r=\"1.8\" fill=\"#2e2f57\"/><circle cx=\"-3.4\" cy=\"-.7\" r=\".6\" fill=\"#fff\"/><circle cx=\"4.6\" cy=\"-.7\" r=\".6\" fill=\"#fff\"/></g></g></g>\n </g></g></svg></div><div class=\"m-bubble\">Avete fatto tanta strada oggi.</div><p class=\"lb-cap\">Lunibù culla, con la stellina che dorme dentro</p></div>",
+      "altezza": 400
+     }
+    }
+   ]
+  }
+ ]
+}
