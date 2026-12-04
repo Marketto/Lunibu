@@ -4,6 +4,7 @@ import { t } from '../lib/i18n.js';
 import { validBirth } from '../lib/age.js';
 import { spring } from './Common.jsx';
 import { localDate } from '../lib/util.js';
+import { COUNTRIES } from '../lib/vaccines.js';
 
 const todayISO = () => localDate();
 const AV = ['#f7c48f', '#b9b2ec', '#a8d0be', '#f1b4c3', '#a9c7ee', '#f7d79a'];
@@ -29,6 +30,13 @@ export function KidForm({ kid, index, lang, onChange, onRemove }) {
       <label className="field">
         <span>{s.nameOptional}</span>
         <input type="text" maxLength={30} value={kid.name || ''} onChange={(e) => onChange({ ...kid, name: e.target.value })} />
+      </label>
+      <label className="field">
+        <span>{s.countryLabel}</span>
+        <select value={kid.country || ''} onChange={(e) => { const rest = { ...kid }; delete rest.country; onChange(e.target.value ? { ...rest, country: e.target.value } : rest); }}>
+          <option value="">{s.countryNone}</option>
+          {COUNTRIES.map((c) => <option key={c} value={c}>{s.countryNames[c]}</option>)}
+        </select>
       </label>
     </motion.div>
   );

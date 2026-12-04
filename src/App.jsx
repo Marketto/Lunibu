@@ -295,7 +295,7 @@ function Shell({ state, setState, update, setList, applySync }) {
   else if (view === 'diario') content = (
     <Diary {...common} growth={state.growth || []} meds={state.meds || []}
       setGrowth={setList('growth')} setMeds={setList('meds')} medPlans={state.medPlans || []} setMedPlans={setList('medPlans')}
-      milestones={state.milestones || []} setMilestones={setList('milestones')} temps={state.temps || []} setTemps={setList('temps')}
+      milestones={state.milestones || []} setMilestones={setList('milestones')} temps={state.temps || []} setTemps={setList('temps')} vaccines={state.vaccines || []} setVaccines={setList('vaccines')}
       setKid={(k) => update({ kids: kids.map((x) => (x.id === k.id ? k : x)) })} />
   );
   else if (view === 'suoni') content = <Sounds {...common} group={group} setGroup={setGroup} />;

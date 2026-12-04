@@ -5,6 +5,8 @@ import { monthsAt } from '../lib/growth.js';
 import { MILESTONE_TEXT } from '../lib/i18n.js';
 import Milestones from './Milestones.jsx';
 import Fever from './Fever.jsx';
+import Vaccines from './diary/Vaccines.jsx';
+import { VAX_TEXT } from './diary/vaccineText.js';
 import { FEVER_TEXT } from '../lib/feverText.js';
 import { DIARY_TEXT } from './diary/text.js';
 import { today } from './diary/utils.js';
@@ -18,7 +20,7 @@ const ImportCsv = lazy(() => import('./ImportCsv.jsx'));
 const IMPORT_BTN = { it: 'Importa da un\'altra app (CSV)', ru: 'Импорт из другого приложения (CSV)', en: 'Import from another app (CSV)' };
 
 /* ---------- Pagina Diario ---------- */
-export default function Diary({ lang, kids, active, setActive, growth, meds, setGrowth, setMeds, setKid, medPlans = [], setMedPlans, milestones = [], setMilestones, temps = [], setTemps }) {
+export default function Diary({ lang, kids, active, setActive, growth, meds, setGrowth, setMeds, setKid, medPlans = [], setMedPlans, milestones = [], setMilestones, temps = [], setTemps, vaccines = [], setVaccines }) {
   const s = DIARY_TEXT[lang];
   const [tab, setTab] = useState('growth');
   const [importing, setImporting] = useState(false);
@@ -30,10 +32,10 @@ export default function Diary({ lang, kids, active, setActive, growth, meds, set
       <p className="lead">{s.sub}</p>
       <KidPills kids={kids} active={Math.max(0, active)} setActive={setActive} lang={lang} id="dkp" noAll />
       <div className="seg big" role="tablist">
-        {['growth', 'meds', 'temp', 'miles'].map((k) => (
-          <button key={k} className={tab === k ? 'on' : ''} onClick={() => setTab(k)} role="tab" aria-selected={tab === k} data-tour={k === 'temp' ? 'diary-temp' : undefined}>
+        {['growth', 'meds', 'temp', 'vax', 'miles'].map((k) => (
+          <button key={k} className={tab === k ? 'on' : ''} onClick={() => setTab(k)} role="tab" aria-selected={tab === k} data-tour={k === 'temp' ? 'diary-temp' : k === 'vax' ? 'diary-vax' : undefined}>
             {tab === k && <motion.i layoutId="diary-tab" className="seg-pill" transition={spring} />}
-            <span>{k === 'growth' ? s.tabGrowth : k === 'meds' ? s.tabMeds : k === 'temp' ? FEVER_TEXT[lang].tab : MILESTONE_TEXT[lang].tab}</span>
+            <span>{k === 'growth' ? s.tabGrowth : k === 'meds' ? s.tabMeds : k === 'temp' ? FEVER_TEXT[lang].tab : k === 'vax' ? VAX_TEXT[lang].tab : MILESTONE_TEXT[lang].tab}</span>
           </button>
         ))}
       </div>
@@ -60,10 +62,11 @@ export default function Diary({ lang, kids, active, setActive, growth, meds, set
         </>
       )}
       {tab === 'meds' && <Meds lang={lang} kid={kid} months={months} meds={meds} setMeds={setMeds} growth={growth} medPlans={medPlans} setMedPlans={setMedPlans} temps={temps} />}
-      {tab === 'temp' && <Fever lang={lang} kid={kid} temps={temps} setTemps={setTemps} meds={meds} onExport={() => downloadCsv({ kid, lang, meds, growth, temps })} />}
+      {tab === 'temp' && <Fever lang={lang} kid={kid} temps={temps} setTemps={setTemps} meds={meds} onExport={() => downloadCsv({ kid, lang, meds, growth, temps, vaccines })} />}
+      {tab === 'vax' && <Vaccines lang={lang} kid={kid} vaccines={vaccines} setVaccines={setVaccines} onExport={() => downloadCsv({ kid, lang, meds, growth, temps, vaccines })} />}
       {tab === 'miles' && <Milestones lang={lang} kid={kid} milestones={milestones} setMilestones={setMilestones} />}
       {importing
-        ? <Suspense fallback={null}><ImportCsv lang={lang} kids={kids} active={Math.max(0, active)} growth={growth} meds={meds} setGrowth={setGrowth} setMeds={setMeds} temps={temps} setTemps={setTemps} onClose={() => setImporting(false)} /></Suspense>
+        ? <Suspense fallback={null}><ImportCsv lang={lang} kids={kids} active={Math.max(0, active)} growth={growth} meds={meds} setGrowth={setGrowth} setMeds={setMeds} temps={temps} setTemps={setTemps} vaccines={vaccines} setVaccines={setVaccines} onClose={() => setImporting(false)} /></Suspense>
         : <button className="btn ghost wide" style={{ marginTop: 14 }} onClick={() => setImporting(true)}>⤒ {IMPORT_BTN[lang]}</button>}
     </div>
   );

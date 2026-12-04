@@ -1,0 +1,697 @@
+{
+  "country": "US",
+  "source": {
+    "id": "VXUS",
+    "title": "CDC Child and Adolescent Immunization Schedule by Age (with Notes)",
+    "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html",
+    "version": "2025, addendum 2025-07-02",
+    "date": "2026-12-04"
+  },
+  "versionNote": {
+    "it": "Versione pubblicata su cdc.gov (2025, aggiornata il 2 luglio 2025), consultata il 4 dicembre 2026.",
+    "ru": "Версия, опубликованная на cdc.gov (2025, обновлена 2 июля 2025 года), просмотрена 4 декабря 2026 года.",
+    "en": "Version published on cdc.gov (2025, updated July 2, 2025), accessed December 4, 2026."
+  },
+  "items": [
+    {
+      "id": "us-hepb-1",
+      "antigen": "HepB",
+      "label": {
+        "it": "Epatite B (HepB)",
+        "ru": "Гепатит B (HepB)",
+        "en": "Hepatitis B (HepB)"
+      },
+      "dose": 1,
+      "fromMonths": 0,
+      "toMonths": 0,
+      "fromDays": 0,
+      "toDays": 1,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": {
+        "it": "Alla nascita, entro 24 ore se il peso è almeno 2000 g e il neonato è stabile; madre HBsAg negativa",
+        "ru": "При рождении, в течение 24 часов при весе не менее 2000 г и стабильном состоянии; мать HBsAg-отрицательна",
+        "en": "At birth, within 24 hours if weight is at least 2,000 g and the infant is stable; mother HBsAg-negative"
+      }
+    },
+    {
+      "id": "us-rsv",
+      "antigen": "RSV-mAb",
+      "label": {
+        "it": "Anticorpo monoclonale RSV (nirsevimab)",
+        "ru": "Моноклональные антитела к RSV (нирсевимаб)",
+        "en": "RSV monoclonal antibody (nirsevimab)"
+      },
+      "dose": 1,
+      "fromMonths": 0,
+      "toMonths": 7,
+      "status": {
+        "it": "Routine se la madre non ha ricevuto il vaccino RSV almeno 14 giorni prima del parto (o non è noto)",
+        "ru": "Рутинная, если мать не получила вакцину от RSV минимум за 14 дней до родов (или это неизвестно)",
+        "en": "Routine if the mother did not receive RSV vaccine at least 14 days before delivery (or status unknown)"
+      },
+      "note": {
+        "it": "Nati da ottobre a marzo: entro 1 settimana dalla nascita; nati da aprile a settembre: poco prima dell'inizio della stagione RSV",
+        "ru": "Родившиеся с октября по март: в течение 1 недели после рождения; родившиеся с апреля по сентябрь: незадолго до начала сезона RSV",
+        "en": "Born October–March: within 1 week of birth; born April–September: shortly before the start of RSV season"
+      }
+    },
+    {
+      "id": "us-hepb-2",
+      "antigen": "HepB",
+      "label": {
+        "it": "Epatite B (HepB)",
+        "ru": "Гепатит B (HepB)",
+        "en": "Hepatitis B (HepB)"
+      },
+      "dose": 2,
+      "fromMonths": 1,
+      "toMonths": 2,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-rv-1",
+      "antigen": "RV",
+      "label": {
+        "it": "Rotavirus (RV1 o RV5)",
+        "ru": "Ротавирус (RV1 или RV5)",
+        "en": "Rotavirus (RV1 or RV5)"
+      },
+      "dose": 1,
+      "fromMonths": 2,
+      "toMonths": 2,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": {
+        "it": "Non iniziare dalle 15 settimane in poi; ultima dose entro 8 mesi. Rotarix: 2 dosi (2 e 4 mesi); RotaTeq: 3 dosi (2, 4 e 6 mesi)",
+        "ru": "Не начинать с 15 недель и позже; последняя доза до 8 месяцев. Rotarix: 2 дозы (2 и 4 месяца); RotaTeq: 3 дозы (2, 4 и 6 месяцев)",
+        "en": "Do not start at 15 weeks or older; last dose by 8 months. Rotarix: 2 doses (2 and 4 months); RotaTeq: 3 doses (2, 4 and 6 months)"
+      }
+    },
+    {
+      "id": "us-dtap-1",
+      "antigen": "DTaP",
+      "label": {
+        "it": "Difterite-tetano-pertosse (DTaP)",
+        "ru": "Дифтерия-столбняк-коклюш (DTaP)",
+        "en": "Diphtheria-tetanus-pertussis (DTaP)"
+      },
+      "dose": 1,
+      "fromMonths": 2,
+      "toMonths": 2,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-hib-1",
+      "antigen": "Hib",
+      "label": {
+        "it": "Haemophilus influenzae tipo b (Hib)",
+        "ru": "Гемофильная инфекция типа b (Hib)",
+        "en": "Haemophilus influenzae type b (Hib)"
+      },
+      "dose": 1,
+      "fromMonths": 2,
+      "toMonths": 2,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-pcv-1",
+      "antigen": "PCV",
+      "label": {
+        "it": "Pneumococco coniugato (PCV)",
+        "ru": "Пневмококковая конъюгированная (PCV)",
+        "en": "Pneumococcal conjugate (PCV)"
+      },
+      "dose": 1,
+      "fromMonths": 2,
+      "toMonths": 2,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-ipv-1",
+      "antigen": "IPV",
+      "label": {
+        "it": "Polio inattivato (IPV)",
+        "ru": "Инактивированная полиомиелитная (IPV)",
+        "en": "Inactivated poliovirus (IPV)"
+      },
+      "dose": 1,
+      "fromMonths": 2,
+      "toMonths": 2,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-rv-2",
+      "antigen": "RV",
+      "label": {
+        "it": "Rotavirus (RV1 o RV5)",
+        "ru": "Ротавирус (RV1 или RV5)",
+        "en": "Rotavirus (RV1 or RV5)"
+      },
+      "dose": 2,
+      "fromMonths": 4,
+      "toMonths": 4,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-dtap-2",
+      "antigen": "DTaP",
+      "label": {
+        "it": "Difterite-tetano-pertosse (DTaP)",
+        "ru": "Дифтерия-столбняк-коклюш (DTaP)",
+        "en": "Diphtheria-tetanus-pertussis (DTaP)"
+      },
+      "dose": 2,
+      "fromMonths": 4,
+      "toMonths": 4,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-hib-2",
+      "antigen": "Hib",
+      "label": {
+        "it": "Haemophilus influenzae tipo b (Hib)",
+        "ru": "Гемофильная инфекция типа b (Hib)",
+        "en": "Haemophilus influenzae type b (Hib)"
+      },
+      "dose": 2,
+      "fromMonths": 4,
+      "toMonths": 4,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-pcv-2",
+      "antigen": "PCV",
+      "label": {
+        "it": "Pneumococco coniugato (PCV)",
+        "ru": "Пневмококковая конъюгированная (PCV)",
+        "en": "Pneumococcal conjugate (PCV)"
+      },
+      "dose": 2,
+      "fromMonths": 4,
+      "toMonths": 4,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-ipv-2",
+      "antigen": "IPV",
+      "label": {
+        "it": "Polio inattivato (IPV)",
+        "ru": "Инактивированная полиомиелитная (IPV)",
+        "en": "Inactivated poliovirus (IPV)"
+      },
+      "dose": 2,
+      "fromMonths": 4,
+      "toMonths": 4,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-rv-3",
+      "antigen": "RV",
+      "label": {
+        "it": "Rotavirus (solo RV5, RotaTeq)",
+        "ru": "Ротавирус (только RV5, RotaTeq)",
+        "en": "Rotavirus (RV5, RotaTeq only)"
+      },
+      "dose": 3,
+      "fromMonths": 6,
+      "toMonths": 6,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-dtap-3",
+      "antigen": "DTaP",
+      "label": {
+        "it": "Difterite-tetano-pertosse (DTaP)",
+        "ru": "Дифтерия-столбняк-коклюш (DTaP)",
+        "en": "Diphtheria-tetanus-pertussis (DTaP)"
+      },
+      "dose": 3,
+      "fromMonths": 6,
+      "toMonths": 6,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-hib-3",
+      "antigen": "Hib",
+      "label": {
+        "it": "Haemophilus influenzae tipo b (Hib)",
+        "ru": "Гемофильная инфекция типа b (Hib)",
+        "en": "Haemophilus influenzae type b (Hib)"
+      },
+      "dose": 3,
+      "fromMonths": 6,
+      "toMonths": 6,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": {
+        "it": "Non necessaria con PedvaxHIB (2 dosi a 2 e 4 mesi)",
+        "ru": "Не требуется при PedvaxHIB (2 дозы в 2 и 4 месяца)",
+        "en": "Not needed with PedvaxHIB (2 doses at 2 and 4 months)"
+      }
+    },
+    {
+      "id": "us-pcv-3",
+      "antigen": "PCV",
+      "label": {
+        "it": "Pneumococco coniugato (PCV)",
+        "ru": "Пневмококковая конъюгированная (PCV)",
+        "en": "Pneumococcal conjugate (PCV)"
+      },
+      "dose": 3,
+      "fromMonths": 6,
+      "toMonths": 6,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-hepb-3",
+      "antigen": "HepB",
+      "label": {
+        "it": "Epatite B (HepB)",
+        "ru": "Гепатит B (HepB)",
+        "en": "Hepatitis B (HepB)"
+      },
+      "dose": 3,
+      "fromMonths": 6,
+      "toMonths": 18,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-ipv-3",
+      "antigen": "IPV",
+      "label": {
+        "it": "Polio inattivato (IPV)",
+        "ru": "Инактивированная полиомиелитная (IPV)",
+        "en": "Inactivated poliovirus (IPV)"
+      },
+      "dose": 3,
+      "fromMonths": 6,
+      "toMonths": 18,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-hib-4",
+      "antigen": "Hib",
+      "label": {
+        "it": "Haemophilus influenzae tipo b (Hib), richiamo",
+        "ru": "Гемофильная инфекция типа b (Hib), ревакцинация",
+        "en": "Haemophilus influenzae type b (Hib), booster"
+      },
+      "dose": 4,
+      "fromMonths": 12,
+      "toMonths": 15,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": {
+        "it": "Con PedvaxHIB è la 3ª dose (richiamo a 12–15 mesi)",
+        "ru": "При PedvaxHIB это 3-я доза (ревакцинация в 12–15 месяцев)",
+        "en": "With PedvaxHIB this is dose 3 (booster at 12–15 months)"
+      }
+    },
+    {
+      "id": "us-pcv-4",
+      "antigen": "PCV",
+      "label": {
+        "it": "Pneumococco coniugato (PCV)",
+        "ru": "Пневмококковая конъюгированная (PCV)",
+        "en": "Pneumococcal conjugate (PCV)"
+      },
+      "dose": 4,
+      "fromMonths": 12,
+      "toMonths": 15,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-mmr-1",
+      "antigen": "MMR",
+      "label": {
+        "it": "Morbillo-parotite-rosolia (MMR)",
+        "ru": "Корь-паротит-краснуха (MMR)",
+        "en": "Measles-mumps-rubella (MMR)"
+      },
+      "dose": 1,
+      "fromMonths": 12,
+      "toMonths": 15,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-var-1",
+      "antigen": "VAR",
+      "label": {
+        "it": "Varicella (VAR)",
+        "ru": "Ветряная оспа (VAR)",
+        "en": "Varicella (VAR)"
+      },
+      "dose": 1,
+      "fromMonths": 12,
+      "toMonths": 15,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-hepa-1",
+      "antigen": "HepA",
+      "label": {
+        "it": "Epatite A (HepA)",
+        "ru": "Гепатит A (HepA)",
+        "en": "Hepatitis A (HepA)"
+      },
+      "dose": 1,
+      "fromMonths": 12,
+      "toMonths": 23,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": {
+        "it": "2 dosi tra 12 e 23 mesi, a distanza di almeno 6 mesi",
+        "ru": "2 дозы в 12–23 месяца с интервалом не менее 6 месяцев",
+        "en": "2 doses at 12–23 months, at least 6 months apart"
+      }
+    },
+    {
+      "id": "us-hepa-2",
+      "antigen": "HepA",
+      "label": {
+        "it": "Epatite A (HepA)",
+        "ru": "Гепатит A (HepA)",
+        "en": "Hepatitis A (HepA)"
+      },
+      "dose": 2,
+      "fromMonths": 12,
+      "toMonths": 23,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": {
+        "it": "Almeno 6 mesi dopo la prima dose",
+        "ru": "Не менее чем через 6 месяцев после первой дозы",
+        "en": "At least 6 months after the first dose"
+      }
+    },
+    {
+      "id": "us-dtap-4",
+      "antigen": "DTaP",
+      "label": {
+        "it": "Difterite-tetano-pertosse (DTaP)",
+        "ru": "Дифтерия-столбняк-коклюш (DTaP)",
+        "en": "Diphtheria-tetanus-pertussis (DTaP)"
+      },
+      "dose": 4,
+      "fromMonths": 15,
+      "toMonths": 18,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": {
+        "it": "Può essere data dai 12 mesi se sono passati almeno 6 mesi dalla terza dose",
+        "ru": "Может быть введена с 12 месяцев, если прошло не менее 6 месяцев после третьей дозы",
+        "en": "May be given from 12 months if at least 6 months have passed since dose 3"
+      }
+    },
+    {
+      "id": "us-dtap-5",
+      "antigen": "DTaP",
+      "label": {
+        "it": "Difterite-tetano-pertosse (DTaP)",
+        "ru": "Дифтерия-столбняк-коклюш (DTaP)",
+        "en": "Diphtheria-tetanus-pertussis (DTaP)"
+      },
+      "dose": 5,
+      "fromMonths": 48,
+      "toMonths": 83,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-ipv-4",
+      "antigen": "IPV",
+      "label": {
+        "it": "Polio inattivato (IPV)",
+        "ru": "Инактивированная полиомиелитная (IPV)",
+        "en": "Inactivated poliovirus (IPV)"
+      },
+      "dose": 4,
+      "fromMonths": 48,
+      "toMonths": 83,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": {
+        "it": "Dai 4 anni e almeno 6 mesi dopo la dose precedente",
+        "ru": "С 4 лет и не менее чем через 6 месяцев после предыдущей дозы",
+        "en": "At age 4 or older and at least 6 months after the previous dose"
+      }
+    },
+    {
+      "id": "us-mmr-2",
+      "antigen": "MMR",
+      "label": {
+        "it": "Morbillo-parotite-rosolia (MMR)",
+        "ru": "Корь-паротит-краснуха (MMR)",
+        "en": "Measles-mumps-rubella (MMR)"
+      },
+      "dose": 2,
+      "fromMonths": 48,
+      "toMonths": 83,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-var-2",
+      "antigen": "VAR",
+      "label": {
+        "it": "Varicella (VAR)",
+        "ru": "Ветряная оспа (VAR)",
+        "en": "Varicella (VAR)"
+      },
+      "dose": 2,
+      "fromMonths": 48,
+      "toMonths": 83,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-hpv-1",
+      "antigen": "HPV",
+      "label": {
+        "it": "Papillomavirus (HPV)",
+        "ru": "Вирус папилломы человека (ВПЧ)",
+        "en": "Human papillomavirus (HPV)"
+      },
+      "dose": 1,
+      "fromMonths": 132,
+      "toMonths": 155,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": {
+        "it": "Può iniziare a 9 anni; se iniziato tra 9 e 14 anni, 2 dosi a 0 e 6–12 mesi",
+        "ru": "Можно начать с 9 лет; если начато в 9–14 лет, 2 дозы: 0 и через 6–12 месяцев",
+        "en": "Can start at age 9; if started at 9–14 years, 2 doses at 0 and 6–12 months"
+      }
+    },
+    {
+      "id": "us-menacwy-1",
+      "antigen": "MenACWY",
+      "label": {
+        "it": "Meningococco ACWY (MenACWY)",
+        "ru": "Менингококк ACWY (MenACWY)",
+        "en": "Meningococcal ACWY (MenACWY)"
+      },
+      "dose": 1,
+      "fromMonths": 132,
+      "toMonths": 155,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-tdap-1",
+      "antigen": "Tdap",
+      "label": {
+        "it": "Tetano-difterite-pertosse (Tdap)",
+        "ru": "Столбняк-дифтерия-коклюш (Tdap)",
+        "en": "Tetanus-diphtheria-pertussis (Tdap)"
+      },
+      "dose": 1,
+      "fromMonths": 132,
+      "toMonths": 155,
+      "status": {
+        "it": "Routine",
+        "ru": "Рутинная",
+        "en": "Routine"
+      },
+      "note": null
+    },
+    {
+      "id": "us-flu",
+      "antigen": "Influenza",
+      "label": {
+        "it": "Influenza (ogni stagione)",
+        "ru": "Грипп (каждый сезон)",
+        "en": "Influenza (every season)"
+      },
+      "dose": 1,
+      "fromMonths": 6,
+      "toMonths": null,
+      "status": {
+        "it": "Routine, ogni stagione",
+        "ru": "Рутинная, каждый сезон",
+        "en": "Routine, every season"
+      },
+      "note": {
+        "it": "Da 6 mesi a 8 anni: 2 dosi a distanza di almeno 4 settimane se meno di 2 dosi prima del 1° luglio 2024 o storia non nota; altrimenti 1 dose",
+        "ru": "С 6 месяцев до 8 лет: 2 дозы с интервалом не менее 4 недель, если до 1 июля 2024 г. было меньше 2 доз или история неизвестна; иначе 1 доза",
+        "en": "Ages 6 months–8 years: 2 doses at least 4 weeks apart if fewer than 2 doses before July 1, 2024, or history unknown; otherwise 1 dose"
+      }
+    },
+    {
+      "id": "us-covid",
+      "antigen": "COVID-19",
+      "label": {
+        "it": "COVID-19",
+        "ru": "COVID-19",
+        "en": "COVID-19"
+      },
+      "dose": 1,
+      "fromMonths": 6,
+      "toMonths": null,
+      "status": {
+        "it": "Decisione clinica condivisa (SCDM)",
+        "ru": "Совместное клиническое решение (SCDM)",
+        "en": "Shared clinical decision-making (SCDM)"
+      },
+      "note": {
+        "it": "Da 6 mesi a 17 anni (se non moderatamente o gravemente immunocompromessi): decisione clinica condivisa",
+        "ru": "С 6 месяцев до 17 лет (если нет умеренного или тяжёлого иммунодефицита): совместное клиническое решение",
+        "en": "Ages 6 months–17 years (not moderately or severely immunocompromised): shared clinical decision-making"
+      }
+    }
+  ]
+}

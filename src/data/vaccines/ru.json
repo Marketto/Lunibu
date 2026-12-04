@@ -1,0 +1,531 @@
+{
+  "country": "RU",
+  "source": {
+    "id": "VXRU",
+    "title": "Национальный календарь профилактических прививок (приказ Минздрава России № 1122н от 06.12.2021)",
+    "url": "https://base.garant.ru/403258640/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+    "version": "1122н ред. 12.12.2023",
+    "date": "2026-12-04"
+  },
+  "items": [
+    {
+      "id": "ru-hepb-1",
+      "antigen": "HepB",
+      "label": {
+        "it": "Epatite B, prima vaccinazione",
+        "ru": "Первая вакцинация против вирусного гепатита B",
+        "en": "Hepatitis B, first vaccination"
+      },
+      "dose": 1,
+      "fromMonths": 0,
+      "toMonths": 0,
+      "fromDays": 0,
+      "toDays": 1,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": {
+        "it": "Nelle prime 24 ore di vita",
+        "ru": "В первые 24 часа жизни",
+        "en": "In the first 24 hours of life"
+      }
+    },
+    {
+      "id": "ru-bcg-1",
+      "antigen": "BCG",
+      "label": {
+        "it": "Tubercolosi, vaccinazione",
+        "ru": "Вакцинация против туберкулеза",
+        "en": "Tuberculosis, vaccination"
+      },
+      "dose": 1,
+      "fromMonths": 0,
+      "toMonths": 0,
+      "fromDays": 3,
+      "toDays": 7,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": {
+        "it": "Dal 3° al 7° giorno di vita. BCG-M; BCG nelle regioni con incidenza superiore a 80 per 100.000 abitanti o se nell'ambiente del neonato ci sono malati di tubercolosi",
+        "ru": "С 3-го по 7-й день жизни. БЦЖ-М; БЦЖ — в субъектах с заболеваемостью выше 80 на 100 тыс. населения или при наличии в окружении новорождённого больных туберкулёзом",
+        "en": "From day 3 to day 7 of life. BCG-M; BCG in regions with incidence above 80 per 100,000 or if people with TB live around the newborn"
+      }
+    },
+    {
+      "id": "ru-hepb-2",
+      "antigen": "HepB",
+      "label": {
+        "it": "Epatite B, seconda vaccinazione",
+        "ru": "Вторая вакцинация против вирусного гепатита B",
+        "en": "Hepatitis B, second vaccination"
+      },
+      "dose": 2,
+      "fromMonths": 1,
+      "toMonths": 1,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": null
+    },
+    {
+      "id": "ru-pcv-1",
+      "antigen": "PCV",
+      "label": {
+        "it": "Pneumococco, prima vaccinazione",
+        "ru": "Первая вакцинация против пневмококковой инфекции",
+        "en": "Pneumococcal, first vaccination"
+      },
+      "dose": 1,
+      "fromMonths": 2,
+      "toMonths": 2,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": null
+    },
+    {
+      "id": "ru-dtp-1",
+      "antigen": "DTP",
+      "label": {
+        "it": "Difterite, pertosse, tetano: prima vaccinazione",
+        "ru": "Первая вакцинация против дифтерии, коклюша, столбняка",
+        "en": "Diphtheria, pertussis, tetanus: first vaccination"
+      },
+      "dose": 1,
+      "fromMonths": 3,
+      "toMonths": 3,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": null
+    },
+    {
+      "id": "ru-polio-1",
+      "antigen": "Polio",
+      "label": {
+        "it": "Poliomielite, prima vaccinazione",
+        "ru": "Первая вакцинация против полиомиелита",
+        "en": "Polio, first vaccination"
+      },
+      "dose": 1,
+      "fromMonths": 3,
+      "toMonths": 3,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": {
+        "it": "Vaccino inattivato",
+        "ru": "Инактивированная вакцина",
+        "en": "Inactivated vaccine"
+      }
+    },
+    {
+      "id": "ru-hib-1",
+      "antigen": "Hib",
+      "label": {
+        "it": "Haemophilus influenzae tipo b, prima vaccinazione",
+        "ru": "Первая вакцинация против гемофильной инфекции типа b",
+        "en": "Haemophilus influenzae type b, first vaccination"
+      },
+      "dose": 1,
+      "fromMonths": 3,
+      "toMonths": 3,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": null
+    },
+    {
+      "id": "ru-dtp-2",
+      "antigen": "DTP",
+      "label": {
+        "it": "Difterite, pertosse, tetano: seconda vaccinazione",
+        "ru": "Вторая вакцинация против дифтерии, коклюша, столбняка",
+        "en": "Diphtheria, pertussis, tetanus: second vaccination"
+      },
+      "dose": 2,
+      "fromMonths": 4.5,
+      "toMonths": 4.5,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": null
+    },
+    {
+      "id": "ru-hib-2",
+      "antigen": "Hib",
+      "label": {
+        "it": "Haemophilus influenzae tipo b, seconda vaccinazione",
+        "ru": "Вторая вакцинация против гемофильной инфекции типа b",
+        "en": "Haemophilus influenzae type b, second vaccination"
+      },
+      "dose": 2,
+      "fromMonths": 4.5,
+      "toMonths": 4.5,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": null
+    },
+    {
+      "id": "ru-polio-2",
+      "antigen": "Polio",
+      "label": {
+        "it": "Poliomielite, seconda vaccinazione",
+        "ru": "Вторая вакцинация против полиомиелита",
+        "en": "Polio, second vaccination"
+      },
+      "dose": 2,
+      "fromMonths": 4.5,
+      "toMonths": 4.5,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": {
+        "it": "Vaccino inattivato",
+        "ru": "Инактивированная вакцина",
+        "en": "Inactivated vaccine"
+      }
+    },
+    {
+      "id": "ru-pcv-2",
+      "antigen": "PCV",
+      "label": {
+        "it": "Pneumococco, seconda vaccinazione",
+        "ru": "Вторая вакцинация против пневмококковой инфекции",
+        "en": "Pneumococcal, second vaccination"
+      },
+      "dose": 2,
+      "fromMonths": 4.5,
+      "toMonths": 4.5,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": null
+    },
+    {
+      "id": "ru-dtp-3",
+      "antigen": "DTP",
+      "label": {
+        "it": "Difterite, pertosse, tetano: terza vaccinazione",
+        "ru": "Третья вакцинация против дифтерии, коклюша, столбняка",
+        "en": "Diphtheria, pertussis, tetanus: third vaccination"
+      },
+      "dose": 3,
+      "fromMonths": 6,
+      "toMonths": 6,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": null
+    },
+    {
+      "id": "ru-hepb-3",
+      "antigen": "HepB",
+      "label": {
+        "it": "Epatite B, terza vaccinazione",
+        "ru": "Третья вакцинация против вирусного гепатита B",
+        "en": "Hepatitis B, third vaccination"
+      },
+      "dose": 3,
+      "fromMonths": 6,
+      "toMonths": 6,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": null
+    },
+    {
+      "id": "ru-polio-3",
+      "antigen": "Polio",
+      "label": {
+        "it": "Poliomielite, terza vaccinazione",
+        "ru": "Третья вакцинация против полиомиелита",
+        "en": "Polio, third vaccination"
+      },
+      "dose": 3,
+      "fromMonths": 6,
+      "toMonths": 6,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": {
+        "it": "Vaccino inattivato",
+        "ru": "Инактивированная вакцина",
+        "en": "Inactivated vaccine"
+      }
+    },
+    {
+      "id": "ru-hib-3",
+      "antigen": "Hib",
+      "label": {
+        "it": "Haemophilus influenzae tipo b, terza vaccinazione",
+        "ru": "Третья вакцинация против гемофильной инфекции типа b",
+        "en": "Haemophilus influenzae type b, third vaccination"
+      },
+      "dose": 3,
+      "fromMonths": 6,
+      "toMonths": 6,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": null
+    },
+    {
+      "id": "ru-mmr-1",
+      "antigen": "MMR",
+      "label": {
+        "it": "Morbillo, rosolia, parotite: vaccinazione",
+        "ru": "Вакцинация против кори, краснухи, эпидемического паротита",
+        "en": "Measles, rubella, mumps: vaccination"
+      },
+      "dose": 1,
+      "fromMonths": 12,
+      "toMonths": 12,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": null
+    },
+    {
+      "id": "ru-pcv-3",
+      "antigen": "PCV",
+      "label": {
+        "it": "Pneumococco, richiamo",
+        "ru": "Ревакцинация против пневмококковой инфекции",
+        "en": "Pneumococcal, booster"
+      },
+      "dose": 3,
+      "fromMonths": 15,
+      "toMonths": 15,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": null
+    },
+    {
+      "id": "ru-dtp-4",
+      "antigen": "DTP",
+      "label": {
+        "it": "Difterite, pertosse, tetano: primo richiamo",
+        "ru": "Первая ревакцинация против дифтерии, коклюша, столбняка",
+        "en": "Diphtheria, pertussis, tetanus: first booster"
+      },
+      "dose": 4,
+      "fromMonths": 18,
+      "toMonths": 18,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": null
+    },
+    {
+      "id": "ru-polio-4",
+      "antigen": "Polio",
+      "label": {
+        "it": "Poliomielite, primo richiamo",
+        "ru": "Первая ревакцинация против полиомиелита",
+        "en": "Polio, first booster"
+      },
+      "dose": 4,
+      "fromMonths": 18,
+      "toMonths": 18,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": {
+        "it": "Vaccino inattivato",
+        "ru": "Инактивированная вакцина",
+        "en": "Inactivated vaccine"
+      }
+    },
+    {
+      "id": "ru-hib-4",
+      "antigen": "Hib",
+      "label": {
+        "it": "Haemophilus influenzae tipo b, richiamo",
+        "ru": "Ревакцинация против гемофильной инфекции типа b",
+        "en": "Haemophilus influenzae type b, booster"
+      },
+      "dose": 4,
+      "fromMonths": 18,
+      "toMonths": 18,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": null
+    },
+    {
+      "id": "ru-polio-5",
+      "antigen": "Polio",
+      "label": {
+        "it": "Poliomielite, secondo richiamo",
+        "ru": "Вторая ревакцинация против полиомиелита",
+        "en": "Polio, second booster"
+      },
+      "dose": 5,
+      "fromMonths": 20,
+      "toMonths": 20,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": {
+        "it": "Vaccino vivo; per i bambini a rischio vaccino inattivato",
+        "ru": "Живая вакцина; детям из групп риска — инактивированная",
+        "en": "Live vaccine; inactivated vaccine for children at risk"
+      }
+    },
+    {
+      "id": "ru-mmr-2",
+      "antigen": "MMR",
+      "label": {
+        "it": "Morbillo, rosolia, parotite: richiamo",
+        "ru": "Ревакцинация против кори, краснухи, эпидемического паротита",
+        "en": "Measles, rubella, mumps: booster"
+      },
+      "dose": 2,
+      "fromMonths": 72,
+      "toMonths": 72,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": null
+    },
+    {
+      "id": "ru-polio-6",
+      "antigen": "Polio",
+      "label": {
+        "it": "Poliomielite, terzo richiamo",
+        "ru": "Третья ревакцинация против полиомиелита",
+        "en": "Polio, third booster"
+      },
+      "dose": 6,
+      "fromMonths": 72,
+      "toMonths": 72,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": {
+        "it": "Vaccino vivo; per i bambini a rischio vaccino inattivato",
+        "ru": "Живая вакцина; детям из групп риска — инактивированная",
+        "en": "Live vaccine; inactivated vaccine for children at risk"
+      }
+    },
+    {
+      "id": "ru-dt-5",
+      "antigen": "DT",
+      "label": {
+        "it": "Difterite, tetano: secondo richiamo",
+        "ru": "Вторая ревакцинация против дифтерии, столбняка",
+        "en": "Diphtheria, tetanus: second booster"
+      },
+      "dose": 5,
+      "fromMonths": 72,
+      "toMonths": 84,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": {
+        "it": "6–7 anni",
+        "ru": "6–7 лет",
+        "en": "6–7 years"
+      }
+    },
+    {
+      "id": "ru-bcg-2",
+      "antigen": "BCG",
+      "label": {
+        "it": "Tubercolosi (BCG), richiamo",
+        "ru": "Ревакцинация против туберкулеза (БЦЖ)",
+        "en": "Tuberculosis (BCG), booster"
+      },
+      "dose": 2,
+      "fromMonths": 72,
+      "toMonths": 84,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": {
+        "it": "6–7 anni",
+        "ru": "6–7 лет",
+        "en": "6–7 years"
+      }
+    },
+    {
+      "id": "ru-flu",
+      "antigen": "Influenza",
+      "label": {
+        "it": "Influenza",
+        "ru": "Вакцинация против гриппа",
+        "en": "Influenza"
+      },
+      "dose": 1,
+      "fromMonths": 6,
+      "toMonths": null,
+      "status": {
+        "it": "Calendario nazionale",
+        "ru": "Национальный календарь",
+        "en": "National calendar"
+      },
+      "note": {
+        "it": "Bambini dai 6 mesi, alunni delle classi 1–11 e altre categorie indicate dalla fonte",
+        "ru": "Дети с 6 месяцев, обучающиеся 1–11 классов и другие категории, указанные в источнике",
+        "en": "Children from 6 months, pupils in grades 1–11 and other groups listed in the source"
+      }
+    }
+  ],
+  "sources": [
+    "VXRUb"
+  ]
+}

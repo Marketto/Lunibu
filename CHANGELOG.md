@@ -1,5 +1,10 @@
 # Novità di Lunibù
 
+## 1.18.0 — 4 dicembre 2026
+- Nuova sezione Vaccini nel Diario: registro (vaccino, dose, data, lotto, luogo), pianificazione secondo il calendario ufficiale del Paese scelto per ogni bimbo (Italia PNPV 2023-2025 prorogato al 2026, Russia приказ 1122н, USA CDC 2025), promemoria nell'app o nel calendario del telefono e import da Baby Tracker.
+- Revisione di tutte le schede, dei giochi e delle tappe: tolti consigli ed esempi non presenti nelle fonti, corretti numeri, età e forza delle raccomandazioni; gli avvisi di sicurezza ora citano fonti come NHS, AAP, ERC, ISS ed ESPGHAN.
+- Informativa privacy aggiornata (versione 1.8) per i dati sui vaccini.
+
 ## 1.17.0 — 23 novembre 2026
 - Abbinamento con l'altro genitore tramite QR: il telefono crea una chiave casuale lunghissima e l'altro la riceve inquadrando il codice. La frase segreta resta come alternativa.
 - La chiave o la frase non sono più salvate in chiaro: sono cifrate e, dove il telefono lo permette, si sbloccano con impronta o volto. Pulsante per rimuovere la chiave dal telefono.

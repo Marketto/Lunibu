@@ -135,7 +135,7 @@ Sezione con giochi adulto-bambino o da proporre al bambino da solo, filtrati per
 "da manuale" (famiglia di orsetti), materiali, passi, perché funziona e fonti. Inclusi solo giochi con riscontri nella
 ricerca; il livello di evidenza è dichiarato (forte / media / raccomandato da linee guida / tappa di sviluppo).
 
-## Diario: crescita e medicine
+## Diario: crescita, medicine, temperatura e vaccini
 
 - **Crescita**: peso, lunghezza/altezza (con posizione sdraiato/in piedi, ±0,7 cm) e circonferenza cranica
   (fino a 36 mesi) sulle curve OMS: WHO Child Growth Standards 2006 (0–5 anni) e WHO Growth Reference 2007 (5–12 anni: altezza fino a 12 anni, peso fino a 10, BMI da 24 mesi a 12 anni),
@@ -148,6 +148,10 @@ ricerca; il livello di evidenza è dichiarato (forte / media / raccomandato da l
   numero di dosi, mg/kg per dose e al giorno, età/peso minimi, controindicazioni, durata – con limiti verificati su
   RCP AIFA, NICE NG143, NHS, MHRA, SIP 2016 e linee guida del Minzdrav RF (`src/data/meds.json`). Per la **vitamina D** il totale giornaliero è confrontato con il livello massimo tollerabile (UL) EFSA.
   **L'app non calcola né suggerisce dosi.**
+- **Vaccini**: registro (vaccino, dose, data, lotto, luogo) e, se per il bimbo è scelto un Paese, le finestre di età
+  del calendario ufficiale (`src/data/vaccines/`: Italia PNPV 2023-2025 prorogato al 2026 con ISS EpiCentro e AIFA per la
+  legge 119/2017; Russia приказ Минздрава 1122н; USA CDC 2025). Solo date calcolate dalla fonte, nessun consiglio;
+  promemoria facoltativi (notifica o file .ics) e import dall'export di Baby Tracker.
 - Ogni avviso e ogni indicazione mostra in linea le sue fonti; le schede mostrano le fonti per voce e per sezione.
 
 ## Aggiornamenti, condivisione e sincronizzazione

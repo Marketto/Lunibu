@@ -233,11 +233,11 @@ export const ICS_TITLE = {
  * Evento di calendario con un allarme all'ora indicata. Contiene SOLO il titolo generico:
  * né nome del bambino né valori. `uid` è casuale (nessun dato personale).
  */
-export function buildIcs({ at, now = Date.now(), uid, lang = 'it' }) {
-  const title = icsEscape(ICS_TITLE[lang] || ICS_TITLE.it);
+export function buildIcs({ at, now = Date.now(), uid, lang = 'it', titles = ICS_TITLE, prodId = 'Temperature reminder' }) {
+  const title = icsEscape(titles[lang] || titles.it);
   const id = String(uid || Math.random().toString(36).slice(2) + now.toString(36)).replace(/[^A-Za-z0-9-]/g, '');
   const lines = [
-    'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Lunibu//Temperature reminder//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+    'BEGIN:VCALENDAR', 'VERSION:2.0', `PRODID:-//Lunibu//${prodId}//EN`, 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
     'BEGIN:VEVENT', `UID:${id}@lunibu`, `DTSTAMP:${icsDate(now)}`, `DTSTART:${icsDate(at)}`, `DTEND:${icsDate(at + 5 * MIN)}`,
     `SUMMARY:${title}`,
     'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${title}`, 'TRIGGER:PT0S', 'END:VALARM',

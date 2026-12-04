@@ -126,6 +126,8 @@ export const activeOf = (name) => (RX_PARA.test(name) ? 'paracetamolo' : RX_IBU.
 const LIMITS = { weight: [0.3, 200], height: [20, 230], head: [20, 60] };
 
 const gKey = (r) => [r.kidId, r.date, r.weight ?? '', r.height ?? '', r.head ?? ''].join('|');
+/** Doppioni dei vaccini: stesso bimbo, stessa data, stesso nome (senza maiuscole). */
+export const vKey = (r) => [r.kidId, r.date, String(r.name || '').trim().toLowerCase()].join('|');
 const mKey = (r) => [r.kidId, r.at, r.active || '', (r.name || '').toLowerCase(), r.amount ?? '', r.unit || ''].join('|');
 
 /**
@@ -196,7 +198,8 @@ const BT_KIND = {
   height: ['altezza', 'height', 'length', 'рост'],
   head: ['testa', 'head', 'head circumference', 'окружность головы', 'голова'],
   medicine: ['farmaci', 'farmaco', 'medicine', 'medication', 'medications', 'лекарства', 'лекарство'],
-  temperature: ['temperatura', 'temperature', 'температура']
+  temperature: ['temperatura', 'temperature', 'температура'],
+  vaccine: ['vaccinazione', 'vaccination', 'вакцинация']
 };
 const btKind = (name) => {
   const n = String(name || '').trim().toLowerCase();
@@ -257,8 +260,8 @@ export function summarizeMeds(meds) {
 }
 
 /**
- * rows: righe del foglio con intestazione. opts: {kid, existing:{growth,meds}, medMap: {nomeMinuscolo: {active, conc}}, now}
- * Ritorna { growth, meds, ignored }.
+ * rows: righe del foglio con intestazione. opts: {kid, existing:{growth,meds,temps,vaccines}, medMap: {nomeMinuscolo: {active, conc}}, now}
+ * Ritorna { growth, meds, temps, vaccines, ignored }.
  */
 export function buildFromBabyTracker(rows, opts) {
   const { kid, existing = {}, medMap = {} } = opts;
@@ -270,8 +273,9 @@ export function buildFromBabyTracker(rows, opts) {
   const base = (r) => mKey({ ...r, active: '' });
   const seenMB = new Set((existing.meds || []).filter((g) => g.kidId === kid.id).map(base));
   const seenT = new Set((existing.temps || []).filter((x) => x.kidId === kid.id).map((x) => `${x.at.slice(0, 16)}|${x.value ?? ''}`));
+  const seenV = new Set((existing.vaccines || []).filter((x) => x.kidId === kid.id).map((x) => vKey(x)));
   const ignored = { noDate: 0, empty: 0, badValue: 0, outOfRange: 0, noName: 0, duplicate: 0, otherActivities: 0 };
-  const growth = [], meds = [], temps = [];
+  const growth = [], meds = [], temps = [], vaccines = [];
   const days = new Map(); // data -> record di crescita
   const fields = { weight: [['kg', 'g', 'lb'], toKg, 3], height: [['cm', 'in'], toCm, 1], head: [['cm', 'in'], toCm, 1] };
 
@@ -283,6 +287,18 @@ export function buildFromBabyTracker(rows, opts) {
     const d = parseDate(r[2]);
     if (!d) { ignored.noDate++; continue; }
     if (d.date < kid.birth || d.date > today) { ignored.outOfRange++; continue; }
+
+    if (kind === 'vaccine') {
+      // data locale da "Start"; nome = "Details" così com'è scritto (nessuna interpretazione)
+      const name = String(r[4] ?? '').replace(/\s+/g, ' ').trim().slice(0, 80);
+      if (!name) { ignored.noName++; continue; }
+      const v = { id: uid(), kidId: kid.id, date: d.date, name, source: 'import', updatedAt: now };
+      const k = vKey(v);
+      if (seenV.has(k)) { ignored.duplicate++; continue; }
+      seenV.add(k);
+      vaccines.push(v);
+      continue;
+    }
 
     if (kind === 'temperature') {
       // "36.6°C", "36,6 °C", "97.9°F"
@@ -334,5 +350,5 @@ export function buildFromBabyTracker(rows, opts) {
     const k = gKey(g);
     if (seenG.has(k)) ignored.duplicate++; else { seenG.add(k); growth.push(g); }
   }
-  return { growth, meds, temps, ignored };
+  return { growth, meds, temps, vaccines, ignored };
 }

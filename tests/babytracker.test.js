@@ -78,7 +78,7 @@ describe('baby tracker', () => {
   });
   it('counts ignored reasons', () => {
     const { ignored } = build();
-    expect(ignored).toMatchObject({ otherActivities: 4, empty: 1 });
+    expect(ignored).toMatchObject({ otherActivities: 3, empty: 1 });
   });
   it('imports temperatures (°C, °F), dedupes on re-import', () => {
     const r = [H, row('Temperatura', '2026-08-03, 11:45', '36.6°C'), row('Temperature', '2026-08-03, 12:45', '100.4°F'), row('Temperatura', '2026-08-03, 13:45', '99°C')];
@@ -105,4 +105,23 @@ it3('farmaci: quantità prima del nome, gocce, supposte, concentrazione nel test
   ex3(pmd('4 gocce Vitamina')).toMatchObject({ amount: 4, unit: 'gocce', name: 'Vitamina' });
   ex3(pmd('Antipiretico - supposta 125mg')).toMatchObject({ amount: 125, unit: 'mg', route: 'rectal', name: 'Antipiretico' });
   ex3(pmd('Sciroppo X - 5ml da 120mg/5ml')).toMatchObject({ amount: 5, unit: 'ml', conc: 24, name: 'Sciroppo X' });
+});
+
+describe('baby tracker: vaccinazioni', () => {
+  const V = [H, row('Vaccinazione', '2026-03-02, 10:30', 'Vaccino X  dose 1'), row('Vaccination', '2026-03-02, 10:30', 'vaccino x dose 1'), row('Вакцинация', '2026-04-05, 09:00', 'Y'), row('Vaccinazione', '2026-04-06, 09:00', ''), row('Vaccinazione', '2024-12-01, 09:00', 'Prima della nascita'), row('Vaccinazione', 'boh', 'Z')];
+  it('importa data locale e nome, deduplica per bimbo+data+nome', () => {
+    const o = buildFromBabyTracker(V, { kid, now });
+    expect(o.vaccines.map((x) => [x.date, x.name])).toEqual([['2026-03-02', 'Vaccino X dose 1'], ['2026-04-05', 'Y']]);
+    expect(o.vaccines[0]).toMatchObject({ kidId: 'k1', source: 'import', updatedAt: now });
+    expect(o.vaccines[0].scheduleId).toBeUndefined();
+    expect(o.ignored).toMatchObject({ duplicate: 1, noName: 1, outOfRange: 1, noDate: 1, otherActivities: 0 });
+  });
+  it('seconda importazione: tutti doppioni; altro bimbo: nessun doppione', () => {
+    const o = buildFromBabyTracker(V, { kid, now });
+    const again = buildFromBabyTracker(V, { kid, now, existing: { vaccines: o.vaccines } });
+    expect(again.vaccines).toHaveLength(0);
+    expect(again.ignored.duplicate).toBe(3);
+    const other = buildFromBabyTracker(V, { kid, now, existing: { vaccines: o.vaccines.map((x) => ({ ...x, kidId: 'k9' })) } });
+    expect(other.vaccines).toHaveLength(2);
+  });
 });

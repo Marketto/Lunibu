@@ -6,8 +6,8 @@ const EMPTY = syncShape();
 /** Unisce i dati ricevuti in uno stato vuoto. Restituisce kids/growth/meds/medPlans/deleted + riepilogo. */
 export function initialFromImport(remote) {
   const m = mergeData(EMPTY, remote || {});
-  const { kids, growth, meds, medPlans, milestones, temps, deleted } = m;
-  return { kids, growth, meds, medPlans, milestones, temps, deleted, summary: { kids: kids.length, names: kids.map((k) => k.name).filter(Boolean), growth: growth.length, meds: meds.length } };
+  const { kids, growth, meds, medPlans, milestones, temps, vaccines, deleted } = m;
+  return { kids, growth, meds, medPlans, milestones, temps, vaccines, deleted, summary: { kids: kids.length, names: kids.map((k) => k.name).filter(Boolean), growth: growth.length, meds: meds.length } };
 }
 
 /** Dopo la revisione: i bimbi modificati (nome/nascita) + i dati del diario da importare. */

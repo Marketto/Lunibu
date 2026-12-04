@@ -7,11 +7,12 @@ import { Character } from './Characters.jsx';
 import { LOCALE } from '../lib/i18n.js';
 import { FEVER_REFS, FEVER_SOURCES, FEVER_TEXT } from '../lib/feverText.js';
 import {
-  DEFAULT_PREFS, FEVER_C, GREEN, MIN, SITES, TEMP_MAX, TEMP_MIN, ageWarnings, amberItems, buildIcs, checklistHeader,
+  DEFAULT_PREFS, FEVER_C, GREEN, MIN, SITES, TEMP_MAX, TEMP_MIN, ageWarnings, amberItems, checklistHeader,
   completedMonths, isNight, normalizePrefs, redItems, reminderPlan
 } from '../lib/fever.js';
 import { clearPrefs, loadRawPrefs, loadReminder, saveRawPrefs, saveReminder } from '../lib/feverStore.js';
 import { uid, nowLocal } from '../lib/util.js';
+import { showNotification, downloadIcs } from '../lib/reminders.js';
 import SOURCES from '../../content/sources.json';
 
 const parseVal = (v) => { const n = parseFloat(String(v ?? '').replace(',', '.')); return isFinite(n) ? Math.round(n * 10) / 10 : null; };
@@ -109,25 +110,6 @@ function FeverChart({ readings, doses, days, s, lang }) {
 }
 
 /* ---------- promemoria ---------- */
-async function showNotification(title, body) {
-  try {
-    if (typeof Notification === 'undefined' || Notification.permission !== 'granted') return;
-    const reg = await navigator.serviceWorker?.getRegistration?.();
-    if (reg?.showNotification) await reg.showNotification(title, { body, tag: 'lunibu-fever' });
-    else new Notification(title, { body, tag: 'lunibu-fever' });
-  } catch { /* le notifiche sono facoltative */ }
-}
-
-function downloadIcs(at, lang) {
-  const text = buildIcs({ at, lang });
-  const blob = new Blob([text], { type: 'text/calendar' });
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob);
-  a.download = 'lunibu-promemoria.ics';
-  a.click();
-  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
-}
-
 function ReminderBanner({ reminder, setReminder, s, lang }) {
   const [now, setNow] = useState(Date.now());
   useEffect(() => { const id = setInterval(() => setNow(Date.now()), 1000); return () => clearInterval(id); }, []);

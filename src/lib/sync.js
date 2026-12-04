@@ -4,7 +4,7 @@
 
 export const MIN_PASS = 8;
 /** Collezioni sincronizzate (elenchi di record con id): un'unica definizione per tutta l'app. */
-export const COLLECTIONS = ['kids', 'growth', 'meds', 'medPlans', 'milestones', 'temps'];
+export const COLLECTIONS = ['kids', 'growth', 'meds', 'medPlans', 'milestones', 'temps', 'vaccines'];
 /** Stato -> solo i dati sincronizzati (elenchi vuoti se assenti) + lapidi. */
 export const syncShape = (st = {}) => ({ ...Object.fromEntries(COLLECTIONS.map((k) => [k, st[k] || []])), deleted: st.deleted || {} });
 const ITER = 310000;
@@ -106,10 +106,12 @@ export function buildQuickPayload(state, { now = Date.now(), medsOnly = false, a
   const milestones = (state.milestones || []).filter((x) => recent(x) && !medsOnly);
   // anche le temperature registrate di recente (dati sanitari del minore: viaggiano cifrate come il resto)
   const temps = (state.temps || []).filter((x) => recent(x) && !medsOnly);
-  const kidIds = new Set([...kidIds0, ...medPlans.map((p) => p.kidId), ...milestones.map((x) => x.kidId), ...temps.map((x) => x.kidId)]);
-  const kids = (state.kids || []).filter((k) => kidIds.has(k.id)).map(({ id, birth, name, sex }) => ({ id, birth, name, ...(sex ? { sex } : {}) }));
+  // anche i vaccini registrati di recente (dato sanitario del minore: viaggia cifrato come il resto)
+  const vaccines = (state.vaccines || []).filter((x) => recent(x) && !medsOnly);
+  const kidIds = new Set([...kidIds0, ...medPlans.map((p) => p.kidId), ...milestones.map((x) => x.kidId), ...temps.map((x) => x.kidId), ...vaccines.map((x) => x.kidId)]);
+  const kids = (state.kids || []).filter((k) => kidIds.has(k.id)).map(({ id, birth, name, sex, country }) => ({ id, birth, name, ...(sex ? { sex } : {}), ...(country ? { country } : {}) }));
   const deleted = Object.fromEntries(Object.entries(state.deleted || {}).filter(([, t]) => t >= since));
-  return { format: 'lunibu-sync', v: 1, quick: true, exportedAt: new Date(now).toISOString(), appVersion, kids, growth, meds, medPlans, milestones, temps, deleted };
+  return { format: 'lunibu-sync', v: 1, quick: true, exportedAt: new Date(now).toISOString(), appVersion, kids, growth, meds, medPlans, milestones, temps, vaccines, deleted };
 }
 
 /** payload -> stringa base64url per il frammento dell'URL. [flag compressione][salt 16][iv 12][cifrato] */
@@ -220,7 +222,7 @@ export function mergeData(local, remote, { now = Date.now() } = {}) {
     if (m) {
       used.add(m.id);
       kidMap[rk.id] = m.id;
-      for (const f of ['sex', 'gaWeeks', 'name']) if (!m[f] && rk[f]) m[f] = rk[f];
+      for (const f of ['sex', 'gaWeeks', 'name', 'country']) if (!m[f] && rk[f]) m[f] = rk[f];
     } else { kids.push({ ...rk }); kidMap[rk.id] = rk.id; addedKids++; }
   }
   const remap = (r) => (kidMap[r.kidId] && kidMap[r.kidId] !== r.kidId ? { ...r, kidId: kidMap[r.kidId] } : r);
@@ -246,6 +248,7 @@ export function mergeData(local, remote, { now = Date.now() } = {}) {
   const mp = mergeList(local.medPlans, remote.medPlans);
   const ms = mergeList(local.milestones, remote.milestones, true);
   const tp = mergeList(local.temps, remote.temps);
+  const vx = mergeList(local.vaccines, remote.vaccines);
 
   const since = now - H24;
   const recentDoses = m.list
@@ -254,7 +257,7 @@ export function mergeData(local, remote, { now = Date.now() } = {}) {
     .map((e) => ({ id: e.id, kidId: e.kidId, name: e.name, at: e.at, amount: e.amount, unit: e.unit }));
 
   return {
-    ...{ kids, growth: g.list, meds: m.list, medPlans: mp.list, milestones: ms.list, temps: tp.list }, deleted,
-    stats: { addedGrowth: g.added.size, addedMeds: m.added.size, updated: g.updated.size + m.updated.size + mp.updated.size + ms.updated.size + tp.updated.size + tp.added.size, addedTemps: tp.added.size, addedMilestones: ms.added.size, addedPlans: mp.added.size, addedKids, removedKids: deadLocal.length, recentDoses }
+    ...{ kids, growth: g.list, meds: m.list, medPlans: mp.list, milestones: ms.list, temps: tp.list, vaccines: vx.list }, deleted,
+    stats: { addedGrowth: g.added.size, addedMeds: m.added.size, updated: g.updated.size + m.updated.size + mp.updated.size + ms.updated.size + tp.updated.size + tp.added.size + vx.updated.size + vx.added.size, addedTemps: tp.added.size, addedMilestones: ms.added.size, addedVaccines: vx.added.size, addedPlans: mp.added.size, addedKids, removedKids: deadLocal.length, recentDoses }
   };
 }

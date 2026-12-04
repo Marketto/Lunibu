@@ -1,0 +1,402 @@
+{
+  "country": "IT",
+  "source": {
+    "id": "VXIT",
+    "title": "Calendario nazionale vaccinale – PNPV 2023-2025 (Intesa 193/CSR del 2 agosto 2023)",
+    "url": "https://www.gazzettaufficiale.it/eli/id/2023/08/21/23A04685/sg",
+    "version": "PNPV 2023-2025, prorogato al 2026",
+    "date": "2026-12-04"
+  },
+  "items": [
+    {
+      "id": "it-hexa-1",
+      "antigen": "DTaP-IPV-HBV-Hib",
+      "label": {
+        "it": "Esavalente (DTPa-IPV-HBV-Hib)",
+        "ru": "Гексавалентная (АаКДС-ИПВ-гепатит B-Hib)",
+        "en": "Hexavalent (DTaP-IPV-HBV-Hib)"
+      },
+      "dose": 1,
+      "fromMonths": 2,
+      "toMonths": 2,
+      "status": {
+        "it": "Obbligatoria (L. 119/2017)",
+        "ru": "Обязательная (закон 119/2017)",
+        "en": "Mandatory (Law 119/2017)"
+      },
+      "note": {
+        "it": "Dal 61° giorno di vita",
+        "ru": "С 61-го дня жизни",
+        "en": "From day 61 of life"
+      }
+    },
+    {
+      "id": "it-pcv-1",
+      "antigen": "PCV",
+      "label": {
+        "it": "Pneumococco coniugato (PCV)",
+        "ru": "Пневмококковая конъюгированная (PCV)",
+        "en": "Pneumococcal conjugate (PCV)"
+      },
+      "dose": 1,
+      "fromMonths": 2,
+      "toMonths": 2,
+      "status": {
+        "it": "Raccomandata, offerta attiva e gratuita (L. 119/2017)",
+        "ru": "Рекомендуется, активно и бесплатно предлагается (закон 119/2017)",
+        "en": "Recommended, actively offered free of charge (Law 119/2017)"
+      },
+      "note": {
+        "it": "Dal 61° giorno di vita",
+        "ru": "С 61-го дня жизни",
+        "en": "From day 61 of life"
+      }
+    },
+    {
+      "id": "it-menb-1",
+      "antigen": "MenB",
+      "label": {
+        "it": "Meningococco B",
+        "ru": "Менингококк B",
+        "en": "Meningococcal B"
+      },
+      "dose": 1,
+      "fromMonths": 3,
+      "toMonths": 3,
+      "status": {
+        "it": "Raccomandata, offerta attiva e gratuita (L. 119/2017)",
+        "ru": "Рекомендуется, активно и бесплатно предлагается (закон 119/2017)",
+        "en": "Recommended, actively offered free of charge (Law 119/2017)"
+      },
+      "note": {
+        "it": "Dal 91° giorno; la prima dose può essere anticipata a 2 mesi, non prima",
+        "ru": "С 91-го дня; первую дозу можно сделать раньше, в 2 месяца, но не раньше",
+        "en": "From day 91; the first dose can be brought forward to 2 months, not earlier"
+      }
+    },
+    {
+      "id": "it-hexa-2",
+      "antigen": "DTaP-IPV-HBV-Hib",
+      "label": {
+        "it": "Esavalente (DTPa-IPV-HBV-Hib)",
+        "ru": "Гексавалентная (АаКДС-ИПВ-гепатит B-Hib)",
+        "en": "Hexavalent (DTaP-IPV-HBV-Hib)"
+      },
+      "dose": 2,
+      "fromMonths": 4,
+      "toMonths": 4,
+      "status": {
+        "it": "Obbligatoria (L. 119/2017)",
+        "ru": "Обязательная (закон 119/2017)",
+        "en": "Mandatory (Law 119/2017)"
+      },
+      "note": {
+        "it": "Dal 121° giorno di vita",
+        "ru": "С 121-го дня жизни",
+        "en": "From day 121 of life"
+      }
+    },
+    {
+      "id": "it-pcv-2",
+      "antigen": "PCV",
+      "label": {
+        "it": "Pneumococco coniugato (PCV)",
+        "ru": "Пневмококковая конъюгированная (PCV)",
+        "en": "Pneumococcal conjugate (PCV)"
+      },
+      "dose": 2,
+      "fromMonths": 4,
+      "toMonths": 4,
+      "status": {
+        "it": "Raccomandata, offerta attiva e gratuita (L. 119/2017)",
+        "ru": "Рекомендуется, активно и бесплатно предлагается (закон 119/2017)",
+        "en": "Recommended, actively offered free of charge (Law 119/2017)"
+      },
+      "note": {
+        "it": "Dal 121° giorno di vita",
+        "ru": "С 121-го дня жизни",
+        "en": "From day 121 of life"
+      }
+    },
+    {
+      "id": "it-menb-2",
+      "antigen": "MenB",
+      "label": {
+        "it": "Meningococco B",
+        "ru": "Менингококк B",
+        "en": "Meningococcal B"
+      },
+      "dose": 2,
+      "fromMonths": 5,
+      "toMonths": 5,
+      "status": {
+        "it": "Raccomandata, offerta attiva e gratuita (L. 119/2017)",
+        "ru": "Рекомендуется, активно и бесплатно предлагается (закон 119/2017)",
+        "en": "Recommended, actively offered free of charge (Law 119/2017)"
+      },
+      "note": {
+        "it": "Dal 151° giorno; almeno 2 mesi dopo la prima dose",
+        "ru": "С 151-го дня; не менее чем через 2 месяца после первой дозы",
+        "en": "From day 151; at least 2 months after the first dose"
+      }
+    },
+    {
+      "id": "it-rota",
+      "antigen": "RV",
+      "label": {
+        "it": "Rotavirus (2 o 3 dosi secondo il prodotto)",
+        "ru": "Ротавирус (2 или 3 дозы в зависимости от препарата)",
+        "en": "Rotavirus (2 or 3 doses depending on the product)"
+      },
+      "dose": 1,
+      "fromMonths": 1.4,
+      "toMonths": null,
+      "fromDays": 42,
+      "toDays": 224,
+      "status": {
+        "it": "Raccomandata, offerta attiva e gratuita (L. 119/2017)",
+        "ru": "Рекомендуется, активно и бесплатно предлагается (закон 119/2017)",
+        "en": "Recommended, actively offered free of charge (Law 119/2017)"
+      },
+      "note": {
+        "it": "A partire dalla 6ª settimana di vita; ciclo completato entro le 24 o 32 settimane di vita a seconda del prodotto",
+        "ru": "С 6-й недели жизни; курс завершают до 24 или 32 недель жизни в зависимости от препарата",
+        "en": "From the 6th week of life; series completed by 24 or 32 weeks of life depending on the product"
+      }
+    },
+    {
+      "id": "it-hexa-3",
+      "antigen": "DTaP-IPV-HBV-Hib",
+      "label": {
+        "it": "Esavalente (DTPa-IPV-HBV-Hib)",
+        "ru": "Гексавалентная (АаКДС-ИПВ-гепатит B-Hib)",
+        "en": "Hexavalent (DTaP-IPV-HBV-Hib)"
+      },
+      "dose": 3,
+      "fromMonths": 10,
+      "toMonths": 10,
+      "status": {
+        "it": "Obbligatoria (L. 119/2017)",
+        "ru": "Обязательная (закон 119/2017)",
+        "en": "Mandatory (Law 119/2017)"
+      },
+      "note": {
+        "it": "Dal 301° giorno di vita",
+        "ru": "С 301-го дня жизни",
+        "en": "From day 301 of life"
+      }
+    },
+    {
+      "id": "it-pcv-3",
+      "antigen": "PCV",
+      "label": {
+        "it": "Pneumococco coniugato (PCV)",
+        "ru": "Пневмококковая конъюгированная (PCV)",
+        "en": "Pneumococcal conjugate (PCV)"
+      },
+      "dose": 3,
+      "fromMonths": 10,
+      "toMonths": 10,
+      "status": {
+        "it": "Raccomandata, offerta attiva e gratuita (L. 119/2017)",
+        "ru": "Рекомендуется, активно и бесплатно предлагается (закон 119/2017)",
+        "en": "Recommended, actively offered free of charge (Law 119/2017)"
+      },
+      "note": {
+        "it": "Dal 301° giorno di vita",
+        "ru": "С 301-го дня жизни",
+        "en": "From day 301 of life"
+      }
+    },
+    {
+      "id": "it-mprv-1",
+      "antigen": "MMRV",
+      "label": {
+        "it": "Morbillo-parotite-rosolia-varicella (MPRV, oppure MPR + varicella)",
+        "ru": "Корь-паротит-краснуха-ветрянка (MPRV или MPR + ветрянка)",
+        "en": "Measles-mumps-rubella-varicella (MMRV, or MMR + varicella)"
+      },
+      "dose": 1,
+      "fromMonths": 12,
+      "toMonths": 12,
+      "status": {
+        "it": "Obbligatoria (L. 119/2017)",
+        "ru": "Обязательная (закон 119/2017)",
+        "en": "Mandatory (Law 119/2017)"
+      },
+      "note": {
+        "it": "A 12 mesi compiuti",
+        "ru": "В 12 полных месяцев",
+        "en": "At 12 months of age"
+      }
+    },
+    {
+      "id": "it-menacwy-1",
+      "antigen": "MenACWY",
+      "label": {
+        "it": "Meningococco ACWY",
+        "ru": "Менингококк ACWY",
+        "en": "Meningococcal ACWY"
+      },
+      "dose": 1,
+      "fromMonths": 12,
+      "toMonths": 12,
+      "status": null,
+      "note": {
+        "it": "A 12 mesi compiuti",
+        "ru": "В 12 полных месяцев",
+        "en": "At 12 months of age"
+      }
+    },
+    {
+      "id": "it-menb-3",
+      "antigen": "MenB",
+      "label": {
+        "it": "Meningococco B",
+        "ru": "Менингококк B",
+        "en": "Meningococcal B"
+      },
+      "dose": 3,
+      "fromMonths": 15,
+      "toMonths": 15,
+      "status": {
+        "it": "Raccomandata, offerta attiva e gratuita (L. 119/2017)",
+        "ru": "Рекомендуется, активно и бесплатно предлагается (закон 119/2017)",
+        "en": "Recommended, actively offered free of charge (Law 119/2017)"
+      },
+      "note": {
+        "it": "Richiamo: almeno 6 mesi dopo il ciclo primario (nota 3 del calendario nazionale)",
+        "ru": "Ревакцинация: не ранее чем через 6 месяцев после первичного курса (примечание 3 национального календаря)",
+        "en": "Booster: at least 6 months after the primary series (note 3 of the national schedule)"
+      }
+    },
+    {
+      "id": "it-dtap-ipv-4",
+      "antigen": "DTaP-IPV",
+      "label": {
+        "it": "Difterite-tetano-pertosse-polio (DTPa-IPV), richiamo",
+        "ru": "Дифтерия-столбняк-коклюш-полиомиелит (АаКДС-ИПВ), ревакцинация",
+        "en": "Diphtheria-tetanus-pertussis-polio (DTaP-IPV), booster"
+      },
+      "dose": 4,
+      "fromMonths": 60,
+      "toMonths": 60,
+      "status": {
+        "it": "Obbligatoria (L. 119/2017)",
+        "ru": "Обязательная (закон 119/2017)",
+        "en": "Mandatory (Law 119/2017)"
+      },
+      "note": {
+        "it": "Al compimento dei 5 anni (ISS EpiCentro)",
+        "ru": "В 5 полных лет (ISS EpiCentro)",
+        "en": "At 5 years of age, completed (ISS EpiCentro)"
+      }
+    },
+    {
+      "id": "it-mprv-2",
+      "antigen": "MMRV",
+      "label": {
+        "it": "Morbillo-parotite-rosolia-varicella (MPRV, oppure MPR + varicella)",
+        "ru": "Корь-паротит-краснуха-ветрянка (MPRV или MPR + ветрянка)",
+        "en": "Measles-mumps-rubella-varicella (MMRV, or MMR + varicella)"
+      },
+      "dose": 2,
+      "fromMonths": 60,
+      "toMonths": 60,
+      "status": {
+        "it": "Obbligatoria (L. 119/2017)",
+        "ru": "Обязательная (закон 119/2017)",
+        "en": "Mandatory (Law 119/2017)"
+      },
+      "note": {
+        "it": "Al compimento dei 5 anni (ISS EpiCentro)",
+        "ru": "В 5 полных лет (ISS EpiCentro)",
+        "en": "At 5 years of age, completed (ISS EpiCentro)"
+      }
+    },
+    {
+      "id": "it-hpv-1",
+      "antigen": "HPV",
+      "label": {
+        "it": "Papillomavirus (HPV)",
+        "ru": "Вирус папилломы человека (ВПЧ)",
+        "en": "Human papillomavirus (HPV)"
+      },
+      "dose": 1,
+      "fromMonths": 132,
+      "toMonths": null,
+      "status": null,
+      "note": {
+        "it": "Dagli 11 anni, maschi e femmine; 2 dosi (0 e 6 mesi) fino a 14 anni compresi",
+        "ru": "С 11 лет, мальчикам и девочкам; 2 дозы (0 и 6 месяцев) до 14 лет включительно",
+        "en": "From age 11, boys and girls; 2 doses (0 and 6 months) up to age 14 inclusive"
+      }
+    },
+    {
+      "id": "it-dtap-ipv-5",
+      "antigen": "dTaP-IPV",
+      "label": {
+        "it": "Difterite-tetano-pertosse-polio (dTpa-IPV), richiamo adolescenti",
+        "ru": "Дифтерия-столбняк-коклюш-полиомиелит (dTpa-IPV, с уменьшенным содержанием антигенов), ревакцинация подростков",
+        "en": "Diphtheria-tetanus-pertussis-polio (Tdap-IPV), adolescent booster"
+      },
+      "dose": 5,
+      "fromMonths": 144,
+      "toMonths": null,
+      "status": null,
+      "note": {
+        "it": "Dal compimento del 12° anno",
+        "ru": "С 12 лет",
+        "en": "From age 12"
+      }
+    },
+    {
+      "id": "it-menacwy-2",
+      "antigen": "MenACWY",
+      "label": {
+        "it": "Meningococco ACWY, adolescenti",
+        "ru": "Менингококк ACWY, подростки",
+        "en": "Meningococcal ACWY, adolescents"
+      },
+      "dose": 2,
+      "fromMonths": 144,
+      "toMonths": null,
+      "status": {
+        "it": "Raccomandata",
+        "ru": "Рекомендуется",
+        "en": "Recommended"
+      },
+      "note": {
+        "it": "Dal compimento del 12° anno",
+        "ru": "С 12 лет",
+        "en": "From age 12"
+      }
+    },
+    {
+      "id": "it-flu",
+      "antigen": "Influenza",
+      "label": {
+        "it": "Influenza (ogni anno)",
+        "ru": "Грипп (ежегодно)",
+        "en": "Influenza (every year)"
+      },
+      "dose": 1,
+      "fromMonths": 6,
+      "toMonths": null,
+      "status": {
+        "it": "Raccomandata secondo la circolare annuale del Ministero",
+        "ru": "Рекомендуется согласно ежегодному циркуляру Министерства",
+        "en": "Recommended according to the Ministry's annual circular"
+      },
+      "note": {
+        "it": "1 dose all'anno; 2 dosi per i bambini vaccinati per la prima volta (ISS EpiCentro)",
+        "ru": "1 доза в год; 2 дозы детям, которых прививают впервые (ISS EpiCentro)",
+        "en": "1 dose a year; 2 doses for children vaccinated for the first time (ISS EpiCentro)"
+      }
+    }
+  ],
+  "sources": [
+    "VXITb",
+    "VXITL"
+  ]
+}
