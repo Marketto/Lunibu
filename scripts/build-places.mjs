@@ -8,6 +8,7 @@ import * as XLSX from 'xlsx';
 import { makeFetcher, decodeText, readZipEntries, extractZipEntry, parseDbf, shpCentroids, utmToLatLon, nameKey, pad6 } from './places/lib.mjs';
 import { parseIstatComuni, parseIpa, parseMim, parseEdilizia, pickLatestCsv } from './places/parsers.mjs';
 import { loadNidi } from './places/nidi/index.mjs';
+import { loadOsm, matchUnique, OSM_SOURCE, OSM_LICENSE_NOTE } from './places/osm.mjs';
 
 const OUT = resolve(process.env.PLACES_OUT || 'public/data/places');
 const CACHE = resolve(process.env.PLACES_CACHE || '.cache/places');
@@ -173,6 +174,43 @@ async function stepMim(comuni) {
   return schools;
 }
 
+// ---------- 5. OpenStreetMap (coordinate più precise, ODbL) ----------
+async function stepOsm(comuni, schools, nidi) {
+  const byIstat = new Map(comuni.map((c) => [c.istat, c]));
+  const regions = [...new Set(comuni.map((c) => c.regCode))].sort();
+  const osm = await loadOsm({ cacheDir: CACHE, regions, log: console });
+  const stats = new Map(), samples = [];
+  const items = [];
+  for (const s of schools.values()) if (s.geo !== 'edificio') items.push({ key: 's:' + s.id, name: s.name, address: s.address, comune: byIstat.get(s.istat), kind: 'scuola', ref: s, region: s.regCode });
+  for (const [code, list] of nidi) for (const n of list) if (n.geo !== 'edificio') items.push({ key: 'n:' + n.id, name: n.name, address: n.address, comune: byIstat.get(n.istat), kind: 'nido', ref: n, region: code });
+  for (const code of regions) {
+    const els = osm.get(code);
+    if (!els) { stats.set(code, { osm: false, scuole: [0, 0], nidi: [0, 0] }); continue; }
+    const its = items.filter((i) => i.region === code && i.comune);
+    const res = matchUnique(its, els, { nameKey });
+    const st = { osm: true, elementi: els.length, scuole: [0, 0], nidi: [0, 0] };
+    for (const it of its) {
+      const k = it.kind === 'scuola' ? 'scuole' : 'nidi';
+      st[k][1]++;
+      const m = res.get(it.key);
+      if (!m) continue;
+      it.ref.lat = +m.el.lat.toFixed(6); it.ref.lon = +m.el.lon.toFixed(6); it.ref.geo = 'osm';
+      st[k][0]++;
+      samples.push({ region: code, kind: it.kind, comune: it.comune.name, mim: it.name, osm: m.el.name, osmId: m.el.osmId, score: +m.score.toFixed(2) });
+    }
+    stats.set(code, st);
+  }
+  addSource(OSM_SOURCE);
+  report.counts.osm = Object.fromEntries([...stats]);
+  console.log('Coordinate OSM per regione (abbinati/totali):');
+  for (const [code, st] of stats) {
+    const pc = (a) => (a[1] ? (100 * a[0] / a[1]).toFixed(1) : '0.0');
+    console.log(`  ${code} ${st.osm ? '' : '(Overpass non disponibile) '}scuole ${st.scuole[0]}/${st.scuole[1]} (${pc(st.scuole)}%) nidi ${st.nidi[0]}/${st.nidi[1]} (${pc(st.nidi)}%)`);
+  }
+  report.osmSamples = samples.filter((_, i) => i % Math.max(1, Math.floor(samples.length / 10)) === 0).slice(0, 10);
+  for (const x of report.osmSamples) console.log(`  [campione] ${x.comune}: "${x.mim}" <-> "${x.osm}" (${x.osmId}, ${x.score})`);
+}
+
 // ---------- scrittura ----------
 function writeJson(file, obj) { writeFileSync(file, JSON.stringify(obj)); }
 
@@ -189,17 +227,17 @@ function writeAll({ comuni, schools, aslByRegion, nidi, nidiNotes }) {
     const nd = nidi.get(code) || [];
     const file = `${code}.json`;
     writeJson(join(OUT, file), {
-      region: { code, name }, generated,
+      region: { code, name }, generated, licenseNote: OSM_LICENSE_NOTE,
       comuni: cs.map((c) => ({ istat: c.istat, name: c.name, prov: c.prov, lat: c.lat ?? null, lon: c.lon ?? null, site: c.site ?? null, ...(c.asl ? { asl: c.asl } : {}) })),
       asl: aslByRegion.get(code) || [],
       schools: ss.map((s) => {
         const comune = cs.find((c) => c.istat === s.istat);
-        const edificio = s.geo === 'edificio';
+        const own = s.geo === 'edificio' || s.geo === 'osm';
         return {
           id: s.id, name: s.name, level: s.level, gestione: s.gestione, istat: s.istat, comune: s.comune,
           address: s.address, cap: s.cap, email: s.email, pec: s.pec, web: s.web,
-          lat: edificio ? s.lat : comune?.lat ?? null, lon: edificio ? s.lon : comune?.lon ?? null,
-          geo: edificio ? 'edificio' : 'comune', src: s.src,
+          lat: own ? s.lat : comune?.lat ?? null, lon: own ? s.lon : comune?.lon ?? null,
+          geo: own ? s.geo : 'comune', src: s.src,
         };
       }),
       nidi: nd, nidiNote: nidiNotes.get(code) || null,
@@ -223,6 +261,7 @@ async function main() {
       nidi = nd.byRegion; nidiNotes = nd.notes; nd.sources.forEach(addSource); nd.errors.forEach(fail);
     } catch (e) { fail('nidi: ' + e.message); }
   }
+  if (comuni.length) { try { await stepOsm(comuni, schools, nidi); } catch (e) { warn('OSM: ' + e.message); } }
   let index;
   if (!comuni.length) {
     if (existsSync(join(KEEP, 'index.json'))) {
