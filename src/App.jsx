@@ -293,7 +293,7 @@ function Shell({ state, setState, update, setList, applySync }) {
   else if (view === 'giochi') content = <GamesList {...common} />;
   else if (view === 'gioco' && param) content = <GameView lang={lang} id={param} />;
   else if (view === 'diario') content = (
-    <Diary {...common} growth={state.growth || []} meds={state.meds || []}
+    <Diary {...common} initialTab={param} growth={state.growth || []} meds={state.meds || []}
       setGrowth={setList('growth')} setMeds={setList('meds')} medPlans={state.medPlans || []} setMedPlans={setList('medPlans')}
       milestones={state.milestones || []} setMilestones={setList('milestones')} temps={state.temps || []} setTemps={setList('temps')} vaccines={state.vaccines || []} setVaccines={setList('vaccines')}
       setKid={(k) => update({ kids: kids.map((x) => (x.id === k.id ? k : x)) })} />
@@ -301,6 +301,9 @@ function Shell({ state, setState, update, setList, applySync }) {
   else if (view === 'suoni') content = <Sounds {...common} group={group} setGroup={setGroup} />;
   else if (view === 'bimbi') content = (
     <Settings lang={lang} setLang={setLang} kids={kids} syncState={state} onSync={applySync}
+      onKidPatch={(id, patch) => setState((st) => ({ ...st, kids: st.kids.map((k) => (k.id === id ? { ...k, ...patch } : k)) }))}
+      onOpenVax={(id) => { const i = kids.findIndex((k) => k.id === id); if (i >= 0) setActive(i); go('diario--vax'); }}
+      placeNotes={state.placeNotes || []} setPlaceNotes={setList('placeNotes')}
       setKids={(k) => setState((st) => {
         const next = withIds(k);
         const cur = st.kids[st.activeKid]?.id;

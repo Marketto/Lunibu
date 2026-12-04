@@ -129,6 +129,53 @@ for (const m of miles) {
   if (m.en && !!m.it?.info !== !!m.en?.info) enProblem(`${where} info presente solo in una lingua tra it e en`);
 }
 
+// Checklist nascita: fonti esistenti, testi it obbligatori; ru/en obbligatori quando almeno una voce li ha
+// (dopo i traduttori), con REQUIRE_EN per l'inglese. Varianti: region (codice ISTAT regione), local (codice ISTAT comune).
+{
+  const ck = JSON.parse(fs.readFileSync(path.join(root, 'content/checklist.json'), 'utf8'));
+  const CATS = ['imp', 'bur', 'age'];
+  const DUE_L = ['hospital', 'comune', 'by', 'firstDose'];
+  const all = ck.phases.flatMap((p) => p.items);
+  const hasRu = all.some((i) => i.ru), hasEn = all.some((i) => i.en);
+  const seen = new Set();
+  const srcOk = (where, list) => {
+    if (!list?.length) errors.push(`${where} senza fonti`);
+    for (const sid of list || []) if (!sources[sid]) errors.push(`${where} fonte mancante ${sid}`);
+  };
+  const langs = (where, obj, keys) => {
+    for (const k of keys) if (!obj?.it?.[k]) errors.push(`${where} it.${k} mancante`);
+    if (hasRu) for (const k of keys) if (!obj?.ru?.[k]) errors.push(`${where} ru.${k} mancante`);
+    if (hasEn) for (const k of keys) if (!obj?.en?.[k]) enProblem(`${where} en.${k} mancante`);
+  };
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(ck.verified || '')) errors.push('checklist.json: verified mancante');
+  srcOk('checklist.json:note', ck.noteSources);
+  for (const ph of ck.phases) {
+    const pw = `checklist.json:${ph.id}`;
+    if (!ph.title?.it || !ph.when?.it) errors.push(`${pw} title/when it mancanti`);
+    if (hasRu && (!ph.title?.ru || !ph.when?.ru)) errors.push(`${pw} title/when ru mancanti`);
+    if (hasEn && (!ph.title?.en || !ph.when?.en)) enProblem(`${pw} title/when en mancanti`);
+    for (const it of ph.items) {
+      const w = `checklist.json:${it.id}`;
+      if (!it.id || seen.has(it.id)) errors.push(`${w} id mancante o duplicato`);
+      seen.add(it.id);
+      if (!CATS.includes(it.cat)) errors.push(`${w} cat non valida ${it.cat}`);
+      for (const d of it.due || []) if (!(d.d > 0 || d.m > 0) || !DUE_L.includes(d.l)) errors.push(`${w} due non valido`);
+      for (const r of it.regions || []) if (!/^\d{2}$/.test(r)) errors.push(`${w} regione non valida ${r}`);
+      for (const c of it.comuni || []) if (!/^\d{6}$/.test(c)) errors.push(`${w} comune non valido ${c}`);
+      srcOk(w, it.sources);
+      langs(w, it, ['t', 'n']);
+      for (const [k, v] of Object.entries(it.region || {})) {
+        if (!/^\d{2}$/.test(k)) errors.push(`${w} region ${k} non valida`);
+        srcOk(`${w}.region.${k}`, v.sources); langs(`${w}.region.${k}`, v, ['n']);
+      }
+      for (const [k, v] of Object.entries(it.local || {})) {
+        if (!/^\d{6}$/.test(k)) errors.push(`${w} local ${k} non valido`);
+        srcOk(`${w}.local.${k}`, v.sources); langs(`${w}.local.${k}`, v, ['n']);
+      }
+    }
+  }
+}
+
 if (warnings.length) {
   const shown = warnings.slice(0, 8).join('\n - ');
   console.warn(`Avvisi en (${warnings.length}; REQUIRE_EN disattivato): le voci senza traduzione inglese ripiegano su it.\n - ${shown}${warnings.length > 8 ? `\n - … altre ${warnings.length - 8}` : ''}`);
@@ -139,7 +186,11 @@ if (errors.length) {
   process.exit(1);
 }
 
-fs.rmSync(outDir, { recursive: true, force: true });
+// Non cancella public/data/places: sono i dati pubblici generati da build-places.mjs
+for (const e of fs.existsSync(outDir) ? fs.readdirSync(outDir) : []) {
+  if (e !== 'places') fs.rmSync(path.join(outDir, e), { recursive: true, force: true });
+}
+fs.mkdirSync(outDir, { recursive: true });
 
 for (const lang of LANGS) {
   const ms = new MiniSearch(miniSearchOptions(lang));

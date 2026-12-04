@@ -1,0 +1,66 @@
+import { describe, it, expect } from 'vitest';
+import { distanceKm, searchComuni, filterSchools, sortByDistance, loadIndex, loadRegion, clearPlacesCache } from '../src/lib/places.js';
+
+const comuni = [
+  { istat: '058091', name: 'Roma', prov: 'RM', lat: 41.89, lon: 12.51 },
+  { istat: '048017', name: 'Empoli', prov: 'FI', lat: 43.72, lon: 10.95 },
+  { istat: '048041', name: 'Vinci', prov: 'FI', lat: 43.78, lon: 10.92 },
+  { istat: '015146', name: 'Milano', prov: 'MI', lat: 45.47, lon: 9.19 },
+  { istat: '099014', name: 'Santarcangelo di Romagna', prov: 'RN', lat: null, lon: null },
+];
+const schools = [
+  { id: 'FIAA1', name: 'Rodari', level: 'infanzia', gestione: 'statale', istat: '048017', comune: 'Empoli', address: 'Via Roma 1', lat: 43.72, lon: 10.95 },
+  { id: 'FIAA2', name: 'Sacro Cuore', level: 'infanzia', gestione: 'paritaria', istat: '048017', comune: 'Empoli', address: 'Piazza Farinata', lat: 43.73, lon: 10.94 },
+  { id: 'FIAA3', name: 'Leonardo', level: 'infanzia', gestione: 'statale', istat: '048041', comune: 'Vinci', address: null, lat: 43.78, lon: 10.92 },
+  { id: 'RMAA1', name: 'Montessori', level: 'infanzia', gestione: 'paritaria', istat: '058091', comune: 'Roma', address: 'Via Nomentana', lat: null, lon: null },
+];
+
+describe('places: distanza e ricerca', () => {
+  it('haversine: Roma-Milano circa 477 km, stesso punto 0', () => {
+    expect(distanceKm({ lat: 41.89, lon: 12.51 }, { lat: 45.47, lon: 9.19 })).toBeGreaterThan(470);
+    expect(distanceKm({ lat: 41.89, lon: 12.51 }, { lat: 45.47, lon: 9.19 })).toBeLessThan(485);
+    expect(distanceKm(comuni[0], comuni[0])).toBe(0);
+  });
+  it('cerca comuni ignorando accenti e maiuscole, prima chi inizia', () => {
+    expect(searchComuni(comuni, 'EMP').map((c) => c.name)).toEqual(['Empoli']);
+    expect(searchComuni(comuni, 'romagna').map((c) => c.name)).toEqual(['Santarcangelo di Romagna']);
+    expect(searchComuni(comuni, 'roma').map((c) => c.name)).toEqual(['Roma', 'Santarcangelo di Romagna']);
+    expect(searchComuni(comuni, 'fi').map((c) => c.name).sort()).toEqual(['Empoli', 'Vinci']);
+    expect(searchComuni(comuni, '')).toEqual([]);
+  });
+  it('filtra scuole per gestione, livello, comune e testo', () => {
+    expect(filterSchools(schools, { gestione: 'paritaria' }).map((s) => s.id)).toEqual(['FIAA2', 'RMAA1']);
+    expect(filterSchools(schools, { istat: '048017' })).toHaveLength(2);
+    expect(filterSchools(schools, { text: 'empoli roma' }).map((s) => s.id)).toEqual(['FIAA1']);
+    expect(filterSchools(schools, { level: 'primaria' })).toHaveLength(0);
+    expect(filterSchools(schools, { text: 'fiaa3' })).toHaveLength(1);
+  });
+  it('ordina per distanza, senza coordinate in fondo', () => {
+    const r = sortByDistance(schools, { lat: 43.78, lon: 10.92 });
+    expect(r.map((s) => s.id)).toEqual(['FIAA3', 'FIAA2', 'FIAA1', 'RMAA1']);
+    expect(r[0].km).toBeCloseTo(0, 3);
+    expect(r[3].km).toBeNull();
+    expect(sortByDistance(schools, null).every((s) => s.km === null)).toBe(true);
+  });
+});
+
+describe('places: caricamento', () => {
+  it('legge index e regione da data/places e riusa la cache', async () => {
+    const calls = [];
+    globalThis.fetch = async (url) => { calls.push(String(url)); return { ok: true, json: async () => ({ url: String(url) }) }; };
+    clearPlacesCache();
+    const a = await loadIndex(); await loadIndex();
+    const r = await loadRegion('9'); await loadRegion('09');
+    expect(a.url).toMatch(/data\/places\/index\.json$/);
+    expect(r.url).toMatch(/data\/places\/09\.json$/);
+    expect(calls).toHaveLength(2);
+  });
+  it('errore HTTP: rifiuta e non memorizza il fallimento', async () => {
+    let ok = false;
+    globalThis.fetch = async () => (ok ? { ok: true, json: async () => ({ fine: 1 }) } : { ok: false, status: 404 });
+    clearPlacesCache();
+    await expect(loadRegion('01')).rejects.toThrow(/404/);
+    ok = true;
+    expect(await loadRegion('01')).toEqual({ fine: 1 });
+  });
+});

@@ -1,0 +1,70 @@
+// Luoghi (comuni, scuole dell'infanzia): dati pubblici statici generati in CI (scripts/build-places.mjs).
+// Nessun servizio esterno: si legge solo public/data/places/ dell'app, poi disponibile offline (runtime cache del SW).
+const base = () => `${import.meta.env?.BASE_URL ?? './'}data/places/`;
+const cache = { index: null, regions: new Map() };
+
+async function getJson(name) {
+  const res = await fetch(base() + name);
+  if (!res.ok) throw new Error(`places: ${name} HTTP ${res.status}`);
+  return res.json();
+}
+
+export async function loadIndex() {
+  if (!cache.index) cache.index = getJson('index.json').catch((e) => { cache.index = null; throw e; });
+  return cache.index;
+}
+export async function loadRegion(code) {
+  const key = String(code).padStart(2, '0');
+  if (!cache.regions.has(key)) cache.regions.set(key, getJson(`${key}.json`).catch((e) => { cache.regions.delete(key); throw e; }));
+  return cache.regions.get(key);
+}
+export const clearPlacesCache = () => { cache.index = null; cache.regions.clear(); };
+
+const R = 6371.0088;
+const rad = (d) => (d * Math.PI) / 180;
+/** Distanza in km tra due punti {lat,lon} (haversine). */
+export function distanceKm(a, b) {
+  const dLat = rad(b.lat - a.lat), dLon = rad(b.lon - a.lon);
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(rad(a.lat)) * Math.cos(rad(b.lat)) * Math.sin(dLon / 2) ** 2;
+  return 2 * R * Math.asin(Math.min(1, Math.sqrt(h)));
+}
+
+export const fold = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+const hasPos = (p) => p && Number.isFinite(p.lat) && Number.isFinite(p.lon);
+
+/** Comuni il cui nome (o sigla provincia) corrisponde: prima chi inizia con il testo, poi chi lo contiene. */
+export function searchComuni(comuni, text, limit = 20) {
+  const q = fold(text);
+  if (!q) return [];
+  const out = [];
+  for (const c of comuni) {
+    const n = fold(c.name);
+    const rank = n === q ? 0 : n.startsWith(q) ? 1 : n.split(' ').some((w) => w.startsWith(q)) ? 2 : n.includes(q) ? 3 : fold(c.prov) === q ? 4 : -1;
+    if (rank >= 0) out.push({ c, rank });
+  }
+  return out.sort((a, b) => a.rank - b.rank || a.c.name.localeCompare(b.c.name, 'it')).slice(0, limit).map((x) => x.c);
+}
+
+/**
+ * Filtra le scuole. opts: { text, istat, gestione, level }. Il testo cerca in nome, comune, indirizzo e codice;
+ * tutte le parole devono comparire.
+ */
+export function filterSchools(schools, opts = {}) {
+  const words = fold(opts.text).split(' ').filter(Boolean);
+  return schools.filter((s) => {
+    if (opts.gestione && s.gestione !== opts.gestione) return false;
+    if (opts.level && s.level !== opts.level) return false;
+    if (opts.istat && s.istat !== opts.istat) return false;
+    if (!words.length) return true;
+    const hay = fold(`${s.name} ${s.comune} ${s.address ?? ''} ${s.id}`);
+    return words.every((w) => hay.includes(w));
+  });
+}
+
+/** Ordina per distanza (km) da un punto; senza coordinate in fondo. Ritorna nuovi oggetti con `km`. */
+export function sortByDistance(items, point) {
+  if (!hasPos(point)) return items.map((x) => ({ ...x, km: null }));
+  return items
+    .map((x) => ({ ...x, km: hasPos(x) ? distanceKm(point, x) : null }))
+    .sort((a, b) => (a.km ?? Infinity) - (b.km ?? Infinity));
+}

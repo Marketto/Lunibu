@@ -1,0 +1,816 @@
+{
+  "verified": "2026-12-04",
+  "note": {
+    "it": "Importi e regole verificati il 4 dicembre 2026 sulle fonti indicate; la legge di bilancio 2027 è in discussione e può cambiarli.",
+    "ru": "Суммы и правила проверены 4 декабря 2026 года по указанным источникам; закон о бюджете на 2027 год обсуждается и может их изменить.",
+    "en": "Amounts and rules were verified on December 4, 2026 against the sources indicated; the 2027 budget law is under discussion and may change them."
+  },
+  "noteSources": [
+    "CK11"
+  ],
+  "phases": [
+    {
+      "id": "prima",
+      "when": {
+        "it": "Prima del parto",
+        "ru": "До родов",
+        "en": "Before the birth"
+      },
+      "title": {
+        "it": "Prima del parto",
+        "ru": "До родов",
+        "en": "Before the birth"
+      },
+      "items": [
+        {
+          "id": "antiabbandono",
+          "cat": "bur",
+          "sources": [
+            "CK12",
+            "CK35"
+          ],
+          "it": {
+            "t": "Dispositivo anti-abbandono in auto",
+            "n": "Il conducente che trasporta in auto un bambino di età inferiore a 4 anni, assicurato al sedile con un sistema di ritenuta, deve usare un dispositivo di allarme anti-abbandono (art. 172, comma 1-bis, del Codice della strada, introdotto dalla legge 117/2018)."
+          },
+          "ru": {
+            "t": "Устройство против забывания ребёнка в автомобиле",
+            "n": "Водитель, перевозящий в автомобиле ребёнка младше 4 лет, закреплённого в сиденье системой удержания, обязан использовать сигнальное устройство против забывания ребёнка (ст. 172, п. 1-bis Дорожного кодекса, введён законом 117/2018)."
+          },
+          "en": {
+            "t": "Anti-abandonment device in the car",
+            "n": "A driver transporting a child under 4 years of age in a car, secured to the seat with a restraint system, must use an anti-abandonment alarm device (art. 172, paragraph 1-bis, of the Highway Code, introduced by law 117/2018)."
+          }
+        },
+        {
+          "id": "spid",
+          "cat": "bur",
+          "sources": [
+            "CK10"
+          ],
+          "it": {
+            "t": "SPID, CIE o CNS per i servizi online",
+            "n": "Per accedere ai servizi online INPS servono SPID, CIE o CNS, considerate equivalenti (INPS)."
+          },
+          "ru": {
+            "t": "SPID, CIE или CNS для онлайн-услуг",
+            "n": "Для доступа к онлайн-услугам INPS нужны SPID, CIE или CNS, которые считаются равнозначными (INPS)."
+          },
+          "en": {
+            "t": "SPID, CIE or CNS for online services",
+            "n": "To access INPS online services you need SPID, CIE or CNS, which are considered equivalent (INPS)."
+          }
+        },
+        {
+          "id": "nome",
+          "cat": "bur",
+          "sources": [
+            "CK13"
+          ],
+          "it": {
+            "t": "Il cognome del figlio",
+            "n": "Il figlio assume i cognomi di entrambi i genitori, nell'ordine da loro concordato, salvo accordo dei genitori, al momento della nascita (o del riconoscimento), per attribuire il cognome di uno di loro soltanto (Corte costituzionale, sentenza 131/2022)."
+          },
+          "ru": {
+            "t": "Фамилия ребёнка",
+            "n": "Ребёнок получает фамилии обоих родителей в порядке, согласованном между ними, если только родители в момент рождения (или признания) не договорятся присвоить фамилию только одного из них (Конституционный суд, решение 131/2022)."
+          },
+          "en": {
+            "t": "The child's surname",
+            "n": "The child takes the surnames of both parents, in the order they agree on, unless the parents agree, at the time of birth (or of acknowledgment), to give the surname of only one of them (Constitutional Court, ruling 131/2022)."
+          }
+        },
+        {
+          "id": "paternita-avviso",
+          "cat": "bur",
+          "sources": [
+            "CK1"
+          ],
+          "validFor": "figli nati nel 2026",
+          "it": {
+            "t": "Congedo di paternità obbligatorio: avviso al datore di lavoro",
+            "n": "Per i padri lavoratori dipendenti, privati e pubblici: dieci giorni lavorativi (venti in caso di parto plurimo), con indennità pari al 100% della retribuzione, da usare da due mesi prima della data presunta del parto fino a cinque mesi dopo la nascita. Il padre comunica per iscritto al datore di lavoro i giorni scelti almeno cinque giorni prima, ove possibile in base alla data presunta del parto. Sono esclusi i lavoratori autonomi e gli iscritti alla Gestione separata (INPS)."
+          },
+          "ru": {
+            "t": "Обязательный отпуск отца: уведомление работодателя",
+            "n": "Для отцов — наёмных работников частного и государственного сектора: десять рабочих дней (двадцать при многоплодных родах) с пособием в размере 100% заработной платы; использовать можно с двух месяцев до предполагаемой даты родов и до пяти месяцев после рождения. Отец письменно сообщает работодателю выбранные дни не позднее чем за пять дней, по возможности исходя из предполагаемой даты родов. Не распространяется на самозанятых и зарегистрированных в Gestione separata (INPS)."
+          },
+          "en": {
+            "t": "Mandatory paternity leave: notice to the employer",
+            "n": "For fathers who are employees, in the private and public sectors: ten working days (twenty in the case of a multiple birth), with an allowance equal to 100% of salary, to be used from two months before the expected date of birth until five months after the birth. The father notifies the employer in writing of the days chosen at least five days in advance, where possible based on the expected date of birth. Self-employed workers and those enrolled in the Gestione separata are excluded (INPS)."
+          }
+        },
+        {
+          "id": "maternita",
+          "cat": "bur",
+          "sources": [
+            "CK2"
+          ],
+          "validFor": "figli nati nel 2026",
+          "it": {
+            "t": "Congedo di maternità e domanda all'INPS",
+            "n": "Per le lavoratrici dipendenti il congedo di maternità di norma inizia due mesi prima della data presunta del parto e prosegue per tre mesi dopo, con indennità pari all'80% della retribuzione media globale giornaliera. La domanda si presenta all'INPS online, tramite Contact Center o patronato, prima dei due mesi che precedono la data prevista del parto; il certificato di gravidanza lo trasmette un medico del SSN o convenzionato. Con la flessibilità ci si può astenere dal mese precedente il parto e nei quattro mesi successivi, se il medico specialista del SSN (o convenzionato) e il medico competente per la sicurezza sul lavoro attestano che non c'è pregiudizio per la salute della gestante e del nascituro (INPS)."
+          },
+          "ru": {
+            "t": "Отпуск по беременности и родам и заявление в INPS",
+            "n": "Для наёмных работниц отпуск по беременности и родам, как правило, начинается за два месяца до предполагаемой даты родов и продолжается три месяца после них, с пособием в размере 80% среднедневной глобальной заработной платы. Заявление подаётся в INPS онлайн, через Contact Center или патронат, до наступления двух месяцев, предшествующих предполагаемой дате родов; справку о беременности передаёт врач национальной службы здравоохранения (SSN) или работающий по договору с ней. При гибком графике можно уйти в отпуск за месяц до родов и на четыре месяца после них, если врач-специалист SSN (или работающий по договору) и врач по охране труда удостоверяют отсутствие ущерба для здоровья беременной и будущего ребёнка (INPS)."
+          },
+          "en": {
+            "t": "Maternity leave and application to INPS",
+            "n": "For female employees, maternity leave normally starts two months before the expected date of birth and continues for three months after, with an allowance equal to 80% of the average global daily salary. The application is submitted to INPS online, through the Contact Center or a patronato (welfare assistance office), before the two months preceding the expected date of birth; the pregnancy certificate is sent by a National Health Service (SSN) or accredited doctor. With flexible leave, a woman can take leave from the month before the birth and for the four months after, if the SSN (or accredited) specialist and the occupational health doctor certify that there is no risk to the health of the pregnant woman and the unborn child (INPS)."
+          }
+        },
+        {
+          "id": "vaccini-gravidanza",
+          "cat": "imp",
+          "sources": [
+            "CK18"
+          ],
+          "it": {
+            "t": "Vaccini in gravidanza",
+            "n": "Pertosse: la vaccinazione è raccomandata e deve essere offerta in ogni gravidanza, nel terzo trimestre (idealmente alla 28ª settimana, tra la 27ª e la 36ª), anche se la donna ha già avuto la pertosse, è stata vaccinata l'anno precedente o è in regola con i richiami decennali. Influenza: vaccino inattivato nel secondo-terzo trimestre di gravidanza o nel post-parto, all'inizio della stagione influenzale (ISS)."
+          },
+          "ru": {
+            "t": "Прививки во время беременности",
+            "n": "Коклюш: вакцинация рекомендуется и должна предлагаться при каждой беременности, в третьем триместре (идеально на 28-й неделе, между 27-й и 36-й), даже если женщина уже болела коклюшем, была привита в предыдущем году или своевременно получала ревакцинацию каждые десять лет. Грипп: инактивированная вакцина во втором–третьем триместре беременности или в послеродовом периоде, в начале сезона гриппа (ISS)."
+          },
+          "en": {
+            "t": "Vaccines in pregnancy",
+            "n": "Pertussis (whooping cough): vaccination is recommended and must be offered in every pregnancy, in the third trimester (ideally at the 28th week, between the 27th and 36th), even if the woman has already had pertussis, was vaccinated the previous year or is up to date with her ten-year boosters. Influenza: inactivated vaccine in the second-third trimester of pregnancy or postpartum, at the start of the influenza season (ISS)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nascita",
+      "when": {
+        "it": "Giorni 0–10",
+        "ru": "Дни 0–10",
+        "en": "Days 0-10"
+      },
+      "title": {
+        "it": "Alla nascita",
+        "ru": "При рождении",
+        "en": "At birth"
+      },
+      "items": [
+        {
+          "id": "attestazione",
+          "cat": "imp",
+          "sources": [
+            "CK14"
+          ],
+          "it": {
+            "t": "Attestazione di nascita",
+            "n": "La dichiarazione di nascita deve essere accompagnata da un'attestazione di avvenuta nascita, che contiene le generalità della puerpera, il luogo del parto, giorno e ora della nascita e sesso del bambino (Ministero della Giustizia)."
+          },
+          "ru": {
+            "t": "Справка о рождении (attestazione di nascita)",
+            "n": "Заявление о рождении должно сопровождаться свидетельством о факте рождения, содержащим данные роженицы, место родов, день и час рождения и пол ребёнка (Министерство юстиции)."
+          },
+          "en": {
+            "t": "Attestation of birth",
+            "n": "The declaration of birth must be accompanied by an attestation of birth, which contains the details of the woman who gave birth, the place of birth, the day and time of birth and the sex of the baby (Ministry of Justice)."
+          }
+        },
+        {
+          "id": "dichiarazione",
+          "cat": "imp",
+          "due": [
+            {
+              "d": 3,
+              "l": "hospital"
+            },
+            {
+              "d": 10,
+              "l": "comune"
+            }
+          ],
+          "sources": [
+            "CK14"
+          ],
+          "it": {
+            "t": "Dichiarazione di nascita",
+            "n": "La nascita si dichiara entro tre giorni alla direzione sanitaria dell'ospedale o della casa di cura, oppure entro dieci giorni al Comune dove è avvenuto il parto o al Comune di residenza dei genitori; se i genitori risiedono in comuni diversi, al Comune di residenza della madre, salvo diverso accordo tra loro. La dichiarazione può essere resa da uno dei genitori, da un procuratore speciale, dal medico, dall'ostetrica o da altra persona che ha assistito al parto (Ministero della Giustizia)."
+          },
+          "local": {
+            "048014": {
+              "sources": [
+                "CK33"
+              ],
+              "it": {
+                "n": "Comune di Empoli: servono l'attestazione di nascita fornita dalla direzione sanitaria e il documento d'identità dei dichiaranti. Per i nati nel matrimonio può dichiarare uno dei genitori; per i nati fuori dal matrimonio devono presentarsi entrambi i genitori (o un procuratore speciale, un medico, un'ostetrica o chi ha assistito al parto). Stato civile: Piazza del Popolo 33, tel. 0571 757156."
+              },
+              "ru": {
+                "n": "Коммуна Эмполи: нужны свидетельство о рождении, выданное дирекцией здравоохранения, и документ, удостоверяющий личность заявителей. Для рождённых в браке может подать заявление один из родителей; для рождённых вне брака должны явиться оба родителя (или специальный представитель, врач, акушерка или лицо, присутствовавшее при родах). ЗАГС: Piazza del Popolo 33, тел. 0571 757156."
+              },
+              "en": {
+                "n": "Comune di Empoli: the attestation of birth provided by the health management and the identity document of the declarants are required. For children born within marriage, one of the parents can declare; for children born outside marriage, both parents must be present (or a special proxy, a doctor, a midwife or whoever assisted at the birth). Civil registry office: Piazza del Popolo 33, tel. 0571 757156."
+              }
+            }
+          },
+          "ru": {
+            "t": "Заявление о рождении",
+            "n": "О рождении заявляют в течение трёх дней в дирекцию здравоохранения больницы или клиники либо в течение десяти дней в коммуну, где произошли роды, или в коммуну проживания родителей; если родители проживают в разных коммунах — в коммуну проживания матери, если они не договорились иначе. Заявление может подать один из родителей, специальный представитель, врач, акушерка или другое лицо, присутствовавшее при родах (Министерство юстиции)."
+          },
+          "en": {
+            "t": "Declaration of birth",
+            "n": "The birth is declared within three days to the health management of the hospital or clinic, or within ten days to the Comune (municipality) where the birth took place or to the Comune of residence of the parents; if the parents live in different comuni, to the Comune of residence of the mother, unless they agree otherwise. The declaration can be made by one of the parents, by a special proxy, by the doctor, by the midwife or by another person who assisted at the birth (Ministry of Justice)."
+          }
+        },
+        {
+          "id": "cf-comune",
+          "cat": "imp",
+          "sources": [
+            "CK15"
+          ],
+          "it": {
+            "t": "Codice fiscale del neonato",
+            "n": "Per il codice fiscale del neonato si presenta la dichiarazione di nascita al Comune di residenza; in caso di urgenza lo si può chiedere a un qualsiasi ufficio dell'Agenzia delle Entrate (Agenzia delle Entrate)."
+          },
+          "ru": {
+            "t": "Налоговый код новорождённого",
+            "n": "Для получения налогового кода новорождённого заявление о рождении подаётся в коммуну проживания; в срочных случаях его можно запросить в любом отделении Налогового агентства (Agenzia delle Entrate)."
+          },
+          "en": {
+            "t": "Newborn's tax code",
+            "n": "For the newborn's tax code (codice fiscale), the declaration of birth is submitted to the Comune of residence; in urgent cases it can be requested at any office of the Agenzia delle Entrate (Italian Revenue Agency) (Agenzia delle Entrate)."
+          }
+        },
+        {
+          "id": "vrs",
+          "cat": "imp",
+          "sources": [
+            "CK19"
+          ],
+          "it": {
+            "t": "Anticorpo contro il virus respiratorio sinciziale (VRS)",
+            "n": "L'Intesa Stato-Regioni 3/CSR del 15/1/2026 prevede l'accesso universale all'immunizzazione passiva contro il VRS per i neonati nati dal 1° aprile 2025 (e per i bambini sotto i 24 mesi fragili), promossa dai punti nascita prima della dimissione; riguarda la campagna 2025/2026."
+          },
+          "region": {
+            "09": {
+              "sources": [
+                "CK21"
+              ],
+              "it": {
+                "n": "Toscana: l'anticorpo monoclonale contro il VRS è offerto a tutti i bambini piccoli. Ai nati dal 1° ottobre 2026 al 31 marzo 2027 può essere somministrato direttamente al punto nascita (in alternativa si prenota presso i centri dei Dipartimenti di Prevenzione). Per i nati dal 1° aprile al 30 settembre 2026 lo propone il pediatra di famiglia, che contatta i genitori; se non si è stati contattati si può chiamare il pediatra. La partecipazione è volontaria, con consenso informato (Regione Toscana)."
+              },
+              "ru": {
+                "n": "Тоскана: моноклональные антитела против РСВ предлагаются всем маленьким детям. Родившимся с 1 октября 2026 года по 31 марта 2027 года их можно ввести непосредственно в родильном отделении (в качестве альтернативы запись в центры Департаментов профилактики). Для родившихся с 1 апреля по 30 сентября 2026 года их предлагает семейный педиатр, который связывается с родителями; если с вами не связались, можно позвонить педиатру. Участие добровольное, с информированным согласием (Регион Тоскана)."
+              },
+              "en": {
+                "n": "Tuscany: the monoclonal antibody against RSV is offered to all young children. For those born from October 1, 2026 to March 31, 2027 it can be administered directly at the birth center (alternatively, book at the centers of the Prevention Departments). For those born from April 1 to September 30, 2026 it is offered by the family pediatrician, who contacts the parents; if you have not been contacted you can call the pediatrician. Participation is voluntary, with informed consent (Regione Toscana)."
+              }
+            }
+          },
+          "local": {
+            "058091": {
+              "sources": [
+                "CK24"
+              ],
+              "it": {
+                "n": "ASL Roma 2: ai nati dal 1° ottobre 2026 al 31 marzo 2027 l'anticorpo è offerto al punto nascita; ai nati dal 1° aprile al 30 settembre 2026 presso i pediatri di libera scelta aderenti e i consultori familiari (ASL Roma 2)."
+              },
+              "ru": {
+                "n": "ASL Рим 2: для родившихся с 1 октября 2026 года по 31 марта 2027 года антитела предлагаются в родильном отделении; для родившихся с 1 апреля по 30 сентября 2026 года — у участвующих педиатров свободного выбора и в семейных консультациях (ASL Рим 2)."
+              },
+              "en": {
+                "n": "ASL Roma 2: for those born from October 1, 2026 to March 31, 2027 the antibody is offered at the birth center; for those born from April 1 to September 30, 2026 at participating family pediatricians and family clinics (consultori familiari) (ASL Roma 2)."
+              }
+            }
+          },
+          "ru": {
+            "t": "Антитела против респираторно-синцитиального вируса (РСВ)",
+            "n": "Соглашение между государством и регионами 3/CSR от 15.01.2026 предусматривает всеобщий доступ к пассивной иммунизации против РСВ для новорождённых, родившихся с 1 апреля 2025 года (и для детей младше 24 месяцев из групп риска), которую продвигают родильные отделения до выписки; относится к кампании 2025/2026."
+          },
+          "en": {
+            "t": "Antibody against respiratory syncytial virus (RSV)",
+            "n": "The State-Regions Agreement 3/CSR of 1/15/2026 provides for universal access to passive immunization against RSV for newborns born from April 1, 2025 (and for frail children under 24 months), promoted by birth centers before discharge; it concerns the 2025/2026 campaign."
+          },
+          "validFor": "campagna 2025/2026"
+        },
+        {
+          "id": "pediatra-punto-nascita",
+          "cat": "imp",
+          "regions": [
+            "09"
+          ],
+          "sources": [
+            "CK22"
+          ],
+          "it": {
+            "t": "Scegliere il pediatra al punto nascita (Toscana)",
+            "n": "In Toscana, nei punti nascita è possibile scegliere il pediatra di famiglia subito dopo il parto, prima della dimissione. Alla dimissione viene consegnato alla mamma il libretto pediatrico, con i dati su gravidanza e parto utili al pediatra (Regione Toscana)."
+          },
+          "ru": {
+            "t": "Выбор педиатра в родильном отделении (Тоскана)",
+            "n": "В Тоскане в родильных отделениях можно выбрать семейного педиатра сразу после родов, до выписки. При выписке маме выдаётся педиатрическая книжка с данными о беременности и родах, полезными для педиатра (Регион Тоскана)."
+          },
+          "en": {
+            "t": "Choosing the pediatrician at the birth center (Tuscany)",
+            "n": "In Tuscany, at birth centers it is possible to choose the family pediatrician right after the birth, before discharge. At discharge the mother is given the pediatric booklet, with data on pregnancy and birth useful to the pediatrician (Regione Toscana)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "casa",
+      "when": {
+        "it": "Primi due mesi",
+        "ru": "Первые два месяца",
+        "en": "First two months"
+      },
+      "title": {
+        "it": "A casa",
+        "ru": "Дома",
+        "en": "At home"
+      },
+      "items": [
+        {
+          "id": "cf-ae",
+          "cat": "imp",
+          "sources": [
+            "CK15"
+          ],
+          "it": {
+            "t": "Codice fiscale e tessera sanitaria",
+            "n": "In caso di urgenza il codice fiscale del neonato si può chiedere a un qualsiasi ufficio dell'Agenzia delle Entrate. Con il codice fiscale viene emessa la prima tessera sanitaria del neonato, che vale un anno. Dopo la registrazione presso l'ASL e la scelta del pediatra, una nuova tessera sanitaria con validità sei anni viene spedita all'indirizzo di residenza (Agenzia delle Entrate)."
+          },
+          "ru": {
+            "t": "Налоговый код и медицинская карта",
+            "n": "В срочных случаях налоговый код новорождённого можно запросить в любом отделении Налогового агентства. Вместе с налоговым кодом выдаётся первая медицинская карта новорождённого, действительная один год. После регистрации в ASL и выбора педиатра новая медицинская карта сроком действия шесть лет высылается по адресу проживания (Agenzia delle Entrate)."
+          },
+          "en": {
+            "t": "Tax code and health card",
+            "n": "In urgent cases the newborn's tax code can be requested at any office of the Agenzia delle Entrate. With the tax code, the newborn's first health card is issued, valid for one year. After registration with the ASL (local health authority) and the choice of pediatrician, a new health card valid for six years is mailed to the address of residence (Agenzia delle Entrate)."
+          }
+        },
+        {
+          "id": "pediatra",
+          "cat": "imp",
+          "sources": [
+            "CK20"
+          ],
+          "it": {
+            "t": "Scelta del pediatra",
+            "n": "La scelta del pediatra spetta al genitore o al tutore legale, tra i pediatri iscritti negli elenchi dell'Azienda sanitaria di residenza; i pediatri acquisiscono le scelte dalla nascita fino al compimento del sesto anno. La scelta può essere revocata in qualsiasi momento (Accordo collettivo nazionale dei pediatri di libera scelta)."
+          },
+          "region": {
+            "09": {
+              "sources": [
+                "CK23"
+              ],
+              "it": {
+                "n": "Toscana: per scegliere il pediatra basta che uno dei genitori si presenti alla propria Azienda USL con documento d'identità e codice fiscale; in alternativa, sul portale OpenToscana (servizio «Cambio medico» per i minori) il genitore può accedere usando solo la tessera sanitaria del figlio (Regione Toscana)."
+              },
+              "ru": {
+                "n": "Тоскана: чтобы выбрать педиатра, достаточно, чтобы один из родителей явился в свою Azienda USL с документом, удостоверяющим личность, и налоговым кодом; в качестве альтернативы на портале OpenToscana (услуга «Cambio medico» для несовершеннолетних) родитель может войти, используя только медицинскую карту ребёнка (Регион Тоскана)."
+              },
+              "en": {
+                "n": "Tuscany: to choose the pediatrician, it is enough for one of the parents to go to their Azienda USL with an identity document and tax code; alternatively, on the OpenToscana portal (\"Cambio medico\" service for minors) the parent can log in using only the child's health card (Regione Toscana)."
+              }
+            }
+          },
+          "local": {
+            "058091": {
+              "sources": [
+                "CK25",
+                "CK26"
+              ],
+              "it": {
+                "n": "ASL Roma 1: per il neonato ci si rivolge allo Sportello di Medicina Generale del Distretto di residenza, con documento del genitore, autocertificazione dello stato di famiglia e codice fiscale del neonato rilasciato dall'Agenzia delle Entrate; se la richiesta è di un solo genitore serve la dichiarazione che l'altro concorda (ASL Roma 1). ASL Roma 3: per i minori la scelta si effettua presso gli sportelli CUP; servono la tessera sanitaria del minore, il documento di entrambi i genitori, la delega del genitore non presente e la dichiarazione congiunta dei genitori (ASL Roma 3)."
+              },
+              "ru": {
+                "n": "ASL Рим 1: для новорождённого обращаются в окошко общей медицины (Sportello di Medicina Generale) района проживания с документом родителя, самосертификацией о составе семьи и налоговым кодом новорождённого, выданным Налоговым агентством; если заявление подаёт один родитель, нужно заявление о согласии другого (ASL Рим 1). ASL Рим 3: для несовершеннолетних выбор осуществляется в окошках CUP; нужны медицинская карта ребёнка, документ обоих родителей, доверенность отсутствующего родителя и совместное заявление родителей (ASL Рим 3)."
+              },
+              "en": {
+                "n": "ASL Roma 1: for the newborn, go to the General Medicine Desk (Sportello di Medicina Generale) of the District of residence, with the parent's document, self-certification of household status and the newborn's tax code issued by the Agenzia delle Entrate; if the request comes from only one parent, a statement that the other agrees is required (ASL Roma 1). ASL Roma 3: for minors, the choice is made at the CUP desks; you need the minor's health card, the document of both parents, the authorization of the parent who is not present and the joint statement of the parents (ASL Roma 3)."
+              }
+            }
+          },
+          "ru": {
+            "t": "Выбор педиатра",
+            "n": "Выбор педиатра принадлежит родителю или законному опекуну среди педиатров, внесённых в списки медицинского предприятия по месту проживания; педиатры принимают выбор с рождения и до исполнения шести лет. Выбор можно отозвать в любой момент (Национальное коллективное соглашение педиатров свободного выбора)."
+          },
+          "en": {
+            "t": "Choosing the pediatrician",
+            "n": "Choosing the pediatrician is up to the parent or legal guardian, among the pediatricians listed with the local health authority (Azienda sanitaria) of residence; pediatricians take on choices from birth until the sixth birthday. The choice can be revoked at any time (national collective agreement for family pediatricians)."
+          }
+        },
+        {
+          "id": "prima-visita",
+          "cat": "imp",
+          "due": [
+            {
+              "d": 30,
+              "l": "by"
+            }
+          ],
+          "sources": [
+            "CK20"
+          ],
+          "it": {
+            "t": "Il pediatra prende in carico il neonato",
+            "n": "Il pediatra di libera scelta assume la presa in carico del neonato entro il primo mese di vita (Accordo collettivo nazionale dei pediatri di libera scelta, art. 41)."
+          },
+          "region": {
+            "09": {
+              "sources": [
+                "CK22"
+              ],
+              "it": {
+                "n": "Toscana: il pediatra di famiglia visita a casa i neonati primogeniti entro 25 giorni dall'iscrizione del bambino nell'elenco degli assistiti (Regione Toscana)."
+              },
+              "ru": {
+                "n": "Тоскана: семейный педиатр посещает на дому новорождённых первенцев в течение 25 дней со дня внесения ребёнка в список пациентов (Регион Тоскана)."
+              },
+              "en": {
+                "n": "Tuscany: the family pediatrician visits firstborn newborns at home within 25 days of the child's entry in the list of patients (Regione Toscana)."
+              }
+            }
+          },
+          "ru": {
+            "t": "Педиатр принимает новорождённого под наблюдение",
+            "n": "Педиатр свободного выбора принимает новорождённого под наблюдение в течение первого месяца жизни (Национальное коллективное соглашение педиатров свободного выбора, ст. 41)."
+          },
+          "en": {
+            "t": "The pediatrician takes on the newborn",
+            "n": "The family pediatrician (pediatra di libera scelta) takes on the newborn within the first month of life (national collective agreement for family pediatricians, art. 41)."
+          }
+        },
+        {
+          "id": "vaccini",
+          "cat": "imp",
+          "linkVax": true,
+          "due": [
+            {
+              "d": 60,
+              "l": "firstDose"
+            }
+          ],
+          "sources": [
+            "VXITb"
+          ],
+          "it": {
+            "t": "Primo ciclo di vaccinazioni",
+            "n": "La prima dose di esavalente e di pneumococco è prevista al compimento di 2 mesi (dal 61° giorno di vita); il vaccino contro il rotavirus è raccomandato a partire dalla sesta settimana di vita (ISS). Il calendario completo è nel registro vaccini del Diario."
+          },
+          "region": {
+            "09": {
+              "sources": [
+                "CK29"
+              ],
+              "it": {
+                "n": "Toscana: il calendario regionale prevede la prima dose di esavalente a 2 mesi compiuti (dal 61° giorno) (Regione Toscana)."
+              },
+              "ru": {
+                "n": "Тоскана: региональный календарь предусматривает первую дозу гексавалентной вакцины по достижении 2 месяцев (с 61-го дня) (Регион Тоскана)."
+              },
+              "en": {
+                "n": "Tuscany: the regional schedule provides for the first dose of hexavalent vaccine at 2 completed months (from the 61st day) (Regione Toscana)."
+              }
+            }
+          },
+          "local": {
+            "058091": {
+              "sources": [
+                "CK27"
+              ],
+              "it": {
+                "n": "ASL Roma 1: le prime vaccinazioni dei neonati si prenotano al Contact Center Vaccinazioni (06 6010.7755, lunedì-venerdì 8:00-17:00), via email a vaccinazioni@aslroma1.it o ai CUP della ASL Roma 1 (ASL Roma 1)."
+              },
+              "ru": {
+                "n": "ASL Рим 1: первые прививки новорождённым записывают через Contact Center Vaccinazioni (06 6010.7755, понедельник–пятница 8:00–17:00), по электронной почте vaccinazioni@aslroma1.it или в CUP ASL Рим 1 (ASL Рим 1)."
+              },
+              "en": {
+                "n": "ASL Roma 1: the first vaccinations of newborns are booked at the Contact Center Vaccinazioni (06 6010.7755, Monday-Friday 8:00 a.m.-5:00 p.m.), by email at vaccinazioni@aslroma1.it or at the ASL Roma 1 CUP desks (ASL Roma 1)."
+              }
+            },
+            "048014": {
+              "sources": [
+                "CK28"
+              ],
+              "it": {
+                "n": "USL Toscana Centro (zona di Empoli): le vaccinazioni pediatriche si prenotano per telefono al numero unico aziendale 055-54 54 54. Si presentano il libretto delle vaccinazioni (se presente) e la tessera sanitaria; il bambino è accompagnato da un genitore o da una persona delegata con delega scritta (USL Toscana Centro)."
+              },
+              "ru": {
+                "n": "USL Toscana Centro (зона Эмполи): педиатрические прививки записывают по телефону на единый номер предприятия 055-54 54 54. Предъявляются прививочная книжка (если есть) и медицинская карта; ребёнка сопровождает один из родителей или доверенное лицо с письменной доверенностью (USL Toscana Centro)."
+              },
+              "en": {
+                "n": "USL Toscana Centro (Empoli area): pediatric vaccinations are booked by phone at the health authority's single number 055-54 54 54. Bring the vaccination booklet (if any) and the health card; the child is accompanied by a parent or by a delegated person with written authorization (USL Toscana Centro)."
+              }
+            }
+          },
+          "ru": {
+            "t": "Первый курс прививок",
+            "n": "Первая доза гексавалентной и пневмококковой вакцины предусмотрена по достижении 2 месяцев (с 61-го дня жизни); вакцина против ротавируса рекомендуется начиная с шестой недели жизни (ISS). Полный календарь находится в реестре прививок Дневника."
+          },
+          "en": {
+            "t": "First cycle of vaccinations",
+            "n": "The first dose of hexavalent and pneumococcal vaccine is scheduled at 2 completed months (from the 61st day of life); the rotavirus vaccine is recommended from the sixth week of life (ISS). The complete schedule is in the vaccine register of the Diary."
+          }
+        }
+      ]
+    },
+    {
+      "id": "inps",
+      "when": {
+        "it": "Primi mesi",
+        "ru": "Первые месяцы",
+        "en": "First months"
+      },
+      "title": {
+        "it": "ISEE e domande INPS",
+        "ru": "ISEE и заявления в INPS",
+        "en": "ISEE and INPS applications"
+      },
+      "items": [
+        {
+          "id": "paternita-uso",
+          "cat": "bur",
+          "due": [
+            {
+              "m": 5,
+              "l": "by"
+            }
+          ],
+          "sources": [
+            "CK1"
+          ],
+          "validFor": "figli nati nel 2026",
+          "it": {
+            "t": "Usare il congedo di paternità",
+            "n": "Per i padri lavoratori dipendenti, i dieci giorni lavorativi (venti in caso di parto plurimo) di congedo di paternità si possono usare fino a cinque mesi dopo la nascita (INPS)."
+          },
+          "ru": {
+            "t": "Использование отпуска отца",
+            "n": "Для отцов — наёмных работников десять рабочих дней (двадцать при многоплодных родах) отпуска отца можно использовать до пяти месяцев после рождения (INPS)."
+          },
+          "en": {
+            "t": "Using paternity leave",
+            "n": "For fathers who are employees, the ten working days (twenty in the case of a multiple birth) of paternity leave can be used up to five months after the birth (INPS)."
+          }
+        },
+        {
+          "id": "isee",
+          "cat": "bur",
+          "sources": [
+            "CK5"
+          ],
+          "validFor": "anno 2026",
+          "it": {
+            "t": "ISEE e nuovo figlio",
+            "n": "Per l'assegno unico l'importo dipende dall'ISEE: per ricevere l'importo corretto serve rinnovare l'ISEE. Con un nuovo figlio occorre inserire una nuova scheda per il figlio (INPS)."
+          },
+          "ru": {
+            "t": "ISEE и новый ребёнок",
+            "n": "Для единого пособия (assegno unico) размер зависит от ISEE: чтобы получать правильную сумму, нужно обновить ISEE. При появлении нового ребёнка нужно внести новую карточку на ребёнка (INPS)."
+          },
+          "en": {
+            "t": "ISEE and a new child",
+            "n": "For the single allowance (assegno unico), the amount depends on the ISEE: to receive the correct amount, the ISEE must be renewed. With a new child, a new record for the child must be entered (INPS)."
+          }
+        },
+        {
+          "id": "assegno",
+          "cat": "age",
+          "sources": [
+            "CK6",
+            "CK5"
+          ],
+          "validFor": "anno 2026",
+          "it": {
+            "t": "Assegno unico e universale",
+            "n": "Per i nuovi nati il beneficio decorre dal settimo mese di gravidanza. L'importo dipende dall'ISEE; senza ISEE valido si ricevono gli importi minimi. Per il 2026 gli importi sono rivalutati dell'1,4% e per i figli sotto un anno l'importo sale del 50% (INPS)."
+          },
+          "ru": {
+            "t": "Единое универсальное пособие (assegno unico)",
+            "n": "Для новорождённых пособие начисляется с седьмого месяца беременности. Размер зависит от ISEE; без действительного ISEE выплачиваются минимальные суммы. На 2026 год суммы проиндексированы на 1,4%, а для детей младше одного года сумма повышается на 50% (INPS)."
+          },
+          "en": {
+            "t": "Single and universal allowance (assegno unico)",
+            "n": "For newborns, the benefit starts from the seventh month of pregnancy. The amount depends on the ISEE; without a valid ISEE the minimum amounts are received. For 2026 the amounts are revalued by 1.4% and for children under one year the amount increases by 50% (INPS)."
+          }
+        },
+        {
+          "id": "bonus-nati",
+          "cat": "age",
+          "due": [
+            {
+              "d": 120,
+              "l": "by"
+            }
+          ],
+          "sources": [
+            "CK7"
+          ],
+          "validFor": "figli nati, in affido preadottivo o adottati dal 1/1/2025",
+          "it": {
+            "t": "Bonus nuovi nati",
+            "n": "Contributo di 1.000 euro una tantum per ogni figlio nato, in affido preadottivo o adottato dal 1° gennaio 2025, con ISEE fino a 40.000 euro (gli importi dell'assegno unico non entrano nel calcolo). La domanda va presentata entro 120 giorni dalla nascita o dall'ingresso del minore in famiglia, a pena di decadenza (INPS)."
+          },
+          "ru": {
+            "t": "Пособие для новорождённых (bonus nuovi nati)",
+            "n": "Единовременная выплата 1.000 евро на каждого ребёнка, родившегося, переданного на предусыновительное попечение или усыновлённого с 1 января 2025 года, при ISEE до 40.000 евро (суммы единого пособия в расчёт не входят). Заявление необходимо подать в течение 120 дней со дня рождения или появления несовершеннолетнего в семье, под страхом утраты права (INPS)."
+          },
+          "en": {
+            "t": "Newborn bonus",
+            "n": "One-time contribution of 1,000 euros for each child born, in pre-adoptive foster care or adopted from January 1, 2025, with an ISEE of up to 40,000 euros (single allowance amounts are not included in the calculation). The application must be submitted within 120 days of the birth or of the minor's entry into the family, on pain of forfeiture (INPS)."
+          }
+        },
+        {
+          "id": "stato-famiglia",
+          "cat": "bur",
+          "sources": [
+            "CK16"
+          ],
+          "it": {
+            "t": "Certificato di stato di famiglia online",
+            "n": "Il certificato di stato di famiglia si richiede online su ANPR con SPID o CNS, con o senza imposta di bollo di 16 euro (esente per alcuni usi); ha validità di tre mesi e mostra solo i componenti della famiglia anagrafica (ANPR)."
+          },
+          "ru": {
+            "t": "Справка о составе семьи онлайн",
+            "n": "Справку о составе семьи запрашивают онлайн в ANPR с помощью SPID или CNS, с гербовым сбором 16 евро или без него (от сбора освобождаются при некоторых целях использования); она действительна три месяца и показывает только членов семьи по данным учёта населения (ANPR)."
+          },
+          "en": {
+            "t": "Household status certificate online",
+            "n": "The household status certificate (stato di famiglia) is requested online on ANPR with SPID or CNS, with or without the 16-euro revenue stamp (exempt for some uses); it is valid for three months and shows only the members of the registered household (ANPR)."
+          }
+        },
+        {
+          "id": "parentale",
+          "cat": "age",
+          "sources": [
+            "CK3",
+            "CK4",
+            "CK34"
+          ],
+          "validFor": "mesi all'80%: figli nati, adottati o affidati dal 1/1/2025",
+          "it": {
+            "t": "Congedo parentale",
+            "n": "Complessivamente tra i genitori non più di dieci mesi, undici se il padre ne usa almeno tre. Per i genitori lavoratori dipendenti, dal 1° gennaio 2026 il limite di età del figlio è 14 anni (era 12). Fino a 3 mesi sono indennizzati all'80% della retribuzione per i figli nati, adottati o affidati dal 1° gennaio 2025, fino ai 6 anni del figlio (o ai 6 anni dall'ingresso in famiglia), divisibili tra i genitori (INPS)."
+          },
+          "ru": {
+            "t": "Родительский отпуск",
+            "n": "Всего у родителей не более десяти месяцев, одиннадцати, если отец использует не менее трёх. Для родителей — наёмных работников с 1 января 2026 года предельный возраст ребёнка — 14 лет (было 12). До 3 месяцев оплачиваются в размере 80% заработной платы для детей, родившихся, усыновлённых или переданных на попечение с 1 января 2025 года, до 6 лет ребёнка (или в течение 6 лет с момента появления в семье); их можно разделить между родителями (INPS)."
+          },
+          "en": {
+            "t": "Parental leave",
+            "n": "In total between the parents no more than ten months, eleven if the father uses at least three. For parents who are employees, from January 1, 2026 the child's age limit is 14 years (it was 12). Up to 3 months are compensated at 80% of salary for children born, adopted or placed in foster care from January 1, 2025, until the child is 6 (or within 6 years of joining the family), and can be divided between the parents (INPS)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nido",
+      "when": {
+        "it": "Prima dell'ingresso al nido",
+        "ru": "До поступления в ясли",
+        "en": "Before starting nursery"
+      },
+      "title": {
+        "it": "Nido",
+        "ru": "Ясли",
+        "en": "Nursery"
+      },
+      "items": [
+        {
+          "id": "domanda-nido-empoli",
+          "cat": "bur",
+          "comuni": [
+            "048014"
+          ],
+          "sources": [
+            "CK30"
+          ],
+          "validFor": "anno educativo 2026/27",
+          "it": {
+            "t": "Iscrizione ai nidi comunali di Empoli",
+            "n": "Comune di Empoli, nidi d'infanzia e Centro Zerosei, anno educativo 2026/2027: la domanda si presenta esclusivamente online con SPID, CIE o CNS, per bambini residenti a Empoli nati tra il 1° gennaio 2024 e il 31 maggio 2026. Gli ammessi o riconfermati possono chiedere la tariffa agevolata in base all'ISEE (scadenza 30 giugno 2026; se consegnato dopo, la tariffa decorre da novembre se entro il 30 settembre, da gennaio se entro il 31 dicembre)."
+          },
+          "ru": {
+            "t": "Запись в муниципальные ясли Эмполи",
+            "n": "Коммуна Эмполи, детские ясли и Centro Zerosei, учебный год 2026/2027: заявление подаётся исключительно онлайн с помощью SPID, CIE или CNS для детей, проживающих в Эмполи и родившихся с 1 января 2024 года по 31 мая 2026 года. Принятые или подтверждённые могут запросить льготный тариф на основании ISEE (срок 30 июня 2026 года; при подаче позже тариф действует с ноября, если до 30 сентября, с января, если до 31 декабря)."
+          },
+          "en": {
+            "t": "Enrollment in the municipal nurseries of Empoli",
+            "n": "Comune di Empoli, early childhood nurseries and Centro Zerosei, 2026/2027 educational year: the application is submitted exclusively online with SPID, CIE or CNS, for children resident in Empoli born between January 1, 2024 and May 31, 2026. Those admitted or reconfirmed can request the reduced rate based on the ISEE (deadline June 30, 2026; if submitted later, the rate applies from November if by September 30, from January if by December 31)."
+          }
+        },
+        {
+          "id": "nidi-gratis",
+          "cat": "age",
+          "regions": [
+            "09"
+          ],
+          "sources": [
+            "CK31",
+            "CK32"
+          ],
+          "validFor": "anno educativo 2026/27",
+          "it": {
+            "t": "Nidi gratis (Regione Toscana)",
+            "n": "Contributo per la frequenza dei servizi per la prima infanzia (nidi, spazi gioco, servizi domiciliari; comunali o privati accreditati aderenti) per bambini residenti in un comune toscano, con ISEE fino a 40.000 euro: fino a 527,27 euro per ciascuna mensilità, per un massimo di 11 mensilità da settembre 2026 a luglio 2027. Domande dal 4 al 26 giugno 2026 tramite l'applicativo regionale; se si è chiesto il bonus INPS, la domanda va presentata dalla stessa persona; termini riaperti dal 12 al 26 ottobre 2026, con contributo da dicembre 2026 (Regione Toscana)."
+          },
+          "ru": {
+            "t": "Бесплатные ясли (Регион Тоскана)",
+            "n": "Выплата за посещение услуг для детей раннего возраста (ясли, игровые пространства, услуги на дому; муниципальные или частные аккредитованные, участвующие в программе) для детей, проживающих в тосканской коммуне, при ISEE до 40.000 евро: до 527,27 евро за каждый месяц, максимум за 11 месяцев с сентября 2026 года по июль 2027 года. Заявления с 4 по 26 июня 2026 года через региональное приложение; если запрошено пособие INPS, заявление подаёт то же лицо; сроки вновь открыты с 12 по 26 октября 2026 года, выплата с декабря 2026 года (Регион Тоскана)."
+          },
+          "en": {
+            "t": "Free nurseries (Regione Toscana)",
+            "n": "Contribution for attending early childhood services (nurseries, play spaces, home-based services; municipal or participating accredited private ones) for children resident in a Tuscan comune, with an ISEE of up to 40,000 euros: up to 527.27 euros for each monthly period, for a maximum of 11 months from September 2026 to July 2027. Applications from June 4 to 26, 2026 through the regional application; if the INPS bonus has been requested, the application must be submitted by the same person; deadlines reopened from October 12 to 26, 2026, with contribution from December 2026 (Regione Toscana)."
+          }
+        },
+        {
+          "id": "bonus-nido",
+          "cat": "age",
+          "sources": [
+            "CK8"
+          ],
+          "validFor": "anno 2026; nati dal 1/1/2024",
+          "it": {
+            "t": "Bonus asilo nido INPS",
+            "n": "Per i nati dal 1° gennaio 2024: 3.600 euro (in undici rate) con ISEE (per specifiche prestazioni familiari e per l'inclusione, calcolato senza gli importi dell'assegno unico) fino a 40.000 euro; 1.500 euro se l'ISEE è assente, supera 40.000 euro o presenta omissioni, difformità o incongruenze (fino a un massimo di undici mensilità; il rimborso non può superare la spesa effettivamente sostenuta). Dal 2026 la domanda è valida fino al mese di agosto dell'anno in cui il bambino compie tre anni; ogni anno vanno aggiornate le mensilità richieste. Non è cumulabile con le detrazioni fiscali per la frequenza degli asili nido (INPS)."
+          },
+          "ru": {
+            "t": "Пособие INPS на ясли (bonus asilo nido)",
+            "n": "Для родившихся с 1 января 2024 года: 3.600 евро (одиннадцатью платежами) при ISEE (для отдельных семейных пособий и для социальной интеграции, рассчитанном без сумм единого пособия) до 40.000 евро; 1.500 евро, если ISEE отсутствует, превышает 40.000 евро или содержит пропуски, расхождения или несоответствия (максимум за одиннадцать месяцев; возмещение не может превышать фактически понесённых расходов). С 2026 года заявление действительно до августа года, в котором ребёнку исполняется три года; каждый год нужно обновлять запрашиваемые месяцы. Не суммируется с налоговыми вычетами за посещение яслей (INPS)."
+          },
+          "en": {
+            "t": "INPS nursery bonus",
+            "n": "For children born from January 1, 2024: 3,600 euros (in eleven installments) with an ISEE (for specific family benefits and inclusion, calculated without the single allowance amounts) of up to 40,000 euros; 1,500 euros if the ISEE is absent, exceeds 40,000 euros or contains omissions, discrepancies or inconsistencies (up to a maximum of eleven months; the reimbursement cannot exceed the expense actually incurred). From 2026 the application is valid until August of the year in which the child turns three; each year the months requested must be updated. It cannot be combined with tax deductions for attending nurseries (INPS)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "redditi",
+      "when": {
+        "it": "Nella dichiarazione dei redditi",
+        "ru": "В налоговой декларации",
+        "en": "In the tax return"
+      },
+      "title": {
+        "it": "Dichiarazione dei redditi",
+        "ru": "Налоговая декларация",
+        "en": "Tax return"
+      },
+      "items": [
+        {
+          "id": "rette-nido",
+          "cat": "age",
+          "sources": [
+            "CK9",
+            "CK8"
+          ],
+          "it": {
+            "t": "Rette del nido in dichiarazione",
+            "n": "Le rette per la frequenza di asili nido, pubblici o privati, sono detraibili per un importo complessivamente non superiore a 632 euro annui per ogni figlio fiscalmente a carico (Agenzia delle Entrate). Il bonus asilo nido INPS non è cumulabile con questa detrazione (INPS, circolare 29/2026)."
+          },
+          "ru": {
+            "t": "Плата за ясли в налоговой декларации",
+            "n": "Плата за посещение яслей, государственных или частных, вычитается из налога на общую сумму не более 632 евро в год на каждого ребёнка, находящегося на налоговом иждивении (Agenzia delle Entrate). Пособие INPS на ясли не суммируется с этим вычетом (INPS, циркуляр 29/2026)."
+          },
+          "en": {
+            "t": "Nursery fees in the tax return",
+            "n": "Fees for attending nurseries, public or private, are deductible for a total amount of no more than 632 euros per year for each fiscally dependent child (Agenzia delle Entrate). The INPS nursery bonus cannot be combined with this deduction (INPS, circular 29/2026)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "serve",
+      "when": {
+        "it": "Quando serve",
+        "ru": "Когда понадобится",
+        "en": "When needed"
+      },
+      "title": {
+        "it": "Documento per l'estero",
+        "ru": "Документ для поездок за границу",
+        "en": "Document for travel abroad"
+      },
+      "items": [
+        {
+          "id": "cie",
+          "cat": "bur",
+          "sources": [
+            "CK17"
+          ],
+          "it": {
+            "t": "Carta d'identità del bambino",
+            "n": "La carta d'identità elettronica è rilasciata ai cittadini italiani minorenni fin dalla nascita; ha validità di 3 anni per i minori fino a 3 anni. Per il rilascio valido per l'espatrio devono essere presenti entrambi i genitori (Ministero dell'Interno)."
+          },
+          "ru": {
+            "t": "Удостоверение личности ребёнка",
+            "n": "Электронное удостоверение личности выдаётся несовершеннолетним гражданам Италии с рождения; срок действия 3 года для детей до 3 лет. Для выдачи удостоверения, действительного для выезда за границу, должны присутствовать оба родителя (Министерство внутренних дел)."
+          },
+          "en": {
+            "t": "The child's identity card",
+            "n": "The electronic identity card is issued to Italian citizens who are minors from birth; it is valid for 3 years for minors up to 3 years old. For issuance valid for travel abroad, both parents must be present (Ministry of the Interior)."
+          }
+        }
+      ]
+    }
+  ]
+}

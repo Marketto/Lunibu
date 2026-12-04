@@ -1,5 +1,12 @@
 # Novità di Lunibù
 
+## 1.19.0 — 4 dicembre 2026
+- Scuole dell'infanzia di tutta Italia (statali e paritarie, dati del Ministero dell'Istruzione e del Merito) nella scheda di ogni bimbo in Bimbi: elenco per distanza con filtri, scheda con la fonte di ogni campo, note private, link alle opinioni su Google Maps (non verificate) e confronto affiancato. I dati si aggiornano da soli a ogni pubblicazione e ogni mese.
+- Nidi: elenco ufficiale dei servizi accreditati della Regione Lazio e del Comune di Milano; per le altre regioni l'app indica che non c'è un elenco pubblico e rimanda al sito del Comune.
+- Pratiche dopo la nascita: checklist con scadenze calcolate dalla data di nascita, regole nazionali e note locali (Toscana, Empoli, Roma), solo da fonti ufficiali.
+- Comune di residenza del bimbo; nuova mascotte Luna e nuova icona dell'app.
+- Informativa privacy aggiornata (versione 1.9): posizione, link esterni, note private.
+
 ## 1.18.0 — 4 dicembre 2026
 - Nuova sezione Vaccini nel Diario: registro (vaccino, dose, data, lotto, luogo), pianificazione secondo il calendario ufficiale del Paese scelto per ogni bimbo (Italia PNPV 2023-2025 prorogato al 2026, Russia приказ 1122н, USA CDC 2025), promemoria nell'app o nel calendario del telefono e import da Baby Tracker.
 - Revisione di tutte le schede, dei giochi e delle tappe: tolti consigli ed esempi non presenti nelle fonti, corretti numeri, età e forza delle raccomandazioni; gli avvisi di sicurezza ora citano fonti come NHS, AAP, ERC, ISS ed ESPGHAN.

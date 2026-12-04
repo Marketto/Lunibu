@@ -2,9 +2,11 @@
 // Le funzioni di trasporto (exportEncrypted / importEncrypted / encodeQr / decodeQr) sono indipendenti
 // dal mezzo: un futuro trasporto (es. Google Drive) può riusarle così come sono.
 
+import { mergeChecklist } from './checklist.js';
+
 export const MIN_PASS = 8;
 /** Collezioni sincronizzate (elenchi di record con id): un'unica definizione per tutta l'app. */
-export const COLLECTIONS = ['kids', 'growth', 'meds', 'medPlans', 'milestones', 'temps', 'vaccines'];
+export const COLLECTIONS = ['kids', 'growth', 'meds', 'medPlans', 'milestones', 'temps', 'vaccines', 'placeNotes'];
 /** Stato -> solo i dati sincronizzati (elenchi vuoti se assenti) + lapidi. */
 export const syncShape = (st = {}) => ({ ...Object.fromEntries(COLLECTIONS.map((k) => [k, st[k] || []])), deleted: st.deleted || {} });
 const ITER = 310000;
@@ -222,7 +224,8 @@ export function mergeData(local, remote, { now = Date.now() } = {}) {
     if (m) {
       used.add(m.id);
       kidMap[rk.id] = m.id;
-      for (const f of ['sex', 'gaWeeks', 'name', 'country']) if (!m[f] && rk[f]) m[f] = rk[f];
+      for (const f of ['sex', 'gaWeeks', 'name', 'country', 'istat', 'region']) if (!m[f] && rk[f]) m[f] = rk[f];
+      if (rk.checklist) m.checklist = mergeChecklist(m.checklist, rk.checklist); // spunte: per voce vince la data più recente
     } else { kids.push({ ...rk }); kidMap[rk.id] = rk.id; addedKids++; }
   }
   const remap = (r) => (kidMap[r.kidId] && kidMap[r.kidId] !== r.kidId ? { ...r, kidId: kidMap[r.kidId] } : r);
@@ -249,6 +252,7 @@ export function mergeData(local, remote, { now = Date.now() } = {}) {
   const ms = mergeList(local.milestones, remote.milestones, true);
   const tp = mergeList(local.temps, remote.temps);
   const vx = mergeList(local.vaccines, remote.vaccines);
+  const pn = mergeList(local.placeNotes, remote.placeNotes); // note private sulle strutture (id legato al codice struttura, non al bimbo)
 
   const since = now - H24;
   const recentDoses = m.list
@@ -257,7 +261,7 @@ export function mergeData(local, remote, { now = Date.now() } = {}) {
     .map((e) => ({ id: e.id, kidId: e.kidId, name: e.name, at: e.at, amount: e.amount, unit: e.unit }));
 
   return {
-    ...{ kids, growth: g.list, meds: m.list, medPlans: mp.list, milestones: ms.list, temps: tp.list, vaccines: vx.list }, deleted,
-    stats: { addedGrowth: g.added.size, addedMeds: m.added.size, updated: g.updated.size + m.updated.size + mp.updated.size + ms.updated.size + tp.updated.size + tp.added.size + vx.updated.size + vx.added.size, addedTemps: tp.added.size, addedMilestones: ms.added.size, addedVaccines: vx.added.size, addedPlans: mp.added.size, addedKids, removedKids: deadLocal.length, recentDoses }
+    ...{ kids, growth: g.list, meds: m.list, medPlans: mp.list, milestones: ms.list, temps: tp.list, vaccines: vx.list, placeNotes: pn.list }, deleted,
+    stats: { addedGrowth: g.added.size, addedMeds: m.added.size, updated: g.updated.size + m.updated.size + mp.updated.size + ms.updated.size + tp.updated.size + tp.added.size + vx.updated.size + vx.added.size + pn.updated.size + pn.added.size, addedTemps: tp.added.size, addedMilestones: ms.added.size, addedVaccines: vx.added.size, addedPlans: mp.added.size, addedKids, removedKids: deadLocal.length, recentDoses }
   };
 }

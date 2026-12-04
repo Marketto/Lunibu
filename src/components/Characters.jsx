@@ -1,4 +1,5 @@
 import React from 'react';
+import { LunaMini } from './Luna.jsx';
 
 // Personaggi in carta ritagliata con faccina sorridente. Originali, disegnati per Lunibù.
 const INK = '#2e2f57';
@@ -72,12 +73,7 @@ export const CHARACTERS = {
       <Face y={-3} s={0.8} />
     </>
   ),
-  moon: () => (
-    <>
-      {paper(<path d="M8 -28a28 28 0 1 0 20 46A23 23 0 0 1 8 -28z" />, '#f7d79a', '#e0b45e')}
-      <g transform="translate(-6 2)"><Face s={0.7} /></g>
-    </>
-  ),
+  moon: () => <LunaMini />,
   heart: () => (
     <>
       {paper(<path d="M0 26S-26 10-26-6a13 13 0 0 1 26-4 13 13 0 0 1 26 4C26 10 0 26 0 26z" />, '#f1b4c3', '#d98aa0')}

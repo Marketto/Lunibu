@@ -9,11 +9,14 @@ import InstallCard from './Install.jsx';
 import { ShareCard, VersionLine } from './Share.jsx';
 
 import { TERMS } from '../lib/terms.js';
+import { BIRTH_TEXT } from './birthText.js';
 import { localDate } from '../lib/util.js';
 import ErrorBoundary from './ErrorBoundary.jsx';
 const SyncCard = lazy(() => import('./SyncCard.jsx'));
+const KidSections = lazy(() => import('./KidSections.jsx'));
+const KEYS = ['birth', 'istat', 'region'];
 
-export default function Settings({ lang, setLang, kids, setKids, onReset, syncState, onSync }) {
+export default function Settings({ lang, setLang, kids, setKids, onReset, syncState, onSync, onKidPatch, onOpenVax, placeNotes = [], setPlaceNotes }) {
   const s = t(lang);
   const audio = useAudio();
   const [draft, setDraft] = useState(kids);
@@ -23,6 +26,8 @@ export default function Settings({ lang, setLang, kids, setKids, onReset, syncSt
   const today = localDate();
   const valid = draft.length > 0 && draft.every((k) => validBirth(k.birth));
   const dirty = JSON.stringify(draft) !== JSON.stringify(kids);
+  // spunte e altri campi scritti subito (fuori dal pulsante Salva): vanno sia allo stato sia alla bozza
+  const patchKid = (id, patch) => { setDraft((d) => d.map((x) => (x.id === id ? { ...x, ...patch } : x))); onKidPatch?.(id, patch); };
 
   return (
     <div>
@@ -31,7 +36,18 @@ export default function Settings({ lang, setLang, kids, setKids, onReset, syncSt
         {draft.map((k, i) => (
           <KidForm key={i} kid={k} index={i} lang={lang}
             onChange={(nk) => { setDraft((d) => d.map((x, j) => (j === i ? nk : x))); setSaved(false); }}
-            onRemove={draft.length > 1 ? () => (k.id ? setRmIdx(i) : setDraft((d) => d.filter((_, j) => j !== i))) : null} />
+            onRemove={draft.length > 1 ? () => (k.id ? setRmIdx(i) : setDraft((d) => d.filter((_, j) => j !== i))) : null}>
+            {(() => {
+              const saved = k.id && kids.find((x) => x.id === k.id);
+              if (!saved) return <p className="small muted">{BIRTH_TEXT[lang].saveFirst}</p>;
+              return (
+                <ErrorBoundary lang={lang}><Suspense fallback={<Wait />}>
+                  <KidSections kid={saved} lang={lang} dirty={KEYS.some((f) => (k[f] || '') !== (saved[f] || ''))}
+                    onPatch={(patch) => patchKid(k.id, patch)} onOpenVax={() => onOpenVax?.(k.id)} placeNotes={placeNotes} setPlaceNotes={setPlaceNotes} />
+                </Suspense></ErrorBoundary>
+              );
+            })()}
+          </KidForm>
         ))}
       </AnimatePresence>
       {rmIdx !== null && draft[rmIdx] && (
@@ -49,7 +65,7 @@ export default function Settings({ lang, setLang, kids, setKids, onReset, syncSt
           <motion.button className="btn" onClick={() => setDraft((d) => [...d, { birth: '', name: '' }])} {...tap}>＋ {s.addKid}</motion.button>
         )}
         <motion.button className="btn primary" disabled={!valid || !dirty} {...tap}
-          onClick={() => { setKids(draft.map((k) => ({ ...k, birth: k.birth, name: (k.name || '').trim() }))); setSaved(true); }}>
+          onClick={() => { setKids(draft.map((k) => { const live = kids.find((x) => x.id === k.id)?.checklist; return { ...k, birth: k.birth, name: (k.name || '').trim(), ...(live ? { checklist: live } : {}) }; })); setSaved(true); }}>
           {saved && !dirty ? `✓ ${s.save}` : s.save}
         </motion.button>
       </div>

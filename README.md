@@ -135,6 +135,16 @@ Sezione con giochi adulto-bambino o da proporre al bambino da solo, filtrati per
 "da manuale" (famiglia di orsetti), materiali, passi, perché funziona e fonti. Inclusi solo giochi con riscontri nella
 ricerca; il livello di evidenza è dichiarato (forte / media / raccomandato da linee guida / tappa di sviluppo).
 
+## Bimbi: pratiche dopo la nascita, nidi e scuole dell'infanzia
+
+- **Pratiche dopo la nascita** (`content/checklist.json`): voci con fonti ufficiali (INPS, Agenzia delle Entrate, Ministero
+  della Giustizia, ANPR, Regioni, ASL, Comuni), scadenze calcolate dalla data di nascita, note locali solo dove c'è una fonte.
+- **Nidi e scuole dell'infanzia**: dati pubblici per tutta Italia generati in CI (`npm run places` / `scripts/build-places.mjs`):
+  comuni ISTAT con centroide, siti dei Comuni e delle aziende sanitarie da IndicePA (CC BY 4.0), scuole dell'infanzia statali e
+  paritarie dal MIM (IODL 2.0), nidi accreditati della Regione Lazio e nidi del Comune di Milano (CC BY 4.0). La distanza è
+  calcolata sul telefono; per le scuole la posizione è il centro del comune. Campi non pubblicati dalle fonti (orari, costi…)
+  restano «non pubblicato»; le opinioni sono solo un link esterno a Google Maps.
+
 ## Diario: crescita, medicine, temperatura e vaccini
 
 - **Crescita**: peso, lunghezza/altezza (con posizione sdraiato/in piedi, ±0,7 cm) e circonferenza cranica

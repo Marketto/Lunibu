@@ -544,7 +544,7 @@ export function DriveAuto({ lang, state, onMerge }) {
   }, [d.fileId]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // dopo una modifica locale (misura, dose, import): sincronizza dopo 8 s di calma, senza rincorrersi
-  const sig = (st) => JSON.stringify(COLLECTIONS.map((k) => (st[k] || []).map((x) => `${x.id}:${x.updatedAt || ''}`).sort()));
+  const sig = (st) => JSON.stringify(COLLECTIONS.map((k) => (st[k] || []).map((x) => `${x.id}:${x.updatedAt || ''}${x.checklist ? JSON.stringify(x.checklist) : ''}${x.istat || ''}`).sort()));
   const lastSig = useRef(null);
   const curSig = sig(state);
   useEffect(() => {

@@ -15,6 +15,8 @@ import { OT } from '../src/components/Onboarding.jsx';
 import { TX as IMPORT_TX } from '../src/components/ImportCsv.jsx';
 import { VAX_TEXT } from '../src/components/diary/vaccineText.js';
 import { EB_TEXT } from '../src/components/ErrorBoundary.jsx';
+import { BIRTH_TEXT } from '../src/components/birthText.js';
+import { LUNA_TEXT } from '../src/components/Luna.jsx';
 import { T as VOLUME_T } from '../src/components/VolumeCheck.jsx';
 
 // Ogni chiave (anche annidata) presente in it deve esistere in ru e en, con lo stesso tipo (stringa/funzione/lista)
@@ -32,7 +34,7 @@ describe('lingue', () => {
   for (const [name, map, skip] of [
     ['STRINGS', STRINGS, ['srcTypes']], ['MILESTONE_TEXT', MILESTONE_TEXT, []], ['TERMS', TERMS, []],
     ['SOUND_STRINGS', SOUND_STRINGS, []], ['DIARY_TEXT', DIARY_TEXT, []], ['GAME_TEXT', GAME_TEXT, []],
-    ['SHARE_TEXT', SHARE_TEXT, []], ['SyncCard TX', TX, []], ['Onboarding OT', OT, []], ['ImportCsv TX', IMPORT_TX, []], ['VolumeCheck T', VOLUME_T, []], ['ErrorBoundary', EB_TEXT, []], ['VAX_TEXT', VAX_TEXT, []]
+    ['SHARE_TEXT', SHARE_TEXT, []], ['SyncCard TX', TX, []], ['Onboarding OT', OT, []], ['ImportCsv TX', IMPORT_TX, []], ['VolumeCheck T', VOLUME_T, []], ['ErrorBoundary', EB_TEXT, []], ['VAX_TEXT', VAX_TEXT, []], ['LUNA_TEXT', LUNA_TEXT, []]
   ]) {
     for (const l of ['ru', 'en']) {
       it(`${name}: ogni chiave it ha ${l}`, () => {
@@ -99,7 +101,7 @@ describe('testi sensibili en', () => {
     expect(STRINGS.en.urgentTitle).toContain('112');
   });
   it('condizioni: versione 1.6 e nota che prevale l\'italiano', () => {
-    expect(TERMS_VERSION).toBe('1.8');
+    expect(TERMS_VERSION).toBe('1.9');
     expect(TERMS.en.updated).toMatch(/Italian version prevails/);
     expect(TERMS.en.sections.length).toBe(TERMS.it.sections.length);
   });

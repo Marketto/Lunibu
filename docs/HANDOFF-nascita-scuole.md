@@ -67,3 +67,8 @@ Il proprietario non ha ancora mandato il prompt di risposta, quindi **non toccar
 3. Script `scripts/build-schools.mjs`: scarica gli open data, li normalizza, ricava le coordinate e scrive un JSON per Regione, caricato a richiesta.
 4. Interfaccia secondo le scelte, mascotte (`Characters.jsx`, poi l'icona dell'app) e slide del giro delle funzioni con `since`.
 5. Testo della privacy: il link esterno a Google Maps e l'eventuale uso della posizione.
+
+## Esiti delle scelte (4 dic 2026)
+- Posizione: **P1**, dentro «Bimbi», nella scheda di ogni figlio.
+- Strutture: **P4 A + B**, elenco per distanza con filtri e confronto affiancato di alcune strutture.
+- Mascotte: **P5 A**, falce con cuffietta lilla e pompon a stella (SVG nella spec, variante A).

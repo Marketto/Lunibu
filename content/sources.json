@@ -1603,5 +1603,180 @@
     "label": "Минздрав России. Приказ от 06.12.2021 N 1122н (ред. от 12.12.2023 N 677н), Приложение N 3 «Порядок проведения профилактических прививок» (текст на портале Контур.Экстерн)",
     "url": "https://www.kontur-extern.ru/info/normativ/document/1/475217-prikaz-minzdrava-rf-ot-06-12-2021-n-1122n",
     "type": "norma"
+  },
+  "CK1": {
+    "label": "INPS. Congedo di paternità obbligatorio (scheda prestazione), aggiornata 13/11/2025",
+    "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.congedo-di-paternit-obbligatorio-58988.congedo-di-paternit-obbligatorio.html",
+    "type": "ente governativo"
+  },
+  "CK2": {
+    "label": "INPS. Indennità per congedo di maternità e di paternità alternativo per lavoratrici e lavoratori dipendenti (scheda prestazione), aggiornata 30/5/2025",
+    "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50586.indennit-per-congedo-di-maternit-e-di-paternit-alternativo-per-lavoratrici-e-lavoratori-dipendenti.html",
+    "type": "ente governativo"
+  },
+  "CK3": {
+    "label": "INPS. Schema dei periodi di congedo parentale, 2026",
+    "url": "https://www.inps.it/content/dam/inps-site/pdf/allegati/2026/Schema_periodi_congedo_parentale.pdf",
+    "type": "ente governativo"
+  },
+  "CK4": {
+    "label": "INPS. Congedo parentale: limite esteso ai 14 anni del figlio (notizia, marzo 2026; messaggio n. 251 del 26/1/2026)",
+    "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.03.congedo-parentale-limite-esteso-ai-14-anni-del-figlio.html",
+    "type": "ente governativo"
+  },
+  "CK5": {
+    "label": "INPS. Circolare n. 7 del 30/1/2026, assegno unico e universale 2026",
+    "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/01/Circolare_15152/Allegati/16548_Circolare-numero-7-del-30-01-2026.pdf",
+    "type": "ente governativo"
+  },
+  "CK6": {
+    "label": "INPS. Assegno unico e universale per i figli a carico (scheda prestazione)",
+    "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.assegno-unico-e-universale-per-i-figli-a-carico-55984.assegno-unico-e-universale-per-i-figli-a-carico.html",
+    "type": "ente governativo"
+  },
+  "CK7": {
+    "label": "INPS. Bonus nuovi nati (scheda prestazione), aggiornata 27/4/2026 (L. 207/2024, art. 1 c. 206; circolare 45/2026)",
+    "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.bonus-nuovi-nati.html",
+    "type": "ente governativo"
+  },
+  "CK8": {
+    "label": "INPS. Circolare n. 29 del 27/3/2026, bonus asilo nido e forme di supporto presso la propria abitazione",
+    "url": "https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/03/Circolare_15207/Allegati/16651_Circolare-numero-29-del-27-03-2026.pdf",
+    "type": "ente governativo"
+  },
+  "CK9": {
+    "label": "Agenzia delle Entrate. Spese per asilo nido (dichiarazione precompilata, info e assistenza)",
+    "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/web/guest/spese-per-asilo-nido",
+    "type": "ente governativo"
+  },
+  "CK10": {
+    "label": "INPS. Le credenziali per accedere ai servizi, aggiornata 15/4/2025",
+    "url": "https://www.inps.it/it/it/assistenza/le-credenziali-per-accedere-ai-servizi.html",
+    "type": "ente governativo"
+  },
+  "CK11": {
+    "label": "Camera dei deputati. Legge di bilancio 2027, profili di interesse della XI Commissione Lavoro, A.C. 3174-bis (dossier 9/11/2026)",
+    "url": "https://documenti.camera.it/leg19/dossier/Pdf/LA0244.pdf",
+    "type": "ente governativo"
+  },
+  "CK12": {
+    "label": "Legge 1 ottobre 2018, n. 117: obbligo di dispositivi di allarme per prevenire l'abbandono dei bambini nei veicoli chiusi (GU 12/10/2018)",
+    "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticoloDefault/originario?atto.dataPubblicazioneGazzetta=2018-10-12&codiceRedazionale=18G00136&tipoProvvedimento=LEGGE",
+    "type": "norma"
+  },
+  "CK13": {
+    "label": "Corte costituzionale, sentenza n. 131/2022 sul cognome dei figli (GU 1ª serie speciale n. 22 del 1/6/2022)",
+    "url": "https://www.gazzettaufficiale.it/eli/id/2022/06/01/T-220131/s1",
+    "type": "norma"
+  },
+  "CK14": {
+    "label": "Ministero della Giustizia. Nascita (stato civile), aggiornata 27/3/2020",
+    "url": "https://www.giustizia.it/giustizia/page/it/nascita",
+    "type": "ente governativo"
+  },
+  "CK15": {
+    "label": "Agenzia delle Entrate. Agenzia informa: tessera sanitaria (neonati)",
+    "url": "https://www1.agenziaentrate.gov.it/web_app_entrate/tessera_sanitaria.html",
+    "type": "ente governativo"
+  },
+  "CK16": {
+    "label": "Ministero dell'Interno, ANPR. Domande frequenti (certificati online)",
+    "url": "https://www.anagrafenazionale.interno.it/domande-frequenti/",
+    "type": "ente governativo"
+  },
+  "CK17": {
+    "label": "Ministero dell'Interno. Carta d'identità elettronica: rilascio e rinnovo per i minorenni",
+    "url": "https://www.cartaidentita.interno.gov.it/en/request-cie/release-and-renew-minors/",
+    "type": "ente governativo"
+  },
+  "CK18": {
+    "label": "ISS EpiCentro. Vaccinazioni per le donne in gravidanza e in età fertile, aggiornata 25/6/2025",
+    "url": "https://www.epicentro.iss.it/vaccini/donne-gravidanza",
+    "type": "ente sanitario"
+  },
+  "CK19": {
+    "label": "Conferenza Stato-Regioni. Intesa Rep. atti n. 3/CSR del 15/1/2026: accesso universale dei neonati all'immunizzazione passiva contro il virus respiratorio sinciziale",
+    "url": "https://www.statoregioni.it/media/nntmtgwt/p-5-csr-atto-rep-n-3-15-gennaio-2026.pdf",
+    "type": "norma"
+  },
+  "CK20": {
+    "label": "Accordo collettivo nazionale per la disciplina dei rapporti con i pediatri di libera scelta, triennio 2019-2021 (2024), testo pubblicato su Il Medico Pediatra 2024;33(3)",
+    "url": "https://www.ilmedicopediatra-rivistafimp.it/wp-content/uploads/2024/09/02_Accordo-1.pdf",
+    "type": "norma"
+  },
+  "CK21": {
+    "label": "Regione Toscana. Campagna contro il virus respiratorio sinciziale",
+    "url": "https://www.regione.toscana.it/-/virus-sinciziale",
+    "type": "ente sanitario"
+  },
+  "CK22": {
+    "label": "Regione Toscana. Nascere in Toscana",
+    "url": "https://www.regione.toscana.it/-/nascere-in-toscana",
+    "type": "ente sanitario"
+  },
+  "CK23": {
+    "label": "Regione Toscana. Scegliere il pediatra e contattarlo",
+    "url": "https://www.regione.toscana.it/scegliere-il-pediatra-e-contattarlo",
+    "type": "ente sanitario"
+  },
+  "CK24": {
+    "label": "ASL Roma 2. Campagna di immunizzazione contro il virus respiratorio sinciziale",
+    "url": "https://www.aslroma2.it/index.php/home/archivio-comunicazioni-news/1343-campagna-di-immunizzazione-contro-il-virus-respitratorio-sinciziale",
+    "type": "ente sanitario"
+  },
+  "CK25": {
+    "label": "ASL Roma 1. Scegliere il medico o il pediatra",
+    "url": "https://www.aslroma1.it/scegliere-il-medico-pediatra",
+    "type": "ente sanitario"
+  },
+  "CK26": {
+    "label": "ASL Roma 3. Iscrizione al servizio sanitario, scelta del medico o del pediatra",
+    "url": "https://www.aslroma3.it/servizi-dalla-a-alla-z/i/iscrizione-servizio-sanitario-scelta-medico-o-pediatra/",
+    "type": "ente sanitario"
+  },
+  "CK27": {
+    "label": "ASL Roma 1. Vaccinazioni per l'infanzia obbligatorie e raccomandate",
+    "url": "https://www.aslroma1.it/vaccinazioni-per-infanzia-obbligatorie-e-raccomandate",
+    "type": "ente sanitario"
+  },
+  "CK28": {
+    "label": "Azienda USL Toscana Centro. Vaccinazioni pediatriche",
+    "url": "https://www.uslcentro.toscana.it/vaccinazioni/vaccinazioni-pediatriche",
+    "type": "ente sanitario"
+  },
+  "CK29": {
+    "label": "Regione Toscana. Calendario di immunizzazione, aggiornamento 2026 (Allegato A al Decreto n. 7908 del 15/04/2026)",
+    "url": "https://www301.regione.toscana.it/bancadati/atti/Contenuto.xml?id=5510125&nomeFile=Decreto_n.7908_del_15-04-2026-Allegato-A",
+    "type": "norma"
+  },
+  "CK30": {
+    "label": "Comune di Empoli. Nidi d'infanzia/Centro Zerosei, anno educativo 2026/2027: iscrizioni",
+    "url": "https://www.comune.empoli.fi.it/Servizi/Nidi-d-infanzia-Centro-Zerosei-Anno-Educativo-2026-2027-ISCRIZIONI",
+    "type": "ente governativo"
+  },
+  "CK31": {
+    "label": "Regione Toscana. Avviso misura Nidi gratis 2026/27 (Allegato A al Decreto dirigenziale n. 9186 del 27/04/2026)",
+    "url": "https://www301.regione.toscana.it/bancadati/atti/Contenuto.xml?id=5512222&amp=&nomeFile=Decreto+n.9186+del+27-04-2026-+Allegato+A+",
+    "type": "norma"
+  },
+  "CK32": {
+    "label": "Regione Toscana. Nidi gratis 2026/27: riapertura dei termini (avviso, settembre 2026)",
+    "url": "https://www301.regione.toscana.it/bancadati/atti/Contenuto.xml?id=5529606&amp=&nomeFile=Decreto+n.19629+del+03-09-2026-+Allegato+A+",
+    "type": "norma"
+  },
+  "CK33": {
+    "label": "Comune di Empoli. Dichiarazione di nascita (Servizi demografici, stato civile)",
+    "url": "https://www.comune.empoli.fi.it/Servizi/Dichiarazione-di-nascita",
+    "type": "ente governativo"
+  },
+  "CK34": {
+    "label": "INPS. Schema di ripartizione dei mesi di congedo parentale indennizzabili all'80% (2026)",
+    "url": "https://www.inps.it/content/dam/inps-site/pdf/allegati/2026/Schema_ripartizione_mesi_congedo_parentale_indennizzabili_80.pdf",
+    "type": "ente governativo"
+  },
+  "CK35": {
+    "label": "Legge 1 ottobre 2018, n. 117 (testo consolidato su Normattiva): art. 172, comma 1-bis, Codice della strada",
+    "url": "https://www.normattiva.it/eli/id/2018/10/12/18G00136/CONSOLIDATED/",
+    "type": "norma"
   }
 }

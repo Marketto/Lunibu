@@ -48,6 +48,15 @@ export default defineConfig({
         // I blocchi vengono comunque caricati in memoria solo quando servono (lazy load).
         // Anche i loop audio pre-renderizzati (public/audio/*.m4a, ~14 MB): niente rete, niente sintesi sul telefono.
         globPatterns: ['**/*.{js,css,html,svg,png,json,woff2,m4a}'],
+        // Dati pubblici per regione (generati in CI, anche alcuni MB): fuori dal precache, in cache a richiesta
+        globIgnores: ['data/places/**'],
+        runtimeCaching: [
+          {
+            urlPattern: ({ url }) => /\/data\/places\/[^/]+\.json$/.test(url.pathname),
+            handler: 'StaleWhileRevalidate',
+            options: { cacheName: 'lunibu-places', expiration: { maxEntries: 40 }, cacheableResponse: { statuses: [200] } }
+          }
+        ],
         importScripts: ['sw-audio.js'], // risposte 206 (Range) per l'elemento <audio> dalla cache
         navigateFallback: 'index.html'
       }

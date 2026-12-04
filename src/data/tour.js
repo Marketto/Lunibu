@@ -46,5 +46,13 @@ export const TOUR = [
   { id: 'abbina', since: '1.17.0', target: 'sync', icon: '🔐',
     it: { text: 'Abbina con un QR; chiave cifrata, sblocco biometrico' },
     ru: { text: 'Связь по QR; ключ зашифрован, биометрия' },
-    en: { text: 'Pair with a QR; key encrypted, biometric unlock' } }
+    en: { text: 'Pair with a QR; key encrypted, biometric unlock' } },
+  { id: 'pratiche', since: '1.19.0', target: 'nav-bimbi', icon: '📋',
+    it: { text: 'Nuovo: pratiche dopo la nascita, in ogni profilo' },
+    ru: { text: 'Новое: дела после рождения в каждом профиле' },
+    en: { text: 'New: after-birth paperwork in each profile' } },
+  { id: 'scuole', since: '1.19.0', target: 'nav-bimbi', icon: '🏫',
+    it: { text: 'Nuovo: nidi e scuole dell\'infanzia vicino a te' },
+    ru: { text: 'Новое: ясли и детские сады поблизости' },
+    en: { text: 'New: nurseries and preschools near you' } }
 ];

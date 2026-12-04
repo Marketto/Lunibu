@@ -6,6 +6,7 @@ import { formatRange, formatAge, ageMatch, filterByAge as filterItems } from '..
 import { loadCard, search, listByCategory, listForAge, loadIndex } from '../lib/search.js';
 import { ResultItem, AlertNote, KidPills, AlertChip, NearChip, Loading, SkeletonList, kidLabel, spring, tap } from './Common.jsx';
 import InstallCard from './Install.jsx';
+import Luna from './Luna.jsx';
 import { Mobile, PaperIcon, darker } from './Paper.jsx';
 import { IconSearch, IconClose } from './Icons.jsx';
 
@@ -64,6 +65,7 @@ export function Home({ lang, kids, active, setActive, months, query, setQuery, g
     <div className="home">
       <Mobile height={170} />
       <motion.header className="hero" variants={stagger} initial="initial" animate="animate">
+        <Luna className="hero-luna" size={84} lang={lang} />
         <motion.h1 variants={rise}>
           {kid ? `${s.hello}, ${kidLabel(kid, active, lang)}` : s.allKidsTitle}
           {kid && <span className="age">{formatAge(kid.birth, lang)}</span>}

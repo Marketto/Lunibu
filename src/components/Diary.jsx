@@ -20,9 +20,9 @@ const ImportCsv = lazy(() => import('./ImportCsv.jsx'));
 const IMPORT_BTN = { it: 'Importa da un\'altra app (CSV)', ru: 'Импорт из другого приложения (CSV)', en: 'Import from another app (CSV)' };
 
 /* ---------- Pagina Diario ---------- */
-export default function Diary({ lang, kids, active, setActive, growth, meds, setGrowth, setMeds, setKid, medPlans = [], setMedPlans, milestones = [], setMilestones, temps = [], setTemps, vaccines = [], setVaccines }) {
+export default function Diary({ lang, kids, active, setActive, growth, meds, setGrowth, setMeds, setKid, medPlans = [], setMedPlans, milestones = [], setMilestones, temps = [], setTemps, vaccines = [], setVaccines, initialTab }) {
   const s = DIARY_TEXT[lang];
-  const [tab, setTab] = useState('growth');
+  const [tab, setTab] = useState(['growth', 'meds', 'temp', 'vax', 'miles'].includes(initialTab) ? initialTab : 'growth');
   const [importing, setImporting] = useState(false);
   const kid = kids[Math.max(0, active)];
   const months = kid ? Math.floor(monthsAt(kid.birth, today())) : null;

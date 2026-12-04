@@ -6,9 +6,9 @@ import { pendingSlides, markSeen, cmpVer } from '../src/lib/tour.js';
 const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
 
 describe('dati del giro', () => {
-  it('6-11 passi con id unici', () => {
+  it('6-13 passi con id unici', () => {
     expect(TOUR.length).toBeGreaterThanOrEqual(6);
-    expect(TOUR.length).toBeLessThanOrEqual(11);
+    expect(TOUR.length).toBeLessThanOrEqual(13);
     expect(new Set(TOUR.map((s) => s.id)).size).toBe(TOUR.length);
   });
   it('testo IT, RU e EN breve', () => {
@@ -33,6 +33,9 @@ describe('dati del giro', () => {
     const v = TOUR.find((x) => x.id === 'vaccini');
     expect(v.since).toBe('1.18.0');
     expect(v.target).toBe('diary-vax');
+  });
+  it('i passi di pratiche e scuole appaiono dalla 1.19.0', () => {
+    for (const id of ['pratiche', 'scuole']) expect(TOUR.find((x) => x.id === id).since).toBe('1.19.0');
   });
   it('target valido', () => { for (const s of TOUR) expect(TOUR_TARGETS).toContain(s.target); });
   it('since è semver valido e non oltre la versione del pacchetto', () => {
