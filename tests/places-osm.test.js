@@ -135,3 +135,13 @@ describe('kindConflict', () => {
     expect(kindConflict({ kind: 'nido' }, { name: 'Micronido Girotondo' })).toBe(false);
   });
 });
+
+describe('osm: tempo massimo', () => {
+  it('oltre il budget non fa altre richieste', async () => {
+    const dir = mkdtempSync(join(tmpdir(), 'osm-'));
+    let calls = 0;
+    const f = async () => { calls++; return { ok: false, status: 504 }; };
+    const out = await loadOsm({ cacheDir: dir, regions: ['03', '05', '07'], fetchImpl: f, pauseMs: 0, budgetMs: 0, log: { log() {}, warn() {} } });
+    expect(out.size).toBe(0); expect(calls).toBe(0);
+  });
+});

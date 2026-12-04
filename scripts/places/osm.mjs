@@ -151,10 +151,11 @@ export function matchUnique(items, els, { threshold = THRESHOLD, gap = AMBIGUITY
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /** Prova le istanze in ordine (2 giri, pausa crescente); errore solo se falliscono tutte. */
-async function fetchRegion(iso, { fetchImpl, timeoutMs, pauseMs, log, code }) {
+async function fetchRegion(iso, { fetchImpl, timeoutMs, pauseMs, log, code, deadline = Infinity }) {
   let last;
   for (let round = 0; round < 2; round++) {
     for (const url of OVERPASS_MIRRORS) {
+      if (Date.now() >= deadline) throw last || new Error('tempo massimo OSM raggiunto');
       try {
         const res = await fetchImpl(url, {
           method: 'POST',
@@ -178,7 +179,9 @@ async function fetchRegion(iso, { fetchImpl, timeoutMs, pauseMs, log, code }) {
 }
 
 /** Una query per regione. Ritorna Map regCode → elementi OSM (vuoto se la regione non è disponibile). */
-export async function loadOsm({ cacheDir, regions, fetchImpl = fetch, pauseMs = 5000, timeoutMs = 240000, now = Date.now(), log = console }) {
+// budgetMs: tempo massimo totale per le richieste Overpass del run (le regioni rimaste usano la cache, anche scaduta).
+export async function loadOsm({ cacheDir, regions, fetchImpl = fetch, pauseMs = 5000, timeoutMs = 180000, budgetMs = 25 * 60e3, now = Date.now(), log = console }) {
+  const deadline = Date.now() + budgetMs;
   const dir = join(cacheDir, 'osm');
   mkdirSync(dir, { recursive: true });
   const out = new Map();
@@ -193,7 +196,7 @@ export async function loadOsm({ cacheDir, regions, fetchImpl = fetch, pauseMs = 
     if (needPause) await sleep(pauseMs);
     needPause = true;
     try {
-      const json = await fetchRegion(iso, { fetchImpl, timeoutMs, pauseMs, log, code });
+      const json = await fetchRegion(iso, { fetchImpl, timeoutMs, pauseMs, log, code, deadline });
       writeFileSync(file, JSON.stringify({ elements: json.elements }));
       out.set(code, parseOverpass(json));
       log.log(`[osm] ${code}: ${json.elements.length} elementi`);
