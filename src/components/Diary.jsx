@@ -1,6 +1,6 @@
 import React, { lazy, Suspense, useState } from 'react';
 import { motion } from 'framer-motion';
-import { KidPills, spring, tap } from './Common.jsx';
+import { spring, tap } from './Common.jsx';
 import { monthsAt } from '../lib/growth.js';
 import { MILESTONE_TEXT, t } from '../lib/i18n.js';
 import Milestones from './Milestones.jsx';
@@ -32,7 +32,6 @@ export default function Diary({ lang, kids, active, setActive, growth, meds, set
     return (
       <div className="diary">
         <h1>{s.title}</h1>
-        <KidPills kids={kids} active={Math.max(0, active)} setActive={setActive} lang={lang} id="dkp" noAll />
         <p className="lead" role="status">{t(lang).diaryAfterBirth}</p>
       </div>
     );
@@ -41,7 +40,6 @@ export default function Diary({ lang, kids, active, setActive, growth, meds, set
     <div className="diary">
       <h1>{s.title}</h1>
       <p className="lead">{s.sub}</p>
-      <KidPills kids={kids} active={Math.max(0, active)} setActive={setActive} lang={lang} id="dkp" noAll />
       <div className="seg big" role="tablist">
         {['growth', 'meds', 'temp', 'vax', 'miles'].map((k) => (
           <button key={k} className={tab === k ? 'on' : ''} onClick={() => setTab(k)} role="tab" aria-selected={tab === k} data-tour={k === 'temp' ? 'diary-temp' : k === 'vax' ? 'diary-vax' : undefined}>

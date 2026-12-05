@@ -36,7 +36,8 @@ jobs:
           path: .cache/places
           key: places-${{ github.run_id }}
           restore-keys: places-
-      - run: node scripts/build-places.mjs
+      # GEOCODE_OFF finché gira il riempimento una tantum (geocode-fill): una sola macchina alla volta su Nominatim.
+      - run: GEOCODE_OFF=1 node scripts/build-places.mjs
       - run: npm run build
         env:
           VITE_GOOGLE_CLIENT_ID: ${{ vars.GOOGLE_CLIENT_ID }}

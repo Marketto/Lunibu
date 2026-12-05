@@ -70,7 +70,7 @@ try {
           await page.screenshot({ path: join(shots, `${lang}-diario-${i}.png`) });
         }
         // bimbo in arrivo: il diario mostra solo il messaggio
-        await page.locator('.diary .kid-pill').nth(1).click({ timeout: 3000 }).catch((e) => errors.push(`[${lang}] bimbo in arrivo: ${e.message.split('\n')[0]}`));
+        await page.locator('.top-kid select').selectOption('1', { timeout: 3000 }).catch((e) => errors.push(`[${lang}] bimbo in arrivo: ${e.message.split('\n')[0]}`));
         await page.waitForTimeout(500);
         if (!(await page.locator('.diary [role="status"]').count())) errors.push(`[${lang}] diario in arrivo: manca il messaggio`);
         await page.screenshot({ path: join(shots, `${lang}-diario-arrivo.png`) });

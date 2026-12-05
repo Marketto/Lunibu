@@ -5,6 +5,7 @@
 - Nel profilo si può segnare «In arrivo (non ancora nato/a)»; il Diario si attiva con la data di nascita.
 - Nidi e scuole: fascia proposta in base alla data di nascita per il prossimo anno scolastico (regole d'età della nota MIM sulle iscrizioni), modificabile.
 - «Dalla mia posizione» cerca nidi e scuole attorno a dove ti trovi, anche fuori dalla regione del bimbo, e indica il comune più vicino.
+- Selettore del bimbo sempre in alto a sinistra, sulla riga del tasto musica: vale per tutte le pagine.
 
 ## 1.20.0 — 5 dicembre 2026
 - Tema scuro e tema ad alto contrasto (Impostazioni in Bimbi), oppure automatico come il telefono; contrasti dei testi controllati da un test.

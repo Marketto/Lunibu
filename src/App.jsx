@@ -1,13 +1,13 @@
 import React, { lazy, Suspense, useEffect, useState } from 'react';
 import { motion, AnimatePresence, MotionConfig } from 'framer-motion';
 import { loadState, saveState, clearState, guessLang } from './lib/storage.js';
-import { ageInMonths, isExpecting } from './lib/age.js';
+import { ageInMonths, isExpecting, formatKidAge } from './lib/age.js';
 import { t } from './lib/i18n.js';
 import { loadIndex } from './lib/search.js';
 import { AudioProvider, useAudio } from './lib/audio/useAudio.jsx';
 import Settings from './components/Settings.jsx';
 import { MiniPlayer } from './components/MiniPlayer.jsx';
-import { Wait } from './components/Common.jsx';
+import { Wait, kidLabel } from './components/Common.jsx';
 import { uid } from './lib/util.js';
 import ErrorBoundary from './components/ErrorBoundary.jsx';
 
@@ -101,6 +101,21 @@ function Splash({ lang, onDone }) {
         {t(lang).appName}
       </motion.h1>
     </motion.div>
+  );
+}
+
+// Selettore del bimbo sempre in alto (vale per tutte le pagine).
+function TopKid({ kids, active, setActive, lang, noAll }) {
+  const s = t(lang);
+  const val = noAll ? Math.max(0, active) : active;
+  return (
+    <label className="top-kid">
+      <span className="sr-only">{s.searchFor}</span>
+      <select value={val} onChange={(e) => setActive(+e.target.value)} data-tour="top-kid">
+        {kids.map((k, i) => <option key={k.id || i} value={i}>{kidLabel(k, i, lang)} · {formatKidAge(k, lang)}</option>)}
+        {!noAll && <option value={-1}>{s.allAges}</option>}
+      </select>
+    </label>
   );
 }
 
@@ -335,8 +350,9 @@ function Shell({ state, setState, update, setList, applySync }) {
                 initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0 }} {...tap}>
                 <IconBack />
               </motion.button>
-            ) : <span />}
+            ) : null}
           </AnimatePresence>
+          {kids.length > 0 && route !== 'bimbi' ? <TopKid kids={kids} active={active} setActive={setActive} lang={lang} noAll={route.startsWith('diario')} /> : <span className="top-kid-gap" />}
           <AmbientButton lang={lang} />
         </div>
         <AnimatePresence mode="wait" initial={false}>

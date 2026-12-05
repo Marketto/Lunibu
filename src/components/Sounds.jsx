@@ -4,7 +4,7 @@ import { TRACKS } from '../lib/audio/engine.js';
 import { TRACK_TEXT, SOUND_STRINGS } from '../lib/audio/tracks-i18n.js';
 import { useAudio } from '../lib/audio/useAudio.jsx';
 import { ageMatch, formatKidAge } from '../lib/age.js';
-import { KidPills, kidLabel, spring, tap } from './Common.jsx';
+import { kidLabel, spring, tap } from './Common.jsx';
 import { Mobile } from './Paper.jsx';
 import { IconMoon, IconBall, IconPlay, IconStop } from './Icons.jsx';
 import TrackIcon from './TrackIcons.jsx';
@@ -146,8 +146,6 @@ export default function Sounds({ lang, kids, active, setActive, months, group, s
           </motion.button>
         ))}
       </div>
-
-      <KidPills kids={kids} active={active} setActive={setActive} lang={lang} id="snd" />
 
       {night
         ? <SleepOrb hue={current?.hue || '#f7d79a'} playing={!!audio.playing} level={audio.level} label={label} />

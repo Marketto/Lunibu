@@ -4,7 +4,7 @@ import { t } from '../lib/i18n.js';
 import { CATEGORIES, CAT, pickQuote } from '../lib/categories.js';
 import { formatRange, formatKidAge, ageMatch, filterByAge as filterItems } from '../lib/age.js';
 import { loadCard, search, listByCategory, listForAge, loadIndex } from '../lib/search.js';
-import { ResultItem, AlertNote, KidPills, AlertChip, NearChip, Loading, SkeletonList, kidLabel, spring, tap } from './Common.jsx';
+import { ResultItem, AlertNote, AlertChip, NearChip, Loading, SkeletonList, kidLabel, spring, tap } from './Common.jsx';
 import InstallCard from './Install.jsx';
 import Luna from './Luna.jsx';
 import { Mobile, PaperIcon, darker } from './Paper.jsx';
@@ -76,8 +76,6 @@ export function Home({ lang, kids, active, setActive, months, query, setQuery, g
           </motion.p>
         </AnimatePresence>
       </motion.header>
-
-      {kids.length > 0 && <KidPills kids={kids} active={active} setActive={setActive} lang={lang} id="home" />}
 
       <div className="search" data-tour="search">
         <IconSearch />
@@ -165,7 +163,6 @@ export function CategoryView({ lang, id, months, kids, active, setActive, go }) 
           <p className="quote" style={{ marginTop: 4 }}>{pickQuote(lang, id, Math.floor(Date.now() / 60000))}</p>
         </div>
       </motion.div>
-      <KidPills kids={kids} active={active} setActive={setActive} lang={lang} id="cat" />
       {!list && <SkeletonList n={4} />}
       {list?.length === 0 && <p className="empty">{s.noResults}</p>}
       <AnimatePresence mode="popLayout">
@@ -301,7 +298,6 @@ export function CardView({ lang, id, months, kids, active, setActive, go }) {
       {kids.length > 0 && (
         <>
           <p className="for-kid">{kid ? s.shownFor(kidLabel(kid, active, lang), formatKidAge(kid, lang)) : s.shownAll}</p>
-          <KidPills kids={kids} active={active} setActive={setActive} lang={lang} id="card" />
         </>
       )}
 
