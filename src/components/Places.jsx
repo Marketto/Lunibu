@@ -27,7 +27,33 @@ class MapGuard extends React.Component {
   render() { return this.state.bad ? <p className="small muted" role="alert">{this.props.s.scMapErr}</p> : this.props.children; }
 }
 
-export default function Places({ lang, kids = [], active = 0, placeNotes = [], setPlaceNotes }) {
+const Schools = lazy(() => import('./Schools.jsx'));
+
+/** Sezione «Luoghi»: due schede, nidi e scuole dell'infanzia | parchi, sport e cultura. */
+export default function PlacesHub(props) {
+  const { lang, kids = [], active = 0, placeNotes = [], setPlaceNotes } = props;
+  const p = PLACES_TEXT[lang];
+  const kid = kids[Math.max(0, active)];
+  const young = !kid || kid.expecting || (kid.birth && monthsSince(kid.birth) < 72);
+  const [tab, setTab] = useState(young ? 'scuole' : 'attivita');
+  return (
+    <div className="places-hub">
+      <h1>{p.title}</h1>
+      <div className="seg seg-light" role="tablist" aria-label={p.hubLabel}>
+        {[['scuole', p.tabSchools], ['attivita', p.tabActivities]].map(([id, label]) => (
+          <button key={id} role="tab" aria-selected={tab === id} className={tab === id ? 'on' : ''} onClick={() => setTab(id)} data-testid={`pl-tab-${id}`}>{tab === id && <span className="seg-bg" />}<span>{label}</span></button>
+        ))}
+      </div>
+      {tab === 'scuole'
+        ? (kid ? <Suspense fallback={<p className="small muted">…</p>}><Schools key={kid.id} kid={kid} lang={lang} placeNotes={placeNotes} setPlaceNotes={setPlaceNotes} /></Suspense>
+          : <p className="note small">{p.noKid}</p>)
+        : <Places {...props} />}
+    </div>
+  );
+}
+const monthsSince = (birth) => { const b = new Date(+birth.slice(0, 4), +birth.slice(5, 7) - 1, +birth.slice(8, 10)); return (Date.now() - b) / (30.4375 * 86400e3); };
+
+function Places({ lang, kids = [], active = 0, placeNotes = [], setPlaceNotes }) {
   const b = BIRTH_TEXT[lang], p = PLACES_TEXT[lang];
   const kid = kids[Math.max(0, active)];
   const years = useMemo(() => kidYears(kid, new Date()), [kid?.birth, kid?.expecting]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -131,7 +157,6 @@ export default function Places({ lang, kids = [], active = 0, placeNotes = [], s
 
   return (
     <div className="sc lg">
-      <h1>{p.title}</h1>
       <p className="small muted">{p.intro}</p>
 
       <div className="sc-origin">

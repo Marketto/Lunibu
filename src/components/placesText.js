@@ -4,7 +4,7 @@ const n1 = (n, lang) => String(n).replace('.', lang === 'en' ? '.' : ',');
 
 export const PLACES_TEXT = {
   it: {
-    nav: 'Luoghi', title: 'Luoghi per bambini',
+    nav: 'Luoghi', title: 'Luoghi per bambini', hubLabel: 'Tipo di luoghi', tabSchools: 'Nidi e scuole', tabActivities: 'Giochi, sport e cultura', noKid: 'Aggiungi un bimbo in «Bimbi» con il comune per cercare nidi e scuole.',
     intro: 'Luoghi dalla mappa aperta OpenStreetMap, inseriti da volontari: possono mancare o non essere aggiornati. Verifica orari e accesso con il gestore del luogo.',
     noOrigin: 'Scegli il comune del bimbo in «Bimbi» oppure usa «Dalla mia posizione».',
     cat: 'Categoria', cats: { all: 'Tutte', giochi: 'Giochi', sport: 'Sport', cultura: 'Cultura' },
@@ -22,7 +22,7 @@ export const PLACES_TEXT = {
     disclaimer: 'Strumento di consultazione: verifica sempre orari e accesso con il gestore del luogo.',
   },
   ru: {
-    nav: 'Места', title: 'Места для детей',
+    nav: 'Места', title: 'Места для детей', hubLabel: 'Тип мест', tabSchools: 'Ясли и сады', tabActivities: 'Игры, спорт и культура', noKid: 'Добавьте ребёнка с коммуной в «Дети», чтобы искать ясли и сады.',
     intro: 'Места с открытой карты OpenStreetMap, добавленные волонтёрами: некоторых может не быть, данные могут быть устаревшими. Уточняйте часы работы и доступ у владельца места.',
     noOrigin: 'Выберите коммуну ребёнка в разделе «Дети» или используйте «От моего местоположения».',
     cat: 'Категория', cats: { all: 'Все', giochi: 'Игры', sport: 'Спорт', cultura: 'Культура' },
@@ -40,7 +40,7 @@ export const PLACES_TEXT = {
     disclaimer: 'Справочный инструмент: всегда уточняйте часы работы и доступ у владельца места.',
   },
   en: {
-    nav: 'Places', title: 'Places for children',
+    nav: 'Places', title: 'Places for children', hubLabel: 'Kind of places', tabSchools: 'Nurseries & preschools', tabActivities: 'Play, sport & culture', noKid: 'Add a child with a municipality in “Kids” to search nurseries and preschools.',
     intro: 'Places from the open map OpenStreetMap, added by volunteers: some may be missing or out of date. Check opening hours and access with the place itself.',
     noOrigin: 'Choose the child\'s municipality in "Kids" or use "From my location".',
     cat: 'Category', cats: { all: 'All', giochi: 'Play', sport: 'Sports', cultura: 'Culture' },

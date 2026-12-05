@@ -72,10 +72,10 @@ try {
           await page.screenshot({ path: join(shots, `${lang}-luoghi-mappa.png`), fullPage: true });
         }
       }
-      if (nav === 'nav-bimbi') {
-        // mappa nidi e scuole (se l'elenco è disponibile): le tile possono fallire senza rete, non è un errore
-        const fh = page.locator('[aria-controls="sc-k1-body"]').first();
-        if (await fh.count() && (await fh.getAttribute('aria-expanded')) !== 'true') await fh.click({ timeout: 3000 }).catch(() => {});
+      if (nav === 'nav-luoghi') {
+        // nidi e scuole sono in Luoghi; mappa (le tile possono fallire senza rete, non è un errore)
+        await page.locator('.top-kid select').selectOption('0', { timeout: 3000 }).catch(() => {});
+        await page.locator('[data-testid="pl-tab-scuole"]').click({ timeout: 3000 }).catch((e) => errors.push(`[${lang}] luoghi: scheda nidi e scuole: ${e.message.split('\n')[0]}`));
         await page.waitForTimeout(1500);
         await page.screenshot({ path: join(shots, `${lang}-bimbi-scuole.png`), fullPage: true });
         const mb = page.locator('[data-testid="sc-map-btn"]').first();
