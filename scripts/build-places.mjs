@@ -244,7 +244,10 @@ async function stepGeocode(comuni, schools, nidi, { fetchImpl = fetch } = {}) {
   };
   for (const s of schools.values()) add(s, s.regCode);
   for (const [code, list] of nidi) for (const n of list) add(n, code);
-  items.sort((a, b) => (a.key < b.key ? -1 : a.key > b.key ? 1 : 0));
+  // GEOCODE_FIRST=058091,048014: comuni (codici ISTAT) da elaborare per primi.
+  const first = (process.env.GEOCODE_FIRST || '').split(',').map((x) => x.trim()).filter(Boolean);
+  const rank = (k) => { const i = first.findIndex((c) => k.startsWith(c + '|')); return i < 0 ? first.length : i; };
+  items.sort((a, b) => rank(a.key) - rank(b.key) || (a.key < b.key ? -1 : a.key > b.key ? 1 : 0));
   const limiter = fill
     ? createLimiter({ minIntervalMs: 1100, maxMs: (+process.env.GEOCODE_MAX_MIN || 330) * 60000 })
     : createLimiter({ minIntervalMs: 15000, maxRequests: +process.env.GEOCODE_MAX || 40 });

@@ -31,7 +31,7 @@ jobs:
           path: .cache/places
           key: places-${{ github.run_id }}
           restore-keys: places-
-      - run: OSM_OFF=1 GEOCODE_FILL=1 GEOCODE_MAX_MIN=320 node scripts/build-places.mjs
+      - run: GEOCODE_FIRST=058091 OSM_OFF=1 GEOCODE_FILL=1 GEOCODE_MAX_MIN=320 node scripts/build-places.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
