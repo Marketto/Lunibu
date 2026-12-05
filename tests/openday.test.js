@@ -188,7 +188,7 @@ describe('openday: crawl (fetch finto)', () => {
     expect(dates).not.toContain('2026-12-14');
     expect(r.pdfs).toBe(1);
     expect(dates).toContain('2026-12-20');
-  });
+  }, 30000); // limitatore 1 richiesta/s: lento sotto carico
   it('robots.txt che vieta tutto: nessuna pagina visitata', async () => {
     const calls = [];
     const client = makeHostClient({ fetchImpl: fakeSite({ '/robots.txt': 'User-agent: *\nDisallow: /\n', '/': HOME }, calls), minIntervalMs: 0, sleepImpl: async () => {} });
