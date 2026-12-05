@@ -88,7 +88,7 @@ export default function Checklist({ kid, lang, onPatch, onOpenVax }) {
       {!phases.length && !noAge && <p className="muted small">{s.ckEmptyTodo}</p>}
       {phases.map((p) => (
         <div key={p.id} className="ck-phase">
-          <h4>{(p.title[lang] || p.title.it)}</h4>
+          <h4>{kid.birth && p.id === 'prima' ? s.ckStillValid : (p.title[lang] || p.title.it)}</h4>
           <ul>{p.items.map((it) => <Item key={it.id} it={it} kid={kid} lang={lang} s={s} today={today} onPatch={onPatch} onOpenVax={onOpenVax} />)}</ul>
         </div>
       ))}

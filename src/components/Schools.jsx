@@ -188,9 +188,9 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
     if (!navigator.geolocation) { setGeoMsg(s.scUnsupported); return; }
     setGeoMsg(s.scLocating);
     navigator.geolocation.getCurrentPosition(
-      (g) => { setPos({ lat: g.coords.latitude, lon: g.coords.longitude }); setMode('me'); setGeoMsg(''); },
+      (g) => { setPos({ lat: g.coords.latitude, lon: g.coords.longitude, acc: g.coords.accuracy }); setMode('me'); setGeoMsg(''); },
       () => { setMode('comune'); setGeoMsg(s.scDenied); },
-      { maximumAge: 60000, timeout: 15000 }
+      { enableHighAccuracy: true, maximumAge: 0, timeout: 20000 }
     );
   };
   // updatedAt lo mette setList (App.jsx); l'eliminazione lascia la lapide
@@ -219,6 +219,7 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
         </div>
         <p className="small muted">{s.scUseMeWhy}</p>
         {geoMsg && <p className="small" role="status">{geoMsg}</p>}
+        {mode === 'me' && pos && Number.isFinite(pos.acc) && <p className={`small ${pos.acc > 2000 ? 'note' : 'muted'}`} role="status">{s.scAccuracy(Math.round(pos.acc), pos.acc > 2000)}</p>}
       </div>
 
       <p className="note care sc-warn" style={{ margin: '12px 0' }}><span className="small">{s.scApprox}</span></p>

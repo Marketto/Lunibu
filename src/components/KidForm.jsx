@@ -22,13 +22,13 @@ export function KidForm({ kid, index, lang, onChange, onRemove, children }) {
         <strong>{label}</strong>
         {onRemove && <button className="rm" onClick={onRemove}>{s.remove}</button>}
       </div>
-      <label className="check">
-        <input type="checkbox" checked={!!kid.expecting && !kid.birth} onChange={(e) => {
+      <label className={`check${kid.birth ? ' off' : ''}`}>
+        <input type="checkbox" checked={!!kid.expecting && !kid.birth} disabled={!!kid.birth} onChange={(e) => {
           const rest = { ...kid }; delete rest.expecting;
           onChange(e.target.checked ? { ...rest, birth: '', expecting: true } : rest);
         }} />
         <span className="box" aria-hidden="true">{kid.expecting && !kid.birth ? '✓' : ''}</span>
-        <span>{s.expectingLabel}</span>
+        <span>{s.expectingLabel}{kid.birth ? <small className="muted"> — {s.expectingOff}</small> : null}</span>
       </label>
       <label className="field">
         <span>{s.birthDate}</span>

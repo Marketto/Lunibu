@@ -978,3 +978,5 @@ input[type=checkbox]:focus-visible { outline: 3px solid var(--lav-d); outline-of
 .vx-later { margin: 8px 0 12px; }
 .vx-later > summary { cursor: pointer; font-weight: 700; padding: 10px 0; color: var(--ink); }
 .vx-later > summary:focus-visible { outline: 3px solid var(--lav-d); outline-offset: 2px; border-radius: 8px; }
+.check.off { opacity: .55; cursor: not-allowed; }
+.check.off input { cursor: not-allowed; }
