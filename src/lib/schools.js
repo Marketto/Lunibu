@@ -85,7 +85,7 @@ export function compareRows(places, sources = []) {
   const ist = (p) => srcInfo(p.src, sources);
   return [
     field('level', (p) => p.level, ist),
-    field('gestione', (p) => p.gestione, ist),
+    field('gestione', (p) => (p.level === 'nido' ? p.natura : p.gestione), ist),
     field('address', (p) => [p.address, p.cap, p.comune].filter(Boolean).join(', '), ist),
     field('position', (p) => p.geo || null, (p) => posSrcInfo(p, sources)),
     field('distance', (p) => (p.km != null && p.geo !== 'comune' ? p.km : null), () => ({ label: 'app', title: '', url: null, date: null })),

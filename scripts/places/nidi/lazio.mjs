@@ -73,7 +73,8 @@ export function parseLazioPages(pages) {
     return {
       accred: c[0], scadenza: iso(/(\d{2})\/(\d{2})\/(\d{2,4})/.exec(mixed)), codStrut: codes[0] || null,
       tipo: tcase(c[3]), posti: Number.isFinite(posti) ? posti : null,
-      natura: /pubblic/i.test(c[5]) ? 'pubblico' : /privat/i.test(c[5]) ? 'privato' : null,
+      // L'elenco del Lazio contiene solo servizi accreditati: i privati accreditati sono «convenzionati».
+      natura: /pubblic/i.test(c[5]) ? 'pubblico' : /privat/i.test(c[5]) ? 'convenzionato' : null,
       titolarita: clean(c[6]), gestione: clean(c[7]), name: fixText(c[8]), comune: fixText(c[9]), prov: clean(c[10]),
       address: fixText(c[11]), burl: clean(c[12]),
     };

@@ -1,5 +1,8 @@
 # Novità di Lunibù
 
+## 1.24.2 — 5 dicembre 2026
+- Nidi e scuole: filtro per gestione pubbliche (statali e comunali), paritarie e convenzionate, private. Le paritarie comunali si riconoscono dal nome o dal sito/email del Comune (l'elenco aperto del MIM non indica l'ente gestore): la scheda dice come.
+
 ## 1.24.1 — 5 dicembre 2026
 - Nidi e scuole: pulsante «Cerca open day» (ricerca sul web: non esiste un elenco ufficiale aperto); corretti i siti web scritti male nei dati di origine.
 - Sorveglianza settimanale delle fonti: segnalazione automatica su GitHub delle pagine cambiate o non più raggiungibili, da verificare.

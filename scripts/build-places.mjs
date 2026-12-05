@@ -326,7 +326,7 @@ function writeAll({ comuni, schools, aslByRegion, nidi, nidiNotes, luoghi = new 
         const comune = cs.find((c) => c.istat === s.istat);
         const own = ['edificio', 'osm', 'indirizzo', 'via'].includes(s.geo);
         return {
-          id: s.id, name: s.name, level: s.level, gestione: s.gestione, istat: s.istat, comune: s.comune,
+          id: s.id, name: s.name, level: s.level, gestione: s.gestione, ...(s.gestioneBy ? { gestioneBy: s.gestioneBy } : {}), istat: s.istat, comune: s.comune,
           address: s.address, cap: s.cap, email: s.email, pec: s.pec, web: s.web,
           lat: own ? s.lat : comune?.lat ?? null, lon: own ? s.lon : comune?.lon ?? null,
           geo: own ? s.geo : 'comune', src: s.src,

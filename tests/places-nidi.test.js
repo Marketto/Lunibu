@@ -41,8 +41,8 @@ describe('nidi Lazio', () => {
     const rows = parseLazioPages([page, page]);
     expect(rows).toHaveLength(6); // piè di pagina escluso
     expect(rows[0]).toMatchObject({ accred: 'AR0001', scadenza: '2028-07-03', codStrut: '17794', tipo: 'Nido', posti: 45, natura: 'pubblico', gestione: 'Diretta', name: 'IL GIARDINO DI GINEVRA', comune: 'CIVITAVECCHIA', prov: 'RM', address: 'Via Lombardia snc' });
-    expect(rows[1]).toMatchObject({ accred: 'AR0124', scadenza: '2029-02-27', codStrut: '16823', tipo: 'Sezione primavera', natura: 'privato', name: 'LE PRIMULE SRL L\'ISOLA' });
-    expect(rows[2]).toMatchObject({ accred: 'ARMN14083', codStrut: '16692', natura: 'privato', tipo: 'Micronido' });
+    expect(rows[1]).toMatchObject({ accred: 'AR0124', scadenza: '2029-02-27', codStrut: '16823', tipo: 'Sezione primavera', natura: 'convenzionato', name: 'LE PRIMULE SRL L\'ISOLA' });
+    expect(rows[2]).toMatchObject({ accred: 'ARMN14083', codStrut: '16692', natura: 'convenzionato', tipo: 'Micronido' });
   });
   it('Municipi di Roma → Roma 058091 con campo municipio; id e centroide del comune', () => {
     expect(splitMunicipio('MUNICIPIO ROMA XIV')).toEqual({ name: 'Roma', municipio: 'XIV' });
@@ -81,7 +81,7 @@ describe('nidi Milano', () => {
   it('filtra i nidi, unisce gli anni (più recente per indirizzo), converte coordinate e campi', () => {
     const n = parseMilanoCsv(csv, ctx);
     expect(n.map((x) => x.name)).toEqual(['Rainbow', 'Rainbow Due', 'Senza coordinate', 'Coordinate sbagliate']);
-    expect(n[0]).toMatchObject({ gestione: 'Privato convenzionato', natura: 'privato', address: 'Via del Turchino 6', istat: '015146', comune: 'Milano', municipio: '4', email: 'a@example.it', tel: 'Tel. 02/1', lat: 45.4512, lon: 9.2253, geo: 'edificio', src: 'MILANO-DS47', cap: '20137' });
+    expect(n[0]).toMatchObject({ gestione: 'Privato convenzionato', natura: 'convenzionato', address: 'Via del Turchino 6', istat: '015146', comune: 'Milano', municipio: '4', email: 'a@example.it', tel: 'Tel. 02/1', lat: 45.4512, lon: 9.2253, geo: 'edificio', src: 'MILANO-DS47', cap: '20137' });
     expect(n[1]).toMatchObject({ lat: 45.4513, lon: 9.2254, geo: 'edificio' });
     expect(n[2]).toMatchObject({ natura: 'pubblico', lat: 45.46, lon: 9.19, geo: 'comune' }); // centroide del comune
     expect(n[3].geo).toBe('comune');

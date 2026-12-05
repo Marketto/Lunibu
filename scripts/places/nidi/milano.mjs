@@ -66,7 +66,7 @@ export function parseMilanoCsv(text, ctx) {
     ids.add(id);
     const tel = clean(cell(r, c.tel));
     out.push({
-      id, name, tipo: 'Nido d\'infanzia', natura: /^comunale/i.test(struttura) ? 'pubblico' : 'privato', gestione: struttura || null,
+      id, name, tipo: 'Nido d\'infanzia', natura: /^comunale/i.test(struttura) ? 'pubblico' : /convenzion|accredit/i.test(struttura) ? 'convenzionato' : 'privato', gestione: struttura || null,
       ...(cell(r, c.classe) ? { eta: cell(r, c.classe) } : {}),
       istat: MILANO, comune: milano?.name || 'Milano', ...(cell(r, c.municipio) ? { municipio: cell(r, c.municipio) } : {}),
       address, cap: cell(r, c.cap) || null, email: normEmail(cell(r, c.email)), pec: null, web: null, ...(tel ? { tel } : {}),

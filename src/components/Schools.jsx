@@ -34,7 +34,8 @@ function Card({ p, lang, s, sources, note, setNotes, comuneSite }) {
   const web = safeUrl(p.web);
   const rows = [
     ['code', p.id, o], ['level', s.scLevelName[p.level], o],
-    p.gestione && ['gestione', s.scGestName[p.gestione] || p.gestione, o],
+    p.level === 'nido' ? (p.natura && ['gestione', s.scNatura[p.natura] || p.natura, o])
+      : (p.gestione && ['gestione', (s.scGestName[p.gestione] || p.gestione) + (p.gestioneBy ? ` (${s.scGestBy[p.gestioneBy]})` : ''), o]),
     p.address && ['address', [p.address, p.cap, p.comune].filter(Boolean).join(', '), o],
     ['position', s[posTextKey(p.geo)], posSrcInfo(p, sources)],
     p.km != null && ['distance', p.geo === 'comune' ? s.scKmRough : s.scKm(p.km), app],
@@ -74,7 +75,7 @@ function Compare({ places, s, lang, sources, notes }) {
   const val = (k, p, v) => {
     if (v == null || v === '') return <span className="muted">{s.scNotPublished}</span>;
     if (k === 'level') return s.scLevelName[v];
-    if (k === 'gestione') return s.scGestName[v] || v;
+    if (k === 'gestione') return p.level === 'nido' ? (s.scNatura[v] || v) : (s.scGestName[v] || v);
     if (k === 'position') return s[posTextKey(v)];
     if (k === 'distance') return p.geo === 'comune' ? s.scKmRough : s.scKm(v);
     if (k === 'web') return <a href={v} target="_blank" rel="noreferrer">{v.replace(/^https?:\/\//, '')}</a>;
@@ -224,7 +225,8 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
       <div className="sc-filters">
         {sel(s.scLevel, level, setLevel, [['all', s.scLevels.all], ['nido', s.scLevels.nido], ['infanzia', s.scLevels.infanzia]])}
         {enr.reason !== 'unknown' && <p className="small muted sc-enr">{s.scEnroll(enr.year, enr.reason)}</p>}
-        {sel(s.scGest, gestione, setGestione, [['', s.scGests.all], ['statale', s.scGests.statale], ['paritaria', s.scGests.paritaria]])}
+        {sel(s.scGest, gestione, setGestione, [['', s.scGests.all], ['pubblica', s.scGests.pubblica], ['paritaria', s.scGests.paritaria], ['privata', s.scGests.privata]])}
+        <p className="small muted">{s.scGestHint}</p>
         {sel(s.scScope, scope, setScope, [['all', data?.regions ? s.scScopeNear : s.scScopeAll], ['comune', s.scScopeOne(scopeName || comune?.name || '')]])}
         <label className="field"><span>{s.scText}</span><input type="search" value={text} onChange={(e) => setText(e.target.value)} autoComplete="off" /></label>
       </div>

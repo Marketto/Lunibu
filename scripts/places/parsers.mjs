@@ -98,8 +98,15 @@ export function parseMim(text, gestione, src) {
     if (!isInf) continue;
     const id = cell(r, c.id).toUpperCase();
     if (!id) continue;
+    // Paritarie comunali: l'anagrafe aperta non indica l'ente gestore; si riconoscono dal nome («comunale»,
+    // «Comune di») o da email/sito sul dominio di un Comune. Il criterio si dichiara nella scheda (gestioneBy).
+    let g = gestione, by;
+    if (gestione === 'paritaria') {
+      if (/\bCOMUNAL[EI]\b|\bCOMUNE DI\b/i.test(name)) { g = 'comunale'; by = 'nome'; }
+      else if (/(^|[@.\/])comune\./i.test(`${cell(r, c.email)} ${cell(r, c.web)}`)) { g = 'comunale'; by = 'sito'; }
+    }
     schools.push({
-      id, name, level: 'infanzia', gestione,
+      id, name, level: 'infanzia', gestione: g, ...(by ? { gestioneBy: by } : {}),
       cat: cell(r, c.cat).toUpperCase(), comuneName: cell(r, c.comune), prov: cell(r, c.prov),
       address: isEmptyVal(cell(r, c.address)) ? null : cell(r, c.address),
       cap: isEmptyVal(cell(r, c.cap)) ? null : cell(r, c.cap),

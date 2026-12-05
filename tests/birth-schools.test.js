@@ -92,7 +92,7 @@ describe('nidi e scuole', () => {
   it('filtri e ordine per distanza', () => {
     const o = { lat: 43.95, lon: 11.0 };
     expect(listPlaces({ nidi, schools }, { origin: o }).map((x) => x.id)).toEqual(['S2', 'N1', 'S1', 'S3']);
-    expect(listPlaces({ nidi, schools }, { origin: o, levels: ['infanzia'], gestione: 'statale' }).map((x) => x.id)).toEqual(['S1', 'S3']);
+    expect(listPlaces({ nidi, schools }, { origin: o, levels: ['infanzia'], gestione: 'pubblica' }).map((x) => x.id)).toEqual(['S1', 'S3']);
     expect(listPlaces({ nidi, schools }, { levels: ['infanzia'], istat: '2' })).toHaveLength(2);
     expect(listPlaces({ nidi, schools }, { text: 'rodari' }).map((x) => x.id)).toEqual(['S1']);
     expect(listPlaces({ nidi: [], schools }, { levels: ['nido'] })).toEqual([]);
@@ -179,5 +179,18 @@ describe('ordine: posizione propria prima', () => {
   });
   it('preciseFirst false: solo distanza', () => {
     expect(listPlaces({ nidi: items }, { origin: o, preciseFirst: false }).map((x) => x.id)).toEqual(['c', 'near', 'far', 'none']);
+  });
+});
+
+import { ownership } from '../src/lib/places.js';
+describe('gestione unificata', () => {
+  it('pubblica, paritaria/convenzionata, privata', () => {
+    expect(ownership({ level: 'infanzia', gestione: 'statale' })).toBe('pubblica');
+    expect(ownership({ level: 'infanzia', gestione: 'comunale' })).toBe('pubblica');
+    expect(ownership({ level: 'infanzia', gestione: 'paritaria' })).toBe('paritaria');
+    expect(ownership({ level: 'nido', natura: 'pubblico' })).toBe('pubblica');
+    expect(ownership({ level: 'nido', natura: 'convenzionato' })).toBe('paritaria');
+    expect(ownership({ level: 'nido', natura: 'privato' })).toBe('privata');
+    expect(ownership({ level: 'nido', natura: null })).toBe(null);
   });
 });

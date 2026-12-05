@@ -116,13 +116,22 @@ export function searchComuni(comuni, text, limit = 20) {
 export function filterSchools(schools, opts = {}) {
   const words = fold(opts.text).split(' ').filter(Boolean);
   return schools.filter((s) => {
-    if (opts.gestione && s.gestione !== opts.gestione) return false;
+    if (opts.gestione && ownership(s) !== opts.gestione) return false;
     if (opts.level && s.level !== opts.level) return false;
     if (opts.istat && s.istat !== opts.istat) return false;
     if (!words.length) return true;
     const hay = fold(`${s.name} ${s.comune} ${s.address ?? ''} ${s.id}`);
     return words.every((w) => hay.includes(w));
   });
+}
+
+/** Gestione unificata per il filtro: 'pubblica' (statale, comunale, nido pubblico), 'paritaria' (scuola paritaria
+ * non comunale o nido privato convenzionato/accreditato), 'privata' (nido privato), null se non nota. */
+export function ownership(p) {
+  if (p.level === 'nido' || p.natura !== undefined) {
+    return p.natura === 'pubblico' ? 'pubblica' : p.natura === 'convenzionato' ? 'paritaria' : p.natura === 'privato' ? 'privata' : null;
+  }
+  return p.gestione === 'statale' || p.gestione === 'comunale' ? 'pubblica' : p.gestione === 'paritaria' ? 'paritaria' : null;
 }
 
 /** Ordina per distanza (km) da un punto; senza coordinate in fondo. Ritorna nuovi oggetti con `km`. */
