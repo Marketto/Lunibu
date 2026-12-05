@@ -1,0 +1,69 @@
+name: Open day
+
+# Raccolta settimanale degli open day dai siti ufficiali di scuole e Comuni (estrazione a regole, robots.txt rispettato,
+# 1 richiesta/s per host). Non fa commit: salva i file in una cache di Actions (la legge il deploy) e come artifact.
+on:
+  schedule:
+    - cron: '17 3 * * 3' # mercoledì 03:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [openday-run]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: openday
+  cancel-in-progress: false
+
+jobs:
+  openday:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # File regionali: dalla cache dei dati pubblici; se mancano si rigenerano senza Overpass, OSM e Nominatim.
+      - uses: actions/cache/restore@v4
+        with:
+          path: .cache/places
+          key: places-none
+          restore-keys: places-
+      - name: Dati regionali
+        run: |
+          if [ -f .cache/places/last-output/index.json ]; then
+            mkdir -p public/data && rm -rf public/data/places && cp -r .cache/places/last-output public/data/places
+          else
+            LUOGHI_OFF=1 OSM_OFF=1 GEOCODE_OFF=1 node scripts/build-places.mjs
+          fi
+          ls public/data/places | head -5
+      # Cache per host (TTL 7 giorni): evita di rivisitare siti già letti.
+      - uses: actions/cache@v4
+        with:
+          path: .cache/openday
+          key: openday-hosts-${{ github.run_id }}
+          restore-keys: openday-hosts-
+      - run: node scripts/openday/crawl.mjs
+        env:
+          OPENDAY_BUDGET_MIN: '300'
+          OPENDAY_FIRST: '12'
+      - name: Riepilogo
+        if: always()
+        run: |
+          ls -l .cache/openday-out || true
+          node -e "const fs=require('fs');try{const r=JSON.parse(fs.readFileSync('.cache/openday-out/report.json','utf8'));const o='\`\`\`\n'+JSON.stringify(r.totals,null,1)+'\nfalliti (primi 30):\n'+r.failures.slice(0,30).join('\n')+'\n\`\`\`\n';fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,'## Open day\n'+o)}catch(e){console.log(e.message)}"
+      # I file *-openday.json (cartella .cache/openday-out) li copia build-places.mjs nel deploy.
+      - uses: actions/cache/save@v4
+        if: always() && hashFiles('.cache/openday-out/*-openday.json') != ''
+        with:
+          path: .cache/openday-out
+          key: openday-out-${{ github.run_id }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: openday
+          path: .cache/openday-out

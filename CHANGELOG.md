@@ -1,5 +1,9 @@
 # Novità di Lunibù
 
+## 1.25.0 — 5 dicembre 2026
+- Nidi e scuole: nella scheda compaiono gli open day trovati automaticamente sul sito ufficiale della scuola o del Comune (date, orari, estratto, link alla pagina e provenienza), con chip «Open day» e filtro «Solo con open day in programma». Sono estratti automatici: verifica sulla pagina. Se non si trova nulla lo dice, con la data del controllo.
+- Il pulsante di ricerca web è ora «Cerca altre informazioni (non ufficiali)».
+
 ## 1.24.2 — 5 dicembre 2026
 - Nidi e scuole: filtro per gestione pubbliche (statali e comunali), paritarie e convenzionate, private. Le paritarie comunali si riconoscono dal nome o dal sito/email del Comune (l'elenco aperto del MIM non indica l'ente gestore): la scheda dice come.
 

@@ -36,6 +36,18 @@ export async function loadLuoghi(code) {
   }
   return cache.regions.get(ck);
 }
+/** Open day trovati automaticamente (file `<regione>-openday.json`, scripts/openday/crawl.mjs), o null se non generato/non raggiungibile. */
+export async function loadOpenday(code) {
+  const key = String(code).padStart(2, '0');
+  const ck = `${key}-openday`;
+  if (!cache.regions.has(ck)) {
+    cache.regions.set(ck, loadIndex().then((i) => {
+      const f = i.regions?.find((r) => r.code === key)?.openday;
+      return f ? getJson(f) : null;
+    }).catch(() => { cache.regions.delete(ck); return null; }));
+  }
+  return cache.regions.get(ck);
+}
 export const clearPlacesCache = () => { cache.index = null; cache.regions.clear(); };
 
 /** Anello delta-codificato (×1e4) → [[lat, lon], ...]. */

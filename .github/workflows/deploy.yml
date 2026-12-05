@@ -36,6 +36,12 @@ jobs:
           path: .cache/places
           key: places-${{ github.run_id }}
           restore-keys: places-
+      # Open day raccolti dal workflow «Open day» (cache openday-out-*): build-places li copia in public/data/places e li elenca in index.json.
+      - uses: actions/cache/restore@v4
+        with:
+          path: .cache/openday-out
+          key: openday-out-none
+          restore-keys: openday-out-
       # GEOCODE_OFF finché gira il riempimento una tantum (geocode-fill): una sola macchina alla volta su Nominatim.
       - run: GEOCODE_OFF=1 node scripts/build-places.mjs
       - run: npm run build

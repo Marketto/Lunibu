@@ -1,8 +1,8 @@
 // «Nidi e scuole dell'infanzia» nella scheda del bimbo: elenco per distanza con filtri, scheda con fonte per campo,
 // note private del genitore (placeNotes, sincronizzate) e confronto affiancato. Dati statici: src/lib/places.js.
 import React, { Suspense, lazy, useEffect, useMemo, useState } from 'react';
-import { loadIndex, loadRegion, loadShapes, regionsNear, nearestComune, mergeRegions, comuneAt } from '../lib/places.js';
-import { enrollmentLevels, listPlaces, mapsUrl, safeUrl, noteId, srcInfo, compareRows, posSrcInfo, posTextKey, hasOwnPos } from '../lib/schools.js';
+import { loadIndex, loadRegion, loadShapes, loadOpenday, regionsNear, nearestComune, mergeRegions, comuneAt } from '../lib/places.js';
+import { enrollmentLevels, listPlaces, mapsUrl, safeUrl, noteId, srcInfo, compareRows, posSrcInfo, posTextKey, hasOwnPos, mergeOpenday, nextOpenDate, isPastEvent } from '../lib/schools.js';
 import { BIRTH_TEXT } from './birthText.js';
 import { LOCALE } from '../lib/i18n.js';
 import NoteBox from './NoteBox.jsx';
@@ -29,7 +29,36 @@ const app = { app: true, label: '', title: '', url: null, date: null };
 // Ricerca web degli open day: non esiste una fonte aperta, quindi si apre una ricerca (nome + comune).
 const openDayUrl = (p) => `https://www.google.com/search?q=${encodeURIComponent(`open day "${p.name}" ${p.comune || ''}`.trim())}`;
 
-function Card({ p, lang, s, sources, note, setNotes, comuneSite }) {
+// Open day trovati automaticamente sul sito ufficiale (scripts/openday/crawl.mjs): provenienza, estratto verbatim e link alla pagina.
+function OpenDay({ p, od, lang, s, today }) {
+  if (!od) return null;
+  const events = od.items[p.id] || [];
+  const checked = od.checked[p.id];
+  const day = (d) => { const [y, m, dd] = d.split('-').map(Number); return new Date(y, m - 1, dd).toLocaleDateString(LOCALE[lang], { weekday: 'short', day: 'numeric', month: 'long', year: 'numeric' }); };
+  return (
+    <section className="pl-od" aria-label={s.odTitle} data-testid="od-section">
+      <h4>📅 {s.odTitle}</h4>
+      {events.map((e) => (
+        <div className="pl-od-ev" key={e.url + e.dates.join()}>
+          <p><strong>{e.dates.map(day).join(' · ')}</strong>{e.times?.length ? ` — ${s.odTimes}: ${e.times.join(', ')}` : ''}{isPastEvent(e, today) ? ` (${s.odPast})` : ''}</p>
+          <blockquote className="small">«{e.text}»</blockquote>
+          <p className="small">
+            <span className={`src ${e.official ? 'src-off' : 'src-mine'}`}>{e.official ? s.odOfficial(e.source) : s.odUnofficial}</span>{' '}
+            <span className="muted">{s.odAuto}</span>
+            {e.istituto && <> <span className="muted">{s.odInstitute}</span></>}
+            {e.comune && <> <span className="muted">{s.odComune}</span></>}
+          </p>
+          {!e.mentionsInfanzia && <p className="small note care">{s.odNoInfanzia}</p>}
+          {safeUrl(e.url) && <p className="pl-links"><a className="btn small" href={e.url} target="_blank" rel="noreferrer noopener">{s.odOpen}</a> <span className="small muted">{fmt(e.fetched, lang)}</span></p>}
+        </div>
+      ))}
+      {!events.length && <p className="small muted">{checked ? s.odNone(fmt(checked, lang)) : s.odNotChecked}</p>}
+      <p className="small muted">{s.odMethod}</p>
+    </section>
+  );
+}
+
+function Card({ p, lang, s, sources, note, setNotes, comuneSite, od, today }) {
   const o = srcInfo(p.src, sources);
   const web = safeUrl(p.web);
   const rows = [
@@ -58,6 +87,7 @@ function Card({ p, lang, s, sources, note, setNotes, comuneSite }) {
         })}
       </dl>
       <p className="small muted">{s.scNotPubWhere}</p>
+      <OpenDay p={p} od={od} lang={lang} s={s} today={today} />
       <p className="pl-links">
         {web && <a className="btn small" href={web} target="_blank" rel="noreferrer">{s.scSchoolSite}</a>}
         {p.level === 'nido' && !web && comuneSite && <a className="btn small" href={comuneSite} target="_blank" rel="noreferrer">{s.scNidiSite}</a>}
@@ -134,6 +164,9 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
   const [cmp, setCmp] = useState([]);
   const [showCmp, setShowCmp] = useState(false);
   const [view, setView] = useState('list'); // 'list' | 'map'
+  const [od, setOd] = useState(null); // open day trovati automaticamente (file delle regioni mostrate), a richiesta
+  const [onlyOd, setOnlyOd] = useState(false);
+  const today = localDate();
 
   useEffect(() => {
     if (!kid.region) return undefined;
@@ -172,9 +205,17 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
   const origin = pos ? pos : comune && Number.isFinite(comune.lat) ? { lat: comune.lat, lon: comune.lon } : null;
   const notes = useMemo(() => Object.fromEntries(placeNotes.map((n) => [n.id, n])), [placeNotes]);
   const wanted = level === 'all' ? ['nido', 'infanzia'] : [level];
-  const list = useMemo(() => (data ? listPlaces(data, { levels: wanted, gestione: gestione || undefined, istat: scope === 'comune' ? scopeIstat : undefined, text, origin }) : []),
+  const odCodes = (data?.regions ? data.regions.map((r) => r.code) : [data?.region?.code || kid.region]).filter(Boolean).join();
+  useEffect(() => {
+    if (!odCodes) return undefined;
+    let alive = true;
+    Promise.all(odCodes.split(',').map((c) => loadOpenday(c).catch(() => null))).then((fs) => alive && setOd(fs.some(Boolean) ? mergeOpenday(fs) : null));
+    return () => { alive = false; };
+  }, [odCodes]);
+  const baseList = useMemo(() => (data ? listPlaces(data, { levels: wanted, gestione: gestione || undefined, istat: scope === 'comune' ? scopeIstat : undefined, text, origin }) : []),
     [data, level, gestione, scope, text, origin?.lat, origin?.lon, scopeIstat]); // eslint-disable-line react-hooks/exhaustive-deps
-  useEffect(() => { setShown(PAGE); }, [level, gestione, scope, text, mode]);
+  const list = useMemo(() => (onlyOd && od ? baseList.filter((p) => nextOpenDate(od.items[p.id], today)) : baseList), [baseList, onlyOd, od, today]);
+  useEffect(() => { setShown(PAGE); }, [level, gestione, scope, text, mode, onlyOd]);
   const mapAll = useMemo(() => list.filter(hasOwnPos), [list]);
   const mapPos = pos;
 
@@ -228,6 +269,7 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
         {sel(s.scGest, gestione, setGestione, [['', s.scGests.all], ['pubblica', s.scGests.pubblica], ['paritaria', s.scGests.paritaria], ['privata', s.scGests.privata]])}
         <p className="small muted">{s.scGestHint}</p>
         {sel(s.scScope, scope, setScope, [['all', data?.regions ? s.scScopeNear : s.scScopeAll], ['comune', s.scScopeOne(scopeName || comune?.name || '')]])}
+        {od && <label className="pl-cmp"><input type="checkbox" checked={onlyOd} onChange={(e) => setOnlyOd(e.target.checked)} data-testid="od-filter" /> {s.odFilter}</label>}
         <label className="field"><span>{s.scText}</span><input type="search" value={text} onChange={(e) => setText(e.target.value)} autoComplete="off" /></label>
       </div>
 
@@ -284,6 +326,7 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
                     <span className="chip">{s.scLevelName[p.level]?.split(' (')[0]}</span>
                     {p.gestione && <span className="chip muted">{s.scGestName[p.gestione]?.split(' (')[0] || p.gestione}</span>}
                     <span className="chip muted">{p.km == null ? s.scNoDist : p.geo === 'comune' ? s.scKmRough : s.scKm(p.km)}</span>
+                    {od && nextOpenDate(od.items[p.id], today) && <span className="chip care" data-testid="od-chip">📅 {s.odChip(fmt(nextOpenDate(od.items[p.id], today), lang))}</span>}
                     {notes[noteId(p.id)] && <span className="chip care">✎ {s.scMine}</span>}
                   </span>
                 </div>
@@ -294,7 +337,7 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
                   <button type="button" className="btn small" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : p.id)}>{isOpen ? s.scHide : s.scDetails}</button>
                 </div>
               </div>
-              {isOpen && <Card p={p} lang={lang} s={s} sources={sources} note={notes[noteId(p.id)]} setNotes={setNote(p)} comuneSite={safeUrl(comune?.site)} />}
+              {isOpen && <Card p={p} lang={lang} s={s} sources={sources} note={notes[noteId(p.id)]} setNotes={setNote(p)} comuneSite={safeUrl(comune?.site)} od={od} today={today} />}
             </li>
             </React.Fragment>
           );

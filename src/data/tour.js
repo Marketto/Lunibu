@@ -55,5 +55,9 @@ export const TOUR = [
   { id: 'tema', since: '1.20.0', target: 'theme', icon: '🌙',
     it: { text: 'Nuovo: tema scuro e ad alto contrasto' },
     ru: { text: 'Новое: тёмная и контрастная темы' },
-    en: { text: 'New: dark and high-contrast themes' } }
+    en: { text: 'New: dark and high-contrast themes' } },
+  { id: 'openday', since: '1.25.0', target: 'nav-luoghi', icon: '📅',
+    it: { text: 'Nuovo: open day di nidi e scuole dai siti ufficiali' },
+    ru: { text: 'Новое: дни открытых дверей с официальных сайтов' },
+    en: { text: 'New: open days from official school websites' } }
 ];

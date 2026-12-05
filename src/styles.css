@@ -849,6 +849,11 @@ button.chip.on { background: var(--accent); color: var(--on-accent); }
 .pl-act { display: flex; align-items: center; gap: 10px; }
 .pl-cmp, .pn-visit { display: inline-flex; align-items: center; gap: 6px; font-size: .88rem; }
 .pl-card { margin-top: 12px; padding-top: 10px; border-top: 1.5px dashed var(--mist-2); }
+.pl-od { margin-top: 12px; padding: 10px; border: 1.5px solid var(--mist-2); border-radius: 12px; }
+.pl-od h4 { margin: 0 0 6px; }
+.pl-od-ev { margin: 0 0 10px; padding-bottom: 8px; border-bottom: 1px dashed var(--mist-2); }
+.pl-od-ev p { margin: 4px 0; }
+.pl-od blockquote { margin: 4px 0; padding-left: 10px; border-left: 3px solid var(--mist-2); overflow-wrap: anywhere; }
 .pl-fields { margin: 0; display: grid; gap: 8px; }
 .pl-f dt { font-size: .78rem; color: var(--ink-soft); font-weight: 600; }
 .pl-f dd { margin: 2px 0 0; overflow-wrap: anywhere; }

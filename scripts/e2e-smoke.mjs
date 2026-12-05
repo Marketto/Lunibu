@@ -80,6 +80,20 @@ try {
         await page.locator('[data-testid="pl-tab-scuole"]').click({ timeout: 3000 }).catch((e) => errors.push(`[${lang}] luoghi: scheda nidi e scuole: ${e.message.split('\n')[0]}`));
         await page.waitForTimeout(1500);
         await page.screenshot({ path: join(shots, `${lang}-bimbi-scuole.png`), fullPage: true });
+        // open day (solo se il file della regione 12 è presente nei dati generati): filtro, chip e sezione nella scheda
+        const hasOd = await page.evaluate(async () => { try { const i = await (await fetch('./data/places/index.json')).json(); return !!i.regions.find((r) => r.code === '12')?.openday; } catch { return false; } });
+        if (hasOd) {
+          if (!(await page.locator('[data-testid="od-filter"]').count())) errors.push(`[${lang}] open day: manca il filtro`);
+          else {
+            await page.locator('[data-testid="od-filter"]').check();
+            await page.waitForTimeout(300);
+            if (!(await page.locator('[data-testid="od-chip"]').count())) errors.push(`[${lang}] open day: nessun chip con il filtro attivo`);
+            await page.locator('.pl-item .btn', { hasText: /./ }).first().click({ timeout: 3000 }).catch(() => {});
+            if (!(await page.locator('[data-testid="od-section"]').count())) errors.push(`[${lang}] open day: manca la sezione nella scheda`);
+            await page.screenshot({ path: join(shots, `${lang}-scuole-openday.png`), fullPage: true });
+            await page.locator('[data-testid="od-filter"]').uncheck();
+          }
+        }
         const mb = page.locator('[data-testid="sc-map-btn"]').first();
         if (await mb.count()) {
           await mb.click({ timeout: 3000 }).catch(() => {});

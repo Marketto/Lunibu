@@ -96,3 +96,18 @@ export function compareRows(places, sources = []) {
     ...['hours', 'cost', 'approach', 'services', 'courses'].map((k) => ({ key: k, values: places.map(() => ({ v: null, src: null })) }))
   ];
 }
+
+// ---------- open day trovati automaticamente (file <regione>-openday.json) ----------
+/** Unisce i file di più regioni: { items: { id: [evento] }, checked: { id: 'YYYY-MM-DD' } }. */
+export function mergeOpenday(files) {
+  const out = { items: {}, checked: {} };
+  for (const f of files) if (f) { Object.assign(out.items, f.items || {}); Object.assign(out.checked, f.checked || {}); }
+  return out;
+}
+/** Prossima data (YYYY-MM-DD) di un open day da oggi (incluso) in poi, o null. */
+export function nextOpenDate(events, today) {
+  let best = null;
+  for (const e of events || []) for (const d of e.dates || []) if (d >= today && (!best || d < best)) best = d;
+  return best;
+}
+export const isPastEvent = (e, today) => !(e.dates || []).some((d) => d >= today);

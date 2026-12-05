@@ -15,6 +15,9 @@ import { addrKey, geocodeAddress, createLimiter, openCache, mergeOverlay, NOMINA
 const OUT = resolve(process.env.PLACES_OUT || 'public/data/places');
 const CACHE = resolve(process.env.PLACES_CACHE || '.cache/places');
 const KEEP = join(CACHE, 'last-output');
+// Open day raccolti da scripts/openday/crawl.mjs (workflow openday.yml): se ci sono, si copiano accanto ai file regionali
+// e l'index.json riceve `openday` per regione. Il deploy ripristina la cache `openday-` in questa cartella.
+const OPENDAY_DIR = resolve(process.env.OPENDAY_OUT || '.cache/openday-out');
 const report = { headers: {}, warnings: [], counts: {} };
 const errors = [];
 const warn = (m) => { console.warn('[warn] ' + m); report.warnings.push(m); };
@@ -342,7 +345,10 @@ function writeAll({ comuni, schools, aslByRegion, nidi, nidiNotes, luoghi = new 
     const lg = luoghi.get(code);
     const luoghiFile = `${code}-luoghi.json`;
     if (lg) writeJson(join(OUT, luoghiFile), { region: code, generated, licenseNote: LUOGHI_LICENSE_NOTE, items: lg });
-    index.regions.push({ code, name, file, shapes: Object.keys(shapes).length ? shapesFile : undefined, ...(lg ? { luoghi: luoghiFile, luoghiCount: lg.length } : {}), bbox, counts: { comuni: cs.length, scuole: ss.length, nidi: nd.length } });
+    const odFile = `${code}-openday.json`;
+    const od = existsSync(join(OPENDAY_DIR, odFile));
+    if (od) cpSync(join(OPENDAY_DIR, odFile), join(OUT, odFile));
+    index.regions.push({ code, name, file, shapes: Object.keys(shapes).length ? shapesFile : undefined, ...(lg ? { luoghi: luoghiFile, luoghiCount: lg.length } : {}), ...(od ? { openday: odFile } : {}), bbox, counts: { comuni: cs.length, scuole: ss.length, nidi: nd.length } });
   }
   writeJson(join(OUT, 'index.json'), index);
   return index;
