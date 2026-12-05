@@ -287,3 +287,11 @@ describe('open day: esclusioni', () => {
     expect(ev('Open day scuola dell\'infanzia 12 dicembre 2026')).toHaveLength(1);
   });
 });
+
+import { hostVariants } from '../scripts/openday/crawl.mjs';
+describe('open day: varianti del sito', () => {
+  it('prova .edu.it al posto di .gov.it, con/senza www e http', () => {
+    expect(hostVariants('https://icamatrice.gov.it/')).toEqual(['https://icamatrice.gov.it/', 'https://icamatrice.edu.it/', 'https://www.icamatrice.gov.it/', 'http://icamatrice.gov.it/']);
+    expect(hostVariants('https://www.scuola.it/')[1]).toBe('https://scuola.it/');
+  });
+});

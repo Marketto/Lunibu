@@ -56,7 +56,31 @@ async function pdfLines(buf) {
  * Visita un host (max 6 pagine) e restituisce { ok, error?, pages, pdfs, blocked, events }.
  * Gli eventi hanno le date non ancora filtrate e il campo interno `_win` (usato per l'abbinamento al plesso).
  */
-export async function crawlHost(startUrl, { client, today, log = () => {} }) {
+/** Varianti da provare se il sito non risponde: molte scuole sono passate da .gov.it a .edu.it nel 2021,
+ * e alcuni siti funzionano solo in http o senza «www». */
+export function hostVariants(startUrl) {
+  const out = [startUrl];
+  try {
+    const u = new URL(startUrl);
+    const add = (h, proto = u.protocol) => { const v = `${proto}//${h}${u.pathname}${u.search}`; if (!out.includes(v)) out.push(v); };
+    if (/\.gov\.it$/i.test(u.hostname)) add(u.hostname.replace(/\.gov\.it$/i, '.edu.it'));
+    if (/^www\./i.test(u.hostname)) add(u.hostname.replace(/^www\./i, '')); else add('www.' + u.hostname);
+    if (u.protocol === 'https:') add(u.hostname, 'http:');
+  } catch { /* url non valido */ }
+  return out.slice(0, 4);
+}
+
+export async function crawlHost(startUrl, opts) {
+  let last;
+  for (const v of hostVariants(startUrl)) {
+    last = await crawlHostOnce(v, opts);
+    // si passa alla variante successiva solo se il sito non risponde affatto (rete/DNS/TLS), non se il robots.txt vieta
+    if (last.ok || last.blocked || !/fetch failed|timeout|ENOTFOUND|certificate/i.test(last.error || '')) { if (v !== startUrl) last.via = v; return last; }
+  }
+  return last;
+}
+
+async function crawlHostOnce(startUrl, { client, today, log = () => {} }) {
   const res = { ok: false, pages: 0, pdfs: 0, blocked: 0, events: [], urls: [] };
   const origin = new URL(startUrl).origin;
   let robots = ALLOW_ALL;
@@ -118,7 +142,8 @@ export async function crawlHost(startUrl, { client, today, log = () => {} }) {
 const cachePath = (dir, host) => join(dir, createHash('sha1').update(host).digest('hex').slice(0, 16) + '.json');
 function readCache(dir, host) { try { return JSON.parse(readFileSync(cachePath(dir, host), 'utf8')); } catch { return null; } }
 function writeCache(dir, host, v) { mkdirSync(dir, { recursive: true }); writeFileSync(cachePath(dir, host), JSON.stringify({ host, ...v })); }
-const fresh = (c, today) => c && dayDiff(today, c.fetched) < (c.ok ? TTL_DAYS : 1);
+// I siti che non rispondevano (rete/DNS/TLS) si ritentano sempre: ora ci sono le varianti .edu.it/www/http.
+const fresh = (c, today) => c && (c.ok || !/fetch failed|timeout|ENOTFOUND|certificate/i.test(c.error || '')) && dayDiff(today, c.fetched) < (c.ok ? TTL_DAYS : 1);
 
 // ---------- elenco delle strutture da cercare ----------
 /** Per ogni regione: gruppi per host. Scuole con web; nidi con web, altrimenti sito del Comune (IndicePA). */
