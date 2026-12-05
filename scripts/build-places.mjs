@@ -230,7 +230,9 @@ async function stepOsm(comuni, schools, nidi) {
 const GEOCODE_FILE = resolve(process.env.GEOCODE_CACHE_FILE || 'scripts/data-raw/geocode-cache.json');
 const GEOCODE_OVERLAY = join(CACHE, 'geocode.json');
 async function stepGeocode(comuni, schools, nidi, { fetchImpl = fetch } = {}) {
-  if (process.env.GEOCODE_OFF === '1') { console.log('[geocode] disattivata (GEOCODE_OFF=1)'); return; }
+  // GEOCODE_OFF=1: nessuna nuova richiesta, ma la cache (committata + overlay) si applica comunque.
+  const off = process.env.GEOCODE_OFF === '1';
+  if (off) console.log('[geocode] nuove richieste disattivate (GEOCODE_OFF=1): uso solo la cache');
   const fill = process.env.GEOCODE_FILL === '1';
   const byIstat = new Map(comuni.map((c) => [c.istat, c]));
   const cache = openCache({ committedFile: GEOCODE_FILE, overlayFile: GEOCODE_OVERLAY });
@@ -252,7 +254,7 @@ async function stepGeocode(comuni, schools, nidi, { fetchImpl = fetch } = {}) {
   for (const it of items) {
     const s = st(it.region); s.totale++;
     let status = cache.status(it.key);
-    if (!status && !done.has(it.key) && !limiter.stopped) {
+    if (!off && !status && !done.has(it.key) && !limiter.stopped) {
       const r = await geocodeAddress(it, { fetchImpl, limiter, log: console });
       if (r) { r.miss ? cache.set(it.key, { miss: true }) : cache.set(it.key, r); status = r.miss ? 'miss' : 'hit'; if (++sinceSave >= 25) { cache.saveOverlay(); sinceSave = 0; } }
       if (r) done.set(it.key, true);
