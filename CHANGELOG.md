@@ -10,6 +10,7 @@
 - Vaccini: «Registra come fatto» apre il modulo subito sotto la voce, con la data da scegliere.
 - La casella «In arrivo» si disattiva quando la data di nascita è inserita; per i bimbi già nati le voci ancora valide della gravidanza compaiono sotto «Utili anche dopo la nascita».
 - «Dalla mia posizione» chiede la posizione precisa (GPS) e ne mostra la precisione, con un avviso se è approssimativa.
+- Con la posizione il comune si riconosce dai confini ISTAT (sul telefono, senza inviare la posizione) e si mostrano le scuole e i nidi di quel comune ordinati per distanza.
 
 ## 1.20.0 — 5 dicembre 2026
 - Tema scuro e tema ad alto contrasto (Impostazioni in Bimbi), oppure automatico come il telefono; contrasti dei testi controllati da un test.

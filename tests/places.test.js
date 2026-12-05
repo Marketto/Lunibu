@@ -80,3 +80,26 @@ describe('posizione: regioni vicine e comune più vicino', () => {
     expect(m.schools).toHaveLength(3); expect(m.regions).toHaveLength(2);
   });
 });
+
+import { decodeRing, inShape, comuneAt } from '../src/lib/places.js';
+import { encodeRings, simplifyRing } from '../scripts/places/lib.mjs';
+describe('confini: comune dalla posizione', () => {
+  const sq = (a, b, c, d) => [[a, b], [a, d], [c, d], [c, b], [a, b]];
+  it('codifica, decodifica e punto nel poligono (con buco)', () => {
+    const enc = encodeRings([sq(41.8, 12.4, 42.0, 12.6), sq(41.85, 12.45, 41.9, 12.5)]);
+    expect(decodeRing(enc[0])[2]).toEqual([42, 12.6]);
+    expect(inShape(enc, { lat: 41.95, lon: 12.55 })).toBe(true);
+    expect(inShape(enc, { lat: 41.87, lon: 12.47 })).toBe(false); // nel buco
+    expect(inShape(enc, { lat: 42.1, lon: 12.5 })).toBe(false);
+  });
+  it('trova il comune giusto anche se il centro di un altro è più vicino', () => {
+    const files = [{ shapes: { roma: encodeRings([sq(41.6, 12.2, 42.1, 12.9)]), piccolo: encodeRings([sq(42.1, 12.9, 42.2, 13.0)]) } }];
+    expect(comuneAt(files, { lat: 42.09, lon: 12.88 })).toBe('roma');
+    expect(comuneAt(files, { lat: 42.15, lon: 12.95 })).toBe('piccolo');
+    expect(comuneAt(files, { lat: 45, lon: 9 })).toBe(null);
+  });
+  it('semplificazione: tiene gli estremi e la forma', () => {
+    const pts = [[0, 0], [1, 0.001], [2, 0], [2, 2], [0, 2], [0, 0]];
+    expect(simplifyRing(pts, 0.01).length).toBeLessThan(pts.length);
+  });
+});

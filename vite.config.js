@@ -54,7 +54,7 @@ export default defineConfig({
           {
             urlPattern: ({ url }) => /\/data\/places\/[^/]+\.json$/.test(url.pathname),
             handler: 'StaleWhileRevalidate',
-            options: { cacheName: 'lunibu-places', expiration: { maxEntries: 40 }, cacheableResponse: { statuses: [200] } }
+            options: { cacheName: 'lunibu-places', expiration: { maxEntries: 60 }, cacheableResponse: { statuses: [200] } }
           }
         ],
         importScripts: ['sw-audio.js'], // risposte 206 (Range) per l'elemento <audio> dalla cache

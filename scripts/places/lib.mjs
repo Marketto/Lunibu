@@ -153,6 +153,76 @@ export function shpCentroids(buf) {
   return out;
 }
 
+// ---------- SHP poligoni: anelli per record ([[x,y],...] per parte) ----------
+export function shpRings(buf) {
+  const out = [];
+  let p = 100;
+  while (p + 8 <= buf.length) {
+    const len = buf.readUInt32BE(p + 4) * 2;
+    const c = p + 8;
+    p = c + len;
+    const type = buf.readInt32LE(c);
+    if (![5, 15, 25].includes(type)) { out.push(null); continue; }
+    const nParts = buf.readInt32LE(c + 36), nPts = buf.readInt32LE(c + 40);
+    const partsAt = c + 44, ptsAt = partsAt + 4 * nParts;
+    const starts = []; for (let i = 0; i < nParts; i++) starts.push(buf.readInt32LE(partsAt + 4 * i));
+    starts.push(nPts);
+    const rings = [];
+    for (let k = 0; k < nParts; k++) {
+      const ring = [];
+      for (let i = starts[k]; i < starts[k + 1]; i++) ring.push([buf.readDoubleLE(ptsAt + 16 * i), buf.readDoubleLE(ptsAt + 16 * i + 8)]);
+      rings.push(ring);
+    }
+    out.push(rings);
+  }
+  return out;
+}
+
+/** Douglas-Peucker su un anello (unità del sistema di coordinate). */
+export function simplifyRing(pts, tol) {
+  if (pts.length <= 4) return pts;
+  const [fx, fy] = pts[0], [lx, ly] = pts[pts.length - 1];
+  if (fx === lx && fy === ly) { // anello chiuso: si divide nel punto più lontano dall'inizio
+    let k = 1, md = -1;
+    for (let i = 1; i < pts.length - 1; i++) { const d = Math.hypot(pts[i][0] - fx, pts[i][1] - fy); if (d > md) { md = d; k = i; } }
+    const a = simplifyLine(pts.slice(0, k + 1), tol), b = simplifyLine(pts.slice(k), tol);
+    const r = [...a, ...b.slice(1)];
+    return r.length >= 4 ? r : pts;
+  }
+  const r = simplifyLine(pts, tol);
+  return r.length >= 4 ? r : pts;
+}
+function simplifyLine(pts, tol) {
+  if (pts.length <= 2) return pts;
+  const keep = new Uint8Array(pts.length); keep[0] = keep[pts.length - 1] = 1;
+  const stack = [[0, pts.length - 1]];
+  while (stack.length) {
+    const [a, b] = stack.pop();
+    const [ax, ay] = pts[a], [bx, by] = pts[b];
+    const dx = bx - ax, dy = by - ay, L = Math.hypot(dx, dy) || 1;
+    let md = 0, mi = -1;
+    for (let i = a + 1; i < b; i++) {
+      const d = Math.abs(dy * (pts[i][0] - ax) - dx * (pts[i][1] - ay)) / L;
+      if (d > md) { md = d; mi = i; }
+    }
+    if (mi > 0 && md > tol) { keep[mi] = 1; stack.push([a, mi], [mi, b]); }
+  }
+  return pts.filter((_, i) => keep[i]);
+}
+
+/** Anelli in lat/lon → interi delta-codificati (×1e4, ~11 m): [lat0,lon0,dlat1,dlon1,...] per anello. */
+export function encodeRings(rings) {
+  return rings.map((ring) => {
+    const out = []; let pl = 0, po = 0;
+    ring.forEach(([lat, lon], i) => {
+      const L = Math.round(lat * 1e4), O = Math.round(lon * 1e4);
+      if (i === 0) out.push(L, O); else if (L !== pl || O !== po) out.push(L - pl, O - po); else return;
+      pl = L; po = O;
+    });
+    return out;
+  }).filter((r) => r.length >= 8);
+}
+
 // ---------- UTM inverso (serie di Krüger, WGS84/ETRS89 ≈ stessa ellissoide per questo scopo) ----------
 const WA = 6378137, WF = 1 / 298.257223563;
 const N_ = WF / (2 - WF);

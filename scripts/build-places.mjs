@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync, existsSync, readFileSync, rmSync, cpSync, rea
 import { join, resolve } from 'node:path';
 import { createHash } from 'node:crypto';
 import * as XLSX from 'xlsx';
-import { makeFetcher, decodeText, readZipEntries, extractZipEntry, parseDbf, shpCentroids, utmToLatLon, nameKey, pad6 } from './places/lib.mjs';
+import { makeFetcher, decodeText, readZipEntries, extractZipEntry, parseDbf, shpCentroids, shpRings, simplifyRing, encodeRings, utmToLatLon, nameKey, pad6 } from './places/lib.mjs';
 import { parseIstatComuni, parseIpa, parseMim, parseEdilizia, pickLatestCsv } from './places/parsers.mjs';
 import { loadNidi } from './places/nidi/index.mjs';
 import { loadOsm, matchUnique, OSM_SOURCE, OSM_LICENSE_NOTE, distKm } from './places/osm.mjs';
@@ -79,6 +79,18 @@ async function stepConfini(comuni) {
     const ll = projected ? utmToLatLon(cents[i].x, cents[i].y, zone) : { lat: cents[i].y, lon: cents[i].x };
     if (ll.lat < 35 || ll.lat > 48 || ll.lon < 6 || ll.lon > 19) return;
     c.lat = +ll.lat.toFixed(5); c.lon = +ll.lon.toFixed(5); n++;
+  });
+  // Confini semplificati (tolleranza ~60 m) per riconoscere il comune dalla posizione, sul telefono.
+  const rings = shpRings(shp);
+  const tol = projected ? 60 : 0.0006;
+  dbf.rows.forEach((r, i) => {
+    const c = r && rings[i] && byIstat.get(pad6(r[key]));
+    if (!c) return;
+    const ll = rings[i].map((ring) => simplifyRing(ring, tol).map(([x, y]) => {
+      const q = projected ? utmToLatLon(x, y, zone) : { lat: y, lon: x };
+      return [q.lat, q.lon];
+    }));
+    c.shape = encodeRings(ll);
   });
   if (n < comuni.length * 0.9) warn(`centroidi trovati solo per ${n}/${comuni.length} comuni`);
   addSource({ id: 'istat-confini', ente: 'ISTAT', titolo: 'Confini delle unità amministrative a fini statistici (generalizzati)', url: usedUrl, licenza: 'CC BY 4.0', scaricato: d.downloaded });
@@ -296,7 +308,10 @@ function writeAll({ comuni, schools, aslByRegion, nidi, nidiNotes }) {
     });
     const pts = cs.filter((c) => Number.isFinite(c.lat) && Number.isFinite(c.lon));
     const bbox = pts.length ? [Math.min(...pts.map((c) => c.lat)), Math.min(...pts.map((c) => c.lon)), Math.max(...pts.map((c) => c.lat)), Math.max(...pts.map((c) => c.lon))].map((x) => +x.toFixed(3)) : null;
-    index.regions.push({ code, name, file, bbox, counts: { comuni: cs.length, scuole: ss.length, nidi: nd.length } });
+    const shapesFile = `${code}-confini.json`;
+    const shapes = Object.fromEntries(cs.filter((c) => c.shape?.length).map((c) => [c.istat, c.shape]));
+    if (Object.keys(shapes).length) writeJson(join(OUT, shapesFile), { region: code, generated, source: 'istat-confini', enc: 'delta1e4', shapes });
+    index.regions.push({ code, name, file, shapes: Object.keys(shapes).length ? shapesFile : undefined, bbox, counts: { comuni: cs.length, scuole: ss.length, nidi: nd.length } });
   }
   writeJson(join(OUT, 'index.json'), index);
   return index;

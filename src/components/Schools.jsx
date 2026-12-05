@@ -1,7 +1,7 @@
 // «Nidi e scuole dell'infanzia» nella scheda del bimbo: elenco per distanza con filtri, scheda con fonte per campo,
 // note private del genitore (placeNotes, sincronizzate) e confronto affiancato. Dati statici: src/lib/places.js.
 import React, { useEffect, useMemo, useState } from 'react';
-import { loadIndex, loadRegion, regionsNear, nearestComune, mergeRegions } from '../lib/places.js';
+import { loadIndex, loadRegion, loadShapes, regionsNear, nearestComune, mergeRegions, comuneAt } from '../lib/places.js';
 import { enrollmentLevels, listPlaces, mapsUrl, safeUrl, noteId, noteEmpty, cleanNote, srcInfo, compareRows, posSrcInfo, posTextKey } from '../lib/schools.js';
 import { BIRTH_TEXT } from './birthText.js';
 import { LOCALE } from '../lib/i18n.js';
@@ -132,7 +132,8 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
   const enr = useMemo(() => enrollmentLevels(kid, localDate()), [kid.birth, kid.expecting]); // eslint-disable-line react-hooks/exhaustive-deps
   const levels = enr.levels;
   const [home, setHome] = useState(null); // file della regione del bimbo
-  const [near, setNear] = useState(null); // file delle regioni attorno alla posizione (solo con «Dalla mia posizione»)
+  const [near, setNear] = useState(null);
+  const [hereIstat, setHereIstat] = useState(null); // comune che contiene la posizione (confini ISTAT) // file delle regioni attorno alla posizione (solo con «Dalla mia posizione»)
   const [sources, setSources] = useState([]);
   const [err, setErr] = useState(false);
   const [mode, setMode] = useState('comune'); // 'comune' | 'me'
@@ -159,17 +160,25 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
   useEffect(() => { setLevel(levels.length === 1 ? levels[0] : 'all'); }, [levels.join()]); // eslint-disable-line react-hooks/exhaustive-deps
   // Con la posizione: si caricano le regioni attorno al punto (anche se diverse da quella del bimbo).
   useEffect(() => {
-    if (mode !== 'me' || !pos) { setNear(null); return undefined; }
+    if (mode !== 'me' || !pos) { setNear(null); setHereIstat(null); return undefined; }
     let alive = true;
     loadIndex().then((i) => {
       const codes = regionsNear(i, pos);
       if (!codes.length) return null;
-      return Promise.all(codes.map((c) => loadRegion(c).catch(() => null))).then((rs) => alive && setNear(mergeRegions(rs)));
+      return Promise.all([
+        Promise.all(codes.map((c) => loadRegion(c).catch(() => null))),
+        Promise.all(codes.map((c) => loadShapes(c).catch(() => null))),
+      ]).then(([rs, shapes]) => {
+        if (!alive) return;
+        setNear(mergeRegions(rs));
+        setHereIstat(comuneAt(shapes, pos));
+        setScope('comune'); // scuole del comune in cui ti trovi, ordinate per distanza
+      });
     }).catch(() => {});
     return () => { alive = false; };
   }, [mode, pos?.lat, pos?.lon]); // eslint-disable-line react-hooks/exhaustive-deps
   const data = mode === 'me' && near ? near : home;
-  const here = mode === 'me' && pos ? nearestComune(data?.comuni, pos) : null;
+  const here = mode === 'me' && pos ? (data?.comuni.find((c) => c.istat === hereIstat) || nearestComune(data?.comuni, pos)) : null;
   const scopeIstat = here ? here.istat : kid.istat;
   const scopeName = here ? here.name : (kid.comune || '');
   const comune = home?.comuni.find((c) => c.istat === kid.istat);

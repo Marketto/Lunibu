@@ -18,7 +18,38 @@ export async function loadRegion(code) {
   if (!cache.regions.has(key)) cache.regions.set(key, getJson(`${key}.json`).catch((e) => { cache.regions.delete(key); throw e; }));
   return cache.regions.get(key);
 }
+/** Confini semplificati dei comuni di una regione (caricati solo quando si usa la posizione). */
+export async function loadShapes(code) {
+  const key = `${String(code).padStart(2, '0')}-confini`;
+  if (!cache.regions.has(key)) cache.regions.set(key, getJson(`${key}.json`).catch((e) => { cache.regions.delete(key); throw e; }));
+  return cache.regions.get(key);
+}
 export const clearPlacesCache = () => { cache.index = null; cache.regions.clear(); };
+
+/** Anello delta-codificato (×1e4) → [[lat, lon], ...]. */
+export function decodeRing(enc) {
+  const out = []; let L = 0, O = 0;
+  for (let i = 0; i + 1 < enc.length; i += 2) { L += enc[i]; O += enc[i + 1]; out.push([L / 1e4, O / 1e4]); }
+  return out;
+}
+/** Punto dentro una forma (più anelli, regola pari/dispari: i buchi sono esclusi). */
+export function inShape(rings, pos) {
+  let inside = false;
+  for (const enc of rings) {
+    const r = decodeRing(enc);
+    for (let i = 0, j = r.length - 1; i < r.length; j = i++) {
+      const [yi, xi] = r[i], [yj, xj] = r[j];
+      if ((yi > pos.lat) !== (yj > pos.lat) && pos.lon < ((xj - xi) * (pos.lat - yi)) / (yj - yi) + xi) inside = !inside;
+    }
+  }
+  return inside;
+}
+/** Codice ISTAT del comune che contiene il punto, cercando in uno o più file di confini (o null). */
+export function comuneAt(shapeFiles, pos) {
+  if (!hasPos(pos)) return null;
+  for (const f of shapeFiles || []) for (const [istat, rings] of Object.entries(f?.shapes || {})) if (inShape(rings, pos)) return istat;
+  return null;
+}
 
 const R = 6371.0088;
 const rad = (d) => (d * Math.PI) / 180;
