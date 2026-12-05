@@ -145,7 +145,7 @@ ricerca; il livello di evidenza è dichiarato (forte / media / raccomandato da l
   Piemonte. La distanza è calcolata sul telefono; la posizione è quella dell'edificio da OpenStreetMap (ODbL, `geo:'osm'`) solo
   quando nome e comune corrispondono in modo univoco; altrimenti, quando possibile, l'indirizzo geocodificato con Nominatim (OSM, ODbL, `geo:'indirizzo'|'via'`, cache in `scripts/data-raw/geocode-cache.json`, rispetta la policy: 1 richiesta/s, un solo job, 4/min nel build ricorrente; `npm run geocode:fill` o il workflow `geocode-fill` per riempirla), infine il centro del comune. Campi non pubblicati dalle fonti (orari, costi…)
   restano «non pubblicato»; le opinioni sono solo un link esterno a Google Maps.
-- **Open day nella scheda**: il workflow settimanale `openday.yml` (`scripts/openday/crawl.mjs`, estrazione a regole, nessuna AI) legge i siti
+- **Open day nella scheda**: il workflow `openday.yml` (ogni mercoledì, solo da novembre a marzo; i dati di scuole e luoghi si rigenerano ogni giovedì nello stesso periodo e a ogni pubblicazione) (`scripts/openday/crawl.mjs`, estrazione a regole, nessuna AI) legge i siti
   ufficiali di scuole (MIM) e nidi (Regione/Comune, o sito del Comune da IndicePA): robots.txt rispettato, User-Agent
   `LunibuOpenDay/1.0`, 1 richiesta/s per host, max 6 pagine per host, nessun motore di ricerca né social. Salva `<regione>-openday.json` in
   una cache di Actions (`openday-out-*`, nessun commit); il deploy la ripristina in `.cache/openday-out` e `build-places.mjs` la copia in
