@@ -64,3 +64,19 @@ describe('places: caricamento', () => {
     expect(await loadRegion('01')).toEqual({ fine: 1 });
   });
 });
+
+import { regionsNear, nearestComune, mergeRegions } from '../src/lib/places.js';
+describe('posizione: regioni vicine e comune più vicino', () => {
+  const index = { regions: [{ code: '09', bbox: [42.3, 9.7, 44.4, 12.3] }, { code: '12', bbox: [40.8, 11.5, 42.8, 14.0] }, { code: '03', bbox: [44.7, 8.5, 46.6, 11.4] }] };
+  it('trova le regioni attorno al punto', () => {
+    expect(regionsNear(index, { lat: 41.9, lon: 12.5 })).toEqual(['12']);
+    expect(regionsNear(index, { lat: 42.6, lon: 11.8 }).sort()).toEqual(['09', '12']);
+    expect(regionsNear(index, null)).toEqual([]);
+  });
+  it('comune più vicino e unione dei file', () => {
+    const comuni = [{ istat: 'a', name: 'A', lat: 41.9, lon: 12.5 }, { istat: 'b', name: 'B', lat: 43.7, lon: 11.2 }];
+    expect(nearestComune(comuni, { lat: 43.6, lon: 11.1 }).istat).toBe('b');
+    const m = mergeRegions([{ region: { code: '09' }, comuni: [1], schools: [1], nidi: [] }, { region: { code: '12' }, comuni: [2], schools: [2, 3], nidi: [4] }]);
+    expect(m.schools).toHaveLength(3); expect(m.regions).toHaveLength(2);
+  });
+});

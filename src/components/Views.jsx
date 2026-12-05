@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { t } from '../lib/i18n.js';
 import { CATEGORIES, CAT, pickQuote } from '../lib/categories.js';
-import { formatRange, formatAge, ageMatch, filterByAge as filterItems } from '../lib/age.js';
+import { formatRange, formatKidAge, ageMatch, filterByAge as filterItems } from '../lib/age.js';
 import { loadCard, search, listByCategory, listForAge, loadIndex } from '../lib/search.js';
 import { ResultItem, AlertNote, KidPills, AlertChip, NearChip, Loading, SkeletonList, kidLabel, spring, tap } from './Common.jsx';
 import InstallCard from './Install.jsx';
@@ -68,7 +68,7 @@ export function Home({ lang, kids, active, setActive, months, query, setQuery, g
         <Luna className="hero-luna" size={84} lang={lang} />
         <motion.h1 variants={rise}>
           {kid ? `${s.hello}, ${kidLabel(kid, active, lang)}` : s.allKidsTitle}
-          {kid && <span className="age">{formatAge(kid.birth, lang)}</span>}
+          {kid && <span className="age">{formatKidAge(kid, lang)}</span>}
         </motion.h1>
         <AnimatePresence mode="wait">
           <motion.p key={topCat || 'g'} className="quote" initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -6 }}>
@@ -300,7 +300,7 @@ export function CardView({ lang, id, months, kids, active, setActive, go }) {
       )}
       {kids.length > 0 && (
         <>
-          <p className="for-kid">{kid ? s.shownFor(kidLabel(kid, active, lang), formatAge(kid.birth, lang)) : s.shownAll}</p>
+          <p className="for-kid">{kid ? s.shownFor(kidLabel(kid, active, lang), formatKidAge(kid, lang)) : s.shownAll}</p>
           <KidPills kids={kids} active={active} setActive={setActive} lang={lang} id="card" />
         </>
       )}

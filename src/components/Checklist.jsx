@@ -5,7 +5,7 @@ import CK from '../../content/checklist.json';
 import { Refs } from './Common.jsx';
 import { BIRTH_TEXT } from './birthText.js';
 import { LOCALE } from '../lib/i18n.js';
-import { dueDates, daysBetween, itemNotes, isDone, setDone, progress, visiblePhases } from '../lib/checklist.js';
+import { dueDates, daysBetween, itemNotes, isDone, setDone, progress, visiblePhases, kidMonths } from '../lib/checklist.js';
 import { localDate } from '../lib/util.js';
 
 const L = (o, lang) => (o ? o[lang] || o.it || {} : {});
@@ -32,6 +32,7 @@ function Item({ it, kid, lang, s, today, onPatch, onOpenVax }) {
   const tx = L(it, lang);
   const done = isDone(kid.checklist, it.id);
   const dues = dueDates(it, kid.birth);
+  const expecting = !kid.birth && !!kid.expecting;
   const { region, local } = itemNotes(it, kid);
   const cid = `ck-${kid.id}-${it.id}`;
   return (
@@ -43,6 +44,7 @@ function Item({ it, kid, lang, s, today, onPatch, onOpenVax }) {
           <label htmlFor={cid} className="ck-t">{tx.t}</label>
           <div className="ck-chips">
             <span className="chip muted">{s.ckCat[it.cat]}</span>
+            {expecting && it.due?.filter((x) => x.l !== 'firstDose').map((x) => <span key={x.l} className="chip">{s.ckFromBirth}: {s.ckDue[x.l]} {x.m ? s.ckMonths(x.m) : s.ckDays(x.d)}</span>)}
             {dues.map((d) => {
               const n = daysBetween(today, d.date);
               const past = n < 0 && !done;
@@ -71,16 +73,19 @@ export default function Checklist({ kid, lang, onPatch, onOpenVax }) {
   const [todoOnly, setTodoOnly] = useState(false);
   const phases = useMemo(() => visiblePhases(CK.phases, kid, { todoOnly }), [kid, todoOnly]);
   const pr = progress(CK.phases, kid);
+  const noAge = kidMonths(kid) == null;
   return (
     <div className="ck">
       {!kid.istat && <p className="small muted">{s.ckNoComune}</p>}
       <p className="small muted">{CK.note[lang] || CK.note.it} <Refs ids={CK.noteSources} /> <strong>{s.ckVerified(fmt(CK.verified, lang))}.</strong></p>
       <p className="small muted">{s.ckSync}</p>
+      {noAge && <p className="small muted" role="status">{s.ckNeedBirth}</p>}
+      {kid.birth && <p className="small muted">{s.ckAgeNote(kid.name || s.ckThisKid)}</p>}
       <div className="ck-bar">
         <span className="small" role="status">{s.ckProgress(pr.done, pr.total)}</span>
         <button type="button" className={`btn small ${todoOnly ? 'primary' : ''}`} aria-pressed={todoOnly} onClick={() => setTodoOnly(!todoOnly)}>{s.ckOnlyTodo}</button>
       </div>
-      {!phases.length && <p className="muted small">{s.ckEmptyTodo}</p>}
+      {!phases.length && !noAge && <p className="muted small">{s.ckEmptyTodo}</p>}
       {phases.map((p) => (
         <div key={p.id} className="ck-phase">
           <h4>{(p.title[lang] || p.title.it)}</h4>

@@ -1,11 +1,10 @@
 // «Nidi e scuole dell'infanzia» nella scheda del bimbo: elenco per distanza con filtri, scheda con fonte per campo,
 // note private del genitore (placeNotes, sincronizzate) e confronto affiancato. Dati statici: src/lib/places.js.
 import React, { useEffect, useMemo, useState } from 'react';
-import { loadIndex, loadRegion } from '../lib/places.js';
-import { levelsForAge, listPlaces, mapsUrl, safeUrl, noteId, noteEmpty, cleanNote, srcInfo, compareRows, posSrcInfo, posTextKey } from '../lib/schools.js';
+import { loadIndex, loadRegion, regionsNear, nearestComune, mergeRegions } from '../lib/places.js';
+import { enrollmentLevels, listPlaces, mapsUrl, safeUrl, noteId, noteEmpty, cleanNote, srcInfo, compareRows, posSrcInfo, posTextKey } from '../lib/schools.js';
 import { BIRTH_TEXT } from './birthText.js';
 import { LOCALE } from '../lib/i18n.js';
-import { monthsAt } from '../lib/growth.js';
 import { localDate } from '../lib/util.js';
 
 const PAGE = 15;
@@ -130,8 +129,10 @@ function Compare({ places, s, lang, sources, notes }) {
 
 export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
   const s = BIRTH_TEXT[lang];
-  const levels = useMemo(() => levelsForAge(kid.birth ? monthsAt(kid.birth, localDate()) : NaN), [kid.birth]);
-  const [data, setData] = useState(null);
+  const enr = useMemo(() => enrollmentLevels(kid, localDate()), [kid.birth, kid.expecting]); // eslint-disable-line react-hooks/exhaustive-deps
+  const levels = enr.levels;
+  const [home, setHome] = useState(null); // file della regione del bimbo
+  const [near, setNear] = useState(null); // file delle regioni attorno alla posizione (solo con «Dalla mia posizione»)
   const [sources, setSources] = useState([]);
   const [err, setErr] = useState(false);
   const [mode, setMode] = useState('comune'); // 'comune' | 'me'
@@ -150,17 +151,33 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
     if (!kid.region) return undefined;
     let alive = true;
     setErr(false);
-    loadRegion(kid.region).then((r) => alive && setData(r)).catch(() => alive && setErr(true));
+    loadRegion(kid.region).then((r) => alive && setHome(r)).catch(() => alive && setErr(true));
     loadIndex().then((i) => alive && setSources(i.sources || [])).catch(() => {});
     return () => { alive = false; };
   }, [kid.region]);
 
-  const comune = data?.comuni.find((c) => c.istat === kid.istat);
+  useEffect(() => { setLevel(levels.length === 1 ? levels[0] : 'all'); }, [levels.join()]); // eslint-disable-line react-hooks/exhaustive-deps
+  // Con la posizione: si caricano le regioni attorno al punto (anche se diverse da quella del bimbo).
+  useEffect(() => {
+    if (mode !== 'me' || !pos) { setNear(null); return undefined; }
+    let alive = true;
+    loadIndex().then((i) => {
+      const codes = regionsNear(i, pos);
+      if (!codes.length) return null;
+      return Promise.all(codes.map((c) => loadRegion(c).catch(() => null))).then((rs) => alive && setNear(mergeRegions(rs)));
+    }).catch(() => {});
+    return () => { alive = false; };
+  }, [mode, pos?.lat, pos?.lon]); // eslint-disable-line react-hooks/exhaustive-deps
+  const data = mode === 'me' && near ? near : home;
+  const here = mode === 'me' && pos ? nearestComune(data?.comuni, pos) : null;
+  const scopeIstat = here ? here.istat : kid.istat;
+  const scopeName = here ? here.name : (kid.comune || '');
+  const comune = home?.comuni.find((c) => c.istat === kid.istat);
   const origin = mode === 'me' && pos ? pos : comune && Number.isFinite(comune.lat) ? { lat: comune.lat, lon: comune.lon } : null;
   const notes = useMemo(() => Object.fromEntries(placeNotes.map((n) => [n.id, n])), [placeNotes]);
   const wanted = level === 'all' ? ['nido', 'infanzia'] : [level];
-  const list = useMemo(() => (data ? listPlaces(data, { levels: wanted, gestione: gestione || undefined, istat: scope === 'comune' ? kid.istat : undefined, text, origin }) : []),
-    [data, level, gestione, scope, text, origin?.lat, origin?.lon, kid.istat]); // eslint-disable-line react-hooks/exhaustive-deps
+  const list = useMemo(() => (data ? listPlaces(data, { levels: wanted, gestione: gestione || undefined, istat: scope === 'comune' ? scopeIstat : undefined, text, origin }) : []),
+    [data, level, gestione, scope, text, origin?.lat, origin?.lon, scopeIstat]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { setShown(PAGE); }, [level, gestione, scope, text, mode]);
 
   if (!kid.istat || !kid.region) return <p className="small muted">{s.scNoComune}</p>;
@@ -198,7 +215,7 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
         <strong className="small">{s.scFrom}</strong>
         <div className="sc-btns">
           <button type="button" className={`btn small ${mode === 'comune' ? 'primary' : ''}`} aria-pressed={mode === 'comune'} onClick={() => setMode('comune')}>{s.scFromComune(kid.comune || comune?.name || '')}</button>
-          <button type="button" className={`btn small ${mode === 'me' ? 'primary' : ''}`} aria-pressed={mode === 'me'} onClick={useMe}>📍 {pos ? s.scFromMe : s.scUseMe}</button>
+          <button type="button" className={`btn small ${mode === 'me' ? 'primary' : ''}`} aria-pressed={mode === 'me'} onClick={useMe}>📍 {pos ? (here ? s.scFromMeNear(here.name) : s.scFromMe) : s.scUseMe}</button>
         </div>
         <p className="small muted">{s.scUseMeWhy}</p>
         {geoMsg && <p className="small" role="status">{geoMsg}</p>}
@@ -208,8 +225,9 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
 
       <div className="sc-filters">
         {sel(s.scLevel, level, setLevel, [['all', s.scLevels.all], ['nido', s.scLevels.nido], ['infanzia', s.scLevels.infanzia]])}
+        {enr.reason !== 'unknown' && <p className="small muted sc-enr">{s.scEnroll(enr.year, enr.reason)}</p>}
         {sel(s.scGest, gestione, setGestione, [['', s.scGests.all], ['statale', s.scGests.statale], ['paritaria', s.scGests.paritaria]])}
-        {sel(s.scScope, scope, setScope, [['all', s.scScopeAll], ['comune', s.scScopeOne(kid.comune || comune?.name || '')]])}
+        {sel(s.scScope, scope, setScope, [['all', data?.regions ? s.scScopeNear : s.scScopeAll], ['comune', s.scScopeOne(scopeName || comune?.name || '')]])}
         <label className="field"><span>{s.scText}</span><input type="search" value={text} onChange={(e) => setText(e.target.value)} autoComplete="off" /></label>
       </div>
 

@@ -1,7 +1,7 @@
 import React, { lazy, Suspense, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { t } from '../lib/i18n.js';
-import { validBirth } from '../lib/age.js';
+import { validKid } from '../lib/age.js';
 import { KidForm } from './KidForm.jsx';
 import { LangSwitch, Wait, tap } from './Common.jsx';
 import { useAudio } from '../lib/audio/useAudio.jsx';
@@ -15,7 +15,7 @@ import { THEMES, loadTheme, saveTheme } from '../lib/theme.js';
 import ErrorBoundary from './ErrorBoundary.jsx';
 const SyncCard = lazy(() => import('./SyncCard.jsx'));
 const KidSections = lazy(() => import('./KidSections.jsx'));
-const KEYS = ['birth', 'istat', 'region'];
+const KEYS = ['birth', 'istat', 'region', 'expecting'];
 
 export default function Settings({ lang, setLang, kids, setKids, onReset, syncState, onSync, onKidPatch, onOpenVax, placeNotes = [], setPlaceNotes }) {
   const s = t(lang);
@@ -26,7 +26,7 @@ export default function Settings({ lang, setLang, kids, setKids, onReset, syncSt
   const [confirmReset, setConfirmReset] = useState(false);
   const [rmIdx, setRmIdx] = useState(null); // bimbo già salvato di cui si chiede conferma di eliminazione
   const today = localDate();
-  const valid = draft.length > 0 && draft.every((k) => validBirth(k.birth));
+  const valid = draft.length > 0 && draft.every((k) => validKid(k));
   const dirty = JSON.stringify(draft) !== JSON.stringify(kids);
   // spunte e altri campi scritti subito (fuori dal pulsante Salva): vanno sia allo stato sia alla bozza
   const patchKid = (id, patch) => { setDraft((d) => d.map((x) => (x.id === id ? { ...x, ...patch } : x))); onKidPatch?.(id, patch); };

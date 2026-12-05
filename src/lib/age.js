@@ -45,7 +45,17 @@ export function ageMatch(months, from, to, tol = TOLERANCE_MONTHS) {
   return null;
 }
 
-export function formatAge(birthISO, lang, today = new Date()) {
+export const EXPECTING_LABEL = { it: 'in arrivo', ru: 'ожидается', en: 'on the way' };
+
+/** Bimbo «in arrivo»: non ancora nato, senza data di nascita. */
+export const isExpecting = (kid) => !!kid && !!kid.expecting && !kid.birth;
+/** Bimbo utilizzabile: data di nascita valida oppure in arrivo. */
+export const validKid = (kid, today = new Date()) => !!kid && (validBirth(kid.birth, today) || isExpecting(kid));
+/** Età a parole di un bimbo (anche «in arrivo»). */
+export const formatKidAge = (kid, lang, today = new Date()) => (isExpecting(kid) ? EXPECTING_LABEL[lang] || EXPECTING_LABEL.it : formatAge(kid?.birth, lang, today));
+
+export function formatAge(birthISO, lang, today = new Date(), expecting = false) {
+  if (expecting && !birthISO) return EXPECTING_LABEL[lang] || EXPECTING_LABEL.it;
   const m = ageInMonths(birthISO, today);
   if (m == null) return '';
   if (m < 2) {

@@ -1,6 +1,7 @@
 // Pratiche dopo la nascita: logica pura (scadenze, varianti locali, spunte). Dati in content/checklist.json.
 // Date sempre "locali" (mai toISOString): vedi util.js.
 import { localDate } from './util.js';
+import { monthsAt } from './growth.js';
 
 const ymd = (s) => { const [y, m, d] = String(s).split('-').map(Number); return new Date(y, m - 1, d); };
 const dim = (y, m) => new Date(y, m + 1, 0).getDate();
@@ -42,11 +43,28 @@ export function itemNotes(item, kid = {}) {
   };
 }
 
+/** Mesi di vita del bimbo oggi: -1 se in arrivo, null se senza data valida e non in arrivo. */
+export function kidMonths(kid = {}, today = localDate()) {
+  if (kid.birth) { const m = monthsAt(kid.birth, today); return Number.isFinite(m) ? Math.max(0, m) : null; }
+  return kid.expecting ? -1 : null;
+}
+
+/** Finestra [da, a] in mesi in cui la voce è proposta: quella della voce, altrimenti quella della fase. */
+export const itemMonths = (item, phase) => item.months || phase?.months || null;
+
+/** La voce è adatta all'età? Senza età (né data né «in arrivo») nessuna voce; senza finestra sempre. */
+export function itemInWindow(item, phase, kid = {}, today = localDate()) {
+  const w = itemMonths(item, phase);
+  if (!w) return true;
+  const m = kidMonths(kid, today);
+  return m != null && w[0] <= m && m <= w[1];
+}
+
 /** Fasi con le sole voci valide per il bimbo; con `todoOnly` solo quelle non spuntate. Le fasi vuote spariscono. */
-export function visiblePhases(phases, kid = {}, { todoOnly = false } = {}) {
+export function visiblePhases(phases, kid = {}, { todoOnly = false, today = localDate() } = {}) {
   const done = kid.checklist || {};
   return phases
-    .map((p) => ({ ...p, items: p.items.filter((it) => itemVisible(it, kid) && !(todoOnly && isDone(done, it.id))) }))
+    .map((p) => ({ ...p, items: p.items.filter((it) => itemVisible(it, kid) && itemInWindow(it, p, kid, today) && !(todoOnly && isDone(done, it.id))) }))
     .filter((p) => p.items.length);
 }
 
@@ -69,8 +87,8 @@ export function mergeChecklist(a = {}, b = {}) {
   return out;
 }
 
-/** { done, total } sulle voci valide per il bimbo. */
-export function progress(phases, kid = {}) {
-  const items = phases.flatMap((p) => p.items).filter((it) => itemVisible(it, kid));
+/** { done, total } sulle voci valide e adatte all'età del bimbo. */
+export function progress(phases, kid = {}, today = localDate()) {
+  const items = phases.flatMap((p) => p.items.filter((it) => itemVisible(it, kid) && itemInWindow(it, p, kid, today)));
   return { done: items.filter((it) => isDone(kid.checklist, it.id)).length, total: items.length };
 }

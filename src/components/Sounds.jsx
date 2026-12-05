@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { TRACKS } from '../lib/audio/engine.js';
 import { TRACK_TEXT, SOUND_STRINGS } from '../lib/audio/tracks-i18n.js';
 import { useAudio } from '../lib/audio/useAudio.jsx';
-import { ageMatch, formatAge } from '../lib/age.js';
+import { ageMatch, formatKidAge } from '../lib/age.js';
 import { KidPills, kidLabel, spring, tap } from './Common.jsx';
 import { Mobile } from './Paper.jsx';
 import { IconMoon, IconBall, IconPlay, IconStop } from './Icons.jsx';
@@ -136,7 +136,7 @@ export default function Sounds({ lang, kids, active, setActive, months, group, s
         </motion.div>
       )}</AnimatePresence>
       <h1 style={night ? undefined : { color: 'var(--ink)' }}>{s.title}</h1>
-      <p className="muted small" style={{ marginTop: 4 }}>{kid ? s.forKid(kidLabel(kid, active, lang), formatAge(kid.birth, lang)) : s.forAll}</p>
+      <p className="muted small" style={{ marginTop: 4 }}>{kid ? s.forKid(kidLabel(kid, active, lang), formatKidAge(kid, lang)) : s.forAll}</p>
 
       <div className="seg" role="tablist">
         {[['sleep', s.sleep, <IconMoon key="m" />], ['play', s.play, <IconBall key="b" />]].map(([g, l, ic]) => (

@@ -48,3 +48,20 @@ describe('testo', () => {
     expect(processTerm('йогурт', 'ru')).toBe('йогурт');
   });
 });
+
+describe('bimbo in arrivo', async () => {
+  const { formatKidAge, isExpecting, validKid } = await import('../src/lib/age.js');
+  it('formatAge / formatKidAge', () => {
+    expect(formatAge('', 'it', new Date(), true)).toBe('in arrivo');
+    expect(formatKidAge({ expecting: true, birth: '' }, 'ru')).toBe('ожидается');
+    expect(formatKidAge({ expecting: true }, 'en')).toBe('on the way');
+    expect(formatKidAge({ birth: '2024-01-08' }, 'it', new Date(2026, 10, 8))).toBe('2 anni e 10 mesi');
+  });
+  it('validazione: data valida oppure in arrivo', () => {
+    expect(validKid({ birth: '', expecting: true })).toBe(true);
+    expect(validKid({ birth: '' })).toBe(false);
+    expect(validKid({ birth: '2999-01-01' })).toBe(false);
+    expect(validKid({ birth: '2024-01-08' })).toBe(true);
+    expect(isExpecting({ birth: '2024-01-08', expecting: true })).toBe(false);
+  });
+});

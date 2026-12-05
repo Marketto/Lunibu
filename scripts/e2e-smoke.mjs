@@ -33,7 +33,7 @@ const birth = new Date(Date.now() - 4.5 * 365.25 * 864e5).toISOString().slice(0,
 const day = new Date(Date.now() - 2 * 864e5).toISOString().slice(0, 10);
 const seed = (lang) => ({
   lang, accepted: true, terms: TERMS_VERSION, activeKid: 0,
-  kids: [{ id: 'k1', name: 'Test', birth, sex: 'f' }],
+  kids: [{ id: 'k1', name: 'Test', birth, sex: 'f' }, { id: 'k2', name: 'Attesa', birth: '', expecting: true }],
   growth: [{ id: 'g1', kidId: 'k1', date: day, weight: 16, height: 103 }],
   temps: [{ id: 't1', kidId: 'k1', at: `${day}T10:00`, value: 37.8, site: 'ascella' }],
   meds: [], medPlans: [], milestones: []
@@ -69,6 +69,11 @@ try {
           await page.waitForTimeout(500);
           await page.screenshot({ path: join(shots, `${lang}-diario-${i}.png`) });
         }
+        // bimbo in arrivo: il diario mostra solo il messaggio
+        await page.locator('.diary .kid-pill').nth(1).click({ timeout: 3000 }).catch((e) => errors.push(`[${lang}] bimbo in arrivo: ${e.message.split('\n')[0]}`));
+        await page.waitForTimeout(500);
+        if (!(await page.locator('.diary [role="status"]').count())) errors.push(`[${lang}] diario in arrivo: manca il messaggio`);
+        await page.screenshot({ path: join(shots, `${lang}-diario-arrivo.png`) });
       }
     }
     await page.close();

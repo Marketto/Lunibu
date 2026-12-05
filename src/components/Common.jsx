@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { t } from '../lib/i18n.js';
 import { CAT } from '../lib/categories.js';
-import { formatAge, formatRange } from '../lib/age.js';
+import { formatKidAge, formatRange } from '../lib/age.js';
 import { PaperIcon } from './Paper.jsx';
 import { IconCare, IconAlert, IconShift } from './Icons.jsx';
 import { Character } from './Characters.jsx';
@@ -34,7 +34,7 @@ export function kidLabel(kid, i, lang) {
 // Selettore del figlio: una "pillola" per bimbo + "Tutte le età"
 export function KidPills({ kids, active, setActive, lang, id = 'kp', noAll = false }) {
   const s = t(lang);
-  const items = kids.map((k, i) => ({ i, label: kidLabel(k, i, lang), age: formatAge(k.birth, lang) }));
+  const items = kids.map((k, i) => ({ i, label: kidLabel(k, i, lang), age: formatKidAge(k, lang) }));
   if (!noAll) items.push({ i: -1, label: s.allAges, age: '' });
   return (
     <div className="kid-pills" role="tablist" aria-label={s.searchFor}>

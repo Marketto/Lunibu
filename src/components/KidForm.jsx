@@ -22,9 +22,18 @@ export function KidForm({ kid, index, lang, onChange, onRemove, children }) {
         <strong>{label}</strong>
         {onRemove && <button className="rm" onClick={onRemove}>{s.remove}</button>}
       </div>
+      <label className="check">
+        <input type="checkbox" checked={!!kid.expecting && !kid.birth} onChange={(e) => {
+          const rest = { ...kid }; delete rest.expecting;
+          onChange(e.target.checked ? { ...rest, birth: '', expecting: true } : rest);
+        }} />
+        <span className="box" aria-hidden="true">{kid.expecting && !kid.birth ? '✓' : ''}</span>
+        <span>{s.expectingLabel}</span>
+      </label>
       <label className="field">
         <span>{s.birthDate}</span>
-        <input type="date" max={todayISO()} value={kid.birth || ''} onChange={(e) => onChange({ ...kid, birth: e.target.value })} />
+        <input type="date" max={todayISO()} value={kid.birth || ''} disabled={!!kid.expecting && !kid.birth}
+          onChange={(e) => { const rest = { ...kid }; delete rest.expecting; onChange({ ...rest, birth: e.target.value }); }} />
       </label>
       {future && <p className="error">{s.birthFuture}</p>}
       {!future && kid.birth && !validBirth(kid.birth) && <p className="error">{s.birthTooOld}</p>}

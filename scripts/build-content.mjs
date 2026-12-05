@@ -151,6 +151,8 @@ for (const m of miles) {
   srcOk('checklist.json:note', ck.noteSources);
   for (const ph of ck.phases) {
     const pw = `checklist.json:${ph.id}`;
+    const okMonths = (mm) => Array.isArray(mm) && mm.length === 2 && mm.every((x) => typeof x === 'number' && Number.isFinite(x)) && mm[0] <= mm[1];
+    if (!okMonths(ph.months)) errors.push(`${pw} months non valido (atteso [da, a] con da <= a)`);
     if (!ph.title?.it || !ph.when?.it) errors.push(`${pw} title/when it mancanti`);
     if (hasRu && (!ph.title?.ru || !ph.when?.ru)) errors.push(`${pw} title/when ru mancanti`);
     if (hasEn && (!ph.title?.en || !ph.when?.en)) enProblem(`${pw} title/when en mancanti`);
@@ -158,6 +160,7 @@ for (const m of miles) {
       const w = `checklist.json:${it.id}`;
       if (!it.id || seen.has(it.id)) errors.push(`${w} id mancante o duplicato`);
       seen.add(it.id);
+      if (it.months !== undefined && !okMonths(it.months)) errors.push(`${w} months non valido (atteso [da, a] con da <= a)`);
       if (!CATS.includes(it.cat)) errors.push(`${w} cat non valida ${it.cat}`);
       for (const d of it.due || []) if (!(d.d > 0 || d.m > 0) || !DUE_L.includes(d.l)) errors.push(`${w} due non valido`);
       for (const r of it.regions || []) if (!/^\d{2}$/.test(r)) errors.push(`${w} regione non valida ${r}`);

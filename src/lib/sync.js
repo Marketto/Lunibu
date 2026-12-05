@@ -111,7 +111,7 @@ export function buildQuickPayload(state, { now = Date.now(), medsOnly = false, a
   // anche i vaccini registrati di recente (dato sanitario del minore: viaggia cifrato come il resto)
   const vaccines = (state.vaccines || []).filter((x) => recent(x) && !medsOnly);
   const kidIds = new Set([...kidIds0, ...medPlans.map((p) => p.kidId), ...milestones.map((x) => x.kidId), ...temps.map((x) => x.kidId), ...vaccines.map((x) => x.kidId)]);
-  const kids = (state.kids || []).filter((k) => kidIds.has(k.id)).map(({ id, birth, name, sex, country }) => ({ id, birth, name, ...(sex ? { sex } : {}), ...(country ? { country } : {}) }));
+  const kids = (state.kids || []).filter((k) => kidIds.has(k.id)).map(({ id, birth, name, sex, country, expecting }) => ({ id, birth, name, ...(expecting && !birth ? { expecting: true } : {}), ...(sex ? { sex } : {}), ...(country ? { country } : {}) }));
   const deleted = Object.fromEntries(Object.entries(state.deleted || {}).filter(([, t]) => t >= since));
   return { format: 'lunibu-sync', v: 1, quick: true, exportedAt: new Date(now).toISOString(), appVersion, kids, growth, meds, medPlans, milestones, temps, vaccines, deleted };
 }
@@ -224,6 +224,9 @@ export function mergeData(local, remote, { now = Date.now() } = {}) {
     if (m) {
       used.add(m.id);
       kidMap[rk.id] = m.id;
+      // in arrivo → nato: la data di nascita arriva dall'altro telefono e toglie «in arrivo»
+      if (!m.birth && rk.birth) { m.birth = rk.birth; delete m.expecting; }
+      else if (!m.birth && !m.expecting && rk.expecting) m.expecting = true;
       for (const f of ['sex', 'gaWeeks', 'name', 'country', 'istat', 'region']) if (!m[f] && rk[f]) m[f] = rk[f];
       if (rk.checklist) m.checklist = mergeChecklist(m.checklist, rk.checklist); // spunte: per voce vince la data più recente
     } else { kids.push({ ...rk }); kidMap[rk.id] = rk.id; addedKids++; }

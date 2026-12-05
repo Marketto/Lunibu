@@ -16,10 +16,14 @@
         "ru": "До родов",
         "en": "Before the birth"
       },
+      "months": [
+        -1,
+        -1
+      ],
       "title": {
-        "it": "Prima del parto",
-        "ru": "До родов",
-        "en": "Before the birth"
+        "it": "Dalla gravidanza",
+        "ru": "С беременности",
+        "en": "From pregnancy"
       },
       "items": [
         {
@@ -40,7 +44,11 @@
           "en": {
             "t": "Anti-abandonment device in the car",
             "n": "A driver transporting a child under 4 years of age in a car, secured to the seat with a restraint system, must use an anti-abandonment alarm device (art. 172, paragraph 1-bis, of the Highway Code, introduced by law 117/2018)."
-          }
+          },
+          "months": [
+            -1,
+            48
+          ]
         },
         {
           "id": "spid",
@@ -59,7 +67,11 @@
           "en": {
             "t": "SPID, CIE or CNS for online services",
             "n": "To access INPS online services you need SPID, CIE or CNS, which are considered equivalent (INPS)."
-          }
+          },
+          "months": [
+            -1,
+            144
+          ]
         },
         {
           "id": "nome",
@@ -78,7 +90,11 @@
           "en": {
             "t": "The child's surname",
             "n": "The child takes the surnames of both parents, in the order they agree on, unless the parents agree, at the time of birth (or of acknowledgment), to give the surname of only one of them (Constitutional Court, ruling 131/2022)."
-          }
+          },
+          "months": [
+            -1,
+            1
+          ]
         },
         {
           "id": "paternita-avviso",
@@ -86,7 +102,11 @@
           "sources": [
             "CK1"
           ],
-          "validFor": { "it": "figli nati nel 2026", "ru": "для детей, родившихся в 2026 году", "en": "children born in 2026" },
+          "validFor": {
+            "it": "figli nati nel 2026",
+            "ru": "для детей, родившихся в 2026 году",
+            "en": "children born in 2026"
+          },
           "it": {
             "t": "Congedo di paternità obbligatorio: avviso al datore di lavoro",
             "n": "Per i padri lavoratori dipendenti, privati e pubblici: dieci giorni lavorativi (venti in caso di parto plurimo), con indennità pari al 100% della retribuzione, da usare da due mesi prima della data presunta del parto fino a cinque mesi dopo la nascita. Il padre comunica per iscritto al datore di lavoro i giorni scelti almeno cinque giorni prima, ove possibile in base alla data presunta del parto. Sono esclusi i lavoratori autonomi e gli iscritti alla Gestione separata (INPS)."
@@ -98,7 +118,11 @@
           "en": {
             "t": "Mandatory paternity leave: notice to the employer",
             "n": "For fathers who are employees, in the private and public sectors: ten working days (twenty in the case of a multiple birth), with an allowance equal to 100% of salary, to be used from two months before the expected date of birth until five months after the birth. The father notifies the employer in writing of the days chosen at least five days in advance, where possible based on the expected date of birth. Self-employed workers and those enrolled in the Gestione separata are excluded (INPS)."
-          }
+          },
+          "months": [
+            -1,
+            5
+          ]
         },
         {
           "id": "maternita",
@@ -106,7 +130,11 @@
           "sources": [
             "CK2"
           ],
-          "validFor": { "it": "figli nati nel 2026", "ru": "для детей, родившихся в 2026 году", "en": "children born in 2026" },
+          "validFor": {
+            "it": "figli nati nel 2026",
+            "ru": "для детей, родившихся в 2026 году",
+            "en": "children born in 2026"
+          },
           "it": {
             "t": "Congedo di maternità e domanda all'INPS",
             "n": "Per le lavoratrici dipendenti il congedo di maternità di norma inizia due mesi prima della data presunta del parto e prosegue per tre mesi dopo, con indennità pari all'80% della retribuzione media globale giornaliera. La domanda si presenta all'INPS online, tramite Contact Center o patronato, prima dei due mesi che precedono la data prevista del parto; il certificato di gravidanza lo trasmette un medico del SSN o convenzionato. Con la flessibilità ci si può astenere dal mese precedente il parto e nei quattro mesi successivi, se il medico specialista del SSN (o convenzionato) e il medico competente per la sicurezza sul lavoro attestano che non c'è pregiudizio per la salute della gestante e del nascituro (INPS)."
@@ -118,7 +146,11 @@
           "en": {
             "t": "Maternity leave and application to INPS",
             "n": "For female employees, maternity leave normally starts two months before the expected date of birth and continues for three months after, with an allowance equal to 80% of the average global daily salary. The application is submitted to INPS online, through the Contact Center or a patronato (welfare assistance office), before the two months preceding the expected date of birth; the pregnancy certificate is sent by a National Health Service (SSN) or accredited doctor. With flexible leave, a woman can take leave from the month before the birth and for the four months after, if the SSN (or accredited) specialist and the occupational health doctor certify that there is no risk to the health of the pregnant woman and the unborn child (INPS)."
-          }
+          },
+          "months": [
+            -1,
+            5
+          ]
         },
         {
           "id": "vaccini-gravidanza",
@@ -137,7 +169,11 @@
           "en": {
             "t": "Vaccines in pregnancy",
             "n": "Pertussis (whooping cough): vaccination is recommended and must be offered in every pregnancy, in the third trimester (ideally at the 28th week, between the 27th and 36th), even if the woman has already had pertussis, was vaccinated the previous year or is up to date with her ten-year boosters. Influenza: inactivated vaccine in the second-third trimester of pregnancy or postpartum, at the start of the influenza season (ISS)."
-          }
+          },
+          "months": [
+            -1,
+            1
+          ]
         }
       ]
     },
@@ -148,6 +184,10 @@
         "ru": "Дни 0–10",
         "en": "Days 0-10"
       },
+      "months": [
+        -1,
+        1
+      ],
       "title": {
         "it": "Alla nascita",
         "ru": "При рождении",
@@ -287,7 +327,15 @@
             "t": "Antibody against respiratory syncytial virus (RSV)",
             "n": "The State-Regions Agreement 3/CSR of 1/15/2026 provides for universal access to passive immunization against RSV for newborns born from April 1, 2025 (and for frail children under 24 months), promoted by birth centers before discharge; it concerns the 2025/2026 campaign."
           },
-          "validFor": { "it": "campagna 2025/2026", "ru": "кампания 2025/2026", "en": "2025/2026 campaign" }
+          "validFor": {
+            "it": "campagna 2025/2026",
+            "ru": "кампания 2025/2026",
+            "en": "2025/2026 campaign"
+          },
+          "months": [
+            -1,
+            1
+          ]
         },
         {
           "id": "pediatra-punto-nascita",
@@ -316,10 +364,14 @@
     {
       "id": "casa",
       "when": {
-        "it": "Primi due mesi",
-        "ru": "Первые два месяца",
-        "en": "First two months"
+        "it": "Dopo la nascita",
+        "ru": "После рождения",
+        "en": "After the birth"
       },
+      "months": [
+        0,
+        3
+      ],
       "title": {
         "it": "A casa",
         "ru": "Дома",
@@ -395,7 +447,11 @@
           "en": {
             "t": "Choosing the pediatrician",
             "n": "Choosing the pediatrician is up to the parent or legal guardian, among the pediatricians listed with the local health authority (Azienda sanitaria) of residence; pediatricians take on choices from birth until the sixth birthday. The choice can be revoked at any time (national collective agreement for family pediatricians)."
-          }
+          },
+          "months": [
+            0,
+            72
+          ]
         },
         {
           "id": "prima-visita",
@@ -508,17 +564,25 @@
           "en": {
             "t": "First cycle of vaccinations",
             "n": "The first dose of hexavalent and pneumococcal vaccine is scheduled at 2 completed months (from the 61st day of life); the rotavirus vaccine is recommended from the sixth week of life (ISS). The complete schedule is in the vaccine register of the Diary."
-          }
+          },
+          "months": [
+            0,
+            11
+          ]
         }
       ]
     },
     {
       "id": "inps",
       "when": {
-        "it": "Primi mesi",
-        "ru": "Первые месяцы",
-        "en": "First months"
+        "it": "Domande e congedi",
+        "ru": "Заявления и отпуска",
+        "en": "Applications and leave"
       },
+      "months": [
+        0,
+        144
+      ],
       "title": {
         "it": "ISEE e domande INPS",
         "ru": "ISEE и заявления в INPS",
@@ -537,7 +601,11 @@
           "sources": [
             "CK1"
           ],
-          "validFor": { "it": "figli nati nel 2026", "ru": "для детей, родившихся в 2026 году", "en": "children born in 2026" },
+          "validFor": {
+            "it": "figli nati nel 2026",
+            "ru": "для детей, родившихся в 2026 году",
+            "en": "children born in 2026"
+          },
           "it": {
             "t": "Usare il congedo di paternità",
             "n": "Per i padri lavoratori dipendenti, i dieci giorni lavorativi (venti in caso di parto plurimo) di congedo di paternità si possono usare fino a cinque mesi dopo la nascita (INPS)."
@@ -549,7 +617,11 @@
           "en": {
             "t": "Using paternity leave",
             "n": "For fathers who are employees, the ten working days (twenty in the case of a multiple birth) of paternity leave can be used up to five months after the birth (INPS)."
-          }
+          },
+          "months": [
+            0,
+            5
+          ]
         },
         {
           "id": "isee",
@@ -557,7 +629,11 @@
           "sources": [
             "CK5"
           ],
-          "validFor": { "it": "anno 2026", "ru": "2026 год", "en": "year 2026" },
+          "validFor": {
+            "it": "anno 2026",
+            "ru": "2026 год",
+            "en": "year 2026"
+          },
           "it": {
             "t": "ISEE e nuovo figlio",
             "n": "Per l'assegno unico l'importo dipende dall'ISEE: per ricevere l'importo corretto serve rinnovare l'ISEE. Con un nuovo figlio occorre inserire una nuova scheda per il figlio (INPS)."
@@ -578,7 +654,11 @@
             "CK6",
             "CK5"
           ],
-          "validFor": { "it": "anno 2026", "ru": "2026 год", "en": "year 2026" },
+          "validFor": {
+            "it": "anno 2026",
+            "ru": "2026 год",
+            "en": "year 2026"
+          },
           "it": {
             "t": "Assegno unico e universale",
             "n": "Per i nuovi nati il beneficio decorre dal settimo mese di gravidanza. L'importo dipende dall'ISEE; senza ISEE valido si ricevono gli importi minimi. Per il 2026 gli importi sono rivalutati dell'1,4% e per i figli sotto un anno l'importo sale del 50% (INPS)."
@@ -604,7 +684,11 @@
           "sources": [
             "CK7"
           ],
-          "validFor": { "it": "figli nati, in affido preadottivo o adottati dal 1/1/2025", "ru": "дети, родившиеся, переданные на предусыновительную опеку или усыновлённые с 1/1/2025", "en": "children born, placed for pre-adoptive foster care, or adopted from 1/1/2025" },
+          "validFor": {
+            "it": "figli nati, in affido preadottivo o adottati dal 1/1/2025",
+            "ru": "дети, родившиеся, переданные на предусыновительную опеку или усыновлённые с 1/1/2025",
+            "en": "children born, placed for pre-adoptive foster care, or adopted from 1/1/2025"
+          },
           "it": {
             "t": "Bonus nuovi nati",
             "n": "Contributo di 1.000 euro una tantum per ogni figlio nato, in affido preadottivo o adottato dal 1° gennaio 2025, con ISEE fino a 40.000 euro (gli importi dell'assegno unico non entrano nel calcolo). La domanda va presentata entro 120 giorni dalla nascita o dall'ingresso del minore in famiglia, a pena di decadenza (INPS)."
@@ -616,7 +700,11 @@
           "en": {
             "t": "Newborn bonus",
             "n": "One-time contribution of 1,000 euros for each child born, in pre-adoptive foster care or adopted from January 1, 2025, with an ISEE of up to 40,000 euros (single allowance amounts are not included in the calculation). The application must be submitted within 120 days of the birth or of the minor's entry into the family, on pain of forfeiture (INPS)."
-          }
+          },
+          "months": [
+            0,
+            3.95
+          ]
         },
         {
           "id": "stato-famiglia",
@@ -645,7 +733,11 @@
             "CK4",
             "CK34"
           ],
-          "validFor": { "it": "mesi all'80%: figli nati, adottati o affidati dal 1/1/2025", "ru": "месяцы с выплатой 80%: дети, родившиеся, усыновлённые или переданные под опеку с 1/1/2025", "en": "months at 80%: children born, adopted, or placed in foster care from 1/1/2025" },
+          "validFor": {
+            "it": "mesi all'80%: figli nati, adottati o affidati dal 1/1/2025",
+            "ru": "месяцы с выплатой 80%: дети, родившиеся, усыновлённые или переданные под опеку с 1/1/2025",
+            "en": "months at 80%: children born, adopted, or placed in foster care from 1/1/2025"
+          },
           "it": {
             "t": "Congedo parentale",
             "n": "Complessivamente tra i genitori non più di dieci mesi, undici se il padre ne usa almeno tre. Per i genitori lavoratori dipendenti, dal 1° gennaio 2026 il limite di età del figlio è 14 anni (era 12). Fino a 3 mesi sono indennizzati all'80% della retribuzione per i figli nati, adottati o affidati dal 1° gennaio 2025, fino ai 6 anni del figlio (o ai 6 anni dall'ingresso in famiglia), divisibili tra i genitori (INPS)."
@@ -664,10 +756,14 @@
     {
       "id": "nido",
       "when": {
-        "it": "Prima dell'ingresso al nido",
-        "ru": "До поступления в ясли",
-        "en": "Before starting nursery"
+        "it": "Per il nido",
+        "ru": "Для яслей",
+        "en": "For nursery"
       },
+      "months": [
+        0,
+        36
+      ],
       "title": {
         "it": "Nido",
         "ru": "Ясли",
@@ -683,7 +779,11 @@
           "sources": [
             "CK30"
           ],
-          "validFor": { "it": "anno educativo 2026/27", "ru": "образовательный год 2026/27", "en": "educational year 2026/27" },
+          "validFor": {
+            "it": "anno educativo 2026/27",
+            "ru": "образовательный год 2026/27",
+            "en": "educational year 2026/27"
+          },
           "it": {
             "t": "Iscrizione ai nidi comunali di Empoli",
             "n": "Comune di Empoli, nidi d'infanzia e Centro Zerosei, anno educativo 2026/2027: la domanda si presenta esclusivamente online con SPID, CIE o CNS, per bambini residenti a Empoli nati tra il 1° gennaio 2024 e il 31 maggio 2026. Gli ammessi o riconfermati possono chiedere la tariffa agevolata in base all'ISEE (scadenza 30 giugno 2026; se consegnato dopo, la tariffa decorre da novembre se entro il 30 settembre, da gennaio se entro il 31 dicembre)."
@@ -707,7 +807,11 @@
             "CK31",
             "CK32"
           ],
-          "validFor": { "it": "anno educativo 2026/27", "ru": "образовательный год 2026/27", "en": "educational year 2026/27" },
+          "validFor": {
+            "it": "anno educativo 2026/27",
+            "ru": "образовательный год 2026/27",
+            "en": "educational year 2026/27"
+          },
           "it": {
             "t": "Nidi gratis (Regione Toscana)",
             "n": "Contributo per la frequenza dei servizi per la prima infanzia (nidi, spazi gioco, servizi domiciliari; comunali o privati accreditati aderenti) per bambini residenti in un comune toscano, con ISEE fino a 40.000 euro: fino a 527,27 euro per ciascuna mensilità, per un massimo di 11 mensilità da settembre 2026 a luglio 2027. Domande dal 4 al 26 giugno 2026 tramite l'applicativo regionale; se si è chiesto il bonus INPS, la domanda va presentata dalla stessa persona; termini riaperti dal 12 al 26 ottobre 2026, con contributo da dicembre 2026 (Regione Toscana)."
@@ -719,7 +823,11 @@
           "en": {
             "t": "Free nurseries (Regione Toscana)",
             "n": "Contribution for attending early childhood services (nurseries, play spaces, home-based services; municipal or participating accredited private ones) for children resident in a Tuscan comune, with an ISEE of up to 40,000 euros: up to 527.27 euros for each monthly period, for a maximum of 11 months from September 2026 to July 2027. Applications from June 4 to 26, 2026 through the regional application; if the INPS bonus has been requested, the application must be submitted by the same person; deadlines reopened from October 12 to 26, 2026, with contribution from December 2026 (Regione Toscana)."
-          }
+          },
+          "months": [
+            0,
+            47
+          ]
         },
         {
           "id": "bonus-nido",
@@ -727,7 +835,11 @@
           "sources": [
             "CK8"
           ],
-          "validFor": { "it": "anno 2026; nati dal 1/1/2024", "ru": "2026 год; родившиеся с 1/1/2024", "en": "year 2026; born from 1/1/2024" },
+          "validFor": {
+            "it": "anno 2026; nati dal 1/1/2024",
+            "ru": "2026 год; родившиеся с 1/1/2024",
+            "en": "year 2026; born from 1/1/2024"
+          },
           "it": {
             "t": "Bonus asilo nido INPS",
             "n": "Per i nati dal 1° gennaio 2024: 3.600 euro (in undici rate) con ISEE (per specifiche prestazioni familiari e per l'inclusione, calcolato senza gli importi dell'assegno unico) fino a 40.000 euro; 1.500 euro se l'ISEE è assente, supera 40.000 euro o presenta omissioni, difformità o incongruenze (fino a un massimo di undici mensilità; il rimborso non può superare la spesa effettivamente sostenuta). Dal 2026 la domanda è valida fino al mese di agosto dell'anno in cui il bambino compie tre anni; ogni anno vanno aggiornate le mensilità richieste. Non è cumulabile con le detrazioni fiscali per la frequenza degli asili nido (INPS)."
@@ -739,7 +851,11 @@
           "en": {
             "t": "INPS nursery bonus",
             "n": "For children born from January 1, 2024: 3,600 euros (in eleven installments) with an ISEE (for specific family benefits and inclusion, calculated without the single allowance amounts) of up to 40,000 euros; 1,500 euros if the ISEE is absent, exceeds 40,000 euros or contains omissions, discrepancies or inconsistencies (up to a maximum of eleven months; the reimbursement cannot exceed the expense actually incurred). From 2026 the application is valid until August of the year in which the child turns three; each year the months requested must be updated. It cannot be combined with tax deductions for attending nurseries (INPS)."
-          }
+          },
+          "months": [
+            0,
+            44
+          ]
         }
       ]
     },
@@ -750,6 +866,10 @@
         "ru": "В налоговой декларации",
         "en": "In the tax return"
       },
+      "months": [
+        0,
+        48
+      ],
       "title": {
         "it": "Dichiarazione dei redditi",
         "ru": "Налоговая декларация",
@@ -785,6 +905,10 @@
         "ru": "Когда понадобится",
         "en": "When needed"
       },
+      "months": [
+        0,
+        144
+      ],
       "title": {
         "it": "Documento per l'estero",
         "ru": "Документ для поездок за границу",

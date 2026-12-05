@@ -214,3 +214,17 @@ describe('eliminazione bimbo: lapide + cascata', () => {
     expect(m.growth.map((g) => g.id).sort()).toEqual(['g2', 'g5']);
   });
 });
+
+describe('bimbo in arrivo nella sincronizzazione', () => {
+  const EMPTY = { kids: [], growth: [], meds: [], medPlans: [], milestones: [], temps: [], vaccines: [] };
+  it('due bimbi in arrivo non si uniscono; expecting viaggia; la nascita arriva dall\'altro telefono', () => {
+    const local = { ...EMPTY, kids: [{ id: 'a', birth: '', expecting: true, name: '' }] };
+    const r = mergeData(local, { ...EMPTY, kids: [{ id: 'b', birth: '', expecting: true, name: '' }] });
+    expect(r.kids.map((k) => k.id).sort()).toEqual(['a', 'b']);
+    expect(r.kids.every((k) => k.expecting)).toBe(true);
+    const r2 = mergeData(local, { ...EMPTY, kids: [{ id: 'a', birth: '2026-12-01', name: '' }] });
+    expect(r2.kids).toHaveLength(1);
+    expect(r2.kids[0].birth).toBe('2026-12-01');
+    expect(r2.kids[0].expecting).toBeUndefined();
+  });
+});

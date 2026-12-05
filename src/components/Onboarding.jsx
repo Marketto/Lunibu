@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { t } from '../lib/i18n.js';
-import { validBirth } from '../lib/age.js';
+import { validKid } from '../lib/age.js';
 import { Mobile } from './Paper.jsx';
 import { LangSwitch, spring, tap } from './Common.jsx';
 import { IconLock } from './Icons.jsx';
@@ -79,7 +79,7 @@ export default function Onboarding({ lang, setLang, onDone, qrData, onQrClose })
     setCount(v);
     setKids((k) => Array.from({ length: v }, (_, i) => k[i] || { birth: '', name: '' }));
   };
-  const valid = kids.every((k) => validBirth(k.birth));
+  const valid = kids.every((k) => validKid(k));
 
   const accept = (remote) => {
     const r = initialFromImport(remote);

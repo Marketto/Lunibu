@@ -11,6 +11,27 @@ export function levelsForAge(months) {
 }
 
 /**
+ * Fascia proposta per le iscrizioni. Ci si informa 6–8 mesi prima, quindi si guarda il prossimo anno scolastico
+ * (da settembre): fino ad aprile quello che parte a settembre dello stesso anno, da maggio quello dell'anno dopo.
+ * Regole della circolare MIM sulle iscrizioni: infanzia se compie 3 anni entro il 31 dicembre dell'anno scolastico;
+ * anticipatari se li compie entro il 30 aprile dell'anno dopo (nido o infanzia); altrimenti nido.
+ * Oltre i 5 anni compiuti entro il 31 dicembre: nessuna proposta ('over'). I nidi non sono nella circolare: proporli è una scelta dell'app.
+ * Ritorna { year, levels, reason: 'expecting'|'nido'|'early'|'infanzia'|'over'|'unknown' }.
+ */
+export function enrollmentLevels(kid = {}, today = new Date()) {
+  const t = typeof today === 'string' ? new Date(+today.slice(0, 4), +today.slice(5, 7) - 1, +today.slice(8, 10)) : today;
+  const year = t.getMonth() >= 4 ? t.getFullYear() + 1 : t.getFullYear();
+  if (kid.expecting && !kid.birth) return { year, levels: ['nido'], reason: 'expecting' };
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(kid.birth || '')) return { year, levels: ['nido', 'infanzia'], reason: 'unknown' };
+  const turns3 = String(+kid.birth.slice(0, 4) + 3) + kid.birth.slice(4);
+  const turns6 = String(+kid.birth.slice(0, 4) + 6) + kid.birth.slice(4);
+  if (turns6 <= `${year}-12-31`) return { year, levels: ['nido', 'infanzia'], reason: 'over' };
+  if (turns3 <= `${year}-12-31`) return { year, levels: ['infanzia'], reason: 'infanzia' };
+  if (turns3 <= `${year + 1}-04-30`) return { year, levels: ['nido', 'infanzia'], reason: 'early' };
+  return { year, levels: ['nido'], reason: 'nido' };
+}
+
+/**
  * Elenco finale: livello/gestione/comune/testo, poi ordine per distanza da `origin` ({lat,lon}).
  * opts: { levels: ['nido','infanzia'], gestione, istat, text, origin, max }
  */

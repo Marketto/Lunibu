@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ageMatch, formatRange, formatAge } from '../lib/age.js';
+import { ageMatch, formatRange, formatKidAge } from '../lib/age.js';
 import { KidPills, kidLabel, spring, tap } from './Common.jsx';
 import Scene from './Scenes.jsx';
 import sources from '../../content/sources.json';
@@ -100,7 +100,7 @@ export function GamesList({ lang, kids, active, setActive, months, go }) {
   return (
     <div>
       <h1 style={{ marginTop: 6 }}>{s.title}</h1>
-      <p className="muted" style={{ marginTop: 4 }}>{kid ? s.forKid(kidLabel(kid, active, lang), formatAge(kid.birth, lang)) : s.subtitle}</p>
+      <p className="muted" style={{ marginTop: 4 }}>{kid ? s.forKid(kidLabel(kid, active, lang), formatKidAge(kid, lang)) : s.subtitle}</p>
       <KidPills kids={kids} active={active} setActive={setActive} lang={lang} id="games" />
       <div className="seg seg-light" role="tablist" style={{ gridTemplateColumns: '1fr 1fr 1fr' }}>
         {[['all', s.all], ['together', s.together], ['alone', s.alone]].map(([f, l]) => (

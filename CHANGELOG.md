@@ -1,5 +1,11 @@
 # Novità di Lunibù
 
+## 1.21.0 — 5 dicembre 2026
+- Bimbo in arrivo: pratiche prima della nascita; dopo la nascita le pratiche dipendono dall'età.
+- Nel profilo si può segnare «In arrivo (non ancora nato/a)»; il Diario si attiva con la data di nascita.
+- Nidi e scuole: fascia proposta in base alla data di nascita per il prossimo anno scolastico (regole d'età della nota MIM sulle iscrizioni), modificabile.
+- «Dalla mia posizione» cerca nidi e scuole attorno a dove ti trovi, anche fuori dalla regione del bimbo, e indica il comune più vicino.
+
 ## 1.20.0 — 5 dicembre 2026
 - Tema scuro e tema ad alto contrasto (Impostazioni in Bimbi), oppure automatico come il telefono; contrasti dei testi controllati da un test.
 - Nidi del Piemonte: elenco della Regione dei servizi per la prima infanzia al 31/12/2025 (nidi, micro nidi, nidi in famiglia, sezioni primavera, spazi gioco).

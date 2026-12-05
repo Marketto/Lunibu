@@ -2,13 +2,14 @@ import React, { lazy, Suspense, useState } from 'react';
 import { motion } from 'framer-motion';
 import { KidPills, spring, tap } from './Common.jsx';
 import { monthsAt } from '../lib/growth.js';
-import { MILESTONE_TEXT } from '../lib/i18n.js';
+import { MILESTONE_TEXT, t } from '../lib/i18n.js';
 import Milestones from './Milestones.jsx';
 import Fever from './Fever.jsx';
 import Vaccines from './diary/Vaccines.jsx';
 import { VAX_TEXT } from './diary/vaccineText.js';
 import { FEVER_TEXT } from '../lib/feverText.js';
 import { DIARY_TEXT } from './diary/text.js';
+import { isExpecting } from '../lib/age.js';
 import { today } from './diary/utils.js';
 import { Growth } from './diary/Growth.jsx';
 import { Meds } from './diary/Meds.jsx';
@@ -25,7 +26,17 @@ export default function Diary({ lang, kids, active, setActive, growth, meds, set
   const [tab, setTab] = useState(['growth', 'meds', 'temp', 'vax', 'miles'].includes(initialTab) ? initialTab : 'growth');
   const [importing, setImporting] = useState(false);
   const kid = kids[Math.max(0, active)];
-  const months = kid ? Math.floor(monthsAt(kid.birth, today())) : null;
+  const waiting = isExpecting(kid);
+  const months = kid && !waiting ? Math.floor(monthsAt(kid.birth, today())) : null;
+  if (waiting) {
+    return (
+      <div className="diary">
+        <h1>{s.title}</h1>
+        <KidPills kids={kids} active={Math.max(0, active)} setActive={setActive} lang={lang} id="dkp" noAll />
+        <p className="lead" role="status">{t(lang).diaryAfterBirth}</p>
+      </div>
+    );
+  }
   return (
     <div className="diary">
       <h1>{s.title}</h1>
@@ -66,7 +77,7 @@ export default function Diary({ lang, kids, active, setActive, growth, meds, set
       {tab === 'vax' && <Vaccines lang={lang} kid={kid} vaccines={vaccines} setVaccines={setVaccines} onExport={() => downloadCsv({ kid, lang, meds, growth, temps, vaccines })} />}
       {tab === 'miles' && <Milestones lang={lang} kid={kid} milestones={milestones} setMilestones={setMilestones} />}
       {importing
-        ? <Suspense fallback={null}><ImportCsv lang={lang} kids={kids} active={Math.max(0, active)} growth={growth} meds={meds} setGrowth={setGrowth} setMeds={setMeds} temps={temps} setTemps={setTemps} vaccines={vaccines} setVaccines={setVaccines} onClose={() => setImporting(false)} /></Suspense>
+        ? <Suspense fallback={null}><ImportCsv lang={lang} kids={kids.filter((k) => !isExpecting(k))} active={Math.max(0, kids.filter((k) => !isExpecting(k)).indexOf(kid))} growth={growth} meds={meds} setGrowth={setGrowth} setMeds={setMeds} temps={temps} setTemps={setTemps} vaccines={vaccines} setVaccines={setVaccines} onClose={() => setImporting(false)} /></Suspense>
         : <button className="btn ghost wide" style={{ marginTop: 14 }} onClick={() => setImporting(true)}>⤒ {IMPORT_BTN[lang]}</button>}
     </div>
   );

@@ -3,14 +3,13 @@ import React, { useState } from 'react';
 import Checklist, { Fold } from './Checklist.jsx';
 import Schools from './Schools.jsx';
 import { BIRTH_TEXT } from './birthText.js';
-import { monthsAt } from '../lib/growth.js';
-import { localDate } from '../lib/util.js';
-import { progress } from '../lib/checklist.js';
+import { progress, kidMonths } from '../lib/checklist.js';
 import CK from '../../content/checklist.json';
 
 export default function KidSections({ kid, lang, dirty, onPatch, onOpenVax, placeNotes, setPlaceNotes }) {
   const s = BIRTH_TEXT[lang];
-  const young = kid.birth && monthsAt(kid.birth, localDate()) < 36; // primi 3 anni: pratiche aperte
+  const m = kidMonths(kid);
+  const young = m != null && m < 36; // in arrivo o primi 3 anni: pratiche aperte
   const [ckOpen, setCkOpen] = useState(!!young);
   const [scOpen, setScOpen] = useState(false);
   const pr = progress(CK.phases, kid);

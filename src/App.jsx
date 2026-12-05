@@ -1,7 +1,7 @@
 import React, { lazy, Suspense, useEffect, useState } from 'react';
 import { motion, AnimatePresence, MotionConfig } from 'framer-motion';
 import { loadState, saveState, clearState, guessLang } from './lib/storage.js';
-import { ageInMonths } from './lib/age.js';
+import { ageInMonths, isExpecting } from './lib/age.js';
 import { t } from './lib/i18n.js';
 import { loadIndex } from './lib/search.js';
 import { AudioProvider, useAudio } from './lib/audio/useAudio.jsx';
@@ -237,7 +237,7 @@ function Shell({ state, setState, update, setList, applySync }) {
 
   const s = t(lang);
   const active = kids.length ? Math.max(-1, Math.min(state.activeKid, kids.length - 1)) : -1;
-  const months = active >= 0 ? ageInMonths(kids[active].birth) : null;
+  const months = active >= 0 && !isExpecting(kids[active]) ? ageInMonths(kids[active].birth) : null;
   const setLang = (l) => { if (l !== lang) setQuery(''); update({ lang: l }); };
   const setActive = (i) => update({ activeKid: i });
   const [view, param] = route.split('--');

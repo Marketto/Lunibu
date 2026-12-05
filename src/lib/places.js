@@ -29,6 +29,27 @@ export function distanceKm(a, b) {
   return 2 * R * Math.asin(Math.min(1, Math.sqrt(h)));
 }
 
+/** Regioni il cui riquadro (centri dei comuni, allargato di `margin` gradi) contiene il punto. */
+export function regionsNear(index, pos, margin = 0.25) {
+  if (!hasPos(pos)) return [];
+  return (index?.regions || []).filter((r) => Array.isArray(r.bbox) && pos.lat >= r.bbox[0] - margin && pos.lat <= r.bbox[2] + margin
+    && pos.lon >= r.bbox[1] - margin && pos.lon <= r.bbox[3] + margin).map((r) => r.code);
+}
+/** Comune con il centro più vicino al punto (o null). */
+export function nearestComune(comuni, pos) {
+  if (!hasPos(pos)) return null;
+  let best = null, bd = Infinity;
+  for (const c of comuni || []) { if (!hasPos(c)) continue; const d = distanceKm(pos, c); if (d < bd) { bd = d; best = c; } }
+  return best;
+}
+/** Unisce più file regionali in uno (comuni, scuole, nidi). */
+export function mergeRegions(list) {
+  const ok = list.filter(Boolean);
+  if (ok.length === 1) return ok[0];
+  return { comuni: ok.flatMap((r) => r.comuni || []), schools: ok.flatMap((r) => r.schools || []), nidi: ok.flatMap((r) => r.nidi || []),
+    asl: ok.flatMap((r) => r.asl || []), nidiNote: null, regions: ok.map((r) => r.region) };
+}
+
 export const fold = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const hasPos = (p) => p && Number.isFinite(p.lat) && Number.isFinite(p.lon);
 

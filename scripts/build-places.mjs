@@ -294,7 +294,9 @@ function writeAll({ comuni, schools, aslByRegion, nidi, nidiNotes }) {
       }),
       nidi: nd, nidiNote: nidiNotes.get(code) || null,
     });
-    index.regions.push({ code, name, file, counts: { comuni: cs.length, scuole: ss.length, nidi: nd.length } });
+    const pts = cs.filter((c) => Number.isFinite(c.lat) && Number.isFinite(c.lon));
+    const bbox = pts.length ? [Math.min(...pts.map((c) => c.lat)), Math.min(...pts.map((c) => c.lon)), Math.max(...pts.map((c) => c.lat)), Math.max(...pts.map((c) => c.lon))].map((x) => +x.toFixed(3)) : null;
+    index.regions.push({ code, name, file, bbox, counts: { comuni: cs.length, scuole: ss.length, nidi: nd.length } });
   }
   writeJson(join(OUT, 'index.json'), index);
   return index;
