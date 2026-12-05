@@ -64,7 +64,10 @@ export function normUrl(s) {
   s = clean(s);
   if (isEmptyVal(s)) return null;
   if (/^(mailto:|tel:)/i.test(s) || !/[a-z0-9]\.[a-z]{2,}/i.test(s)) return null;
-  return /^https?:\/\//i.test(s) ? s : 'https://' + s.replace(/^\/+/, '');
+  // Schemi ripetuti o storpiati nei dati sorgente: "https://https//x", "http://http://x", "https:/x", "www.x".
+  const bare = s.replace(/^(?:\s*https?:?\/*)+/i, '').replace(/^\/+/, '');
+  const scheme = /^http:\/\//i.test(s) && !/^https?:?\/*https/i.test(s) ? 'http://' : 'https://';
+  return scheme + bare;
 }
 export const normEmail = (s) => { s = clean(s).toLowerCase(); return isEmptyVal(s) || !s.includes('@') ? null : s; };
 export const pad6 = (s) => { const d = String(s ?? '').replace(/\D/g, ''); return d ? d.padStart(6, '0').slice(-6) : ''; };

@@ -1,5 +1,9 @@
 # Novità di Lunibù
 
+## 1.24.1 — 5 dicembre 2026
+- Nidi e scuole: pulsante «Cerca open day» (ricerca sul web: non esiste un elenco ufficiale aperto); corretti i siti web scritti male nei dati di origine.
+- Sorveglianza settimanale delle fonti: segnalazione automatica su GitHub delle pagine cambiate o non più raggiungibili, da verificare.
+
 ## 1.24.0 — 5 dicembre 2026
 - Mappe di Luoghi e di nidi e scuole: aprendo la mappa si centra sulla tua posizione (se la consenti; altrimenti sul comune del bimbo), con Luna al posto del puntino.
 - Nuova origine «Da un indirizzo»: scrivi un indirizzo, premi «Cerca» e scegli il punto (ricerca OpenStreetMap/Nominatim: l'indirizzo che scrivi viene inviato a OpenStreetMap, la posizione GPS no).

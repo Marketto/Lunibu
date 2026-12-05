@@ -26,6 +26,9 @@ function Src({ info, lang, s }) {
 const mine = { mine: true, label: '', title: '', url: null, date: null };
 const app = { app: true, label: '', title: '', url: null, date: null };
 
+// Ricerca web degli open day: non esiste una fonte aperta, quindi si apre una ricerca (nome + comune).
+const openDayUrl = (p) => `https://www.google.com/search?q=${encodeURIComponent(`open day "${p.name}" ${p.comune || ''}`.trim())}`;
+
 function Card({ p, lang, s, sources, note, setNotes, comuneSite }) {
   const o = srcInfo(p.src, sources);
   const web = safeUrl(p.web);
@@ -58,8 +61,9 @@ function Card({ p, lang, s, sources, note, setNotes, comuneSite }) {
         {web && <a className="btn small" href={web} target="_blank" rel="noreferrer">{s.scSchoolSite}</a>}
         {p.level === 'nido' && !web && comuneSite && <a className="btn small" href={comuneSite} target="_blank" rel="noreferrer">{s.scNidiSite}</a>}
         <a className="btn small" href={mapsUrl(p)} target="_blank" rel="noreferrer noopener">🗺️ {s.scMaps}</a>
+        <a className="btn small" href={openDayUrl(p)} target="_blank" rel="noreferrer noopener">📅 {s.scOpenDay}</a>
       </p>
-      <p className="small muted">{s.scMapsNote}</p>
+      <p className="small muted">{s.scMapsNote} {s.scOpenDayNote}</p>
       <NoteBox key={p.id} place={p} note={note} setNotes={setNotes} s={s} />
     </div>
   );

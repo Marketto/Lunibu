@@ -1,0 +1,60 @@
+name: Sources watch
+
+# Sorveglianza settimanale delle fonti citate: segnala con una issue le pagine cambiate o non più raggiungibili.
+# Nessun push e nessun commit (regola 7 di CLAUDE.md): solo cache degli snapshot e issue.
+on:
+  schedule:
+    - cron: '23 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: sources-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - uses: actions/cache@v4
+        with:
+          path: .cache/sources
+          key: sources-${{ github.run_id }}
+          restore-keys: sources-
+      - run: node scripts/watch-sources.mjs
+      - name: Riepilogo
+        if: always()
+        run: |
+          [ -f .cache/sources/report.md ] && cat .cache/sources/report.md >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Segnalazione su GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f .cache/sources/report.json ] || exit 0
+          N=$(node -e "const r=require('./.cache/sources/report.json');console.log(r.changed+r.unreachable)")
+          if [ "$N" = "0" ]; then echo "Nessun cambiamento da segnalare."; exit 0; fi
+          LABEL="fonti-da-verificare"
+          gh label create "$LABEL" --color FBCA04 --description "Fonti cambiate o non raggiungibili da verificare" 2>/dev/null || true
+          DATE=$(date -u +%F)
+          {
+            echo "Per ogni fonte: rileggere la pagina, aggiornare il testo se serve con la pipeline add-content e far verificare con evidence-verifier (regole 0 e 2 di CLAUDE.md). Chiudere la issue quando fatto."
+            echo
+            # il corpo di una issue è limitato a 65536 caratteri
+            head -c 60000 .cache/sources/report.md
+          } > .cache/sources/issue.md
+          EXISTING=$(gh issue list --label "$LABEL" --state open --limit 1 --json number --jq '.[0].number // empty')
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --body-file .cache/sources/issue.md
+          else
+            gh issue create --title "Fonti cambiate da verificare — $DATE" --label "$LABEL" --body-file .cache/sources/issue.md
+          fi

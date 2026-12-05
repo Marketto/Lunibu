@@ -199,6 +199,10 @@ di ricerca** (`evidence-verifier`, opus · high), scrittura e traduzione (sonnet
 `release`). Gli hook in `.claude/settings.json` validano i contenuti dopo ogni modifica e bloccano commit con dati
 sensibili (`npm run check:secrets`).
 
+## Manutenzione
+
+Ogni lunedì `.github/workflows/sources-watch.yml` (`node scripts/watch-sources.mjs`) controlla gli URL delle fonti e apre una issue `fonti-da-verificare` se una pagina è cambiata o non è più raggiungibile; nessun commit automatico.
+
 ## Deploy
 
 Ogni push su `main` esegue `.github/workflows/deploy.yml`: test, build e pubblicazione su **GitHub Pages**

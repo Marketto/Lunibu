@@ -92,5 +92,6 @@ npm run test:e2e       # dopo il build: apre ogni sezione IT/RU/EN nel browser, 
   MIM, Regioni/Comuni scaricati in GitHub Actions (deploy e cron mensile) → `public/data/places/<regione>.json`, non
   committati, caricati a richiesta (`src/lib/places.js`); nessun commit automatico
 - `scripts/places/luoghi.mjs`: passo «Luoghi» del build (Overpass per regione → `public/data/places/<regione>-luoghi.json`, comune via confini ISTAT; `LUOGHI_OFF=1`, `LUOGHI_BUDGET_MIN`); UI in `src/components/Places.jsx` + `placesText.js`, logica in `src/lib/luoghi.js`
+- `scripts/watch-sources.mjs` + `.github/workflows/sources-watch.yml`: sorveglianza settimanale delle fonti (snapshot in `.cache/sources`, issue `fonti-da-verificare`, nessun commit)
 - `scripts/` build contenuti, controlli, hook
 - `.claude/agents/`, `.claude/skills/` configurazione agentica
