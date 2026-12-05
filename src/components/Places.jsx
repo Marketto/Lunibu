@@ -4,7 +4,10 @@
 import React, { Suspense, lazy, useCallback, useEffect, useMemo, useState } from 'react';
 import { loadIndex, loadRegion, loadShapes, loadLuoghi, regionsNear, nearestComune, comuneAt } from '../lib/places.js';
 import { safeUrl, noteId } from '../lib/schools.js';
-import { CATS, CAT_COLORS, noteKey, kidYears, hasAge, listLuoghi, luogoMapsUrl } from '../lib/luoghi.js';
+import { CATS, noteKey, kidYears, hasAge, listLuoghi, luogoMapsUrl } from '../lib/luoghi.js';
+import { LUOGHI_KINDS } from '../lib/mapkit.js';
+import { MAP_TEXT } from './mapText.js';
+import { useOrigin, AddressSearch, MapLegend } from './MapBits.jsx';
 import { BIRTH_TEXT } from './birthText.js';
 import { PLACES_TEXT } from './placesText.js';
 import NoteBox from './NoteBox.jsx';
@@ -12,10 +15,8 @@ import { LOCALE } from '../lib/i18n.js';
 
 const SchoolMap = lazy(() => import('./SchoolMap.jsx'));
 const PAGE = 20;
-const MAX_MARKERS = 300;
 const OSM_TYPE = { n: 'node', w: 'way', r: 'relation' };
 const fmt = (iso, lang) => { if (!iso) return ''; const d = new Date(iso); return Number.isNaN(+d) ? '' : d.toLocaleDateString(LOCALE[lang], { day: 'numeric', month: 'short', year: 'numeric' }); };
-const colorOf = (p) => CAT_COLORS[p.cat] || '#555';
 const merge = (rs, ls) => ({
   comuni: rs.flatMap((r) => r?.comuni || []), items: ls.flatMap((l) => l?.items || []),
   generated: ls.map((l) => l?.generated).filter(Boolean).sort().pop() || null, missing: !ls.some(Boolean),
@@ -54,16 +55,16 @@ export default function PlacesHub(props) {
 const monthsSince = (birth) => { const b = new Date(+birth.slice(0, 4), +birth.slice(5, 7) - 1, +birth.slice(8, 10)); return (Date.now() - b) / (30.4375 * 86400e3); };
 
 function Places({ lang, kids = [], active = 0, placeNotes = [], setPlaceNotes }) {
-  const b = BIRTH_TEXT[lang], p = PLACES_TEXT[lang];
+  const b = BIRTH_TEXT[lang], p = PLACES_TEXT[lang], m = MAP_TEXT[lang];
   const kid = kids[Math.max(0, active)];
   const years = useMemo(() => kidYears(kid, new Date()), [kid?.birth, kid?.expecting]); // eslint-disable-line react-hooks/exhaustive-deps
   const [home, setHome] = useState(null);
   const [near, setNear] = useState(null);
   const [hereIstat, setHereIstat] = useState(null);
   const [sources, setSources] = useState([]);
-  const [mode, setMode] = useState('comune'); // 'comune' | 'me'
-  const [pos, setPos] = useState(null);
-  const [geoMsg, setGeoMsg] = useState('');
+  const o = useOrigin(b, m); // origine: comune | posizione (GPS) | indirizzo
+  const { pos, mode, geoMsg } = o;
+  const [showAddr, setShowAddr] = useState(false);
   const [cat, setCat] = useState('all');
   const [scope, setScope] = useState('comune');
   const [text, setText] = useState('');
@@ -83,7 +84,7 @@ function Places({ lang, kids = [], active = 0, placeNotes = [], setPlaceNotes })
 
   // Con la posizione: regioni attorno al punto (anche diverse da quella del bimbo).
   useEffect(() => {
-    if (mode !== 'me' || !pos) { setNear(null); setHereIstat(null); return undefined; }
+    if (!pos) { setNear(null); setHereIstat(null); return undefined; }
     let alive = true;
     loadIndex().then((i) => {
       setSources(i.sources || []);
@@ -100,9 +101,9 @@ function Places({ lang, kids = [], active = 0, placeNotes = [], setPlaceNotes })
       });
     }).catch(() => { if (alive) setNear({ comuni: [], items: [], generated: null, missing: true }); });
     return () => { alive = false; };
-  }, [mode, pos?.lat, pos?.lon]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [pos?.lat, pos?.lon]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const meMode = mode === 'me' && !!pos;
+  const meMode = !!pos;
   const data = meMode ? near : (kid?.istat ? home : null);
   const comuniByIstat = useMemo(() => new Map((data?.comuni || []).map((c) => [c.istat, c])), [data]);
   const here = meMode && data ? (comuniByIstat.get(hereIstat) || nearestComune(data.comuni, pos)) : null;
@@ -120,19 +121,25 @@ function Places({ lang, kids = [], active = 0, placeNotes = [], setPlaceNotes })
     label: (it) => `${it.name || ''} ${p.kinds[it.kind] || ''}`, comuneName,
   }) : { list: [], hiddenByAge: 0 }), [data, cat, scope, scopeIstat, text, origin?.lat, origin?.lon, years, showAll, lang, comuneName]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { setShown(PAGE); setOpen(null); }, [cat, scope, text, showAll, mode, kid?.id]);
-  const mapPlaces = useMemo(() => list.slice(0, MAX_MARKERS), [list]);
   const mapS = useMemo(() => ({ ...b, scMapAria: p.mapAria }), [lang]); // eslint-disable-line react-hooks/exhaustive-deps
-  const describe = useCallback((it) => ({ title: it.name || p.kinds[it.kind], lines: [it.name ? p.kinds[it.kind] : '', it.km != null ? b.scKm(it.km) : ''] }), [lang]); // eslint-disable-line react-hooks/exhaustive-deps
+  const describe = useCallback((it, _s, mm) => {
+    const web = safeUrl(it.web);
+    const age = [Number.isFinite(it.minAge) && p.ageFrom(it.minAge), Number.isFinite(it.maxAge) && p.ageTo(it.maxAge)].filter(Boolean).join(' · ');
+    return {
+      title: it.name || p.kinds[it.kind],
+      rows: [
+        [mm.pType, p.kinds[it.kind] || it.kind],
+        it.km != null && [mm.pDist, b.scKm(it.km)],
+        age && [mm.pAge, age],
+        it.hours && [mm.pHours, it.hours],
+        it.wheelchair && [mm.pWheel, p.wheel[it.wheelchair]],
+        web && [mm.pSite, web.replace(/^https?:\/\//, '').replace(/\/$/, ''), web]
+      ].filter(Boolean),
+      links: [[mm.pMapsOpen, luogoMapsUrl(it, comuneName(it.istat))]]
+    };
+  }, [lang, comuneName]); // eslint-disable-line react-hooks/exhaustive-deps
+  const legendKinds = useMemo(() => LUOGHI_KINDS.filter((k) => list.some((it) => it.kind === k)), [list]);
 
-  const useMe = () => {
-    if (!navigator.geolocation) { setGeoMsg(b.scUnsupported); return; }
-    setGeoMsg(b.scLocating);
-    navigator.geolocation.getCurrentPosition(
-      (g) => { setPos({ lat: g.coords.latitude, lon: g.coords.longitude, acc: g.coords.accuracy }); setMode('me'); setGeoMsg(''); },
-      () => { setMode('comune'); setGeoMsg(b.scDenied); },
-      { enableHighAccuracy: true, maximumAge: 0, timeout: 20000 }
-    );
-  };
   const setNote = (it) => (v) => {
     const rest = placeNotes.filter((n) => n.id !== noteId(noteKey(it.id)));
     setPlaceNotes(v === 'delete' ? rest : [...rest, v]);
@@ -162,12 +169,14 @@ function Places({ lang, kids = [], active = 0, placeNotes = [], setPlaceNotes })
       <div className="sc-origin">
         <strong className="small">{b.scFrom}</strong>
         <div className="sc-btns">
-          {hasKidComune && <button type="button" className={`btn small ${!meMode ? 'primary' : ''}`} aria-pressed={!meMode} onClick={() => setMode('comune')}>{b.scFromComune(kid.comune || kidComune?.name || '')}</button>}
-          <button type="button" className={`btn small ${meMode ? 'primary' : ''}`} aria-pressed={meMode} data-testid="lg-me-btn" onClick={useMe}>📍 {pos ? (here ? b.scFromMeNear(here.name) : b.scFromMe) : b.scUseMe}</button>
+          {hasKidComune && <button type="button" className={`btn small ${mode === 'comune' ? 'primary' : ''}`} aria-pressed={mode === 'comune'} onClick={() => o.setMode('comune')}>{b.scFromComune(kid.comune || kidComune?.name || '')}</button>}
+          <button type="button" className={`btn small ${mode === 'gps' ? 'primary' : ''}`} aria-pressed={mode === 'gps'} data-testid="lg-me-btn" onClick={o.useMe}>📍 {o.gps ? (mode === 'gps' && here ? b.scFromMeNear(here.name) : b.scFromMe) : b.scUseMe}</button>
+          <button type="button" className={`btn small ${mode === 'addr' ? 'primary' : ''}`} aria-pressed={mode === 'addr'} aria-expanded={showAddr} data-testid="lg-addr-btn" onClick={() => (o.addr && !showAddr ? (o.setMode('addr'), setShowAddr(true)) : setShowAddr((x) => !x))}>🏠 {mode === 'addr' && o.addr ? m.fromAddrSet(o.addr.label.slice(0, 40)) : m.fromAddr}</button>
         </div>
         <p className="small muted">{b.scUseMeWhy}</p>
+        {showAddr && <AddressSearch lang={lang} m={m} onPick={(r) => { o.pickAddr(r); setShowAddr(false); }} />}
         {geoMsg && <p className="small" role="status">{geoMsg}</p>}
-        {meMode && Number.isFinite(pos.acc) && <p className={`small ${pos.acc > 2000 ? 'note' : 'muted'}`} role="status">{b.scAccuracy(Math.round(pos.acc), pos.acc > 2000)}</p>}
+        {mode === 'gps' && Number.isFinite(pos?.acc) && <p className={`small ${pos.acc > 2000 ? 'note' : 'muted'}`} role="status">{b.scAccuracy(Math.round(pos.acc), pos.acc > 2000)}</p>}
       </div>
 
       {!meMode && !hasKidComune && <p className="note care" style={{ margin: '12px 0' }} role="status"><span className="small">{p.noOrigin}</span></p>}
@@ -190,21 +199,17 @@ function Places({ lang, kids = [], active = 0, placeNotes = [], setPlaceNotes })
 
           <div className="sc-btns" role="group" aria-label={`${b.scListView} / ${b.scMapView}`} style={{ marginTop: 12 }}>
             <button type="button" className={`btn small ${view === 'list' ? 'primary' : ''}`} aria-pressed={view === 'list'} onClick={() => setView('list')}>{b.scListView}</button>
-            <button type="button" className={`btn small ${view === 'map' ? 'primary' : ''}`} aria-pressed={view === 'map'} data-testid="lg-map-btn" onClick={() => setView('map')}>🗺️ {b.scMapView}</button>
+            <button type="button" className={`btn small ${view === 'map' ? 'primary' : ''}`} aria-pressed={view === 'map'} data-testid="lg-map-btn" onClick={() => { setView('map'); o.autoLocate(); }}>🗺️ {b.scMapView}</button>
           </div>
           <p className="small muted">{b.scMapPriv}</p>
           {view === 'map' && (
             <div className="sc-mapbox">
               <Suspense fallback={<p className="small muted" role="status">{b.scMapLoading}</p>}>
                 <MapGuard s={b}>
-                  {mapPlaces.length || meMode ? <SchoolMap places={mapPlaces} pos={meMode ? pos : null} s={mapS} onOpen={openFromMap} colorOf={colorOf} describe={describe} /> : <p className="small muted">{p.none}</p>}
+                  {list.length || meMode ? <SchoolMap places={list} pos={meMode ? pos : null} center={origin} s={mapS} lang={lang} onOpen={openFromMap} describe={describe} /> : <p className="small muted">{p.none}</p>}
                 </MapGuard>
               </Suspense>
-              <p className="sc-legend small">
-                {CATS.map((k) => <React.Fragment key={k}><span className={`dot ${k}`} /> {p.cats[k]} </React.Fragment>)}
-                {meMode && <><span className="dot me" /> {b.scLegMe}</>}
-              </p>
-              {list.length > MAX_MARKERS && <p className="small muted">{p.mapCap(MAX_MARKERS)}</p>}
+              <MapLegend items={legendKinds.map((k) => [k, p.kinds[k]])} me={meMode ? (mode === 'addr' ? pos.label : b.scLegMe) : null} />
             </div>
           )}
 

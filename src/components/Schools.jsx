@@ -6,11 +6,12 @@ import { enrollmentLevels, listPlaces, mapsUrl, safeUrl, noteId, srcInfo, compar
 import { BIRTH_TEXT } from './birthText.js';
 import { LOCALE } from '../lib/i18n.js';
 import NoteBox from './NoteBox.jsx';
+import { MAP_TEXT } from './mapText.js';
+import { useOrigin, AddressSearch, MapLegend } from './MapBits.jsx';
 import { localDate } from '../lib/util.js';
 
 const SchoolMap = lazy(() => import('./SchoolMap.jsx'));
 const PAGE = 15;
-const MAX_MARKERS = 300;
 const fmt = (ymd, lang) => { if (!ymd) return ''; const [y, m, d] = ymd.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString(LOCALE[lang], { day: 'numeric', month: 'short', year: 'numeric' }); };
 const title = (n) => String(n || '').replace(/^"|"$/g, '');
 
@@ -108,7 +109,7 @@ class MapGuard extends React.Component {
 }
 
 export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
-  const s = BIRTH_TEXT[lang];
+  const s = BIRTH_TEXT[lang], m = MAP_TEXT[lang];
   const enr = useMemo(() => enrollmentLevels(kid, localDate()), [kid.birth, kid.expecting]); // eslint-disable-line react-hooks/exhaustive-deps
   const levels = enr.levels;
   const [home, setHome] = useState(null); // file della regione del bimbo
@@ -116,9 +117,9 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
   const [hereIstat, setHereIstat] = useState(null); // comune che contiene la posizione (confini ISTAT) // file delle regioni attorno alla posizione (solo con «Dalla mia posizione»)
   const [sources, setSources] = useState([]);
   const [err, setErr] = useState(false);
-  const [mode, setMode] = useState('comune'); // 'comune' | 'me'
-  const [pos, setPos] = useState(null);
-  const [geoMsg, setGeoMsg] = useState('');
+  const o = useOrigin(s, m); // origine: comune | posizione (GPS) | indirizzo
+  const { pos, mode, geoMsg } = o;
+  const [showAddr, setShowAddr] = useState(false);
   const [level, setLevel] = useState(levels.length === 1 ? levels[0] : 'all');
   const [gestione, setGestione] = useState('');
   const [scope, setScope] = useState('all');
@@ -141,7 +142,7 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
   useEffect(() => { setLevel(levels.length === 1 ? levels[0] : 'all'); }, [levels.join()]); // eslint-disable-line react-hooks/exhaustive-deps
   // Con la posizione: si caricano le regioni attorno al punto (anche se diverse da quella del bimbo).
   useEffect(() => {
-    if (mode !== 'me' || !pos) { setNear(null); setHereIstat(null); return undefined; }
+    if (!pos) { setNear(null); setHereIstat(null); return undefined; }
     let alive = true;
     loadIndex().then((i) => {
       const codes = regionsNear(i, pos);
@@ -157,35 +158,25 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
       });
     }).catch(() => {});
     return () => { alive = false; };
-  }, [mode, pos?.lat, pos?.lon]); // eslint-disable-line react-hooks/exhaustive-deps
-  const data = mode === 'me' && near ? near : home;
-  const here = mode === 'me' && pos ? (data?.comuni.find((c) => c.istat === hereIstat) || nearestComune(data?.comuni, pos)) : null;
+  }, [pos?.lat, pos?.lon]); // eslint-disable-line react-hooks/exhaustive-deps
+  const data = pos && near ? near : home;
+  const here = pos ? (data?.comuni.find((c) => c.istat === hereIstat) || nearestComune(data?.comuni, pos)) : null;
   const scopeIstat = here ? here.istat : kid.istat;
   const scopeName = here ? here.name : (kid.comune || '');
   const comune = home?.comuni.find((c) => c.istat === kid.istat);
-  const origin = mode === 'me' && pos ? pos : comune && Number.isFinite(comune.lat) ? { lat: comune.lat, lon: comune.lon } : null;
+  const origin = pos ? pos : comune && Number.isFinite(comune.lat) ? { lat: comune.lat, lon: comune.lon } : null;
   const notes = useMemo(() => Object.fromEntries(placeNotes.map((n) => [n.id, n])), [placeNotes]);
   const wanted = level === 'all' ? ['nido', 'infanzia'] : [level];
   const list = useMemo(() => (data ? listPlaces(data, { levels: wanted, gestione: gestione || undefined, istat: scope === 'comune' ? scopeIstat : undefined, text, origin }) : []),
     [data, level, gestione, scope, text, origin?.lat, origin?.lon, scopeIstat]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { setShown(PAGE); }, [level, gestione, scope, text, mode]);
   const mapAll = useMemo(() => list.filter(hasOwnPos), [list]);
-  const mapPlaces = useMemo(() => mapAll.slice(0, MAX_MARKERS), [mapAll]); // già ordinate dalla più vicina
-  const mapPos = mode === 'me' ? pos : null;
+  const mapPos = pos;
 
   if (!kid.istat || !kid.region) return <p className="small muted">{s.scNoComune}</p>;
   if (err) return <p className="small error" role="alert">{s.scError}</p>;
   if (!data) return <p className="small muted" role="status">{s.scLoading}</p>;
 
-  const useMe = () => {
-    if (!navigator.geolocation) { setGeoMsg(s.scUnsupported); return; }
-    setGeoMsg(s.scLocating);
-    navigator.geolocation.getCurrentPosition(
-      (g) => { setPos({ lat: g.coords.latitude, lon: g.coords.longitude, acc: g.coords.accuracy }); setMode('me'); setGeoMsg(''); },
-      () => { setMode('comune'); setGeoMsg(s.scDenied); },
-      { enableHighAccuracy: true, maximumAge: 0, timeout: 20000 }
-    );
-  };
   // updatedAt lo mette setList (App.jsx); l'eliminazione lascia la lapide
   const setNote = (p) => (v) => {
     const rest = placeNotes.filter((n) => n.id !== noteId(p.id));
@@ -214,12 +205,14 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
       <div className="sc-origin">
         <strong className="small">{s.scFrom}</strong>
         <div className="sc-btns">
-          <button type="button" className={`btn small ${mode === 'comune' ? 'primary' : ''}`} aria-pressed={mode === 'comune'} onClick={() => setMode('comune')}>{s.scFromComune(kid.comune || comune?.name || '')}</button>
-          <button type="button" className={`btn small ${mode === 'me' ? 'primary' : ''}`} aria-pressed={mode === 'me'} onClick={useMe}>📍 {pos ? (here ? s.scFromMeNear(here.name) : s.scFromMe) : s.scUseMe}</button>
+          <button type="button" className={`btn small ${mode === 'comune' ? 'primary' : ''}`} aria-pressed={mode === 'comune'} onClick={() => o.setMode('comune')}>{s.scFromComune(kid.comune || comune?.name || '')}</button>
+          <button type="button" className={`btn small ${mode === 'gps' ? 'primary' : ''}`} aria-pressed={mode === 'gps'} data-testid="sc-me-btn" onClick={o.useMe}>📍 {o.gps ? (mode === 'gps' && here ? s.scFromMeNear(here.name) : s.scFromMe) : s.scUseMe}</button>
+          <button type="button" className={`btn small ${mode === 'addr' ? 'primary' : ''}`} aria-pressed={mode === 'addr'} aria-expanded={showAddr} data-testid="sc-addr-btn" onClick={() => (o.addr && !showAddr ? (o.setMode('addr'), setShowAddr(true)) : setShowAddr((x) => !x))}>🏠 {mode === 'addr' && o.addr ? m.fromAddrSet(o.addr.label.slice(0, 40)) : m.fromAddr}</button>
         </div>
         <p className="small muted">{s.scUseMeWhy}</p>
+        {showAddr && <AddressSearch lang={lang} m={m} onPick={(r) => { o.pickAddr(r); setShowAddr(false); }} />}
         {geoMsg && <p className="small" role="status">{geoMsg}</p>}
-        {mode === 'me' && pos && Number.isFinite(pos.acc) && <p className={`small ${pos.acc > 2000 ? 'note' : 'muted'}`} role="status">{s.scAccuracy(Math.round(pos.acc), pos.acc > 2000)}</p>}
+        {mode === 'gps' && pos && Number.isFinite(pos.acc) && <p className={`small ${pos.acc > 2000 ? 'note' : 'muted'}`} role="status">{s.scAccuracy(Math.round(pos.acc), pos.acc > 2000)}</p>}
       </div>
 
       <p className="note care sc-warn" style={{ margin: '12px 0' }}><span className="small">{s.scApprox}</span></p>
@@ -241,19 +234,18 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
 
       <div className="sc-btns" role="group" aria-label={`${s.scListView} / ${s.scMapView}`}>
         <button type="button" className={`btn small ${view === 'list' ? 'primary' : ''}`} aria-pressed={view === 'list'} onClick={() => setView('list')}>{s.scListView}</button>
-        <button type="button" className={`btn small ${view === 'map' ? 'primary' : ''}`} aria-pressed={view === 'map'} data-testid="sc-map-btn" onClick={() => setView('map')}>🗺️ {s.scMapView}</button>
+        <button type="button" className={`btn small ${view === 'map' ? 'primary' : ''}`} aria-pressed={view === 'map'} data-testid="sc-map-btn" onClick={() => { setView('map'); o.autoLocate(); }}>🗺️ {s.scMapView}</button>
       </div>
       <p className="small muted">{s.scMapPriv}</p>
       {view === 'map' && (
         <div className="sc-mapbox">
           <Suspense fallback={<p className="small muted" role="status">{s.scMapLoading}</p>}>
             <MapGuard s={s}>
-              {mapPlaces.length || mapPos ? <SchoolMap places={mapPlaces} pos={mapPos} s={s} onOpen={openFromMap} /> : <p className="small muted">{s.scMapNone}</p>}
+              {mapAll.length || mapPos ? <SchoolMap places={mapAll} pos={mapPos} center={origin} s={s} lang={lang} onOpen={openFromMap} /> : <p className="small muted">{s.scMapNone}</p>}
             </MapGuard>
           </Suspense>
-          <p className="sc-legend small"><span className="dot nido" /> {s.scLegNido} <span className="dot inf" /> {s.scLegInf}{mapPos && <> <span className="dot me" /> {s.scLegMe}</>}</p>
+          <MapLegend items={[['nido', s.scLegNido], ['infanzia', s.scLegInf]]} me={mapPos ? (mode === 'addr' ? pos.label : s.scLegMe) : null} />
           {list.length - mapAll.length > 0 && <p className="small muted">{s.scMapOff(list.length - mapAll.length)}</p>}
-          {mapAll.length > MAX_MARKERS && <p className="small muted">{s.scMapCap(MAX_MARKERS)}</p>}
         </div>
       )}
 

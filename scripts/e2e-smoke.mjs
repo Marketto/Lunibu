@@ -42,7 +42,9 @@ const seed = (lang) => ({
 const errors = [];
 try {
   for (const lang of ['it', 'ru', 'en']) {
-    const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+    // posizione simulata a Roma: la mappa si centra lì e mostra Luna (nessuna rete Nominatim nei test)
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, geolocation: { latitude: 41.8902, longitude: 12.4922, accuracy: 30 }, permissions: ['geolocation'] });
+    const page = await ctx.newPage();
     page.setDefaultTimeout(5000);
     page.on('dialog', (d) => d.dismiss().catch(() => {}));
     page.on('pageerror', (e) => errors.push(`[${lang}] ${e.message}`));
@@ -84,6 +86,25 @@ try {
           await page.waitForTimeout(1500);
           if (!(await page.locator('.leaflet-container').count())) errors.push(`[${lang}] mappa: non si apre`);
           await page.waitForTimeout(2500);
+          // con la posizione concessa: Luna sulla mappa e centro a Roma (zoom ~14)
+          if (!(await page.locator('.map-luna').count())) errors.push(`[${lang}] mappa: manca Luna sulla posizione`);
+          else {
+            const c = await page.evaluate(() => { const el = document.querySelector('.map-luna'); const m = document.querySelector('.leaflet-container'); const a = el.getBoundingClientRect(), b = m.getBoundingClientRect(); return Math.hypot(a.x + a.width / 2 - (b.x + b.width / 2), a.y + a.height / 2 - (b.y + b.height / 2)); });
+            if (c > 40) errors.push(`[${lang}] mappa: non centrata sulla posizione (${Math.round(c)}px)`);
+          }
+          // indirizzo: se la rete verso Nominatim non c'è il test si salta senza errore
+          await page.locator('[data-testid="sc-addr-btn"]').click({ timeout: 3000 }).catch(() => {});
+          if (await page.locator('[data-testid="addr-input"]').count()) {
+            await page.locator('[data-testid="addr-input"]').fill('Piazza Navona, Roma');
+            await page.locator('[data-testid="addr-go"]').click();
+            await page.waitForTimeout(4000);
+            const hit = page.locator('.addr-list button').first();
+            if (await hit.count()) {
+              await hit.click();
+              await page.waitForTimeout(2500);
+              if (!(await page.locator('.map-luna').count())) errors.push(`[${lang}] indirizzo: manca il punto sulla mappa`);
+            }
+          } else errors.push(`[${lang}] indirizzo: campo assente`);
           await page.locator('.leaflet-container').first().locator('xpath=..').screenshot({ path: join(shots, `${lang}-bimbi-mappa.png`) }).catch(() => {});
         } else errors.push(`[${lang}] mappa: pulsante assente`);
       }
@@ -113,7 +134,7 @@ try {
         await page.screenshot({ path: join(shots, `${lang}-diario-arrivo.png`) });
       }
     }
-    await page.close();
+    await ctx.close();
   }
 } finally {
   await browser.close();

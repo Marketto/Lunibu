@@ -995,6 +995,26 @@ input[type=checkbox]:focus-visible { outline: 3px solid var(--lav-d); outline-of
 .sc-legend .dot.sport, .pl-chips .dot.sport { background: #1d4ed8; }
 .sc-legend .dot.cultura, .pl-chips .dot.cultura { background: #7e22ce; }
 .pl-chips .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid var(--paper); box-shadow: 0 0 0 1px var(--ink); vertical-align: -1px; }
+.map-legend { list-style: none; padding: 0; }
+.map-legend li { display: inline-flex; align-items: center; gap: 5px; }
+.map-ico { display: inline-flex; line-height: 0; filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, .35)); }
+.map-luna-leg svg { width: 22px; height: 23px; background: #2e2f57; border-radius: 50%; border: 2px solid #fff; padding: 2px; box-sizing: content-box; }
+.map-pin, .map-luna, .lg-cluster { background: none; border: 0; }
+.map-pin svg { filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .45)); }
+.map-luna-in { display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; box-sizing: border-box; border-radius: 50%; background: #2e2f57; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, .5); }
+.map-luna-in svg { width: 26px; height: 28px; }
+.lg-cluster span { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; box-sizing: border-box; border-radius: 50%; background: var(--ink); color: var(--on-ink, #fff); border: 3px solid var(--paper); box-shadow: 0 0 0 1.5px var(--ink), 0 1px 4px rgba(0, 0, 0, .4); font: 700 13px/1 var(--font-ui, system-ui, sans-serif); }
+.lg-cluster-m span { font-size: 14px; }
+.lg-cluster-l span { font-size: 15px; }
+.map-pop { display: flex; flex-direction: column; gap: 3px; font-size: 13px; line-height: 1.35; color: #1b1b1b; }
+.map-pop a:not(.btn) { color: #1d4ed8; overflow-wrap: anywhere; }
+.map-pop .muted { color: #555; }
+.map-pop-act { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.addr-form { margin: 8px 0; }
+.addr-row { display: flex; gap: 8px; align-items: flex-end; }
+.addr-row .field { flex: 1; margin: 0; }
+.addr-list { list-style: none; margin: 4px 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.addr-list .btn { width: 100%; text-align: left; white-space: normal; }
 .lg-age { margin-top: 10px; }
 .lg-src { margin-top: 14px; }
 .pl-rough { padding: 6px 2px 0; }

@@ -1,5 +1,13 @@
 # Novità di Lunibù
 
+## 1.24.0 — 5 dicembre 2026
+- Mappe di Luoghi e di nidi e scuole: aprendo la mappa si centra sulla tua posizione (se la consenti; altrimenti sul comune del bimbo), con Luna al posto del puntino.
+- Nuova origine «Da un indirizzo»: scrivi un indirizzo, premi «Cerca» e scegli il punto (ricerca OpenStreetMap/Nominatim: l'indirizzo che scrivi viene inviato a OpenStreetMap, la posizione GPS no).
+- Icone dedicate per tipo (parco giochi, centro sportivo, piscina, parco acquatico, biblioteca, museo, ludoteca, zoo, acquario, nido, scuola dell'infanzia) e legenda aggiornata.
+- Toccando un luogo si apre una scheda con tipo, distanza, età, orari, accessibilità, sito e link a Google Maps.
+- I luoghi vicini sono raggruppati con un numero; tolto il limite di 300 punti sulla mappa.
+- Condizioni d'uso 1.11: aggiunta la ricerca per indirizzo.
+
 ## 1.23.0 — 5 dicembre 2026
 - Nuova sezione Luoghi (nidi e scuole dell'infanzia sono stati spostati qui da Bimbi): parchi giochi, sport e cultura vicino a te da OpenStreetMap, con mappa, distanza ed età quando indicata.
 
