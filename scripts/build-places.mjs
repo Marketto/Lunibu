@@ -272,7 +272,7 @@ async function stepGeocode(comuni, schools, nidi, { fetchImpl = fetch } = {}) {
   const rank = (k) => { const i = first.findIndex((c) => k.startsWith(c + '|')); return i < 0 ? first.length : i; };
   items.sort((a, b) => rank(a.key) - rank(b.key) || (a.key < b.key ? -1 : a.key > b.key ? 1 : 0));
   const limiter = fill
-    ? createLimiter({ minIntervalMs: 1100, maxMs: (+process.env.GEOCODE_MAX_MIN || 330) * 60000 })
+    ? createLimiter({ minIntervalMs: +process.env.GEOCODE_INTERVAL_MS || 1100, maxMs: (+process.env.GEOCODE_MAX_MIN || 330) * 60000 })
     : createLimiter({ minIntervalMs: 15000, maxRequests: +process.env.GEOCODE_MAX || 40 });
   const stats = new Map(), samples = [];
   const st = (code) => stats.get(code) || stats.set(code, { indirizzo: 0, via: 0, miss: 0, daChiedere: 0, totale: 0 }).get(code);
