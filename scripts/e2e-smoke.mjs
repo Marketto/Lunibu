@@ -54,12 +54,24 @@ try {
     await page.goto(`http://localhost:${PORT}/`);
     await page.waitForTimeout(1500);
     await page.screenshot({ path: join(shots, `${lang}-home.png`) });
-    for (const nav of ['nav-giochi', 'nav-suoni', 'nav-diario', 'nav-bimbi']) {
+    for (const nav of ['nav-giochi', 'nav-suoni', 'nav-diario', 'nav-luoghi', 'nav-bimbi']) {
       const el = page.locator(`[data-tour="${nav}"]`).first();
       if (!(await el.count())) { errors.push(`[${lang}] manca ${nav}`); continue; }
       await el.click();
       await page.waitForTimeout(1000);
       await page.screenshot({ path: join(shots, `${lang}-${nav}.png`) });
+      if (nav === 'nav-luoghi') {
+        // Luoghi: senza i file generati (nessuna rete Overpass in build) compare solo il messaggio, non è un errore
+        await page.waitForTimeout(1500);
+        await page.screenshot({ path: join(shots, `${lang}-luoghi-lista.png`), fullPage: true });
+        const lm = page.locator('[data-testid="lg-map-btn"]').first();
+        if (await lm.count()) {
+          await lm.click({ timeout: 3000 }).catch(() => {});
+          await page.waitForTimeout(2500);
+          if (!(await page.locator('.leaflet-container').count())) errors.push(`[${lang}] luoghi: la mappa non si apre`);
+          await page.screenshot({ path: join(shots, `${lang}-luoghi-mappa.png`), fullPage: true });
+        }
+      }
       if (nav === 'nav-bimbi') {
         // mappa nidi e scuole (se l'elenco è disponibile): le tile possono fallire senza rete, non è un errore
         const fh = page.locator('[aria-controls="sc-k1-body"]').first();

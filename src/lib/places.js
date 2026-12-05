@@ -24,6 +24,18 @@ export async function loadShapes(code) {
   if (!cache.regions.has(key)) cache.regions.set(key, getJson(`${key}.json`).catch((e) => { cache.regions.delete(key); throw e; }));
   return cache.regions.get(key);
 }
+/** Luoghi per bambini (OpenStreetMap) di una regione: file `<regione>-luoghi.json`, o null se non generato/non raggiungibile. */
+export async function loadLuoghi(code) {
+  const key = String(code).padStart(2, '0');
+  const ck = `${key}-luoghi`;
+  if (!cache.regions.has(ck)) {
+    cache.regions.set(ck, loadIndex().then((i) => {
+      const f = i.regions?.find((r) => r.code === key)?.luoghi;
+      return f ? getJson(f) : null;
+    }).catch(() => { cache.regions.delete(ck); return null; }));
+  }
+  return cache.regions.get(ck);
+}
 export const clearPlacesCache = () => { cache.index = null; cache.regions.clear(); };
 
 /** Anello delta-codificato (×1e4) → [[lat, lon], ...]. */

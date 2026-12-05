@@ -525,8 +525,11 @@ input[type=range] { width: 100%; accent-color: #f7d79a; }
 .loading-row { display: flex; gap: 14px; align-items: flex-end; height: 70px; }
 
 /* ---------- Giochi ---------- */
-.bottom-nav { grid-template-columns: repeat(5, 1fr); }
+.bottom-nav { grid-template-columns: repeat(6, 1fr); }
 .nav-item { font-size: .72rem; }
+.bottom-nav .nav-item { padding-left: 1px; padding-right: 1px; min-width: 0; }
+.bottom-nav .nav-item > span:last-child { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 380px) { .nav-item { font-size: .66rem; } }
 .seg-light { background: var(--paper); box-shadow: var(--lift); }
 .seg-light button { color: var(--ink-soft); }
 .seg-light button.on { color: var(--ink); }
@@ -988,5 +991,11 @@ input[type=checkbox]:focus-visible { outline: 3px solid var(--lav-d); outline-of
 .sc-legend .dot.nido { background: #c2410c; }
 .sc-legend .dot.inf { background: #1d4ed8; }
 .sc-legend .dot.me { background: #0f766e; }
+.sc-legend .dot.giochi, .pl-chips .dot.giochi { background: #c2410c; }
+.sc-legend .dot.sport, .pl-chips .dot.sport { background: #1d4ed8; }
+.sc-legend .dot.cultura, .pl-chips .dot.cultura { background: #7e22ce; }
+.pl-chips .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid var(--paper); box-shadow: 0 0 0 1px var(--ink); vertical-align: -1px; }
+.lg-age { margin-top: 10px; }
+.lg-src { margin-top: 14px; }
 .pl-rough { padding: 6px 2px 0; }
 :root[data-theme='dark'] .sc-map .leaflet-tile-pane, :root[data-theme='hc'] .sc-map .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.9); }

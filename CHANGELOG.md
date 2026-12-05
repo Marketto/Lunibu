@@ -1,5 +1,8 @@
 # Novità di Lunibù
 
+## 1.23.0 — 5 dicembre 2026
+- Nuova sezione Luoghi: parchi giochi, sport e cultura vicino a te da OpenStreetMap, con mappa, distanza ed età quando indicata.
+
 ## 1.22.0 — 5 dicembre 2026
 - Mappa di nidi e scuole (OpenStreetMap) e elenco dalla più vicina; quelle con posizione non precisa sono in fondo.
 

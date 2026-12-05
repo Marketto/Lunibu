@@ -151,7 +151,7 @@ export function matchUnique(items, els, { threshold = THRESHOLD, gap = AMBIGUITY
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /** Prova le istanze in ordine (2 giri, pausa crescente); errore solo se falliscono tutte. */
-async function fetchRegion(iso, { fetchImpl, timeoutMs, pauseMs, log, code, deadline = Infinity }) {
+export async function fetchRegion(iso, { fetchImpl, timeoutMs, pauseMs, log, code, deadline = Infinity, query, tag = 'osm' }) {
   let last;
   for (let round = 0; round < 2; round++) {
     for (const url of OVERPASS_MIRRORS) {
@@ -160,7 +160,7 @@ async function fetchRegion(iso, { fetchImpl, timeoutMs, pauseMs, log, code, dead
         const res = await fetchImpl(url, {
           method: 'POST',
           headers: { 'user-agent': OSM_UA, 'content-type': 'application/x-www-form-urlencoded', accept: 'application/json' },
-          body: 'data=' + encodeURIComponent(overpassQuery(iso)),
+          body: 'data=' + encodeURIComponent(query || overpassQuery(iso)),
           signal: AbortSignal.timeout(timeoutMs),
         });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -170,7 +170,7 @@ async function fetchRegion(iso, { fetchImpl, timeoutMs, pauseMs, log, code, dead
         return json;
       } catch (e) {
         last = e;
-        log.warn(`[osm] ${code}: ${new URL(url).host} → ${e.message}`);
+        log.warn(`[${tag}] ${code}: ${new URL(url).host} → ${e.message}`);
         await sleep(pauseMs * (round + 1));
       }
     }

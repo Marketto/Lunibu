@@ -25,6 +25,7 @@ const Sounds = lazy(() => import('./components/Sounds.jsx'));
 const GamesList = lazy(() => import('./components/Games.jsx').then((m) => ({ default: m.GamesList })));
 const GameView = lazy(() => import('./components/Games.jsx').then((m) => ({ default: m.GameView })));
 const Diary = lazy(() => import('./components/Diary.jsx'));
+const Places = lazy(() => import('./components/Places.jsx'));
 const QuickReceive = lazy(() => import('./components/SyncCard.jsx').then((m) => ({ default: m.QuickReceive })));
 const PairReceive = lazy(() => import('./components/SyncCard.jsx').then((m) => ({ default: m.PairReceive })));
 const DriveAuto = lazy(() => import('./components/SyncCard.jsx').then((m) => ({ default: m.DriveAuto })));
@@ -47,7 +48,7 @@ import { CAT } from './lib/categories.js';
 import { getDocsSync } from './lib/search.js';
 import { TERMS, TERMS_VERSION } from './lib/terms.js';
 import { spring, tap } from './components/Common.jsx';
-import { IconBack, IconAsk, IconSounds, IconKids, IconMusic, IconMusicOff, IconBall as IconBlocks, IconDiary } from './components/Icons.jsx';
+import { IconBack, IconAsk, IconSounds, IconKids, IconMusic, IconMusicOff, IconBall as IconBlocks, IconDiary, IconPlaces } from './components/Icons.jsx';
 
 // Hash semplici (#card--febbre, #cat--sonno, #suoni, #bimbi): funzionano in ogni contenitore
 function useHashRoute() {
@@ -141,6 +142,7 @@ function BottomNav({ view, go, lang }) {
     ['giochi', s.navGames, <IconBlocks key="g" />, ['giochi', 'gioco']],
     ['suoni', s.navSounds, <IconSounds key="s" />, ['suoni']],
     ['diario', s.navDiary, <IconDiary key="d" />, ['diario']],
+    ['luoghi', s.navPlaces, <IconPlaces key="p" />, ['luoghi']],
     ['bimbi', s.navKids, <IconKids key="k" />, ['bimbi']]
   ];
   return (
@@ -223,7 +225,7 @@ function Shell({ state, setState, update, setList, applySync }) {
       let cat = null;
       if (v === 'cat') cat = p;
       if (v === 'card') cat = getDocsSync(state.lang)?.[p]?.c || null;
-      const set = cat || (v === 'suoni' ? 'suoni' : v === 'giochi' || v === 'gioco' ? 'giochi' : v === 'bimbi' ? 'bimbi' : 'home');
+      const set = cat || (v === 'suoni' ? 'suoni' : v === 'giochi' || v === 'gioco' ? 'giochi' : v === 'bimbi' || v === 'luoghi' ? 'bimbi' : 'home');
       const color = cat ? CAT[cat]?.color : v === 'suoni' ? '#2f3566' : '#dfe7fb';
       setSweep((s) => ({ k: s.k + 1, set, color }));
     }
@@ -313,6 +315,7 @@ function Shell({ state, setState, update, setList, applySync }) {
       milestones={state.milestones || []} setMilestones={setList('milestones')} temps={state.temps || []} setTemps={setList('temps')} vaccines={state.vaccines || []} setVaccines={setList('vaccines')}
       setKid={(k) => update({ kids: kids.map((x) => (x.id === k.id ? k : x)) })} />
   );
+  else if (view === 'luoghi') content = <Places {...common} placeNotes={state.placeNotes || []} setPlaceNotes={setList('placeNotes')} />;
   else if (view === 'suoni') content = <Sounds {...common} group={group} setGroup={setGroup} />;
   else if (view === 'bimbi') content = (
     <Settings lang={lang} setLang={setLang} kids={kids} syncState={state} onSync={applySync}
@@ -352,7 +355,7 @@ function Shell({ state, setState, update, setList, applySync }) {
               </motion.button>
             ) : null}
           </AnimatePresence>
-          {kids.length > 0 && route !== 'bimbi' ? <TopKid kids={kids} active={active} setActive={setActive} lang={lang} noAll={route.startsWith('diario')} /> : <span className="top-kid-gap" />}
+          {kids.length > 0 && route !== 'bimbi' ? <TopKid kids={kids} active={active} setActive={setActive} lang={lang} noAll={route.startsWith('diario') || route === 'luoghi'} /> : <span className="top-kid-gap" />}
           <AmbientButton lang={lang} />
         </div>
         <AnimatePresence mode="wait" initial={false}>

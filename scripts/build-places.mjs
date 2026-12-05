@@ -9,6 +9,7 @@ import { makeFetcher, decodeText, readZipEntries, extractZipEntry, parseDbf, shp
 import { parseIstatComuni, parseIpa, parseMim, parseEdilizia, pickLatestCsv } from './places/parsers.mjs';
 import { loadNidi } from './places/nidi/index.mjs';
 import { loadOsm, matchUnique, OSM_SOURCE, OSM_LICENSE_NOTE, distKm } from './places/osm.mjs';
+import { loadLuoghi, buildShapeIndex, assignComuni, finalize, LUOGHI_SOURCE, LUOGHI_LICENSE_NOTE, CATS as LUOGHI_CATS } from './places/luoghi.mjs';
 import { addrKey, geocodeAddress, createLimiter, openCache, mergeOverlay, NOMINATIM_SOURCE, NOMINATIM_LICENSE_NOTE } from './places/geocode.mjs';
 
 const OUT = resolve(process.env.PLACES_OUT || 'public/data/places');
@@ -224,6 +225,28 @@ async function stepOsm(comuni, schools, nidi) {
   for (const x of report.osmSamples) console.log(`  [campione] ${x.comune}: "${x.mim}" <-> "${x.osm}" (${x.osmId}, ${x.score})`);
 }
 
+// ---------- 5b. Luoghi per bambini da OpenStreetMap (parchi giochi, sport, cultura), ODbL ----------
+// LUOGHI_OFF=1 salta il passo; LUOGHI_BUDGET_MIN = minuti massimi di richieste Overpass (default 20).
+async function stepLuoghi(comuni) {
+  const out = new Map();
+  if (process.env.LUOGHI_OFF === '1') { console.log('[luoghi] saltato (LUOGHI_OFF=1)'); return out; }
+  // LUOGHI_REGIONS=12,03: solo queste regioni (prove locali).
+  const only = (process.env.LUOGHI_REGIONS || '').split(',').map((x) => x.trim()).filter(Boolean);
+  const regions = [...new Set(comuni.map((c) => c.regCode))].sort().filter((c) => !only.length || only.includes(c));
+  const raw = await loadLuoghi({ cacheDir: CACHE, regions, budgetMs: (+process.env.LUOGHI_BUDGET_MIN || 20) * 60e3, log: console });
+  for (const [code, list] of raw) {
+    const index = buildShapeIndex(comuni.filter((c) => c.regCode === code));
+    if (!index.length) { warn(`luoghi ${code}: confini dei comuni non disponibili, regione saltata`); continue; }
+    const { items, dropped } = assignComuni(list, index);
+    out.set(code, finalize(items));
+    const n = Object.fromEntries(LUOGHI_CATS.map((k) => [k, items.filter((i) => i.cat === k).length]));
+    console.log(`[luoghi] ${code}: ${items.length} luoghi (${LUOGHI_CATS.map((k) => `${k} ${n[k]}`).join(', ')}); fuori dai comuni ${dropped}`);
+    report.counts['luoghi' + code] = { ...n, scartati: dropped };
+  }
+  if (out.size) addSource(LUOGHI_SOURCE);
+  return out;
+}
+
 // ---------- 6. Geocodifica degli indirizzi con Nominatim (cache obbligatoria, policy in places/geocode.mjs) ----------
 // GEOCODE_FILL=1: 1 richiesta ogni 1100 ms fino a GEOCODE_MAX_MIN minuti (default 330), per il job dedicato.
 // Altrimenti (CI ricorrente): 1 richiesta ogni 15 s (4/min), al massimo GEOCODE_MAX (default 40). GEOCODE_OFF=1 disattiva le nuove richieste.
@@ -283,7 +306,7 @@ async function stepGeocode(comuni, schools, nidi, { fetchImpl = fetch } = {}) {
 // ---------- scrittura ----------
 function writeJson(file, obj) { writeFileSync(file, JSON.stringify(obj)); }
 
-function writeAll({ comuni, schools, aslByRegion, nidi, nidiNotes }) {
+function writeAll({ comuni, schools, aslByRegion, nidi, nidiNotes, luoghi = new Map() }) {
   rmSync(OUT, { recursive: true, force: true });
   mkdirSync(OUT, { recursive: true });
   const generated = new Date().toISOString();
@@ -316,7 +339,10 @@ function writeAll({ comuni, schools, aslByRegion, nidi, nidiNotes }) {
     const shapesFile = `${code}-confini.json`;
     const shapes = Object.fromEntries(cs.filter((c) => c.shape?.length).map((c) => [c.istat, c.shape]));
     if (Object.keys(shapes).length) writeJson(join(OUT, shapesFile), { region: code, generated, source: 'istat-confini', enc: 'delta1e4', shapes });
-    index.regions.push({ code, name, file, shapes: Object.keys(shapes).length ? shapesFile : undefined, bbox, counts: { comuni: cs.length, scuole: ss.length, nidi: nd.length } });
+    const lg = luoghi.get(code);
+    const luoghiFile = `${code}-luoghi.json`;
+    if (lg) writeJson(join(OUT, luoghiFile), { region: code, generated, licenseNote: LUOGHI_LICENSE_NOTE, items: lg });
+    index.regions.push({ code, name, file, shapes: Object.keys(shapes).length ? shapesFile : undefined, ...(lg ? { luoghi: luoghiFile, luoghiCount: lg.length } : {}), bbox, counts: { comuni: cs.length, scuole: ss.length, nidi: nd.length } });
   }
   writeJson(join(OUT, 'index.json'), index);
   return index;
@@ -324,10 +350,11 @@ function writeAll({ comuni, schools, aslByRegion, nidi, nidiNotes }) {
 
 async function main() {
   mkdirSync(CACHE, { recursive: true });
-  let comuni = [], schools = new Map(), aslByRegion = new Map(), nidi = new Map(), nidiNotes = new Map();
+  let comuni = [], schools = new Map(), aslByRegion = new Map(), nidi = new Map(), nidiNotes = new Map(), luoghi = new Map();
   try { comuni = await stepIstat(); } catch (e) { fail('ISTAT comuni: ' + e.message); }
   if (comuni.length) {
     try { await stepConfini(comuni); } catch (e) { fail('Confini ISTAT: ' + e.message); warn('centroidi null'); }
+    try { luoghi = await stepLuoghi(comuni); } catch (e) { warn('Luoghi: ' + e.message); }
     try { aslByRegion = await stepIpa(comuni); } catch (e) { fail('IndicePA: ' + e.message); }
     try { schools = await stepMim(comuni); } catch (e) { fail('MIM: ' + e.message); }
     try {
@@ -350,7 +377,7 @@ async function main() {
       writeJson(join(OUT, 'index.json'), index);
     }
   } else {
-    index = writeAll({ comuni, schools, aslByRegion, nidi, nidiNotes });
+    index = writeAll({ comuni, schools, aslByRegion, nidi, nidiNotes, luoghi });
     rmSync(KEEP, { recursive: true, force: true }); cpSync(OUT, KEEP, { recursive: true });
   }
   report.index = { generated: index.generated, errors: index.errors, regions: index.regions };

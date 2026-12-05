@@ -84,12 +84,13 @@ npm run test:e2e       # dopo il build: apre ogni sezione IT/RU/EN nel browser, 
   tappe (`milestones.js`), vaccini (`vaccines.js`, calendari in `src/data/vaccines/` con fonti verificate), import CSV (`csv.js`), temi chiaro/scuro/alto contrasto (`theme.js`, contrasti in `tests/contrast.test.js`), date locali e id (`util.js`: mai `toISOString()` per date locali)
 - `src/data/tour.js` slide del giro delle funzioni (logica in `src/lib/tour.js`, stato `lunibu:tour` non sincronizzato)
 - `src/components/` UI (Paper, Characters, Scenes, Views, Sounds, Games, Diary, Fever, Milestones, SyncCard, ImportCsv,
-  Onboarding, Tour, VolumeCheck, Terms, Common, KidForm, MiniPlayer, ErrorBoundary, Luna, Checklist, Schools, ComunePicker, KidSections; diario in `diary/`); viste pesanti caricate con `React.lazy`
+  Onboarding, Tour, VolumeCheck, Terms, Common, KidForm, MiniPlayer, ErrorBoundary, Luna, Checklist, Schools, Places (sezione «Luoghi»), NoteBox, ComunePicker, KidSections; diario in `diary/`); viste pesanti caricate con `React.lazy`
 - `content/checklist.json` pratiche dopo la nascita (voci nazionali + note `region`/`local` per codice ISTAT, fonti CK*)
 - `scripts/build-places.mjs` (+ `scripts/places/`, adattatori nidi in `scripts/places/nidi/`: Lazio, Milano, Piemonte; coordinate OSM
   via Overpass in `scripts/places/osm.mjs`, solo abbinamenti univoci; geocodifica indirizzi Nominatim con cache committata in
   `scripts/data-raw/geocode-cache.json` in `scripts/places/geocode.mjs`, policy: 1 req/s, un solo job, 4/min in CI ricorrente): dati pubblici ISTAT, IndicePA,
   MIM, Regioni/Comuni scaricati in GitHub Actions (deploy e cron mensile) → `public/data/places/<regione>.json`, non
   committati, caricati a richiesta (`src/lib/places.js`); nessun commit automatico
+- `scripts/places/luoghi.mjs`: passo «Luoghi» del build (Overpass per regione → `public/data/places/<regione>-luoghi.json`, comune via confini ISTAT; `LUOGHI_OFF=1`, `LUOGHI_BUDGET_MIN`); UI in `src/components/Places.jsx` + `placesText.js`, logica in `src/lib/luoghi.js`
 - `scripts/` build contenuti, controlli, hook
 - `.claude/agents/`, `.claude/skills/` configurazione agentica

@@ -1,7 +1,8 @@
 // Giro delle funzioni (coach-mark sull'interfaccia reale). Nuova funzionalità visibile → aggiungi un passo con since = versione.
 // target: valore di data-tour="…" sull'elemento reale da evidenziare. Testi brevi (≤ 60 caratteri).
-// Gli id della 1.13.0 restano invariati: chi li ha già visti non li rivede.
-export const TOUR_TARGETS = ['search', 'nav-giochi', 'nav-suoni', 'nav-diario', 'nav-bimbi', 'footer', 'recall', 'lang', 'diary-temp', 'diary-vax', 'sync', 'theme'];
+// Gli id della 1.13.0 restano invariati: chi li ha già visti non li rivede. Il passo «bimbi» (profili) è stato sostituito da «luoghi»:
+// il giro è al massimo di 13 passi e profili/condivisione sono già nel passo «abbina».
+export const TOUR_TARGETS = ['search', 'nav-giochi', 'nav-suoni', 'nav-diario', 'nav-bimbi', 'nav-luoghi', 'footer', 'recall', 'lang', 'diary-temp', 'diary-vax', 'sync', 'theme'];
 export const TOUR = [
   { id: 'domande', since: '1.13.0', target: 'search', icon: '🔎',
     it: { text: 'Cerca una domanda: risposte per età, con fonti' },
@@ -19,10 +20,10 @@ export const TOUR = [
     it: { text: 'Crescita, medicine e tappe' },
     ru: { text: 'Рост, лекарства и вехи' },
     en: { text: 'Growth, medicines and milestones' } },
-  { id: 'bimbi', since: '1.13.0', target: 'nav-bimbi', icon: '👶',
-    it: { text: 'Profili e condivisione con l\'altro genitore' },
-    ru: { text: 'Профили и обмен данными с другим родителем' },
-    en: { text: 'Profiles and sharing with the other parent' } },
+  { id: 'luoghi', since: '1.23.0', target: 'nav-luoghi', icon: '📍',
+    it: { text: 'Parchi giochi, sport e cultura vicino a te, su mappa' },
+    ru: { text: 'Площадки, спорт и культура рядом, на карте' },
+    en: { text: 'Playgrounds, sports and culture near you, on a map' } },
   { id: 'avviso', since: '1.13.0', target: 'footer', icon: '⚠️',
     it: { text: 'Non sostituisce il pediatra' },
     ru: { text: 'Не заменяет педиатра' },

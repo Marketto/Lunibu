@@ -146,6 +146,15 @@ ricerca; il livello di evidenza è dichiarato (forte / media / raccomandato da l
   quando nome e comune corrispondono in modo univoco; altrimenti, quando possibile, l'indirizzo geocodificato con Nominatim (OSM, ODbL, `geo:'indirizzo'|'via'`, cache in `scripts/data-raw/geocode-cache.json`, rispetta la policy: 1 richiesta/s, un solo job, 4/min nel build ricorrente; `npm run geocode:fill` o il workflow `geocode-fill` per riempirla), infine il centro del comune. Campi non pubblicati dalle fonti (orari, costi…)
   restano «non pubblicato»; le opinioni sono solo un link esterno a Google Maps.
 
+## Luoghi: parchi giochi, sport e cultura
+
+- Sezione separata nella barra in basso. Dati da **OpenStreetMap** (© contributors, ODbL 1.0) tramite Overpass, generati in CI dentro
+  `scripts/build-places.mjs` (`scripts/places/luoghi.mjs`, cache 30 giorni; `LUOGHI_OFF=1` salta il passo, `LUOGHI_BUDGET_MIN` limita il tempo):
+  `leisure=playground`, `sports_centre`, `swimming_pool` (esclusi `access=private|no`), `water_park`, `amenity=library`, `toy_library`,
+  `tourism=museum`, `zoo`, `aquarium`. Il comune è assegnato con i confini ISTAT; età, orari, sito e accessibilità solo se presenti sui tag OSM.
+  Elenco dal più vicino, mappa a richiesta, note private; i luoghi fuori dalla fascia d'età del bimbo sono nascosti (interruttore per mostrarli).
+  Sono dati inseriti da volontari: verifica sempre orari e accesso con il gestore.
+
 ## Diario: crescita, medicine, temperatura e vaccini
 
 - **Crescita**: peso, lunghezza/altezza (con posizione sdraiato/in piedi, ±0,7 cm) e circonferenza cranica

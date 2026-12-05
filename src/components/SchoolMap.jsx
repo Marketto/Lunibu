@@ -1,4 +1,4 @@
-// Mappa OpenStreetMap di nidi e scuole (Leaflet). Caricata a richiesta (React.lazy) solo quando si tocca «Mappa».
+// Mappa OpenStreetMap di nidi e scuole, e dei Luoghi (Leaflet; colorOf/describe personalizzabili). Caricata a richiesta (React.lazy) solo quando si tocca «Mappa».
 // Solo strutture con posizione propria; marker = circleMarker (nessuna immagine esterna).
 import React, { useEffect, useRef } from 'react';
 import L from 'leaflet';
@@ -8,7 +8,13 @@ export const MAX_MARKERS = 300;
 const COLORS = { nido: '#c2410c', infanzia: '#1d4ed8' };
 const TILES = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
 
-export default function SchoolMap({ places, pos, s, onOpen }) {
+const schoolColor = (p) => COLORS[p.level] || '#555';
+const schoolDescribe = (p, s) => ({
+  title: String(p.name || '').replace(/^"|"$/g, ''),
+  lines: [s.scLevelName[p.level]?.split(' (')[0] || '', (p.address || p.comune) ? [p.address, p.comune].filter(Boolean).join(', ') : '', p.km != null ? s.scKm(p.km) : ''],
+});
+
+export default function SchoolMap({ places, pos, s, onOpen, colorOf = schoolColor, describe = schoolDescribe }) {
   const ref = useRef(null);
   const openRef = useRef(onOpen);
   openRef.current = onOpen;
@@ -20,13 +26,11 @@ export default function SchoolMap({ places, pos, s, onOpen }) {
     for (const p of places) {
       const ll = [p.lat, p.lon];
       pts.push(ll);
-      const m = L.circleMarker(ll, { radius: 6, color: '#fff', weight: 1.5, fillColor: COLORS[p.level] || '#555', fillOpacity: 0.95 }).addTo(map);
+      const m = L.circleMarker(ll, { radius: 6, color: '#fff', weight: 1.5, fillColor: colorOf(p), fillOpacity: 0.95 }).addTo(map);
       const box = document.createElement('div');
-      const b = document.createElement('strong'); b.textContent = String(p.name || '').replace(/^"|"$/g, ''); box.appendChild(b);
-      const line = (t) => { const d = document.createElement('div'); d.textContent = t; box.appendChild(d); };
-      line(s.scLevelName[p.level]?.split(' (')[0] || '');
-      if (p.address || p.comune) line([p.address, p.comune].filter(Boolean).join(', '));
-      if (p.km != null) line(s.scKm(p.km));
+      const d = describe(p, s);
+      const b = document.createElement('strong'); b.textContent = d.title; box.appendChild(b);
+      for (const t of d.lines) if (t) { const x = document.createElement('div'); x.textContent = t; box.appendChild(x); }
       const btn = document.createElement('button');
       btn.type = 'button'; btn.className = 'btn small'; btn.textContent = s.scMapOpen;
       btn.addEventListener('click', () => openRef.current(p.id));
@@ -42,7 +46,7 @@ export default function SchoolMap({ places, pos, s, onOpen }) {
     if (pts.length) map.fitBounds(L.latLngBounds(pts), { padding: [24, 24], maxZoom: 16 });
     else map.setView([42.5, 12.5], 5);
     return () => map.remove();
-  }, [places, pos?.lat, pos?.lon, pos?.acc, s]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [places, pos?.lat, pos?.lon, pos?.acc, s, colorOf, describe]); // eslint-disable-line react-hooks/exhaustive-deps
 
   return <div ref={ref} className="sc-map" role="region" aria-label={s.scMapAria} />;
 }

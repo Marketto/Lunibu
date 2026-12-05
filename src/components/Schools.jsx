@@ -2,9 +2,10 @@
 // note private del genitore (placeNotes, sincronizzate) e confronto affiancato. Dati statici: src/lib/places.js.
 import React, { Suspense, lazy, useEffect, useMemo, useState } from 'react';
 import { loadIndex, loadRegion, loadShapes, regionsNear, nearestComune, mergeRegions, comuneAt } from '../lib/places.js';
-import { enrollmentLevels, listPlaces, mapsUrl, safeUrl, noteId, noteEmpty, cleanNote, srcInfo, compareRows, posSrcInfo, posTextKey, hasOwnPos } from '../lib/schools.js';
+import { enrollmentLevels, listPlaces, mapsUrl, safeUrl, noteId, srcInfo, compareRows, posSrcInfo, posTextKey, hasOwnPos } from '../lib/schools.js';
 import { BIRTH_TEXT } from './birthText.js';
 import { LOCALE } from '../lib/i18n.js';
+import NoteBox from './NoteBox.jsx';
 import { localDate } from '../lib/util.js';
 
 const SchoolMap = lazy(() => import('./SchoolMap.jsx'));
@@ -23,35 +24,6 @@ function Src({ info, lang, s }) {
 }
 const mine = { mine: true, label: '', title: '', url: null, date: null };
 const app = { app: true, label: '', title: '', url: null, date: null };
-
-function NoteBox({ place, note, setNotes, s }) {
-  const [f, setF] = useState({ text: note?.text || '', hours: note?.hours || '', cost: note?.cost || '', visited: !!note?.visited });
-  const [saved, setSaved] = useState(false);
-  const set = (k, v) => { setF((x) => ({ ...x, [k]: v })); setSaved(false); };
-  const id = `pn-${place.id}`;
-  const save = () => {
-    setNotes(noteEmpty(f) ? 'delete' : cleanNote(place.id, f));
-    setSaved(true);
-  };
-  return (
-    <div className="pn">
-      <h5>{s.scMine}</h5>
-      <p className="small muted">{s.scMineHint}</p>
-      <label className="field" htmlFor={`${id}-t`}><span>{s.scMineText}</span>
-        <textarea id={`${id}-t`} rows={3} maxLength={1000} value={f.text} onChange={(e) => set('text', e.target.value)} /></label>
-      <label className="field" htmlFor={`${id}-h`}><span>{s.scMineHours}</span>
-        <input id={`${id}-h`} type="text" maxLength={120} value={f.hours} onChange={(e) => set('hours', e.target.value)} /></label>
-      <label className="field" htmlFor={`${id}-c`}><span>{s.scMineCost}</span>
-        <input id={`${id}-c`} type="text" maxLength={120} value={f.cost} onChange={(e) => set('cost', e.target.value)} /></label>
-      <label className="pn-visit"><input type="checkbox" checked={f.visited} onChange={(e) => set('visited', e.target.checked)} /> {s.scMineVisited}</label>
-      <div className="pn-btns">
-        <button type="button" className="btn small primary" onClick={save}>{s.scMineSave}</button>
-        {note && <button type="button" className="btn small ghost" onClick={() => { setNotes('delete'); setF({ text: '', hours: '', cost: '', visited: false }); setSaved(false); }}>{s.scMineDel}</button>}
-        {saved && <span className="small" role="status">✓ {s.scMineSaved}</span>}
-      </div>
-    </div>
-  );
-}
 
 function Card({ p, lang, s, sources, note, setNotes, comuneSite }) {
   const o = srcInfo(p.src, sources);
