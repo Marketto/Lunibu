@@ -1,9 +1,11 @@
 // «Luoghi» per bambini da OpenStreetMap (Overpass), © OpenStreetMap contributors, ODbL 1.0.
-// Una query per regione, sequenziali con pausa, cache su disco (30 giorni, anche scaduta se Overpass fallisce),
+// Una query per regione, sequenziali con pausa, cache su disco (25 giorni, anche scaduta se Overpass fallisce),
 // budget di tempo complessivo. Il comune di ogni luogo si ricava dai confini ISTAT già calcolati (point-in-polygon).
 import { mkdirSync, existsSync, readFileSync, writeFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { REGION_ISO, CACHE_MAX_AGE_MS, fetchRegion } from './osm.mjs';
+import { REGION_ISO, fetchRegion } from './osm.mjs';
+// 25 giorni: il giro mensile (giorno 7) trova sempre la cache scaduta e aggiorna i luoghi una volta al mese.
+const CACHE_MAX_AGE_MS = 25 * 86400e3;
 
 export const LUOGHI_SOURCE = { id: 'OSM-LUOGHI', ente: 'OpenStreetMap contributors', titolo: 'Luoghi per bambini da OpenStreetMap (Overpass)', url: 'https://www.openstreetmap.org/copyright', licenza: 'ODbL 1.0' };
 export const LUOGHI_LICENSE_NOTE = 'I luoghi sono © OpenStreetMap contributors, licenza ODbL 1.0 (https://www.openstreetmap.org/copyright).';

@@ -284,6 +284,12 @@ export function makeFetcher(cacheDir, log = console) {
   /** Scarica e salva in cache; se fallisce usa la copia in cache. Ritorna {buf,url,downloaded,fromCache}. */
   async function download(id, url, opts) {
     const f = join(raw, id), m = join(raw, id + '.meta.json');
+    // PLACES_OFFLINE=1: usa la copia già scaricata, se c'è (aggiornamento mensile dei soli luoghi fuori stagione).
+    if (process.env.PLACES_OFFLINE === '1' && existsSync(f) && existsSync(m)) {
+      const meta = JSON.parse(readFileSync(m, 'utf8'));
+      log.log(`[cache] ${id}: PLACES_OFFLINE, uso la copia del ${meta.downloaded}`);
+      return { buf: readFileSync(f), ...meta, fromCache: true };
+    }
     try {
       const buf = await get(url, opts);
       writeFileSync(f, buf);
