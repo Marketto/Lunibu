@@ -7,6 +7,7 @@
 - «Dalla mia posizione» cerca nidi e scuole attorno a dove ti trovi, anche fuori dalla regione del bimbo, e indica il comune più vicino.
 - Selettore del bimbo sempre in alto a sinistra, sulla riga del tasto musica: vale per tutte le pagine.
 - Vaccini: nel calendario le dosi previste a età successive sono raccolte in «Più avanti»; registrando una dose dal calendario compaiono solo quelle già previste alla data scelta.
+- Vaccini: «Registra come fatto» apre il modulo subito sotto la voce, con la data da scegliere.
 
 ## 1.20.0 — 5 dicembre 2026
 - Tema scuro e tema ad alto contrasto (Impostazioni in Bimbi), oppure automatico come il telefono; contrasti dei testi controllati da un test.

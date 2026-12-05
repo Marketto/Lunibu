@@ -33,7 +33,7 @@ const birth = new Date(Date.now() - 4.5 * 365.25 * 864e5).toISOString().slice(0,
 const day = new Date(Date.now() - 2 * 864e5).toISOString().slice(0, 10);
 const seed = (lang) => ({
   lang, accepted: true, terms: TERMS_VERSION, activeKid: 0,
-  kids: [{ id: 'k1', name: 'Test', birth, sex: 'f' }, { id: 'k2', name: 'Attesa', birth: '', expecting: true }],
+  kids: [{ id: 'k1', name: 'Test', birth, sex: 'f', country: 'IT' }, { id: 'k2', name: 'Attesa', birth: '', expecting: true }],
   growth: [{ id: 'g1', kidId: 'k1', date: day, weight: 16, height: 103 }],
   temps: [{ id: 't1', kidId: 'k1', at: `${day}T10:00`, value: 37.8, site: 'ascella' }],
   meds: [], medPlans: [], milestones: []
@@ -69,6 +69,16 @@ try {
           await page.waitForTimeout(500);
           await page.screenshot({ path: join(shots, `${lang}-diario-${i}.png`) });
         }
+        // vaccini: «Registra come fatto» apre il modulo con la data accanto alla voce
+        await page.locator('[data-tour="diary-vax"]').click({ timeout: 3000 }).catch(() => {});
+        await page.waitForTimeout(500);
+        const logBtn = page.locator('.vx-actions .btn').first();
+        if (await logBtn.count()) {
+          await logBtn.click({ timeout: 3000 }).catch((e) => errors.push(`[${lang}] registra vaccino: ${e.message.split('\n')[0]}`));
+          await page.waitForTimeout(500);
+          if (!(await page.locator('.vx-row .diary-form input[type="date"]').count())) errors.push(`[${lang}] registra vaccino: nessuna data richiesta`);
+          await page.screenshot({ path: join(shots, `${lang}-vaccino-registra.png`) });
+        } else errors.push(`[${lang}] vaccini: nessuna voce da registrare`);
         // bimbo in arrivo: il diario mostra solo il messaggio
         await page.locator('.top-kid select').selectOption('1', { timeout: 3000 }).catch((e) => errors.push(`[${lang}] bimbo in arrivo: ${e.message.split('\n')[0]}`));
         await page.waitForTimeout(500);

@@ -102,7 +102,7 @@ function Form({ s, kid, calendar, init, onSave, onCancel, lang }) {
   );
 }
 
-function PlanRow({ r, s, lang, kid, reminders, setReminders, onLog }) {
+function PlanRow({ r, s, lang, kid, reminders, setReminders, onLog, inlineForm }) {
   const [open, setOpen] = useState(false);
   const it = r.item;
   const hasRem = reminders.some((x) => x.key === reminderKey(kid.id, it.id));
@@ -123,6 +123,7 @@ function PlanRow({ r, s, lang, kid, reminders, setReminders, onLog }) {
         </div>
       )}
       {open && <Reminder row={r} kid={kid} reminders={reminders} setReminders={setReminders} s={s} lang={lang} onClose={() => setOpen(false)} />}
+      <AnimatePresence initial={false}>{inlineForm}</AnimatePresence>
     </li>
   );
 }
@@ -154,7 +155,11 @@ export default function Vaccines({ lang, kid, vaccines = [], setVaccines, onExpo
   }, [reminders, lang]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const save = (rec) => { setVaccines([...vaccines.filter((v) => v.id !== rec.id), rec]); setForm(null); };
-  const logFor = (r) => setForm({ init: { scheduleId: r.item.id, name: L(r.item.label, lang), dose: r.item.dose ?? '', date: today() } });
+  const logFor = (r, from = 'plan') => setForm({ row: r.item.id, from, init: { scheduleId: r.item.id, name: L(r.item.label, lang), dose: r.item.dose ?? '', date: today() } });
+
+  const inline = (r) => (form?.row === r.item.id
+    ? <Form key={`row-${r.item.id}`} s={s} kid={kid} calendar={calendar} init={form.init} lang={lang} onSave={save} onCancel={() => setForm(null)} />
+    : null);
 
   return (
     <div className="vaccines">
@@ -169,19 +174,19 @@ export default function Vaccines({ lang, kid, vaccines = [], setVaccines, onExpo
           <h4>{s.nextTitle}</h4>
           {next.length ? (
             <ul className="diary-list">
-              {next.map((r) => <PlanRow key={r.item.id} r={r} s={s} lang={lang} kid={kid} reminders={reminders} setReminders={setReminders} onLog={logFor} />)}
+              {next.map((r) => <PlanRow key={r.item.id} r={r} s={s} lang={lang} kid={kid} reminders={reminders} setReminders={setReminders} onLog={(x) => logFor(x, 'next')} inlineForm={form?.from === 'next' ? inline(r) : null} />)}
             </ul>
           ) : <p className="small muted">{s.nextNone}</p>}
           <h4>{s.planTitle}</h4>
           <ul className="diary-list">
-            {rows.filter((r) => r.status !== 'prossima').map((r) => <PlanRow key={r.item.id} r={r} s={s} lang={lang} kid={kid} reminders={reminders} setReminders={setReminders} onLog={logFor} />)}
+            {rows.filter((r) => r.status !== 'prossima').map((r) => <PlanRow key={r.item.id} r={r} s={s} lang={lang} kid={kid} reminders={reminders} setReminders={setReminders} onLog={logFor} inlineForm={form?.from !== 'next' ? inline(r) : null} />)}
           </ul>
           {rows.some((r) => r.status === 'prossima') && (
             <details className="vx-later">
               <summary>{s.laterTitle(rows.filter((r) => r.status === 'prossima').length)}</summary>
               <p className="small muted">{s.laterHint}</p>
               <ul className="diary-list">
-                {rows.filter((r) => r.status === 'prossima').map((r) => <PlanRow key={r.item.id} r={r} s={s} lang={lang} kid={kid} reminders={reminders} setReminders={setReminders} onLog={logFor} />)}
+                {rows.filter((r) => r.status === 'prossima').map((r) => <PlanRow key={r.item.id} r={r} s={s} lang={lang} kid={kid} reminders={reminders} setReminders={setReminders} onLog={logFor} inlineForm={form?.from !== 'next' ? inline(r) : null} />)}
               </ul>
             </details>
           )}
@@ -194,7 +199,7 @@ export default function Vaccines({ lang, kid, vaccines = [], setVaccines, onExpo
       )}
 
       <AnimatePresence initial={false}>
-        {form ? (
+        {form && !form.row ? (
           <Form key={form.init?.id || 'new'} s={s} kid={kid} calendar={calendar} init={form.init} lang={lang} onSave={save} onCancel={() => setForm(null)} />
         ) : (
           <motion.button key="add" className="btn primary wide" onClick={() => setForm({})} {...tap}>＋ {s.add}</motion.button>
