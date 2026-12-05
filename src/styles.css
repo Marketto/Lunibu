@@ -975,3 +975,6 @@ input[type=checkbox]:focus-visible { outline: 3px solid var(--lav-d); outline-of
 :root[data-theme='hc'] .diary .seg .seg-pill { background: #ffe14d; box-shadow: none; }
 :root[data-theme='hc'] .diary .seg button.on { color: #000; }
 :root[data-theme='hc'] .diary .seg { background: #000; }
+.vx-later { margin: 8px 0 12px; }
+.vx-later > summary { cursor: pointer; font-weight: 700; padding: 10px 0; color: var(--ink); }
+.vx-later > summary:focus-visible { outline: 3px solid var(--lav-d); outline-offset: 2px; border-radius: 8px; }

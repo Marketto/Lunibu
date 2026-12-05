@@ -6,7 +6,7 @@ import { Refs, tap } from '../Common.jsx';
 import { Character } from '../Characters.jsx';
 import { LOCALE } from '../../lib/i18n.js';
 import { VAX_TEXT } from './vaccineText.js';
-import { cleanRecord, daysUntil, defaultReminderDate, plan, reminderAt, reminderKey, REMINDER_TITLE, upcoming, validCountry } from '../../lib/vaccines.js';
+import { cleanRecord, dueWindow, daysUntil, defaultReminderDate, plan, reminderAt, reminderKey, REMINDER_TITLE, upcoming, validCountry } from '../../lib/vaccines.js';
 import { loadReminders, saveReminders } from '../../lib/vaccineStore.js';
 import { askNotifications, downloadIcs, showNotification } from '../../lib/reminders.js';
 import { uid, localDate } from '../../lib/util.js';
@@ -73,7 +73,8 @@ function Form({ s, kid, calendar, init, onSave, onCancel, lang }) {
         <label className="field"><span>{s.name}</span>
           <select value={f.scheduleId} onChange={(e) => pick(e.target.value)}>
             <option value="">{s.pick}</option>
-            {items.map((i) => <option key={i.id} value={i.id}>{L(i.label, lang)} · {s.doseN(i.dose)}</option>)}
+            {items.filter((i) => i.id === init?.scheduleId || !kid.birth || (dueWindow(kid.birth, i)?.from || '') <= (f.date || today()))
+              .map((i) => <option key={i.id} value={i.id}>{L(i.label, lang)} · {s.doseN(i.dose)}</option>)}
           </select></label>
       ) : (
         <label className="field"><span>{s.freeName}</span>
@@ -173,8 +174,17 @@ export default function Vaccines({ lang, kid, vaccines = [], setVaccines, onExpo
           ) : <p className="small muted">{s.nextNone}</p>}
           <h4>{s.planTitle}</h4>
           <ul className="diary-list">
-            {rows.map((r) => <PlanRow key={r.item.id} r={r} s={s} lang={lang} kid={kid} reminders={reminders} setReminders={setReminders} onLog={logFor} />)}
+            {rows.filter((r) => r.status !== 'prossima').map((r) => <PlanRow key={r.item.id} r={r} s={s} lang={lang} kid={kid} reminders={reminders} setReminders={setReminders} onLog={logFor} />)}
           </ul>
+          {rows.some((r) => r.status === 'prossima') && (
+            <details className="vx-later">
+              <summary>{s.laterTitle(rows.filter((r) => r.status === 'prossima').length)}</summary>
+              <p className="small muted">{s.laterHint}</p>
+              <ul className="diary-list">
+                {rows.filter((r) => r.status === 'prossima').map((r) => <PlanRow key={r.item.id} r={r} s={s} lang={lang} kid={kid} reminders={reminders} setReminders={setReminders} onLog={logFor} />)}
+              </ul>
+            </details>
+          )}
           <p className="small">{s.calSource}: <Refs ids={[calendar.source.id, ...(calendar.sources || [])]} /> {calendar.source.url
             ? <a href={calendar.source.url} target="_blank" rel="noreferrer">{calendar.source.title || calendar.source.id}</a> : calendar.source.title}
             {calendar.source.version && <> · {s.version} {calendar.source.version}</>}{calendar.source.date && <> · {s.accessed} {calendar.source.date}</>}</p>
