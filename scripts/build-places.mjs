@@ -256,7 +256,7 @@ async function stepGeocode(comuni, schools, nidi, { fetchImpl = fetch } = {}) {
     let status = cache.status(it.key);
     if (!off && !status && !done.has(it.key) && !limiter.stopped) {
       const r = await geocodeAddress(it, { fetchImpl, limiter, log: console });
-      if (r) { r.miss ? cache.set(it.key, { miss: true }) : cache.set(it.key, r); status = r.miss ? 'miss' : 'hit'; if (++sinceSave >= 25) { cache.saveOverlay(); sinceSave = 0; } }
+      if (r) { r.miss ? cache.set(it.key, { miss: true, v: r.v }) : cache.set(it.key, r); status = r.miss ? 'miss' : 'hit'; if (++sinceSave >= 25) { cache.saveOverlay(); sinceSave = 0; } }
       if (r) done.set(it.key, true);
     }
     if (status === 'hit') {

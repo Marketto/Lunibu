@@ -1,13 +1,15 @@
 // «Nidi e scuole dell'infanzia» nella scheda del bimbo: elenco per distanza con filtri, scheda con fonte per campo,
 // note private del genitore (placeNotes, sincronizzate) e confronto affiancato. Dati statici: src/lib/places.js.
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { Suspense, lazy, useEffect, useMemo, useState } from 'react';
 import { loadIndex, loadRegion, loadShapes, regionsNear, nearestComune, mergeRegions, comuneAt } from '../lib/places.js';
-import { enrollmentLevels, listPlaces, mapsUrl, safeUrl, noteId, noteEmpty, cleanNote, srcInfo, compareRows, posSrcInfo, posTextKey } from '../lib/schools.js';
+import { enrollmentLevels, listPlaces, mapsUrl, safeUrl, noteId, noteEmpty, cleanNote, srcInfo, compareRows, posSrcInfo, posTextKey, hasOwnPos } from '../lib/schools.js';
 import { BIRTH_TEXT } from './birthText.js';
 import { LOCALE } from '../lib/i18n.js';
 import { localDate } from '../lib/util.js';
 
+const SchoolMap = lazy(() => import('./SchoolMap.jsx'));
 const PAGE = 15;
+const MAX_MARKERS = 300;
 const fmt = (ymd, lang) => { if (!ymd) return ''; const [y, m, d] = ymd.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString(LOCALE[lang], { day: 'numeric', month: 'short', year: 'numeric' }); };
 const title = (n) => String(n || '').replace(/^"|"$/g, '');
 
@@ -59,7 +61,7 @@ function Card({ p, lang, s, sources, note, setNotes, comuneSite }) {
     p.gestione && ['gestione', s.scGestName[p.gestione] || p.gestione, o],
     p.address && ['address', [p.address, p.cap, p.comune].filter(Boolean).join(', '), o],
     ['position', s[posTextKey(p.geo)], posSrcInfo(p, sources)],
-    p.km != null && ['distance', s.scKm(p.km), app],
+    p.km != null && ['distance', p.geo === 'comune' ? s.scKmRough : s.scKm(p.km), app],
     web && ['web', <a key="w" href={web} target="_blank" rel="noreferrer">{web.replace(/^https?:\/\//, '')}</a>, o],
     p.email && ['email', <a key="e" href={`mailto:${p.email}`}>{p.email}</a>, o],
     p.pec && ['pec', p.pec, o]
@@ -97,7 +99,7 @@ function Compare({ places, s, lang, sources, notes }) {
     if (k === 'level') return s.scLevelName[v];
     if (k === 'gestione') return s.scGestName[v] || v;
     if (k === 'position') return s[posTextKey(v)];
-    if (k === 'distance') return s.scKm(v);
+    if (k === 'distance') return p.geo === 'comune' ? s.scKmRough : s.scKm(v);
     if (k === 'web') return <a href={v} target="_blank" rel="noreferrer">{v.replace(/^https?:\/\//, '')}</a>;
     return v;
   };
@@ -127,6 +129,12 @@ function Compare({ places, s, lang, sources, notes }) {
   );
 }
 
+class MapGuard extends React.Component {
+  state = { bad: false };
+  static getDerivedStateFromError() { return { bad: true }; }
+  render() { return this.state.bad ? <p className="small muted" role="alert">{this.props.s.scMapErr}</p> : this.props.children; }
+}
+
 export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
   const s = BIRTH_TEXT[lang];
   const enr = useMemo(() => enrollmentLevels(kid, localDate()), [kid.birth, kid.expecting]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -147,6 +155,7 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
   const [open, setOpen] = useState(null);
   const [cmp, setCmp] = useState([]);
   const [showCmp, setShowCmp] = useState(false);
+  const [view, setView] = useState('list'); // 'list' | 'map'
 
   useEffect(() => {
     if (!kid.region) return undefined;
@@ -188,6 +197,9 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
   const list = useMemo(() => (data ? listPlaces(data, { levels: wanted, gestione: gestione || undefined, istat: scope === 'comune' ? scopeIstat : undefined, text, origin }) : []),
     [data, level, gestione, scope, text, origin?.lat, origin?.lon, scopeIstat]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { setShown(PAGE); }, [level, gestione, scope, text, mode]);
+  const mapAll = useMemo(() => list.filter(hasOwnPos), [list]);
+  const mapPlaces = useMemo(() => mapAll.slice(0, MAX_MARKERS), [mapAll]); // già ordinate dalla più vicina
+  const mapPos = mode === 'me' ? pos : null;
 
   if (!kid.istat || !kid.region) return <p className="small muted">{s.scNoComune}</p>;
   if (err) return <p className="small error" role="alert">{s.scError}</p>;
@@ -208,6 +220,13 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
     setPlaceNotes(v === 'delete' ? rest : [...rest, v]);
   };
   const toggleCmp = (id) => setCmp((c) => (c.includes(id) ? c.filter((x) => x !== id) : c.length < 3 ? [...c, id] : c));
+  const openFromMap = (id) => {
+    const i = list.findIndex((p) => p.id === id);
+    setView('list');
+    if (i >= shown) setShown(i + 1);
+    setOpen(id);
+    setTimeout(() => document.getElementById(`pl-${id}`)?.scrollIntoView({ block: 'start' }), 60);
+  };
   const byId = new Map(list.map((p) => [p.id, p]));
   const cmpPlaces = cmp.map((id) => byId.get(id)).filter(Boolean);
   const noNidi = !data.nidi?.length && wanted.includes('nido');
@@ -248,6 +267,24 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
         </p>
       )}
 
+      <div className="sc-btns" role="group" aria-label={`${s.scListView} / ${s.scMapView}`}>
+        <button type="button" className={`btn small ${view === 'list' ? 'primary' : ''}`} aria-pressed={view === 'list'} onClick={() => setView('list')}>{s.scListView}</button>
+        <button type="button" className={`btn small ${view === 'map' ? 'primary' : ''}`} aria-pressed={view === 'map'} data-testid="sc-map-btn" onClick={() => setView('map')}>🗺️ {s.scMapView}</button>
+      </div>
+      <p className="small muted">{s.scMapPriv}</p>
+      {view === 'map' && (
+        <div className="sc-mapbox">
+          <Suspense fallback={<p className="small muted" role="status">{s.scMapLoading}</p>}>
+            <MapGuard s={s}>
+              {mapPlaces.length || mapPos ? <SchoolMap places={mapPlaces} pos={mapPos} s={s} onOpen={openFromMap} /> : <p className="small muted">{s.scMapNone}</p>}
+            </MapGuard>
+          </Suspense>
+          <p className="sc-legend small"><span className="dot nido" /> {s.scLegNido} <span className="dot inf" /> {s.scLegInf}{mapPos && <> <span className="dot me" /> {s.scLegMe}</>}</p>
+          {list.length - mapAll.length > 0 && <p className="small muted">{s.scMapOff(list.length - mapAll.length)}</p>}
+          {mapAll.length > MAX_MARKERS && <p className="small muted">{s.scMapCap(MAX_MARKERS)}</p>}
+        </div>
+      )}
+
       <p className="small muted" role="status">{s.scCount(Math.min(shown, list.length), list.length)}</p>
       {cmp.length > 0 && (
         <div className="sc-cmpbar">
@@ -260,12 +297,15 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
 
       {!list.length && <p className="small muted">{s.scNone}</p>}
       <ul className="pl-list">
-        {list.slice(0, shown).map((p) => {
+        {list.slice(0, shown).map((p, idx, arr) => {
           const isOpen = open === p.id;
+          const roughStart = origin && p.geo === 'comune' && p.km != null && !(idx > 0 && arr[idx - 1].geo === 'comune');
           const inCmp = cmp.includes(p.id);
           const full = cmp.length >= 3 && !inCmp;
           return (
-            <li key={p.id} className="pl-item">
+            <React.Fragment key={p.id}>
+            {roughStart && <li className="pl-rough small muted" role="presentation"><strong>{s.scRoughHead}</strong></li>}
+            <li id={`pl-${p.id}`} className="pl-item">
               <div className="pl-head">
                 <div className="pl-name">
                   <strong>{title(p.name)}</strong>
@@ -273,7 +313,7 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
                   <span className="pl-chips">
                     <span className="chip">{s.scLevelName[p.level]?.split(' (')[0]}</span>
                     {p.gestione && <span className="chip muted">{s.scGestName[p.gestione]?.split(' (')[0] || p.gestione}</span>}
-                    <span className="chip muted">{p.km != null ? s.scKm(p.km) : s.scNoDist}</span>
+                    <span className="chip muted">{p.km == null ? s.scNoDist : p.geo === 'comune' ? s.scKmRough : s.scKm(p.km)}</span>
                     {notes[noteId(p.id)] && <span className="chip care">✎ {s.scMine}</span>}
                   </span>
                 </div>
@@ -286,6 +326,7 @@ export default function Schools({ kid, lang, placeNotes = [], setPlaceNotes }) {
               </div>
               {isOpen && <Card p={p} lang={lang} s={s} sources={sources} note={notes[noteId(p.id)]} setNotes={setNote(p)} comuneSite={safeUrl(comune?.site)} />}
             </li>
+            </React.Fragment>
           );
         })}
       </ul>

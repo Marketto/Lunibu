@@ -56,6 +56,12 @@ export default defineConfig({
             handler: 'StaleWhileRevalidate',
             options: { cacheName: 'lunibu-places', expiration: { maxEntries: 60 }, cacheableResponse: { statuses: [200] } }
           }
+          ,{
+            // Tile OSM: cache lato client (tile usage policy), nessun download massivo
+            urlPattern: ({ url }) => url.hostname === 'tile.openstreetmap.org',
+            handler: 'CacheFirst',
+            options: { cacheName: 'lunibu-osm-tiles', expiration: { maxEntries: 500, maxAgeSeconds: 7 * 24 * 60 * 60 }, cacheableResponse: { statuses: [0, 200] } }
+          }
         ],
         importScripts: ['sw-audio.js'], // risposte 206 (Range) per l'elemento <audio> dalla cache
         navigateFallback: 'index.html'

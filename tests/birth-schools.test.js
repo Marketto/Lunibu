@@ -165,3 +165,19 @@ describe('fascia proposta per le iscrizioni', () => {
     expect(enrollmentLevels({ birth: '2021-06-01' }, '2026-12-05').reason).toBe('over');
   });
 });
+
+describe('ordine: posizione propria prima', () => {
+  const items = [
+    { id: 'c', level: 'nido', geo: 'comune', lat: 43.0, lon: 11.0 },
+    { id: 'far', level: 'nido', geo: 'osm', lat: 43.5, lon: 11.0 },
+    { id: 'near', level: 'nido', geo: 'edificio', lat: 43.1, lon: 11.0 },
+    { id: 'none', level: 'nido', lat: null, lon: null }
+  ];
+  const o = { lat: 43.0, lon: 11.0 };
+  it('default: precise per distanza, poi centro comune, poi senza coordinate', () => {
+    expect(listPlaces({ nidi: items }, { origin: o }).map((x) => x.id)).toEqual(['near', 'far', 'c', 'none']);
+  });
+  it('preciseFirst false: solo distanza', () => {
+    expect(listPlaces({ nidi: items }, { origin: o, preciseFirst: false }).map((x) => x.id)).toEqual(['c', 'near', 'far', 'none']);
+  });
+});

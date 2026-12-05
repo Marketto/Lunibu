@@ -39,9 +39,12 @@ export function listPlaces({ nidi = [], schools = [] }, opts = {}) {
   const levels = opts.levels || ['nido', 'infanzia'];
   const all = [...nidi.map((n) => ({ level: 'nido', ...n })), ...schools].filter((x) => levels.includes(x.level));
   const f = filterSchools(all, { text: opts.text, istat: opts.istat, gestione: opts.gestione });
-  const sorted = sortByDistance(f, opts.origin);
+  const sorted = sortByDistance(f, opts.origin, { preciseFirst: opts.preciseFirst });
   return opts.max ? sorted.slice(0, opts.max) : sorted;
 }
+
+/** Posizione propria (edificio, OSM, indirizzo, via) e non il centro del comune: solo queste vanno sulla mappa. */
+export const hasOwnPos = (p) => p.geo !== 'comune' && Number.isFinite(p.lat) && Number.isFinite(p.lon);
 
 /** URL "opinioni" su Google Maps (ricerca per nome + indirizzo + comune; nessuna chiave, nessun server). */
 export function mapsUrl(p) {
@@ -85,7 +88,7 @@ export function compareRows(places, sources = []) {
     field('gestione', (p) => p.gestione, ist),
     field('address', (p) => [p.address, p.cap, p.comune].filter(Boolean).join(', '), ist),
     field('position', (p) => p.geo || null, (p) => posSrcInfo(p, sources)),
-    field('distance', (p) => (p.km != null ? p.km : null), () => ({ label: 'app', title: '', url: null, date: null })),
+    field('distance', (p) => (p.km != null && p.geo !== 'comune' ? p.km : null), () => ({ label: 'app', title: '', url: null, date: null })),
     field('web', (p) => safeUrl(p.web), ist),
     field('email', (p) => p.email, ist),
     field('pec', (p) => p.pec, ist),

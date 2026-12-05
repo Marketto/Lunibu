@@ -33,7 +33,7 @@ const birth = new Date(Date.now() - 4.5 * 365.25 * 864e5).toISOString().slice(0,
 const day = new Date(Date.now() - 2 * 864e5).toISOString().slice(0, 10);
 const seed = (lang) => ({
   lang, accepted: true, terms: TERMS_VERSION, activeKid: 0,
-  kids: [{ id: 'k1', name: 'Test', birth, sex: 'f', country: 'IT' }, { id: 'k2', name: 'Attesa', birth: '', expecting: true }],
+  kids: [{ id: 'k1', name: 'Test', birth, sex: 'f', country: 'IT', region: '12', istat: '058091', comune: 'Roma' }, { id: 'k2', name: 'Attesa', birth: '', expecting: true }],
   growth: [{ id: 'g1', kidId: 'k1', date: day, weight: 16, height: 103 }],
   temps: [{ id: 't1', kidId: 'k1', at: `${day}T10:00`, value: 37.8, site: 'ascella' }],
   meds: [], medPlans: [], milestones: []
@@ -46,7 +46,7 @@ try {
     page.setDefaultTimeout(5000);
     page.on('dialog', (d) => d.dismiss().catch(() => {}));
     page.on('pageerror', (e) => errors.push(`[${lang}] ${e.message}`));
-    page.on('console', (m) => { if (m.type() === 'error') errors.push(`[${lang}] console: ${m.text()}`); });
+    page.on('console', (m) => { if (m.type() === 'error' && !/openstreetmap\.org/.test(m.location()?.url || '') && !/openstreetmap\.org/.test(m.text())) errors.push(`[${lang}] console: ${m.text()}`); });
     await page.addInitScript(([st, seen]) => {
       localStorage.setItem('lunibu:v1', JSON.stringify(st));
       localStorage.setItem('lunibu:tour', JSON.stringify({ seen }));
@@ -60,6 +60,21 @@ try {
       await el.click();
       await page.waitForTimeout(1000);
       await page.screenshot({ path: join(shots, `${lang}-${nav}.png`) });
+      if (nav === 'nav-bimbi') {
+        // mappa nidi e scuole (se l'elenco è disponibile): le tile possono fallire senza rete, non è un errore
+        const fh = page.locator('[aria-controls="sc-k1-body"]').first();
+        if (await fh.count() && (await fh.getAttribute('aria-expanded')) !== 'true') await fh.click({ timeout: 3000 }).catch(() => {});
+        await page.waitForTimeout(1500);
+        await page.screenshot({ path: join(shots, `${lang}-bimbi-scuole.png`), fullPage: true });
+        const mb = page.locator('[data-testid="sc-map-btn"]').first();
+        if (await mb.count()) {
+          await mb.click({ timeout: 3000 }).catch(() => {});
+          await page.waitForTimeout(1500);
+          if (!(await page.locator('.leaflet-container').count())) errors.push(`[${lang}] mappa: non si apre`);
+          await page.waitForTimeout(2500);
+          await page.locator('.leaflet-container').first().locator('xpath=..').screenshot({ path: join(shots, `${lang}-bimbi-mappa.png`) }).catch(() => {});
+        } else errors.push(`[${lang}] mappa: pulsante assente`);
+      }
       if (nav === 'nav-diario') {
         // sotto-schede del diario (crescita, medicine, temperatura, tappe)
         const tabs = page.locator('[data-tour="diary-temp"]').locator('xpath=..').locator('button');

@@ -35,6 +35,26 @@ export function splitAddress(s) {
   return { street: m[1].trim(), number: m[2].replace(/\s+/g, '') };
 }
 
+// Versione della strategia di ricerca: i "non trovati" con versione precedente si ritentano.
+export const STRATEGY = 2;
+const STREET_ABBR = [
+  [/^(?:l\.?\s?go|lgo)\b\.?/i, 'Largo'], [/^(?:p\.?\s?zz?a|pzz?a|p\.?\s?za)\b\.?/i, 'Piazza'], [/^(?:v\.?\s?le|vle)\b\.?/i, 'Viale'],
+  [/^(?:c\.?\s?so|cso)\b\.?/i, 'Corso'], [/^(?:v\.?\s?lo|vlo)\b\.?/i, 'Vicolo'], [/^(?:loc|loc\.)\b\.?/i, 'Località'], [/^(?:fraz|fraz\.)\b\.?/i, 'Frazione'],
+  [/^str\b\.?/i, 'Strada'], [/^v\b\.?(?=\s)/i, 'Via'],
+];
+/** Strada ripulita per Nominatim: abbreviazioni sciolte, "snc"/"s.n.c."/"km …"/"n." tolti. noInitials: senza iniziali puntate ("G. Mazzini" → "Mazzini"). */
+export function cleanStreet(street, { noInitials = false } = {}) {
+  let t = String(street || '').replace(/\s+/g, ' ').trim();
+  t = t.replace(/^Via LE\b/i, 'Viale').replace(/^Via LO\b/i, 'Vicolo'); // "V.LE" già letto come "Via LE" da splitAddress
+  for (const [re, full] of STREET_ABBR) if (re.test(t)) { t = t.replace(re, full + ' '); break; }
+  t = t.replace(/\b(?:s\.?\s?n\.?\s?c\.?|snc|sn)\b\.?/gi, ' ').replace(/\bkm\b\.?\s*[\d.,]*/gi, ' ').replace(/\bn\.?\s*$/i, ' ').replace(/\bc\/o\b.*$/i, ' ');
+  if (noInitials) {
+    const words = t.split(' ');
+    t = [words[0], ...words.slice(1).filter((w) => !/^[A-RT-Za-rt-z]\.?$/.test(w))].join(' '); // "S." (San/Santa) resta
+  }
+  return t.replace(/\s+/g, ' ').replace(/[,\s]+$/, '').trim();
+}
+
 // ---------- limiter sequenziale ----------
 const defaultSleep = (ms) => new Promise((r) => setTimeout(r, ms));
 /** Un solo "thread": take() va atteso prima di ogni richiesta. Ritorna false se il budget (richieste o tempo) è finito. */
@@ -107,21 +127,29 @@ export function buildUrl({ street, number, city, cap }) {
  */
 export async function geocodeAddress(item, { fetchImpl = fetch, limiter, timeoutMs = 30000, log = console }) {
   const sp = splitAddress(item.address);
-  if (!sp) return { miss: true };
+  if (!sp) return { miss: true, v: STRATEGY };
   const city = String(item.comune.name).split('/')[0].trim();
-  const variants = item.cap ? [item.cap, null] : [null];
-  for (const cap of variants) {
+  const street = cleanStreet(sp.street), bare = cleanStreet(sp.street, { noInitials: true });
+  const number = sp.number ? sp.number.match(/^\d+[A-Za-z]?/)?.[0] || null : null;
+  // Max 3 richieste: via e civico con CAP, poi senza CAP; infine solo la via senza iniziali (risultato a livello via).
+  const variants = [
+    ...(item.cap ? [{ street, number, cap: item.cap }] : []),
+    { street, number, cap: null },
+    ...(bare !== street || number ? [{ street: bare, number: null, cap: null }] : []),
+  ].slice(0, 3);
+  for (const v of variants) {
+    const cap = v.cap;
     if (!(await limiter.take())) return null;
     let results;
     try {
-      const res = await fetchImpl(buildUrl({ ...sp, city, cap }), { headers: { 'user-agent': NOMINATIM_UA, accept: 'application/json', 'accept-language': 'it' }, signal: AbortSignal.timeout(timeoutMs) });
+      const res = await fetchImpl(buildUrl({ street: v.street, number: v.number, city, cap }), { headers: { 'user-agent': NOMINATIM_UA, accept: 'application/json', 'accept-language': 'it' }, signal: AbortSignal.timeout(timeoutMs) });
       if (!res.ok) { limiter.stop(`HTTP ${res.status}`); log.warn?.(`[geocode] HTTP ${res.status}: geocodifica interrotta per questo run`); return null; }
       results = await res.json();
     } catch (e) { limiter.stop(e.message); log.warn?.(`[geocode] ${e.message}: geocodifica interrotta per questo run`); return null; }
     const hit = pickResult(Array.isArray(results) ? results : [], { comune: item.comune, cap: item.cap });
     if (hit) return hit;
   }
-  return { miss: true };
+  return { miss: true, v: STRATEGY };
 }
 
 // ---------- cache ----------
@@ -145,6 +173,7 @@ export function openCache({ committedFile, overlayFile, now = Date.now }) {
       const e = current(k);
       if (!e) return null;
       if (!e.miss) return 'hit';
+      if ((e.v || 1) < STRATEGY) return null; // non trovato con una strategia precedente: si ritenta
       const age = (now() - Date.parse(e.t)) / 86400e3;
       return Number.isFinite(age) && age < MISS_RETRY_DAYS ? 'miss' : null;
     },

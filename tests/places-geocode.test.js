@@ -40,8 +40,8 @@ describe('geocode: accettazione', () => {
   });
   it('scarta un altro comune', async () => {
     const f = fake(res([r({ address: { city: 'Vinci', postcode: '50059' } })]));
-    expect(await geocodeAddress(item, { fetchImpl: f, limiter: fast(), log: silent })).toEqual({ miss: true });
-    expect(f.calls.length).toBe(2); // con CAP, poi senza
+    expect(await geocodeAddress(item, { fetchImpl: f, limiter: fast(), log: silent })).toEqual({ miss: true, v: 2 });
+    expect(f.calls.length).toBe(3); // con CAP, senza CAP, poi solo la via senza iniziali
     expect(new URL(f.calls[1].url).searchParams.has('postalcode')).toBe(false);
   });
   it('livello via per highway, scarta altre categorie', () => {
@@ -64,11 +64,11 @@ describe('geocode: accettazione', () => {
 
 describe('geocode: limiter, errori, cache', () => {
   it('budget di richieste', async () => {
-    const lim = fast({ maxRequests: 2 });
+    const lim = fast({ maxRequests: 3 });
     const f = fake(res([]));
-    expect(await geocodeAddress(item, { fetchImpl: f, limiter: lim, log: silent })).toEqual({ miss: true });
+    expect(await geocodeAddress(item, { fetchImpl: f, limiter: lim, log: silent })).toEqual({ miss: true, v: 2 });
     expect(await geocodeAddress(item, { fetchImpl: f, limiter: lim, log: silent })).toBeNull();
-    expect(f.calls.length).toBe(2);
+    expect(f.calls.length).toBe(3);
   });
   it('intervallo minimo e budget di tempo', async () => {
     let t = 0; const waits = [];
@@ -92,7 +92,7 @@ describe('geocode: limiter, errori, cache', () => {
     const dir = mkdtempSync(join(tmpdir(), 'geo-'));
     const committedFile = join(dir, 'c.json'), overlayFile = join(dir, 'o.json');
     const day = 86400e3, base = Date.parse('2026-06-01T00:00:00Z');
-    writeFileSync(committedFile, serializeCache({ b: { miss: true, t: '2026-06-01' }, a: { lat: 1, lon: 2, level: 'via', osm: 'way/1', t: '2026-06-01' } }));
+    writeFileSync(committedFile, serializeCache({ b: { miss: true, v: 2, t: '2026-06-01' }, a: { lat: 1, lon: 2, level: 'via', osm: 'way/1', t: '2026-06-01' } }));
     const at = (days) => openCache({ committedFile, overlayFile, now: () => base + days * day });
     expect(at(1).status('a')).toBe('hit');
     expect(at(1000).status('a')).toBe('hit');
@@ -103,12 +103,31 @@ describe('geocode: limiter, errori, cache', () => {
   it('overlay fuso nella cache committata, una voce per riga e chiavi ordinate', () => {
     const dir = mkdtempSync(join(tmpdir(), 'geo-'));
     const committedFile = join(dir, 'c.json'), overlayFile = join(dir, 'o.json');
-    writeFileSync(committedFile, serializeCache({ z: { miss: true, t: '2026-01-01' } }));
+    writeFileSync(committedFile, serializeCache({ z: { miss: true, v: 2, t: '2026-01-01' } }));
     const c = openCache({ committedFile, overlayFile, now: () => Date.parse('2026-12-05T00:00:00Z') });
     c.set('z', { lat: 1, lon: 2, level: 'indirizzo' }); c.set('a', { miss: true }); c.saveOverlay();
     expect(mergeOverlay({ committedFile, overlayFile })).toBe(2);
     const txt = readFileSync(committedFile, 'utf8');
     expect(txt.split('\n')).toEqual(['{', '"a": {"miss":true,"t":"2026-12-05"},', '"z": {"lat":1,"lon":2,"level":"indirizzo","t":"2026-12-05"}', '}', '']);
     expect(JSON.parse(txt).z.level).toBe('indirizzo');
+  });
+});
+
+import { cleanStreet, STRATEGY } from '../scripts/places/geocode.mjs';
+describe('geocode: strategia 2', () => {
+  it('scioglie abbreviazioni e toglie snc, km, iniziali', () => {
+    expect(cleanStreet('LGO COCCONI')).toBe('Largo COCCONI');
+    expect(cleanStreet('Via LE DEI PROMONTORI')).toBe('Viale DEI PROMONTORI');
+    expect(cleanStreet('VIA BUSTER KEATON S.N.C.')).toBe('VIA BUSTER KEATON');
+    expect(cleanStreet('VIA CASSIA KM')).toBe('VIA CASSIA');
+    expect(cleanStreet('VIA A. MORAVIA', { noInitials: true })).toBe('VIA MORAVIA');
+    expect(cleanStreet('PIAZZA S. MARIA', { noInitials: true })).toBe('PIAZZA S. MARIA');
+  });
+  it('i non trovati con la strategia precedente si ritentano', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'gc-'));
+    const committedFile = join(dir, 'c.json');
+    writeFileSync(committedFile, serializeCache({ old: { miss: true, t: '2026-12-01' }, cur: { miss: true, v: STRATEGY, t: '2026-12-01' } }));
+    const c = openCache({ committedFile, overlayFile: join(dir, 'o.json'), now: () => Date.parse('2026-12-05') });
+    expect(c.status('old')).toBeNull(); expect(c.status('cur')).toBe('miss');
   });
 });

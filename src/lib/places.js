@@ -114,9 +114,12 @@ export function filterSchools(schools, opts = {}) {
 }
 
 /** Ordina per distanza (km) da un punto; senza coordinate in fondo. Ritorna nuovi oggetti con `km`. */
-export function sortByDistance(items, point) {
+export function sortByDistance(items, point, opts = {}) {
   if (!hasPos(point)) return items.map((x) => ({ ...x, km: null }));
+  const precise = opts.preciseFirst !== false;
+  // preciseFirst: posizione propria prima (dalla più vicina), poi quelle al centro del comune (geo 'comune' o senza geo ma con coordinate)
+  const rank = (x) => (!hasPos(x) ? 2 : precise && x.geo === 'comune' ? 1 : 0);
   return items
     .map((x) => ({ ...x, km: hasPos(x) ? distanceKm(point, x) : null }))
-    .sort((a, b) => (a.km ?? Infinity) - (b.km ?? Infinity));
+    .sort((a, b) => (rank(a) - rank(b)) || ((a.km ?? Infinity) - (b.km ?? Infinity)));
 }

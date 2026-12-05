@@ -980,3 +980,13 @@ input[type=checkbox]:focus-visible { outline: 3px solid var(--lav-d); outline-of
 .vx-later > summary:focus-visible { outline: 3px solid var(--lav-d); outline-offset: 2px; border-radius: 8px; }
 .check.off { opacity: .55; cursor: not-allowed; }
 .check.off input { cursor: not-allowed; }
+
+/* ---------- Mappa nidi e scuole (Leaflet, caricata a richiesta) ---------- */
+.sc-map { height: 340px; border-radius: 14px; border: 1.5px solid var(--line); margin-top: 8px; z-index: 0; }
+.sc-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; margin: 6px 0 0; }
+.sc-legend .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--paper); box-shadow: 0 0 0 1px var(--ink); vertical-align: -1px; }
+.sc-legend .dot.nido { background: #c2410c; }
+.sc-legend .dot.inf { background: #1d4ed8; }
+.sc-legend .dot.me { background: #0f766e; }
+.pl-rough { padding: 6px 2px 0; }
+:root[data-theme='dark'] .sc-map .leaflet-tile-pane, :root[data-theme='hc'] .sc-map .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.9); }

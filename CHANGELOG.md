@@ -1,5 +1,8 @@
 # Novità di Lunibù
 
+## 1.22.0 — 5 dicembre 2026
+- Mappa di nidi e scuole (OpenStreetMap) e elenco dalla più vicina; quelle con posizione non precisa sono in fondo.
+
 ## 1.21.0 — 5 dicembre 2026
 - Bimbo in arrivo: pratiche prima della nascita; dopo la nascita le pratiche dipendono dall'età.
 - Nel profilo si può segnare «In arrivo (non ancora nato/a)»; il Diario si attiva con la data di nascita.
