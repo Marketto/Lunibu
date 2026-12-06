@@ -44,10 +44,10 @@ jobs:
           path: .cache/openday-out
           key: openday-out-none
           restore-keys: openday-out-
-      # GEOCODE_OFF finché gira il riempimento una tantum (geocode-fill): una sola macchina alla volta su Nominatim.
+      # Geocodifica: solo gli indirizzi nuovi, max 40 a 4 richieste/min (policy Nominatim); il resto viene dalla cache committata.
       - run: |
           if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "37 4 7 * *" ]; then export PLACES_OFFLINE=1; fi
-          GEOCODE_OFF=1 node scripts/build-places.mjs
+          node scripts/build-places.mjs
       - run: npm run build
         env:
           VITE_GOOGLE_CLIENT_ID: ${{ vars.GOOGLE_CLIENT_ID }}
