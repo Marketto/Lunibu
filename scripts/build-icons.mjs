@@ -42,6 +42,11 @@ const files = {
   'maskable.svg': svg(340),                     // full-bleed, luna entro il 80% centrale (area sicura)
   'apple.svg': svg(430)                         // full-bleed, iOS arrotonda da sé
 };
+// Icona disegnata con app-forge (R04, proposte del 2026-12-08, modello Ottoteca): se c'è, questo script non la tocca.
+if (fs.readFileSync(out + 'icon.svg', 'utf8').includes('data-app-forge=')) {
+  console.log('icone di app-forge: non rigenerate (per rifarle: proposte in app-forge, skill mascotte-e-icone)');
+  process.exit(0);
+}
 for (const [n, c] of Object.entries(files)) fs.writeFileSync(out + n, c);
 
 const png = [['icon.svg', 'icon-512.png', 512], ['icon.svg', 'icon-192.png', 192], ['icon.svg', 'favicon-64.png', 64],
