@@ -64,7 +64,7 @@ Il proprietario non ha ancora mandato il prompt di risposta, quindi **non toccar
 ## Prossimi passi suggeriti
 1. Aspettare il prompt di risposta della pagina di proposte e segnare gli esiti nella spec.
 2. Rifare le fonti della checklist con la pipeline e la verifica indipendente, poi portarla in `content/` o in un nuovo file di dati.
-3. Script `scripts/build-schools.mjs`: scarica gli open data, li normalizza, ricava le coordinate e scrive un JSON per Regione, caricato a richiesta.
+3. Script `scripts/build-places.mjs` (nato come build-schools): scarica gli open data, li normalizza, ricava le coordinate e scrive un JSON per Regione, caricato a richiesta.
 4. Interfaccia secondo le scelte, mascotte (`Characters.jsx`, poi l'icona dell'app) e slide del giro delle funzioni con `since`.
 5. Testo della privacy: il link esterno a Google Maps e l'eventuale uso della posizione.
 
