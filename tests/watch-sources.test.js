@@ -1,9 +1,16 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, afterAll } from 'vitest';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import os from 'node:os';
 import path from 'node:path';
 import { extractText, diffPct, numbersOf, evaluate, collectSources, newSentences, renderReport, fetchUrl, run, USER_AGENT } from '../scripts/watch-sources.mjs';
+
+import { mkdtempSync as _mkdtemp, rmSync as _rm } from 'node:fs';
+
+// Cartelle temporanee dei test: si cancellano alla fine, anche se un test fallisce (chi le crea le toglie).
+const tmpDirs = [];
+afterAll(() => { for (const d of tmpDirs) _rm(d, { recursive: true, force: true }); });
+const tmpDir = (prefix) => { const d = _mkdtemp(prefix); tmpDirs.push(d); return d; };
 
 const entry = { url: 'https://example.org/a', ids: ['A1'], group: 'schede', cited: ['schede/x:y'] };
 const ok = (text) => ({ ok: true, httpStatus: 200, text, hash: crypto.createHash('sha256').update(text).digest('hex') });
@@ -129,7 +136,7 @@ describe('watch-sources: pagine volatili', () => {
 });
 
 describe('watch-sources: raccolta URL', () => {
-  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'ws-'));
+  const tmp = tmpDir(path.join(os.tmpdir(), 'ws-'));
   const w = (f, o) => { fs.mkdirSync(path.dirname(path.join(tmp, f)), { recursive: true }); fs.writeFileSync(path.join(tmp, f), JSON.stringify(o)); };
   w('content/sources.json', {
     A1: { label: 'a', url: 'https://a.test/1', type: 'x' },
@@ -172,7 +179,7 @@ describe('watch-sources: raccolta URL', () => {
 
 describe('watch-sources: run con fixture locali e report', () => {
   it('due run di fila senza cambi: nessun avviso; poi un cambio di numeri compare nel report', async () => {
-    const root = fs.mkdtempSync(path.join(os.tmpdir(), 'wr-'));
+    const root = tmpDir(path.join(os.tmpdir(), 'wr-'));
     const dir = path.join(root, 'snap');
     fs.mkdirSync(path.join(root, 'content/cards'), { recursive: true });
     fs.writeFileSync(path.join(root, 'content/sources.json'), JSON.stringify({ A1: { label: 'a', url: 'https://a.test/p', type: 'x' }, A2: { label: 'b', url: 'https://b.test/p', type: 'x' } }));

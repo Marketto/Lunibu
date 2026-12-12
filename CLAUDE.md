@@ -29,6 +29,7 @@ e invitare ad approfondire e verificare.
    `Co-Authored-By` né altre identità nei messaggi di commit.
    Lo script `npm run check:secrets` e gli hook lo controllano.
 8. **Disclaimer sempre visibile** (app e README): strumento di ricerca rapida, non sostituisce i professionisti.
+9. **Pulizia**: file temporanei, report, schermate e copie di prova li cancella a fine attività chi li ha creati (agente, skill, strumento, test), quando non servono più; restano solo gli archivi voluti (es. `docs/proposte/`).
 
 ## Router: chi fa cosa (modello ed effort per costo/affidabilità)
 

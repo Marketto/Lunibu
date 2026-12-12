@@ -1,8 +1,15 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, afterAll } from 'vitest';
 import { mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { nameTokens, nameSimilarity, dice, jaccard, parseAddress, osmAddress, distKm, parseOverpass, pairScore, matchUnique, overpassQuery, loadOsm, REGION_ISO } from '../scripts/places/osm.mjs';
+
+import { mkdtempSync as _mkdtemp, rmSync as _rm } from 'node:fs';
+
+// Cartelle temporanee dei test: si cancellano alla fine, anche se un test fallisce (chi le crea le toglie).
+const tmpDirs = [];
+afterAll(() => { for (const d of tmpDirs) _rm(d, { recursive: true, force: true }); });
+const tmpDir = (prefix) => { const d = _mkdtemp(prefix); tmpDirs.push(d); return d; };
 
 const comune = { istat: '015146', name: 'Milano', lat: 45.4642, lon: 9.19 };
 const el = (id, name, o = {}) => ({ osmId: 'node/' + id, name, lat: 45.47, lon: 9.2, city: null, addr: null, amenity: 'kindergarten', ...o });
@@ -99,21 +106,21 @@ describe('osm: abbinamento univoco', () => {
 describe('osm: caricamento con cache e tolleranza ai guasti', () => {
   const quiet = { log() {}, warn() {} };
   it('errore di rete o 429: regione senza coordinate, nessuna eccezione', async () => {
-    const dir = mkdtempSync(join(tmpdir(), 'osm-'));
+    const dir = tmpDir(join(tmpdir(), 'osm-'));
     let calls = 0;
     const f = async () => { calls++; if (calls === 1) return { ok: false, status: 429 }; throw new Error('rete'); };
     const out = await loadOsm({ cacheDir: dir, regions: ['03', '05'], fetchImpl: f, pauseMs: 0, log: quiet });
     expect(out.size).toBe(0); expect(calls).toBe(2 * 2 * OVERPASS_MIRRORS.length); // 2 regioni × 2 giri × istanze
   });
   it('istanza principale giù: usa la successiva', async () => {
-    const dir = mkdtempSync(join(tmpdir(), 'osm-'));
+    const dir = tmpDir(join(tmpdir(), 'osm-'));
     const seen = [];
     const f = async (url) => { seen.push(url); if (seen.length === 1) return { ok: false, status: 502 }; return { ok: true, status: 200, json: async () => ({ elements: [] }) }; };
     const out = await loadOsm({ cacheDir: dir, regions: ['03'], fetchImpl: f, pauseMs: 0, log: quiet });
     expect(out.get('03')).toEqual([]); expect(seen).toEqual(OVERPASS_MIRRORS.slice(0, 2));
   });
   it('risposta valida: cache su disco riusata (nessuna seconda richiesta)', async () => {
-    const dir = mkdtempSync(join(tmpdir(), 'osm-'));
+    const dir = tmpDir(join(tmpdir(), 'osm-'));
     let calls = 0;
     const f = async () => { calls++; return { ok: true, status: 200, json: async () => ({ elements: [{ type: 'node', id: 9, lat: 1, lon: 2, tags: { name: 'X', amenity: 'kindergarten' } }] }) }; };
     const a = await loadOsm({ cacheDir: dir, regions: ['03'], fetchImpl: f, pauseMs: 0, log: quiet });
@@ -138,7 +145,7 @@ describe('kindConflict', () => {
 
 describe('osm: tempo massimo', () => {
   it('oltre il budget non fa altre richieste', async () => {
-    const dir = mkdtempSync(join(tmpdir(), 'osm-'));
+    const dir = tmpDir(join(tmpdir(), 'osm-'));
     let calls = 0;
     const f = async () => { calls++; return { ok: false, status: 504 }; };
     const out = await loadOsm({ cacheDir: dir, regions: ['03', '05', '07'], fetchImpl: f, pauseMs: 0, budgetMs: 0, log: { log() {}, warn() {} } });

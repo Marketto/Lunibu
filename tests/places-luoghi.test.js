@@ -1,9 +1,16 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, afterAll } from 'vitest';
 import { mkdtempSync, writeFileSync, utimesSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { parseLuoghi, parseAge, cleanWeb, luoghiQuery, slimElements, buildShapeIndex, comuneOf, assignComuni, finalize, loadLuoghi } from '../scripts/places/luoghi.mjs';
 import { encodeRings } from '../scripts/places/lib.mjs';
+
+import { mkdtempSync as _mkdtemp, rmSync as _rm } from 'node:fs';
+
+// Cartelle temporanee dei test: si cancellano alla fine, anche se un test fallisce (chi le crea le toglie).
+const tmpDirs = [];
+afterAll(() => { for (const d of tmpDirs) _rm(d, { recursive: true, force: true }); });
+const tmpDir = (prefix) => { const d = _mkdtemp(prefix); tmpDirs.push(d); return d; };
 
 const quiet = { log() {}, warn() {} };
 const node = (id, tags, o = {}) => ({ type: 'node', id, lat: 41.2, lon: 13.5, tags, ...o });
@@ -95,7 +102,7 @@ describe('luoghi: comune (point-in-polygon)', () => {
 describe('luoghi: rete, cache e budget', () => {
   const ok = (elements) => async () => ({ ok: true, status: 200, json: async () => ({ elements }) });
   it('cache valida: nessuna seconda richiesta; scaduta: nuova richiesta', async () => {
-    const dir = mkdtempSync(join(tmpdir(), 'lg-'));
+    const dir = tmpDir(join(tmpdir(), 'lg-'));
     let calls = 0;
     const f = async () => { calls++; return { ok: true, status: 200, json: async () => ({ elements: [node(9, { leisure: 'playground' })] }) }; };
     const a = await loadLuoghi({ cacheDir: dir, regions: ['12'], fetchImpl: f, pauseMs: 0, log: quiet });
@@ -105,14 +112,14 @@ describe('luoghi: rete, cache e budget', () => {
     expect(calls).toBe(2);
   });
   it('Overpass giù: cache scaduta usata, senza cache nessuna voce', async () => {
-    const dir = mkdtempSync(join(tmpdir(), 'lg-'));
+    const dir = tmpDir(join(tmpdir(), 'lg-'));
     await loadLuoghi({ cacheDir: dir, regions: ['12'], fetchImpl: ok([node(9, { leisure: 'playground' })]), pauseMs: 0, log: quiet });
     const bad = async () => { throw new Error('rete'); };
     const out = await loadLuoghi({ cacheDir: dir, regions: ['12', '03'], fetchImpl: bad, pauseMs: 0, now: Date.now() + 31 * 86400e3, log: quiet });
     expect(out.get('12')).toHaveLength(1); expect(out.has('03')).toBe(false);
   });
   it('budget esaurito: nessuna richiesta, solo cache (anche scaduta)', async () => {
-    const dir = mkdtempSync(join(tmpdir(), 'lg-'));
+    const dir = tmpDir(join(tmpdir(), 'lg-'));
     let calls = 0;
     await loadLuoghi({ cacheDir: dir, regions: ['12'], fetchImpl: ok([node(9, { leisure: 'playground' })]), pauseMs: 0, log: quiet });
     const f = async () => { calls++; return ok([])(); };
@@ -120,7 +127,7 @@ describe('luoghi: rete, cache e budget', () => {
     expect(calls).toBe(0); expect(out.get('12')).toHaveLength(1); expect(out.has('03')).toBe(false);
   });
   it('una query per regione, sequenziali', async () => {
-    const dir = mkdtempSync(join(tmpdir(), 'lg-'));
+    const dir = tmpDir(join(tmpdir(), 'lg-'));
     const bodies = [];
     const f = async (url, o) => { bodies.push(decodeURIComponent(o.body)); return ok([])(); };
     await loadLuoghi({ cacheDir: dir, regions: ['03', '12'], fetchImpl: f, pauseMs: 0, log: quiet });

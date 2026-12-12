@@ -1,9 +1,16 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, afterAll } from 'vitest';
 import { mkdtempSync, writeFileSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { parseDates, parseTimes, parseHtml, findEvents, scoreLink, parseRobots, isOfficial, isOfficialDomain, matchSchools, nameTokens, yearFor, inWindow } from '../scripts/openday/extract.mjs';
 import { crawlHost, makeHostClient, buildHosts, attachEvents, run } from '../scripts/openday/crawl.mjs';
+
+import { mkdtempSync as _mkdtemp, rmSync as _rm } from 'node:fs';
+
+// Cartelle temporanee dei test: si cancellano alla fine, anche se un test fallisce (chi le crea le toglie).
+const tmpDirs = [];
+afterAll(() => { for (const d of tmpDirs) _rm(d, { recursive: true, force: true }); });
+const tmpDir = (prefix) => { const d = _mkdtemp(prefix); tmpDirs.push(d); return d; };
 
 const TODAY = '2026-12-05';
 
@@ -207,7 +214,7 @@ describe('openday: crawl (fetch finto)', () => {
     expect(waits.length).toBeGreaterThan(0); // robots + 6 pagine, ravvicinate: il client aspetta
   });
   it('host con più strutture e output per regione con provenienza', async () => {
-    const dir = mkdtempSync(join(tmpdir(), 'od-'));
+    const dir = tmpDir(join(tmpdir(), 'od-'));
     const places = join(dir, 'places'), out = join(dir, 'out'), cache = join(dir, 'cache');
     const { mkdirSync } = await import('node:fs'); mkdirSync(places);
     writeFileSync(join(places, '12.json'), JSON.stringify({

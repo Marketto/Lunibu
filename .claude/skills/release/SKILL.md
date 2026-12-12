@@ -17,3 +17,5 @@ git push origin main       # il workflow .github/workflows/deploy.yml pubblica s
 - Mai `git add` di `.env*`, `dist/`, `node_modules/`, screenshot o archivi.
 - Il messaggio di commit termina con le righe di attribuzione richieste dalla sessione.
 - Dopo il push: controlla l'esito con `gh run list --limit 1`.
+
+**Pulizia**: a fine attività cancella file temporanei, schermate e report che hai creato e non servono più (restano solo gli archivi voluti).

@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, afterAll } from 'vitest';
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import os from 'node:os';
@@ -9,6 +9,13 @@ import { mergeData, buildPayload, buildQuickPayload } from '../src/lib/sync.js';
 import { initialFromImport } from '../src/lib/onboard.js';
 import DATA from '../content/milestones.json';
 import SOURCES from '../content/sources.json';
+
+import { mkdtempSync as _mkdtemp, rmSync as _rm } from 'node:fs';
+
+// Cartelle temporanee dei test: si cancellano alla fine, anche se un test fallisce (chi le crea le toglie).
+const tmpDirs = [];
+afterAll(() => { for (const d of tmpDirs) _rm(d, { recursive: true, force: true }); });
+const tmpDir = (prefix) => { const d = _mkdtemp(prefix); tmpDirs.push(d); return d; };
 
 const who = { id: 'a', area: 'motor', from: 8, to: 18, type: 'who-1-99', warn: true, src: ['A23'] };   // watch a 15,5
 const cdc = { id: 'c', area: 'language', from: 4, to: 6, type: 'cdc-75pct', warn: true, src: ['TP2', 'A24'] };
@@ -166,7 +173,7 @@ describe('content/milestones.json', () => {
   });
   it('la validazione di build-content rifiuta dati errati', () => {
     const root = path.resolve(__dirname, '..');
-    const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'ms-'));
+    const tmp = tmpDir(path.join(os.tmpdir(), 'ms-'));
     fs.cpSync(path.join(root, 'content'), path.join(tmp, 'content'), { recursive: true });
     fs.cpSync(path.join(root, 'scripts'), path.join(tmp, 'scripts'), { recursive: true });
     fs.symlinkSync(path.join(root, 'src'), path.join(tmp, 'src'));

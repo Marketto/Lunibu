@@ -1,8 +1,15 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, afterAll } from 'vitest';
 import { mkdtempSync, writeFileSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { addrKey, splitAddress, pickResult, geocodeAddress, createLimiter, openCache, mergeOverlay, serializeCache, buildUrl, NOMINATIM_SOURCE, MISS_RETRY_DAYS } from '../scripts/places/geocode.mjs';
+
+import { mkdtempSync as _mkdtemp, rmSync as _rm } from 'node:fs';
+
+// Cartelle temporanee dei test: si cancellano alla fine, anche se un test fallisce (chi le crea le toglie).
+const tmpDirs = [];
+afterAll(() => { for (const d of tmpDirs) _rm(d, { recursive: true, force: true }); });
+const tmpDir = (prefix) => { const d = _mkdtemp(prefix); tmpDirs.push(d); return d; };
 
 const comune = { istat: '048017', name: 'Empoli', lat: 43.72, lon: 10.95 };
 const item = { address: 'VIA G. Verdi, 12/A', cap: '50053', comune };
@@ -89,7 +96,7 @@ describe('geocode: limiter, errori, cache', () => {
     }
   });
   it('cache: hit riusato, miss valido 180 giorni, poi da richiedere', () => {
-    const dir = mkdtempSync(join(tmpdir(), 'geo-'));
+    const dir = tmpDir(join(tmpdir(), 'geo-'));
     const committedFile = join(dir, 'c.json'), overlayFile = join(dir, 'o.json');
     const day = 86400e3, base = Date.parse('2026-06-01T00:00:00Z');
     writeFileSync(committedFile, serializeCache({ b: { miss: true, v: 2, t: '2026-06-01' }, a: { lat: 1, lon: 2, level: 'via', osm: 'way/1', t: '2026-06-01' } }));
@@ -101,7 +108,7 @@ describe('geocode: limiter, errori, cache', () => {
     expect(at(1).status('zz')).toBeNull();
   });
   it('overlay fuso nella cache committata, una voce per riga e chiavi ordinate', () => {
-    const dir = mkdtempSync(join(tmpdir(), 'geo-'));
+    const dir = tmpDir(join(tmpdir(), 'geo-'));
     const committedFile = join(dir, 'c.json'), overlayFile = join(dir, 'o.json');
     writeFileSync(committedFile, serializeCache({ z: { miss: true, v: 2, t: '2026-01-01' } }));
     const c = openCache({ committedFile, overlayFile, now: () => Date.parse('2026-12-05T00:00:00Z') });
@@ -124,7 +131,7 @@ describe('geocode: strategia 2', () => {
     expect(cleanStreet('PIAZZA S. MARIA', { noInitials: true })).toBe('PIAZZA S. MARIA');
   });
   it('i non trovati con la strategia precedente si ritentano', () => {
-    const dir = mkdtempSync(join(tmpdir(), 'gc-'));
+    const dir = tmpDir(join(tmpdir(), 'gc-'));
     const committedFile = join(dir, 'c.json');
     writeFileSync(committedFile, serializeCache({ old: { miss: true, t: '2026-12-01' }, cur: { miss: true, v: STRATEGY, t: '2026-12-01' } }));
     const c = openCache({ committedFile, overlayFile: join(dir, 'o.json'), now: () => Date.parse('2026-12-05') });
