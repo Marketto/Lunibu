@@ -1,5 +1,8 @@
 # Novità di Lunibù
 
+## 1.26.2 — 13 dicembre 2026
+- La barra di navigazione in basso è agganciata al bordo dello schermo.
+
 ## 1.26.1 — 13 dicembre 2026
 - Pappa: la vista «Svezzamento» mostra solo le indicazioni ancora valide per l'età. Dopo i 24 mesi diventa «Sicurezza» (soffocamento, prime volte e segni di reazione); il riquadro «Non prima dei 12 mesi» e il calendario degli alimenti nuovi compaiono solo quando servono.
 
