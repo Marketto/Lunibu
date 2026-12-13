@@ -181,7 +181,7 @@ describe('openday: crawl (fetch finto)', () => {
       '/': HOME,
       '/openday': '<h1>Open day Infanzia</h1><p>Sabato 13 dicembre ore 10:00-12:00</p>',
       '/privato/scuola-aperta': '<p>Scuola aperta 14 dicembre</p>',
-      '/doc.pdf': { body: Buffer.from(pdf, 'latin1').buffer.slice(0), type: 'application/pdf' },
+      '/doc.pdf': { body: Uint8Array.from(Buffer.from(pdf, 'latin1')).buffer, type: 'application/pdf' }, // copia esatta: .buffer di un Buffer piccolo è il pool condiviso (rendeva il test instabile)
     }, calls);
     const client = makeHostClient({ fetchImpl, minIntervalMs: 0, sleepImpl: async () => {} });
     const r = await crawlHost('https://www.icgigli.edu.it/', { client, today: TODAY, log: quiet });
