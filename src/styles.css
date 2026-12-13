@@ -641,6 +641,9 @@ button.chip.on { background: var(--accent); color: var(--on-accent); }
 .share-card .qr { width: 168px; margin: 8px auto 4px; padding: 8px; background: #fff; border-radius: 16px; }
 .share-card .qr svg { display: block; width: 100%; height: auto; }
 .share-card .url { word-break: break-all; }
+.share-card.compact { margin-top: 18px; }
+.share-card .link-btn { background: none; color: var(--link); font-weight: 600; text-decoration: underline; padding: 6px; }
+.version-top { margin: 4px 0 14px; }
 .version-line { white-space: nowrap; }
 
 /* Import CSV e condivisione tra genitori */

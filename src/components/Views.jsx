@@ -6,6 +6,7 @@ import { formatRange, formatKidAge, ageMatch, filterByAge as filterItems } from 
 import { loadCard, search, listByCategory, listForAge, loadIndex } from '../lib/search.js';
 import { ResultItem, AlertNote, AlertChip, NearChip, Loading, SkeletonList, kidLabel, spring, tap } from './Common.jsx';
 import InstallCard from './Install.jsx';
+import { ShareCard } from './Share.jsx';
 import Luna from './Luna.jsx';
 import { Mobile, PaperIcon, darker } from './Paper.jsx';
 import { IconSearch, IconClose } from './Icons.jsx';
@@ -125,6 +126,7 @@ export function Home({ lang, kids, active, setActive, months, query, setQuery, g
               </>
             )}
             {showInstall && <InstallCard lang={lang} compact onDismiss={onDismissInstall} />}
+            <ShareCard lang={lang} compact />
             <div className="section-title"><h2>{s.categories}</h2></div>
             <motion.div className="topics" variants={stagger} initial="initial" animate="animate">
               {CATEGORIES.map((c) => (

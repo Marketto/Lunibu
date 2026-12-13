@@ -1,5 +1,9 @@
 # Novità di Lunibù
 
+## 1.26.3 — 13 dicembre 2026
+- «Condividi Lunibù» ora è anche in Home, come card sotto «Installa» (il QR code si apre a richiesta).
+- La versione dell'app è in cima alla pagina Bimbi, sotto il titolo.
+
 ## 1.26.2 — 13 dicembre 2026
 - La barra di navigazione in basso è agganciata al bordo dello schermo.
 

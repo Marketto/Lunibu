@@ -34,6 +34,7 @@ export default function Settings({ lang, setLang, kids, setKids, onReset, syncSt
   return (
     <div>
       <h1 style={{ marginTop: 6 }}>{s.kids}</h1>
+      <p className="small muted version-top"><VersionLine lang={lang} /></p>
       <AnimatePresence>
         {draft.map((k, i) => (
           <KidForm key={i} kid={k} index={i} lang={lang}
@@ -119,7 +120,6 @@ export default function Settings({ lang, setLang, kids, setKids, onReset, syncSt
       </div>
       <a className="btn block" style={{ marginTop: 14, textDecoration: 'none' }} href="#condizioni">{TERMS[lang].title}</a>
       <p className="footnote">{s.disclaimer}</p>
-      <p className="small muted" style={{ marginTop: 24, textAlign: 'center' }}><VersionLine lang={lang} /></p>
     </div>
   );
 }
