@@ -1738,5 +1738,75 @@
     "label": "Togias A et al. Addendum guidelines for the prevention of peanut allergy in the United States: Report of the NIAID-sponsored expert panel. J Allergy Clin Immunol. 2017;139(1):29-44 (testo integrale)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5226648/",
     "type": "linea guida"
+  },
+  "PA1": {
+    "label": "Regione Piemonte, Commissione regionale Nutrizione. Proposte operative per la ristorazione scolastica della Regione Piemonte. 2024 (Tab. 6 grammature nidi; Tab. 7 infanzia e primaria)",
+    "url": "https://www.regione.piemonte.it/web/media/42709/download",
+    "type": "linea guida"
+  },
+  "PA2": {
+    "label": "Regione Emilia-Romagna. Linee guida per l'offerta di alimenti e bevande salutari e sostenibili nelle scuole (Allegato 1 alla DGR n. 1452 del 04/09/2023; Allegato 3 quantità e frequenze per età)",
+    "url": "https://salute.regione.emilia-romagna.it/normativa-e-documentazione/linee-di-indirizzo/ristorazione-scolastica/dgr-n-1452-4-settembre-2023.pdf",
+    "type": "linea guida"
+  },
+  "PA3": {
+    "label": "NHS. Your baby's first solid foods",
+    "url": "https://www.nhs.uk/conditions/baby/weaning-and-feeding/babys-first-solid-foods/",
+    "type": "ente sanitario"
+  },
+  "PA4": {
+    "label": "NHS. Food allergies in babies and young children",
+    "url": "https://www.nhs.uk/conditions/baby/weaning-and-feeding/food-allergies-in-babies-and-young-children/",
+    "type": "ente sanitario"
+  },
+  "PA5": {
+    "label": "NHS Start for Life. Food allergies (weaning)",
+    "url": "https://www.nhs.uk/start-for-life/baby/weaning/safe-weaning/food-allergies/",
+    "type": "ente sanitario"
+  },
+  "PA6": {
+    "label": "NHS Best Start in Life. Food and drinks to avoid giving babies and young children",
+    "url": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/food-and-drinks-to-avoid/",
+    "type": "ente sanitario"
+  },
+  "PA7": {
+    "label": "Caroli M et al. Recommendations on Complementary Feeding as a Tool for Prevention of Non-Communicable Diseases (NCDs). Paper Co-Drafted by the SIPPS, FIMP, SIDOHaD, and SINUPE Joint Working Group. Nutrients. 2022;14(2):257",
+    "url": "https://doi.org/10.3390/nu14020257",
+    "type": "consensus"
+  },
+  "PA8": {
+    "label": "AAP – HealthyChildren.org. Starting Solid Foods",
+    "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Starting-Solid-Foods.aspx",
+    "type": "ente sanitario"
+  },
+  "PA9": {
+    "label": "AAP – HealthyChildren.org. Choking Prevention for Babies & Children",
+    "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx",
+    "type": "ente sanitario"
+  },
+  "PA10": {
+    "label": "AAP – HealthyChildren.org. Making Sure Your Child is Eating Enough",
+    "url": "https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Making-Sure-Your-Child-is-Eating-Enough.aspx",
+    "type": "ente sanitario"
+  },
+  "PA11": {
+    "label": "AAP – HealthyChildren.org. How to Handle Mealtime Struggles and Build Healthy Eating Habits in Children",
+    "url": "https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Tips-for-Preventing-Food-Hassles.aspx",
+    "type": "ente sanitario"
+  },
+  "PA12": {
+    "label": "AAP – HealthyChildren.org. Toddler Food & Feeding",
+    "url": "https://www.healthychildren.org/English/healthy-living/growing-healthy/Pages/toddler-food-and-feeding.aspx",
+    "type": "ente sanitario"
+  },
+  "PA13": {
+    "label": "AAP – HealthyChildren.org. Serving Sizes for Toddlers",
+    "url": "https://www.healthychildren.org/English/ages-stages/toddler/nutrition/Pages/serving-sizes-for-toddlers.aspx",
+    "type": "ente sanitario"
+  },
+  "PA14": {
+    "label": "CDC. How Much and How Often To Feed (Infant and Toddler Nutrition)",
+    "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/how-much-and-how-often-to-feed.html",
+    "type": "ente sanitario"
   }
 }

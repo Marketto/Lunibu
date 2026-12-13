@@ -13,6 +13,7 @@ Dove sta cosa (rimando da CLAUDE.md). Cerca con `grep -n` e leggi solo le righe 
 - `src/data/tour.js` slide del giro delle funzioni (logica in `src/lib/tour.js`, stato `lunibu:tour` non sincronizzato)
 - `src/components/` UI (Paper, Characters, Scenes, Views, Sounds, Games, Diary, Fever, Milestones, SyncCard, ImportCsv,
   Onboarding, Tour, VolumeCheck, Terms, Common, KidForm, MiniPlayer, ErrorBoundary, Luna, Checklist, Schools, Places (sezione «Luoghi»), NoteBox, ComunePicker, KidSections; diario in `diary/`); viste pesanti caricate con `React.lazy`
+- `content/meals.json` porzioni per pasto/fascia d'età (pranzo Regione Piemonte, colazione e merenda Emilia-Romagna; mai per peso) e `content/pappa.json` testi con fonti della scheda «Pappa» del Diario (logica in `src/lib/meals.js`, UI `src/components/Pappa.jsx` + `pappaText.js`, diario in collezione sincronizzata `meals`): ogni modifica → `evidence-verifier`
 - `content/checklist.json` pratiche dopo la nascita (voci nazionali + note `region`/`local` per codice ISTAT, fonti CK*)
 - `scripts/build-places.mjs` (+ `scripts/places/`, adattatori nidi in `scripts/places/nidi/`: Lazio, Milano, Piemonte; coordinate OSM
   via Overpass in `scripts/places/osm.mjs`, solo abbinamenti univoci; geocodifica indirizzi Nominatim con cache committata in

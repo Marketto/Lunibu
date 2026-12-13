@@ -1,8 +1,8 @@
 // Giro delle funzioni (coach-mark sull'interfaccia reale). Nuova funzionalità visibile → aggiungi un passo con since = versione.
 // target: valore di data-tour="…" sull'elemento reale da evidenziare. Testi brevi (≤ 60 caratteri).
 // Gli id della 1.13.0 restano invariati: chi li ha già visti non li rivede. Il passo «bimbi» (profili) è stato sostituito da «luoghi»:
-// il giro è al massimo di 13 passi e profili/condivisione sono già nel passo «abbina».
-export const TOUR_TARGETS = ['search', 'nav-giochi', 'nav-suoni', 'nav-diario', 'nav-bimbi', 'nav-luoghi', 'footer', 'recall', 'lang', 'diary-temp', 'diary-vax', 'sync', 'theme'];
+// il giro è al massimo di 14 passi; dalla 1.26.0 il passo «temperatura» lascia il posto a «pappa» e profili/condivisione sono già nel passo «abbina».
+export const TOUR_TARGETS = ['search', 'nav-giochi', 'nav-suoni', 'nav-diario', 'nav-bimbi', 'nav-luoghi', 'footer', 'recall', 'lang', 'diary-pappa', 'diary-vax', 'sync', 'theme'];
 export const TOUR = [
   { id: 'domande', since: '1.13.0', target: 'search', icon: '🔎',
     it: { text: 'Cerca una domanda: risposte per età, con fonti' },
@@ -36,10 +36,10 @@ export const TOUR = [
     it: { text: 'Lingua: Italiano, Русский, English' },
     ru: { text: 'Язык: Italiano, Русский, English' },
     en: { text: 'Language: Italiano, Русский, English' } },
-  { id: 'temperatura', since: '1.15.0', target: 'diary-temp', icon: '🌡️',
-    it: { text: 'Nuovo: registro della temperatura' },
-    ru: { text: 'Новое: дневник температуры' },
-    en: { text: 'New: temperature log' } },
+  { id: 'pappa', since: '1.26.0', target: 'diary-pappa', icon: '🍽️',
+    it: { text: 'Nuovo: piatto per età, due scelte e svezzamento' },
+    ru: { text: 'Новое: тарелка по возрасту, выбор и прикорм' },
+    en: { text: 'New: age-based plate, two choices and weaning' } },
   { id: 'vaccini', since: '1.18.0', target: 'diary-vax', icon: '💉',
     it: { text: 'Nuovo: registro dei vaccini' },
     ru: { text: 'Новое: журнал прививок' },

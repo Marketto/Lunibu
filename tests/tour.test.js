@@ -24,10 +24,11 @@ describe('dati del giro', () => {
     expect(l.target).toBe('lang');
     for (const lg of ['it', 'ru', 'en']) for (const n of ['Italiano', 'Русский', 'English']) expect(l[lg].text).toContain(n);
   });
-  it('il passo della temperatura appare dalla 1.15.0 e porta alla scheda del Diario', () => {
-    const t = TOUR.find((x) => x.id === 'temperatura');
-    expect(t.since).toBe('1.15.0');
-    expect(t.target).toBe('diary-temp');
+  it('il passo della pappa appare dalla 1.26.0 e porta alla scheda del Diario (sostituisce «temperatura»)', () => {
+    const t = TOUR.find((x) => x.id === 'pappa');
+    expect(t.since).toBe('1.26.0');
+    expect(t.target).toBe('diary-pappa');
+    expect(TOUR.find((x) => x.id === 'temperatura')).toBeUndefined();
   });
   it('il passo dei vaccini appare dalla 1.18.0 e porta alla scheda del Diario', () => {
     const v = TOUR.find((x) => x.id === 'vaccini');

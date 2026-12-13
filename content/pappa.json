@@ -1,0 +1,647 @@
+{
+ "_note": "Testi della sezione Pappa. Ogni voce è parafrasi fedele della fonte in src (pagina se indicata). Ogni modifica → evidence-verifier.",
+ "general": [
+  {
+   "src": [
+    "PA1",
+    "PA2"
+   ],
+   "it": "Porzioni per fascia d'età, a crudo e al netto degli scarti.",
+   "page": "PA1 p. 34; PA2 p. 26",
+   "ru": "Порции по возрастным группам, в сыром виде и без отходов.",
+   "en": "Portions by age group, raw and net of waste."
+  },
+  {
+   "src": [
+    "PA1"
+   ],
+   "it": "Per infanzia, primaria e secondaria di I grado, i range di grammi sono stati adottati per consentire alle strutture una flessibilità pur rimanendo nella copertura dei fabbisogni.",
+   "page": "p. 35",
+   "ru": "Для детского сада, начальной и средней школы I ступени диапазоны в граммах приняты, чтобы дать учреждениям гибкость, сохраняя покрытие потребностей.",
+   "en": "For preschool, primary and lower secondary school, the gram ranges were adopted to give facilities flexibility while still meeting needs."
+  }
+ ],
+ "meals": {
+  "colazione": {
+   "e1": {
+    "src": [
+     "PA2"
+    ],
+    "it": "La fonte dà la porzione consigliata di ogni alimento per questa età (latte, yogurt, biscotti o fette biscottate o cereali, frutta, pane), non specifica per la colazione, e non dice come comporre la colazione: qui vedi solo le porzioni.",
+    "page": "p. 45",
+    "ru": "Источник указывает рекомендуемую порцию каждого продукта для этого возраста (молоко, йогурт, печенье или сухари fette biscottate или хлопья, фрукты, хлеб), не именно для завтрака, и не говорит, как составить завтрак: здесь вы видите только порции.",
+    "en": "The source gives the recommended portion of each food for this age (milk, yogurt, cookies or rusks or cereals, fruit, bread), not specifically for breakfast, and does not say how to put a breakfast together: here you only see the portions."
+   },
+   "e2": {
+    "src": [
+     "PA2"
+    ],
+    "it": "La fonte dà la porzione consigliata di ogni alimento per questa età (latte, yogurt, biscotti o fette biscottate o cereali, frutta, pane), non specifica per la colazione, e non dice come comporre la colazione: qui vedi solo le porzioni.",
+    "page": "p. 46",
+    "ru": "Источник указывает рекомендуемую порцию каждого продукта для этого возраста (молоко, йогурт, печенье или сухари fette biscottate или хлопья, фрукты, хлеб), не именно для завтрака, и не говорит, как составить завтрак: здесь вы видите только порции.",
+    "en": "The source gives the recommended portion of each food for this age (milk, yogurt, cookies or rusks or cereals, fruit, bread), not specifically for breakfast, and does not say how to put a breakfast together: here you only see the portions."
+   },
+   "e3": {
+    "src": [
+     "PA2"
+    ],
+    "it": "La fonte dà la porzione consigliata di ogni alimento per questa età (latte, yogurt, biscotti o fette biscottate o cereali, frutta, pane), non specifica per la colazione, e non dice come comporre la colazione: qui vedi solo le porzioni.",
+    "page": "p. 47",
+    "ru": "Источник указывает рекомендуемую порцию каждого продукта для этого возраста (молоко, йогурт, печенье или сухари fette biscottate или хлопья, фрукты, хлеб), не именно для завтрака, и не говорит, как составить завтрак: здесь вы видите только порции.",
+    "en": "The source gives the recommended portion of each food for this age (milk, yogurt, cookies or rusks or cereals, fruit, bread), not specifically for breakfast, and does not say how to put a breakfast together: here you only see the portions."
+   },
+   "e4": {
+    "src": [
+     "PA2"
+    ],
+    "it": "Nell'esempio di piano settimanale della fonte per 7–10 anni la colazione è sempre latte vaccino o yogurt con biscotti, cereali o fette biscottate (una volta con marmellata).",
+    "page": "p. 38",
+    "ru": "В примере недельного плана из источника для детей 7–10 лет завтрак всегда состоит из коровьего молока или йогурта с печеньем, хлопьями или сухариками fette biscottate (один раз с джемом).",
+    "en": "In the source's sample weekly plan for ages 7–10, breakfast is always cow's milk or yogurt with cookies, cereals or rusks (once with jam)."
+   }
+  },
+  "pranzo": {
+   "p1": [
+    {
+     "src": [
+      "PA1"
+     ],
+     "it": "All'inizio è frequente un piatto unico cremoso: crema di verdura o di cereali più un secondo cremoso. Tende però ad appiattire il gusto: protrarre questa abitudine può rallentare l'educazione al gusto.",
+     "page": "p. 18",
+     "ru": "В начале часто используется единое кремообразное блюдо: крем из овощей или круп плюс кремообразное второе. Однако оно склонно нивелировать вкус: продолжение этой привычки может замедлить воспитание вкуса.",
+     "en": "At the start, a creamy single dish is common: a vegetable or cereal purée plus a creamy main course. However, it tends to flatten flavor: prolonging this habit may slow down taste education."
+    },
+    {
+     "src": [
+      "PA1"
+     ],
+     "page": "pp. 20-21",
+     "it": "Per 6–12 mesi la fonte indica a ogni pasto una porzione di cereali, una di verdura e una di frutta; il pane si può inserire in base alle abitudini e capacità del bambino.",
+     "ru": "Для 6–12 месяцев источник указывает на каждый приём пищи одну порцию круп, одну порцию овощей и одну порцию фруктов; хлеб можно включать с учётом привычек и навыков ребёнка.",
+     "en": "For 6–12 months the source indicates one portion of cereals, one of vegetables and one of fruit at each meal; bread can be included depending on the child's habits and abilities."
+    }
+   ],
+   "p2": [
+    {
+     "src": [
+      "PA1"
+     ],
+     "page": "p. 20",
+     "it": "A 9–12 mesi la fonte indica che devono essere proposti menù con una netta separazione dei piatti, per favorire l'educazione al gusto.",
+     "ru": "В 9–12 месяцев источник указывает, что следует предлагать меню с чётким разделением блюд, чтобы способствовать воспитанию вкуса.",
+     "en": "At 9–12 months the source states that menus with a clear separation of dishes should be offered, to support taste education."
+    },
+    {
+     "src": [
+      "PA1"
+     ],
+     "page": "pp. 20-21",
+     "it": "Per 6–12 mesi la fonte indica a ogni pasto una porzione di cereali, una di verdura e una di frutta; il pane si può inserire in base alle abitudini e capacità del bambino.",
+     "ru": "Для 6–12 месяцев источник указывает на каждый приём пищи одну порцию круп, одну порцию овощей и одну порцию фруктов; хлеб можно включать с учётом привычек и навыков ребёнка.",
+     "en": "For 6–12 months the source indicates one portion of cereals, one of vegetables and one of fruit at each meal; bread can be included depending on the child's habits and abilities."
+    }
+   ],
+   "p3": {
+    "src": [
+     "PA1"
+    ],
+    "it": "Dai 12 mesi la fonte dice che la composizione del pasto è sovrapponibile a quella per 3–6 anni; per la scuola dell'infanzia indica come proposta più facilmente perseguibile: piatto unico (cereali + secondo) + contorno + pane + frutta.",
+    "page": "pp. 23-24",
+    "ru": "С 12 месяцев источник говорит, что состав приёма пищи совпадает с тем, что указан для 3–6 лет; для детского сада он называет наиболее легко осуществимым вариантом: единое блюдо (крупы + второе) + гарнир + хлеб + фрукты.",
+    "en": "From 12 months the source says the meal composition overlaps with that for ages 3–6; for preschool it indicates as the most easily achievable proposal: single dish (cereals + main course) + side dish + bread + fruit."
+   },
+   "p4": {
+    "src": [
+     "PA1"
+    ],
+    "it": "Per la scuola dell'infanzia la fonte indica come proposta più facilmente perseguibile: piatto unico + contorno + pane + frutta, con le grammature dei cereali del primo e quelle del secondo.",
+    "page": "p. 24",
+    "ru": "Для детского сада источник называет наиболее легко осуществимым вариантом: единое блюдо + гарнир + хлеб + фрукты, с граммовками круп из первого блюда и граммовками второго.",
+    "en": "For preschool (scuola dell'infanzia), the source indicates as the most easily achievable proposal: single dish + side dish + bread + fruit, with the cereal weights of the first course and those of the main course."
+   },
+   "p5": {
+    "src": [
+     "PA1"
+    ],
+    "it": "Per primaria e secondaria di 1° grado la fonte dice che può essere utile proporre preparazioni che mantengono la composizione qualitativa dei piatti unici, con quantità ridotte di secondo o secondi a ridotto contenuto proteico; qui vedi solo le porzioni.",
+    "page": "p. 24",
+    "ru": "Для начальной и средней школы I ступени источник говорит, что может быть полезно предлагать блюда, сохраняющие качественный состав единых блюд, с уменьшенным количеством второго или вторыми с пониженным содержанием белка; здесь вы видите только порции.",
+    "en": "For primary and lower secondary school the source says it may be useful to offer preparations that keep the qualitative composition of single dishes, with reduced amounts of main course or lower-protein main courses; here you only see the portions."
+   }
+  },
+  "merenda": {
+   "all": {
+    "src": [
+     "PA2"
+    ],
+    "it": "Dai 12 mesi, per la merenda di metà mattina la fonte indica frutta fresca tutti i giorni; per quella di metà pomeriggio frutta fresca almeno 2 volte a settimana, latte o yogurt 1–2 volte, pane, prodotti da forno salati, prodotti dolci e frutta secca a guscio 0–1 volta a settimana.",
+    "page": "pp. 22-23",
+    "ru": "С 12 месяцев для перекуса в середине утра источник указывает свежие фрукты каждый день; для полдника — свежие фрукты не реже 2 раз в неделю, молоко или йогурт 1–2 раза, хлеб, солёную выпечку, сладкие продукты и орехи 0–1 раз в неделю.",
+    "en": "From 12 months, for the mid-morning snack the source indicates fresh fruit every day; for the mid-afternoon snack fresh fruit at least twice a week, milk or yogurt 1–2 times, bread, savory baked goods, sweet products and nuts 0–1 times a week.",
+    "from": 12
+   },
+   "all2": {
+    "src": [
+     "PA1"
+    ],
+    "it": "La scelta ideale per lo spuntino dovrebbe essere frutta o verdura fresca di stagione.",
+    "page": "p. 32",
+    "ru": "Идеальным перекусом должны быть свежие сезонные фрукты или овощи.",
+    "en": "The ideal snack should be fresh seasonal fruit or vegetables."
+   }
+  }
+ },
+ "milk": {
+  "src": [
+   "PA7"
+  ],
+  "it": "Tra 12 e 24 mesi: meno di 500 ml di latte vaccino al giorno.",
+  "page": "Rec. 17",
+  "from": 12,
+  "to": 24,
+  "ru": "От 12 до 24 месяцев: менее 500 мл коровьего молока в день.",
+  "en": "Between 12 and 24 months: less than 500 ml of cow's milk per day."
+ },
+ "choice": [
+  {
+   "src": [
+    "PA10"
+   ],
+   "it": "Il tuo ruolo è offrire cibo sano in porzioni adeguate; il suo è decidere quanto mangiare.",
+   "ru": "Ваша роль — предлагать здоровую еду в подходящих порциях; роль ребёнка — решать, сколько съесть.",
+   "en": "Your role is to offer healthy food in appropriate portions; your child's role is to decide how much to eat."
+  },
+  {
+   "src": [
+    "PA10"
+   ],
+   "it": "Dai meno di quanto pensi che mangerà e lascia che chieda il bis.",
+   "ru": "Давайте меньше, чем, по вашему мнению, он съест, и позвольте ему попросить добавки.",
+   "en": "Give less than you think your child will eat and let them ask for more."
+  },
+  {
+   "src": [
+    "PA11"
+   ],
+   "it": "Non forzare il bambino a mangiare: il cibo è nutrimento, non premio o punizione.",
+   "ru": "Не заставляйте ребёнка есть: еда — это питание, а не награда и не наказание.",
+   "en": "Don't force your child to eat: food is nourishment, not a reward or punishment."
+  },
+  {
+   "src": [
+    "PA1"
+   ],
+   "it": "Durante lo svezzamento gli adulti dovrebbero proporre senza imporre, aiutando il bambino a riconoscere fame e sazietà.",
+   "page": "p. 16",
+   "ru": "Во время введения прикорма взрослым следует предлагать, не навязывая, помогая ребёнку распознавать голод и сытость.",
+   "en": "During weaning, adults should offer without imposing, helping the child recognize hunger and fullness.",
+   "to": 36
+  },
+  {
+   "src": [
+    "PA12"
+   ],
+   "it": "Un cibo nuovo potrebbe dover essere provato 10–15 volte in alcuni mesi prima che lo mangi.",
+   "ru": "Новую еду, возможно, придётся пробовать 10–15 раз в течение нескольких месяцев, прежде чем ребёнок её съест.",
+   "en": "A new food may need to be tried 10–15 times over several months before your child eats it.",
+   "from": 12,
+   "to": 36
+  },
+  {
+   "src": [
+    "PA14"
+   ],
+   "it": "Dai 12 mesi circa può mangiare quantità diverse da un giorno all'altro, a volte poco per un paio di giorni: è normale. Nell'arco di una settimana dovrebbe ricevere tutto ciò che gli serve.",
+   "from": 12,
+   "ru": "Примерно с 12 месяцев ребёнок может есть в разные дни разное количество, иногда мало на протяжении пары дней: это нормально. В течение недели он должен получить всё, что ему нужно.",
+   "en": "From about 12 months, a child may eat different amounts from one day to the next, sometimes little for a couple of days: this is normal. Over the course of a week, they should get everything they need.",
+   "to": 24
+  }
+ ],
+ "choiceTool": {
+  "it": "Due piatti tra cui scegliere e il riscontro dopo il pasto sono strumenti dell'app: le fonti non li propongono e qui non se ne promettono benefici.",
+  "ru": "Два блюда на выбор и отзыв после еды — это инструменты приложения: источники их не предлагают, и никаких преимуществ здесь не обещается.",
+  "en": "Two dishes to choose from and feedback after the meal are tools of the app: the sources do not propose them and no benefits are promised for them here."
+ },
+ "weaning": [
+  {
+   "src": [
+    "A10"
+   ],
+   "it": "ESPGHAN: gli alimenti complementari non vanno introdotti prima dei 4 mesi né rimandati oltre i 6.",
+   "from": 3,
+   "to": 7,
+   "area": "start",
+   "ru": "ESPGHAN: прикорм не следует вводить раньше 4 месяцев и откладывать позже 6.",
+   "en": "ESPGHAN: complementary foods should not be introduced before 4 months or delayed beyond 6."
+  },
+  {
+   "src": [
+    "PA7"
+   ],
+   "it": "Società pediatriche italiane (SIPPS, FIMP e altre): non prima dei 6 mesi (raccomandazione forte per i lattanti allattati al seno, debole per quelli alimentati con formula).",
+   "page": "Rec. 9, 11",
+   "from": 3,
+   "to": 7,
+   "area": "start",
+   "ru": "Итальянские педиатрические общества (SIPPS, FIMP и другие): не раньше 6 месяцев (сильная рекомендация для младенцев на грудном вскармливании, слабая — для находящихся на смеси).",
+   "en": "Italian pediatric societies (SIPPS, FIMP and others): not before 6 months (strong recommendation for breastfed infants, weak for formula-fed infants)."
+  },
+  {
+   "src": [
+    "PA3"
+   ],
+   "it": "NHS: si inizia verso i 6 mesi.",
+   "from": 3,
+   "to": 7,
+   "area": "start",
+   "ru": "NHS: начинать около 6 месяцев.",
+   "en": "NHS: start at around 6 months."
+  },
+  {
+   "src": [
+    "PA8",
+    "PA14"
+   ],
+   "it": "All'inizio: mezza cucchiaiata o meno (AAP); 1 o 2 cucchiai di cibo (CDC).",
+   "from": 4,
+   "to": 9,
+   "area": "start",
+   "ru": "В начале: пол-ложки или меньше (AAP); 1–2 столовые ложки еды (CDC).",
+   "en": "At the start: half a spoonful or less (AAP); 1 or 2 tablespoons of food (CDC)."
+  },
+  {
+   "src": [
+    "PA1"
+   ],
+   "it": "6–9 mesi: può iniziare a mangiare un po' di tutto ciò che mangiano i genitori, con consistenze adatte a masticazione e deglutizione.",
+   "page": "p. 17",
+   "from": 6,
+   "to": 9,
+   "area": "texture",
+   "ru": "6–9 месяцев: ребёнок может начать есть понемногу всё, что едят родители, с консистенцией, подходящей для жевания и глотания.",
+   "en": "6–9 months: your baby can start eating a bit of everything the parents eat, with textures suited to chewing and swallowing."
+  },
+  {
+   "src": [
+    "PA3"
+   ],
+   "it": "Passa dal frullato al cibo schiacciato, con grumi o da prendere con le mani appena riesce a gestirli.",
+   "from": 6,
+   "to": 12,
+   "area": "texture",
+   "ru": "Переходите от пюре к размятой еде, с комочками или для захвата руками, как только ребёнок может с ней справляться.",
+   "en": "Move from puréed to mashed food, with lumps or finger foods, as soon as your baby can manage them."
+  },
+  {
+   "src": [
+    "PA1"
+   ],
+   "it": "Circa 5–8 mesi, presa a mano aperta: carne a strisce e verdure a strisce eliminando eventuali filamenti fibrosi, pasta intera di grande formato, pane a pezzi grandi, solo frutta che si scioglie in bocca (es. banana o frutta a polpa matura); secondo le linee di indirizzo per la prevenzione del soffocamento.",
+   "page": "Tab. 4 p. 19",
+   "from": 5,
+   "to": 9,
+   "area": "texture",
+   "ru": "Около 5–8 месяцев, захват открытой ладонью: мясо полосками и овощи полосками без жёстких волокон, целые макароны крупного формата, хлеб большими кусками, только фрукты, тающие во рту (например, банан или спелые мягкие фрукты); в соответствии с рекомендациями по профилактике удушья.",
+   "en": "About 5–8 months, open-hand grasp: meat in strips and vegetables in strips with any stringy fibers removed, whole large-format pasta, bread in large pieces, only fruit that melts in the mouth (e.g. banana or ripe soft fruit); following the choking-prevention guidelines."
+  },
+  {
+   "src": [
+    "PA1"
+   ],
+   "it": "Dagli 8–10 mesi, presa a pinza: alimenti a pezzetti; la frutta a chicchi (es. uva) tagliata, senza semi e noccioli.",
+   "page": "Tab. 4 p. 19",
+   "from": 8,
+   "to": 12,
+   "area": "texture",
+   "ru": "С 8–10 месяцев, пинцетный захват: продукты маленькими кусочками; ягодные фрукты (например, виноград) нарезанные, без семян и косточек.",
+   "en": "From 8–10 months, pincer grasp: foods in small pieces; berry-type fruit (e.g. grapes) cut up, without seeds or pits."
+  },
+  {
+   "src": [
+    "A10"
+   ],
+   "it": "ESPGHAN: cibi grumosi entro gli 8–10 mesi al più tardi.",
+   "from": 8,
+   "to": 11,
+   "area": "texture",
+   "ru": "ESPGHAN: пища с комочками — не позднее 8–10 месяцев.",
+   "en": "ESPGHAN: lumpy foods by 8–10 months at the latest."
+  },
+  {
+   "src": [
+    "PA1"
+   ],
+   "it": "9–12 mesi: tutti gli alimenti di consistenza morbida, se le competenze lo consentono; pasta ben cotta di piccolo formato, carne e pesce in polpette, uova sode a pezzetti.",
+   "page": "p. 20",
+   "from": 9,
+   "to": 12,
+   "area": "texture",
+   "ru": "9–12 месяцев: все продукты мягкой консистенции, если навыки это позволяют; хорошо сваренные макароны мелкого формата, мясо и рыба в виде фрикаделек, варёные яйца маленькими кусочками.",
+   "en": "9–12 months: all foods of soft consistency, if skills allow; well-cooked small-format pasta, meat and fish as meatballs, hard-boiled eggs in small pieces."
+  },
+  {
+   "src": [
+    "PA1"
+   ],
+   "it": "Dai 12 mesi lo svezzamento dovrebbe essere concluso, con tutti gli alimenti introdotti compatibilmente con lo sviluppo del bambino.",
+   "page": "p. 23",
+   "from": 12,
+   "to": 15,
+   "area": "texture",
+   "ru": "К 12 месяцам прикорм должен быть завершён, со всеми продуктами, введёнными с учётом развития ребёнка.",
+   "en": "From 12 months weaning should be complete, with all foods introduced as compatible with the child's development."
+  },
+  {
+   "src": [
+    "PA8"
+   ],
+   "it": "AAP: un nuovo alimento a ingrediente singolo ogni 3–5 giorni.",
+   "from": 4,
+   "to": 12,
+   "area": "new",
+   "ru": "AAP: один новый однокомпонентный продукт каждые 3–5 дней.",
+   "en": "AAP: one new single-ingredient food every 3–5 days."
+  },
+  {
+   "src": [
+    "PA5",
+    "PA4"
+   ],
+   "it": "NHS: gli alimenti che possono dare allergia vanno introdotti uno alla volta e in quantità molto piccole, per accorgersi di una reazione; se tollerati, restano nella dieta abituale.",
+   "from": 5,
+   "to": 12,
+   "area": "new",
+   "ru": "NHS: продукты, которые могут вызвать аллергию, нужно вводить по одному и в очень малых количествах, чтобы заметить реакцию; если они переносятся хорошо, они остаются в обычном рационе.",
+   "en": "NHS: foods that can cause allergy should be introduced one at a time and in very small amounts, so that a reaction can be noticed; if tolerated, they stay in the regular diet."
+  },
+  {
+   "src": [
+    "PA1"
+   ],
+   "it": "Le linee guida internazionali concordano che introdurre gli alimenti uno alla volta non previene le allergie, e che l'ordine può variare secondo le preferenze del bambino e la cultura della famiglia.",
+   "page": "p. 17",
+   "from": 4,
+   "to": 12,
+   "area": "new",
+   "ru": "Международные руководства сходятся в том, что введение продуктов по одному не предотвращает аллергию, а порядок может меняться в зависимости от предпочтений ребёнка и культуры семьи.",
+   "en": "International guidelines agree that introducing foods one at a time does not prevent allergies, and that the order may vary according to the child's preferences and the family's culture."
+  },
+  {
+   "src": [
+    "A10"
+   ],
+   "it": "ESPGHAN: gli alimenti allergizzanti possono essere introdotti in qualsiasi momento dopo i 4 mesi, quando inizia lo svezzamento.",
+   "from": 4,
+   "to": 12,
+   "area": "allergens",
+   "ru": "ESPGHAN: аллергенные продукты можно вводить в любой момент после 4 месяцев, когда начинается прикорм.",
+   "en": "ESPGHAN: allergenic foods can be introduced at any time after 4 months, when weaning begins."
+  },
+  {
+   "src": [
+    "PA7"
+   ],
+   "it": "Società pediatriche italiane: alimenti potenzialmente allergizzanti a 6 mesi, qualunque sia il tipo di latte (raccomandazione forte, basata su prove di qualità bassa per l'uovo cotto, moderata per le arachidi, molto bassa per gli altri).",
+   "page": "Rec. 35",
+   "from": 5,
+   "to": 8,
+   "area": "allergens",
+   "ru": "Итальянские педиатрические общества: потенциально аллергенные продукты — в 6 месяцев, независимо от типа молока (сильная рекомендация; качество доказательств низкое для варёного яйца, умеренное для арахиса, очень низкое для остальных).",
+   "en": "Italian pediatric societies: potentially allergenic foods at 6 months, regardless of the type of milk (strong recommendation; evidence quality low for cooked egg, moderate for peanuts, very low for others)."
+  },
+  {
+   "src": [
+    "PA4"
+   ],
+   "it": "NHS: rimandare arachidi e uova oltre i 6–12 mesi può aumentare il rischio di allergia.",
+   "from": 6,
+   "to": 12,
+   "area": "allergens",
+   "ru": "NHS: откладывание арахиса и яиц позже 6–12 месяцев может повысить риск аллергии.",
+   "en": "NHS: delaying peanuts and eggs beyond 6–12 months may increase the risk of allergy."
+  },
+  {
+   "src": [
+    "PA4"
+   ],
+   "it": "Se il bambino ha già un'allergia (es. allergia alimentare diagnosticata o eczema) o c'è familiarità per allergie alimentari, eczema, asma o febbre da fieno, potrebbe servire particolare attenzione nell'introdurre gli alimenti: parlane prima con il medico.",
+   "from": 4,
+   "to": 12,
+   "area": "allergens",
+   "ru": "Если у ребёнка уже есть аллергия (например, диагностированная пищевая аллергия или экзема) или в семье есть пищевая аллергия, экзема, астма или сенная лихорадка, при введении продуктов может понадобиться особая осторожность: сначала поговорите с врачом.",
+   "en": "If your baby already has an allergy (such as a diagnosed food allergy or eczema) or there is a family history of food allergies, eczema, asthma or hay fever, you may need to be particularly careful when introducing foods: talk to your doctor first."
+  },
+  {
+   "src": [
+    "A10"
+   ],
+   "it": "Glutine: tra i 4 e i 12 mesi, evitando grandi quantità nelle prime settimane.",
+   "from": 4,
+   "to": 12,
+   "area": "allergens",
+   "ru": "Глютен: между 4 и 12 месяцами, избегая больших количеств в первые недели.",
+   "en": "Gluten: between 4 and 12 months, avoiding large amounts in the first weeks."
+  },
+  {
+   "src": [
+    "PA3"
+   ],
+   "it": "Potrebbero servire 10 assaggi o più per abituarsi a cibi, sapori e consistenze nuovi.",
+   "from": 6,
+   "to": 12,
+   "area": "new",
+   "ru": "Чтобы привыкнуть к новым продуктам, вкусам и консистенциям, может потребоваться 10 проб и более.",
+   "en": "It may take 10 tastes or more to get used to new foods, flavors and textures."
+  },
+  {
+   "src": [
+    "PA3"
+   ],
+   "it": "Resta sempre con il bambino mentre mangia; i conati sono diversi dal soffocamento.",
+   "from": 4,
+   "to": 24,
+   "area": "safety",
+   "ru": "Всегда оставайтесь с ребёнком, пока он ест; рвотные позывы — это не то же самое, что удушье.",
+   "en": "Always stay with your baby while they eat; gagging is different from choking."
+  },
+  {
+   "src": [
+    "PA9"
+   ],
+   "it": "Fino ai 4 anni o oltre evita o modifica i cibi ad alto rischio di soffocamento (es. uva intera, frutta a guscio, carote crude, pezzi di mela cruda, popcorn, würstel); pezzi non più grandi di mezzo pollice (circa 1,3 cm).",
+   "from": 4,
+   "to": 60,
+   "area": "safety",
+   "ru": "До 4 лет и старше избегайте продуктов с высоким риском удушья или изменяйте их (например, виноград целиком, орехи, сырая морковь, кусочки сырого яблока, попкорн, сосиски); кусочки не больше половины дюйма (около 1,3 см).",
+   "en": "Until age 4 or beyond, avoid or modify foods at high risk of choking (e.g. whole grapes, nuts, raw carrots, pieces of raw apple, popcorn, hot dogs); pieces no larger than half an inch (about 1.3 cm)."
+  },
+  {
+   "src": [
+    "PA9"
+   ],
+   "it": "Fai mangiare seduti, con un adulto che sorveglia.",
+   "from": 4,
+   "to": 60,
+   "area": "safety",
+   "ru": "Пусть ребёнок ест сидя, под присмотром взрослого.",
+   "en": "Have your child eat seated, with an adult supervising."
+  }
+ ],
+ "notBefore12": [
+  {
+   "src": [
+    "PA6",
+    "PA1"
+   ],
+   "it": "Miele: da evitare del tutto fino ai 12 mesi (botulismo infantile).",
+   "ru": "Мёд: полностью избегать до 12 месяцев (детский ботулизм).",
+   "en": "Honey: to be avoided entirely until 12 months (infant botulism)."
+  },
+  {
+   "src": [
+    "PA6",
+    "A10"
+   ],
+   "it": "Latte vaccino come bevanda: non prima dei 12 mesi; piccole quantità in cucina vanno bene.",
+   "ru": "Коровье молоко как напиток: не раньше 12 месяцев; небольшие количества при приготовлении пищи допустимы.",
+   "en": "Cow's milk as a drink: not before 12 months; small amounts in cooking are fine."
+  },
+  {
+   "src": [
+    "PA1"
+   ],
+   "it": "Tè e tisane, compresa la camomilla.",
+   "page": "p. 17",
+   "ru": "Чай и травяные чаи, включая ромашковый.",
+   "en": "Tea and herbal teas, including chamomile."
+  },
+  {
+   "src": [
+    "PA8"
+   ],
+   "it": "Succo di frutta.",
+   "ru": "Фруктовый сок.",
+   "en": "Fruit juice."
+  },
+  {
+   "src": [
+    "PA7"
+   ],
+   "it": "Sale: non aggiunto almeno per il primo anno.",
+   "page": "Rec. 8",
+   "ru": "Соль: не добавлять как минимум в течение первого года.",
+   "en": "Salt: not added for at least the first year."
+  },
+  {
+   "src": [
+    "A10"
+   ],
+   "it": "Zucchero e sale non vanno aggiunti alle pappe.",
+   "ru": "Сахар и соль не следует добавлять в прикорм.",
+   "en": "Sugar and salt should not be added to baby food."
+  }
+ ],
+ "reactions": {
+  "timing": {
+   "src": [
+    "PA4"
+   ],
+   "it": "Le reazioni allergiche di solito compaiono in pochi minuti; i sintomi possono comparire fino a 2 ore dopo (allergia al latte vaccino: fino a 3 giorni).",
+   "ru": "Аллергические реакции обычно появляются в течение нескольких минут; симптомы могут появиться и до 2 часов спустя (аллергия на коровье молоко: до 3 дней).",
+   "en": "Allergic reactions usually appear within a few minutes; symptoms may appear up to 2 hours later (cow's milk allergy: up to 3 days)."
+  },
+  "signs": [
+   {
+    "src": [
+     "PA4"
+    ],
+    "it": "labbra o viso gonfi",
+    "ru": "отёк губ или лица",
+    "en": "swollen lips or face"
+   },
+   {
+    "src": [
+     "PA4"
+    ],
+    "it": "occhi rossi, che prudono e lacrimano",
+    "ru": "красные, зудящие, слезящиеся глаза",
+    "en": "red, itchy, watery eyes"
+   },
+   {
+    "src": [
+     "PA4"
+    ],
+    "it": "respiro sibilante e tosse",
+    "ru": "свистящее дыхание и кашель",
+    "en": "wheezing and coughing"
+   },
+   {
+    "src": [
+     "PA4"
+    ],
+    "it": "eruzione rossa con prurito",
+    "ru": "красная зудящая сыпь",
+    "en": "itchy red rash"
+   },
+   {
+    "src": [
+     "PA4"
+    ],
+    "it": "eczema che peggiora",
+    "ru": "ухудшение экземы",
+    "en": "worsening eczema"
+   },
+   {
+    "src": [
+     "PA4"
+    ],
+    "it": "nausea o vomito",
+    "ru": "тошнота или рвота",
+    "en": "nausea or vomiting"
+   },
+   {
+    "src": [
+     "PA4"
+    ],
+    "it": "mal di pancia, diarrea o stitichezza",
+    "ru": "боль в животе, диарея или запор",
+    "en": "tummy ache, diarrhea or constipation"
+   },
+   {
+    "src": [
+     "PA4"
+    ],
+    "it": "starnuti, naso che cola o chiuso",
+    "ru": "чихание, насморк или заложенный нос",
+    "en": "sneezing, runny or blocked nose"
+   },
+   {
+    "src": [
+     "PA4"
+    ],
+    "it": "asma che peggiora",
+    "ru": "ухудшение астмы",
+    "en": "worsening asthma"
+   }
+  ],
+  "emergency": {
+   "src": [
+    "PA4"
+   ],
+   "it": "Occasionalmente può verificarsi una reazione grave, l'anafilassi: inizia rapidamente e può causare difficoltà a respirare, gonfiore di gola o lingua o un'eruzione in rilievo con prurito. L'anafilassi è un'emergenza medica che richiede cure urgenti.",
+   "ru": "Иногда может возникнуть тяжёлая реакция — анафилаксия: она развивается быстро и может вызвать затруднённое дыхание, отёк горла или языка либо выпуклую зудящую сыпь. Анафилаксия — неотложное состояние, требующее срочной медицинской помощи.",
+   "en": "Occasionally a severe reaction called anaphylaxis can occur: it starts quickly and can cause breathing problems, a swollen throat or tongue, or a raised, itchy rash. Anaphylaxis is a medical emergency and needs urgent treatment."
+  }
+ },
+ "nuts": {
+  "src": [
+   "PA6"
+  ],
+  "it": "Sotto i 5 anni: tritata o a scaglie, mai intera.",
+  "ru": "До 5 лет — измельчённые или в виде хлопьев, не целые.",
+  "en": "Under 5 years: crushed or flaked, not whole.",
+  "to": 60,
+  "strict": true
+ }
+}

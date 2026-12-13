@@ -1,0 +1,1122 @@
+{
+ "_note": "Porzioni a crudo e al netto degli scarti, per fascia d'età (non per peso). Pranzo: PA1 Tab. 6-7; colazione e merenda: PA2 Allegato 3 e p. 28. Ogni modifica → evidence-verifier.",
+ "foods": [
+  {
+   "id": "pasta",
+   "emoji": "🍝",
+   "group": "cereali",
+   "unit": "g",
+   "name": {
+    "it": "Pasta o riso (piatti asciutti)",
+    "ru": "Макароны или рис (не в бульоне)",
+    "en": "Pasta or rice (not in broth)"
+   },
+   "q": {
+    "pranzo": {
+     "p1": {
+      "min": 20,
+      "max": 25
+     },
+     "p2": {
+      "min": 25,
+      "max": 30
+     },
+     "p3": {
+      "min": 35,
+      "max": 40
+     },
+     "p4": {
+      "min": 50,
+      "max": 60
+     },
+     "p5": {
+      "min": 70,
+      "max": 80
+     }
+    }
+   }
+  },
+  {
+   "id": "pastina",
+   "emoji": "🍜",
+   "group": "cereali",
+   "unit": "g",
+   "name": {
+    "it": "Pastina o riso in brodo",
+    "ru": "Мелкие макароны или рис в бульоне",
+    "en": "Small pasta or rice in broth"
+   },
+   "q": {
+    "pranzo": {
+     "p1": {
+      "min": 10,
+      "max": 15
+     },
+     "p2": {
+      "min": 15,
+      "max": 20
+     },
+     "p3": {
+      "min": 20,
+      "max": 25
+     },
+     "p4": {
+      "min": 30,
+      "max": 35
+     },
+     "p5": {
+      "min": 35,
+      "max": 40
+     }
+    }
+   }
+  },
+  {
+   "id": "pane",
+   "emoji": "🍞",
+   "group": "pane",
+   "unit": "g",
+   "name": {
+    "it": "Pane",
+    "ru": "Хлеб",
+    "en": "Bread"
+   },
+   "q": {
+    "pranzo": {
+     "p1": {
+      "min": 15,
+      "max": 20
+     },
+     "p2": {
+      "min": 15,
+      "max": 20
+     },
+     "p3": {
+      "min": 20,
+      "max": 30
+     },
+     "p4": {
+      "min": 40,
+      "max": 50
+     },
+     "p5": {
+      "min": 50,
+      "max": 60
+     }
+    },
+    "colazione": {
+     "e1": {
+      "min": 15,
+      "max": 15
+     },
+     "e2": {
+      "min": 20,
+      "max": 20
+     },
+     "e3": {
+      "min": 40,
+      "max": 40
+     },
+     "e4": {
+      "min": 50,
+      "max": 50
+     }
+    },
+    "merenda": {
+     "e1": {
+      "min": 15,
+      "max": 15
+     },
+     "e2": {
+      "min": 20,
+      "max": 20
+     },
+     "e3": {
+      "min": 40,
+      "max": 40
+     },
+     "e4": {
+      "min": 50,
+      "max": 50
+     }
+    }
+   }
+  },
+  {
+   "id": "biscotti",
+   "emoji": "🍪",
+   "group": "cereali",
+   "unit": "n",
+   "name": {
+    "it": "Biscotti secchi",
+    "ru": "Сухое печенье",
+    "en": "Plain cookies"
+   },
+   "q": {
+    "colazione": {
+     "e1": {
+      "min": 1,
+      "max": 1
+     },
+     "e2": {
+      "min": 2,
+      "max": 2
+     },
+     "e3": {
+      "min": 3,
+      "max": 3
+     },
+     "e4": {
+      "min": 4,
+      "max": 4
+     }
+    }
+   }
+  },
+  {
+   "id": "fette",
+   "emoji": "🥖",
+   "group": "cereali",
+   "unit": "n",
+   "name": {
+    "it": "Fette biscottate",
+    "ru": "Сухари (fette biscottate)",
+    "en": "Rusks (fette biscottate)"
+   },
+   "q": {
+    "colazione": {
+     "e1": {
+      "min": 1,
+      "max": 1
+     },
+     "e2": {
+      "min": 2,
+      "max": 2
+     },
+     "e3": {
+      "min": 3,
+      "max": 3
+     },
+     "e4": {
+      "min": 4,
+      "max": 4
+     }
+    }
+   }
+  },
+  {
+   "id": "cereali",
+   "emoji": "🥣",
+   "group": "cereali",
+   "unit": "g",
+   "name": {
+    "it": "Cereali da colazione",
+    "ru": "Хлопья для завтрака",
+    "en": "Breakfast cereal"
+   },
+   "q": {
+    "colazione": {
+     "e1": {
+      "min": 10,
+      "max": 10
+     },
+     "e2": {
+      "min": 20,
+      "max": 20
+     },
+     "e3": {
+      "min": 30,
+      "max": 30
+     },
+     "e4": {
+      "min": 40,
+      "max": 40
+     }
+    },
+    "merenda": {
+     "e1": {
+      "min": 10,
+      "max": 10
+     },
+     "e2": {
+      "min": 20,
+      "max": 20
+     },
+     "e3": {
+      "min": 30,
+      "max": 30
+     },
+     "e4": {
+      "min": 40,
+      "max": 40
+     }
+    }
+   }
+  },
+  {
+   "id": "latte",
+   "emoji": "🥛",
+   "group": "latte",
+   "unit": "ml",
+   "notBefore": 12,
+   "notBeforeSrc": [
+    "A10",
+    "PA1"
+   ],
+   "name": {
+    "it": "Latte vaccino",
+    "ru": "Коровье молоко",
+    "en": "Cow's milk"
+   },
+   "q": {
+    "colazione": {
+     "e1": {
+      "min": 150,
+      "max": 150
+     },
+     "e2": {
+      "min": 200,
+      "max": 200
+     },
+     "e3": {
+      "min": 200,
+      "max": 200
+     },
+     "e4": {
+      "min": 200,
+      "max": 200
+     }
+    },
+    "merenda": {
+     "e1": {
+      "min": 150,
+      "max": 150
+     },
+     "e2": {
+      "min": 200,
+      "max": 200
+     },
+     "e3": {
+      "min": 200,
+      "max": 200
+     },
+     "e4": {
+      "min": 200,
+      "max": 200
+     }
+    }
+   }
+  },
+  {
+   "id": "yogurt",
+   "emoji": "🍶",
+   "group": "latte",
+   "unit": "g",
+   "name": {
+    "it": "Yogurt",
+    "ru": "Йогурт",
+    "en": "Yogurt"
+   },
+   "q": {
+    "colazione": {
+     "e1": {
+      "min": 60,
+      "max": 60
+     },
+     "e2": {
+      "min": 60,
+      "max": 60
+     },
+     "e3": {
+      "min": 125,
+      "max": 125
+     },
+     "e4": {
+      "min": 125,
+      "max": 125
+     }
+    },
+    "merenda": {
+     "e0": {
+      "min": 60,
+      "max": 60
+     },
+     "e1": {
+      "min": 60,
+      "max": 60
+     },
+     "e2": {
+      "min": 60,
+      "max": 60
+     },
+     "e3": {
+      "min": 125,
+      "max": 125
+     },
+     "e4": {
+      "min": 125,
+      "max": 125
+     }
+    }
+   }
+  },
+  {
+   "id": "carne",
+   "emoji": "🍗",
+   "group": "proteine",
+   "unit": "g",
+   "name": {
+    "it": "Carne",
+    "ru": "Мясо",
+    "en": "Meat"
+   },
+   "q": {
+    "pranzo": {
+     "p1": {
+      "min": 20,
+      "max": 30
+     },
+     "p2": {
+      "min": 20,
+      "max": 30
+     },
+     "p3": {
+      "min": 30,
+      "max": 40
+     },
+     "p4": {
+      "min": 50,
+      "max": 70
+     },
+     "p5": {
+      "min": 70,
+      "max": 90
+     }
+    }
+   }
+  },
+  {
+   "id": "pesce",
+   "emoji": "🐟",
+   "group": "proteine",
+   "unit": "g",
+   "name": {
+    "it": "Pesce",
+    "ru": "Рыба",
+    "en": "Fish"
+   },
+   "q": {
+    "pranzo": {
+     "p1": {
+      "min": 30,
+      "max": 40
+     },
+     "p2": {
+      "min": 30,
+      "max": 40
+     },
+     "p3": {
+      "min": 40,
+      "max": 50
+     },
+     "p4": {
+      "min": 70,
+      "max": 80
+     },
+     "p5": {
+      "min": 80,
+      "max": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "uovo",
+   "emoji": "🥚",
+   "group": "proteine",
+   "unit": "n",
+   "step": 0.5,
+   "name": {
+    "it": "Uovo",
+    "ru": "Яйцо",
+    "en": "Egg"
+   },
+   "q": {
+    "pranzo": {
+     "p1": {
+      "min": 0.5,
+      "max": 0.5
+     },
+     "p2": {
+      "min": 0.5,
+      "max": 0.5
+     },
+     "p3": {
+      "min": 1,
+      "max": 1
+     },
+     "p4": {
+      "min": 1,
+      "max": 1
+     },
+     "p5": {
+      "min": 1,
+      "max": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "ricotta",
+   "emoji": "🧀",
+   "group": "proteine",
+   "unit": "g",
+   "name": {
+    "it": "Ricotta",
+    "ru": "Рикотта",
+    "en": "Ricotta"
+   },
+   "q": {
+    "pranzo": {
+     "p1": {
+      "min": 30,
+      "max": 30
+     },
+     "p2": {
+      "min": 30,
+      "max": 30
+     },
+     "p3": {
+      "min": 30,
+      "max": 35
+     },
+     "p4": {
+      "min": 60,
+      "max": 80
+     },
+     "p5": {
+      "min": 80,
+      "max": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "mozzarella",
+   "emoji": "🧀",
+   "group": "proteine",
+   "unit": "g",
+   "name": {
+    "it": "Formaggio tipo mozzarella",
+    "ru": "Сыр типа моцареллы",
+    "en": "Mozzarella-type cheese"
+   },
+   "q": {
+    "pranzo": {
+     "p1": {
+      "min": 20,
+      "max": 20
+     },
+     "p2": {
+      "min": 20,
+      "max": 20
+     },
+     "p3": {
+      "min": 25,
+      "max": 30
+     },
+     "p4": {
+      "min": 50,
+      "max": 60
+     },
+     "p5": {
+      "min": 70,
+      "max": 90
+     }
+    }
+   }
+  },
+  {
+   "id": "stagionato",
+   "emoji": "🧀",
+   "group": "proteine",
+   "unit": "g",
+   "name": {
+    "it": "Formaggio stagionato",
+    "ru": "Выдержанный сыр",
+    "en": "Aged cheese"
+   },
+   "q": {
+    "pranzo": {
+     "p1": {
+      "min": 10,
+      "max": 10
+     },
+     "p2": {
+      "min": 10,
+      "max": 10
+     },
+     "p3": {
+      "min": 15,
+      "max": 20
+     }
+    }
+   }
+  },
+  {
+   "id": "legumi",
+   "emoji": "🫘",
+   "group": "proteine",
+   "unit": "g",
+   "name": {
+    "it": "Legumi freschi (o surgelati o in scatola dai 3 anni)",
+    "ru": "Свежие бобовые (или замороженные либо консервированные — с 3 лет)",
+    "en": "Fresh legumes (or frozen or canned from age 3)"
+   },
+   "q": {
+    "pranzo": {
+     "p1": {
+      "min": 40,
+      "max": 45
+     },
+     "p2": {
+      "min": 40,
+      "max": 45
+     },
+     "p3": {
+      "min": 45,
+      "max": 60
+     },
+     "p4": {
+      "min": 60,
+      "max": 80
+     },
+     "p5": {
+      "min": 80,
+      "max": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "legumi-secchi",
+   "emoji": "🫘",
+   "group": "proteine",
+   "unit": "g",
+   "name": {
+    "it": "Legumi secchi",
+    "ru": "Сухие бобовые",
+    "en": "Dried legumes"
+   },
+   "q": {
+    "pranzo": {
+     "p1": {
+      "min": 10,
+      "max": 15
+     },
+     "p2": {
+      "min": 10,
+      "max": 15
+     },
+     "p3": {
+      "min": 15,
+      "max": 20
+     },
+     "p4": {
+      "min": 20,
+      "max": 25
+     },
+     "p5": {
+      "min": 25,
+      "max": 35
+     }
+    }
+   }
+  },
+  {
+   "id": "prosciutto",
+   "emoji": "🥓",
+   "group": "proteine",
+   "unit": "g",
+   "name": {
+    "it": "Prosciutto, bresaola o arrosto di tacchino",
+    "ru": "Ветчина, брезаола или запечённая индейка",
+    "en": "Ham, bresaola or roast turkey"
+   },
+   "q": {
+    "pranzo": {
+     "p4": {
+      "min": 40,
+      "max": 50
+     },
+     "p5": {
+      "min": 60,
+      "max": 70
+     }
+    }
+   }
+  },
+  {
+   "id": "verdura",
+   "emoji": "🥦",
+   "group": "verdura",
+   "unit": "g",
+   "name": {
+    "it": "Verdura (cotta o cruda, esclusa insalata a foglia)",
+    "ru": "Овощи (варёные или сырые, кроме листового салата)",
+    "en": "Vegetables (cooked or raw, excluding leaf salad)"
+   },
+   "q": {
+    "pranzo": {
+     "p1": {
+      "min": 30,
+      "max": 50
+     },
+     "p2": {
+      "min": 30,
+      "max": 50
+     },
+     "p3": {
+      "min": 60,
+      "max": 70
+     },
+     "p4": {
+      "min": 80,
+      "max": 120
+     },
+     "p5": {
+      "min": 100,
+      "max": 130
+     }
+    }
+   }
+  },
+  {
+   "id": "insalata",
+   "emoji": "🥬",
+   "group": "verdura",
+   "unit": "g",
+   "name": {
+    "it": "Insalata a foglia cruda",
+    "ru": "Сырой листовой салат",
+    "en": "Raw leaf salad"
+   },
+   "q": {
+    "pranzo": {
+     "p1": {
+      "min": 15,
+      "max": 20
+     },
+     "p2": {
+      "min": 20,
+      "max": 25
+     },
+     "p3": {
+      "min": 25,
+      "max": 30
+     },
+     "p4": {
+      "min": 20,
+      "max": 40
+     },
+     "p5": {
+      "min": 30,
+      "max": 50
+     }
+    }
+   }
+  },
+  {
+   "id": "frutta",
+   "emoji": "🍎",
+   "group": "frutta",
+   "unit": "g",
+   "name": {
+    "it": "Frutta fresca",
+    "ru": "Свежие фрукты",
+    "en": "Fresh fruit"
+   },
+   "q": {
+    "pranzo": {
+     "p1": {
+      "min": 80,
+      "max": 80
+     },
+     "p2": {
+      "min": 80,
+      "max": 80
+     },
+     "p3": {
+      "min": 80,
+      "max": 100
+     },
+     "p4": {
+      "min": 100,
+      "max": null
+     },
+     "p5": {
+      "min": 120,
+      "max": null
+     }
+    },
+    "colazione": {
+     "e1": {
+      "min": 40,
+      "max": 40
+     },
+     "e2": {
+      "min": 70,
+      "max": 70
+     },
+     "e3": {
+      "min": 80,
+      "max": 80
+     },
+     "e4": {
+      "min": 100,
+      "max": 100
+     }
+    },
+    "merenda": {
+     "e0": {
+      "min": 35,
+      "max": 40
+     },
+     "e1": {
+      "min": 40,
+      "max": 40
+     },
+     "e2": {
+      "min": 70,
+      "max": 70
+     },
+     "e3": {
+      "min": 80,
+      "max": 80
+     },
+     "e4": {
+      "min": 100,
+      "max": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "patate",
+   "emoji": "🥔",
+   "group": "patate",
+   "unit": "g",
+   "name": {
+    "it": "Patate",
+    "ru": "Картофель",
+    "en": "Potatoes"
+   },
+   "q": {
+    "pranzo": {
+     "p1": {
+      "min": 50,
+      "max": 60
+     },
+     "p2": {
+      "min": 50,
+      "max": 60
+     },
+     "p3": {
+      "min": 60,
+      "max": 70
+     },
+     "p4": {
+      "min": 100,
+      "max": 130
+     },
+     "p5": {
+      "min": 130,
+      "max": 150
+     }
+    }
+   }
+  },
+  {
+   "id": "olio",
+   "emoji": "🫒",
+   "group": "condimenti",
+   "unit": "g",
+   "name": {
+    "it": "Olio extravergine",
+    "ru": "Оливковое масло первого отжима (extra virgin)",
+    "en": "Extra virgin olive oil"
+   },
+   "q": {
+    "pranzo": {
+     "p1": {
+      "min": 5,
+      "max": 5
+     },
+     "p2": {
+      "min": 5,
+      "max": 5
+     },
+     "p3": {
+      "min": 5,
+      "max": 5
+     },
+     "p4": {
+      "min": 10,
+      "max": 15
+     },
+     "p5": {
+      "min": 15,
+      "max": 20
+     }
+    }
+   }
+  },
+  {
+   "id": "parmigiano",
+   "emoji": "🧀",
+   "group": "condimenti",
+   "unit": "g",
+   "name": {
+    "it": "Parmigiano sul primo",
+    "ru": "Пармезан на первое блюдо",
+    "en": "Parmesan on the first course"
+   },
+   "q": {
+    "pranzo": {
+     "p1": {
+      "min": 5,
+      "max": 5
+     },
+     "p2": {
+      "min": 5,
+      "max": 5
+     },
+     "p3": {
+      "min": 5,
+      "max": 5
+     },
+     "p4": {
+      "min": 5,
+      "max": 5
+     },
+     "p5": {
+      "min": 5,
+      "max": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "frutta-secca",
+   "emoji": "🥜",
+   "group": "frutta-secca",
+   "unit": "g",
+   "name": {
+    "it": "Frutta secca a guscio",
+    "ru": "Орехи",
+    "en": "Nuts"
+   },
+   "q": {
+    "merenda": {
+     "e3": {
+      "min": 20,
+      "max": 20
+     },
+     "e4": {
+      "min": 30,
+      "max": 30
+     }
+    }
+   },
+   "showIn": [
+    "colazione",
+    "merenda"
+   ],
+   "caution": "nuts"
+  },
+  {
+   "id": "miele",
+   "emoji": "🍯",
+   "group": "dolci",
+   "unit": "g",
+   "notBefore": 12,
+   "notBeforeSrc": [
+    "PA6",
+    "PA1"
+   ],
+   "name": {
+    "it": "Miele",
+    "ru": "Мёд",
+    "en": "Honey"
+   },
+   "q": {},
+   "showIn": [
+    "colazione",
+    "merenda"
+   ]
+  }
+ ],
+ "meals": {
+  "colazione": {
+   "src": [
+    "PA2"
+   ],
+   "bands": [
+    {
+     "id": "e1",
+     "to": 24,
+     "src": [
+      "PA2"
+     ],
+     "from": 12
+    },
+    {
+     "id": "e2",
+     "to": 48,
+     "src": [
+      "PA2"
+     ],
+     "from": 24
+    },
+    {
+     "id": "e3",
+     "to": 84,
+     "src": [
+      "PA2"
+     ],
+     "from": 48
+    },
+    {
+     "id": "e4",
+     "to": 132,
+     "src": [
+      "PA2"
+     ],
+     "groups": [
+      "latte",
+      "cereali"
+     ],
+     "from": 84
+    }
+   ]
+  },
+  "pranzo": {
+   "src": [
+    "PA1"
+   ],
+   "bands": [
+    {
+     "id": "p1",
+     "to": 9,
+     "src": [
+      "PA1"
+     ],
+     "groups": [
+      "cereali",
+      "verdura",
+      "frutta"
+     ],
+     "from": 6
+    },
+    {
+     "id": "p2",
+     "to": 12,
+     "src": [
+      "PA1"
+     ],
+     "from": 9,
+     "groups": [
+      "cereali",
+      "verdura",
+      "frutta"
+     ]
+    },
+    {
+     "id": "p3",
+     "to": 36,
+     "src": [
+      "PA1"
+     ],
+     "groups": [
+      "cereali",
+      "proteine",
+      "verdura",
+      "pane",
+      "frutta"
+     ],
+     "from": 12
+    },
+    {
+     "id": "p4",
+     "to": 72,
+     "src": [
+      "PA1"
+     ],
+     "groups": [
+      "cereali",
+      "proteine",
+      "verdura",
+      "pane",
+      "frutta"
+     ],
+     "from": 36
+    },
+    {
+     "id": "p5",
+     "to": 132,
+     "src": [
+      "PA1"
+     ],
+     "from": 72
+    }
+   ]
+  },
+  "merenda": {
+   "src": [
+    "PA2"
+   ],
+   "bands": [
+    {
+     "id": "e0",
+     "to": 12,
+     "src": [
+      "PA2"
+     ],
+     "from": 6
+    },
+    {
+     "id": "e1",
+     "to": 24,
+     "src": [
+      "PA2"
+     ],
+     "from": 12
+    },
+    {
+     "id": "e2",
+     "to": 48,
+     "src": [
+      "PA2"
+     ],
+     "from": 24
+    },
+    {
+     "id": "e3",
+     "to": 84,
+     "src": [
+      "PA2"
+     ],
+     "from": 48
+    },
+    {
+     "id": "e4",
+     "to": 132,
+     "src": [
+      "PA2"
+     ],
+     "from": 84
+    }
+   ]
+  }
+ }
+}

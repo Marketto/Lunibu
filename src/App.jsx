@@ -312,7 +312,7 @@ function Shell({ state, setState, update, setList, applySync }) {
   else if (view === 'diario') content = (
     <Diary {...common} initialTab={param} growth={state.growth || []} meds={state.meds || []}
       setGrowth={setList('growth')} setMeds={setList('meds')} medPlans={state.medPlans || []} setMedPlans={setList('medPlans')}
-      milestones={state.milestones || []} setMilestones={setList('milestones')} temps={state.temps || []} setTemps={setList('temps')} vaccines={state.vaccines || []} setVaccines={setList('vaccines')}
+      milestones={state.milestones || []} setMilestones={setList('milestones')} temps={state.temps || []} setTemps={setList('temps')} vaccines={state.vaccines || []} setVaccines={setList('vaccines')} meals={state.meals || []} setMeals={setList('meals')}
       setKid={(k) => update({ kids: kids.map((x) => (x.id === k.id ? k : x)) })} />
   );
   else if (view === 'luoghi') content = <Places {...common} placeNotes={state.placeNotes || []} setPlaceNotes={setList('placeNotes')} />;

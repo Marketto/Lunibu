@@ -1,5 +1,12 @@
 # Novità di Lunibù
 
+## 1.26.0 — 13 dicembre 2026
+- Diario, nuova scheda «Pappa»:
+  - Piatto: scegli pasto (colazione, pranzo, merenda) e alimenti, regoli i grammi e ogni alimento dice se è nella porzione della fonte per l'età (ok, poco, troppo, non adatto). Il piatto si riempie per gruppi; quando c'è la composizione indicata dalla fonte arriva Luna a festeggiare, e il riquadro «Per completare» suggerisce cosa aggiungere. Porzioni da Regione Piemonte 2024 (pranzo) ed Emilia-Romagna 2023 (colazione e merenda), per fascia d'età: il peso non è usato.
+  - Due piatti: prepari due proposte, segni quale ha scelto e quanto ha mangiato (tutto, metà, poco), con le indicazioni AAP sul non forzare.
+  - Svezzamento: indicazioni per età su inizio, consistenze, alimenti nuovi e allergeni (ESPGHAN, società pediatriche italiane, NHS, AAP), cosa evitare prima dei 12 mesi, calendario degli alimenti nuovi e «prime volte» con i segni di reazione da osservare.
+- Il giro delle funzioni presenta la scheda «Pappa» al posto del passo sulla temperatura.
+
 ## 1.25.0 — 5 dicembre 2026
 - Nidi e scuole: nella scheda compaiono gli open day trovati automaticamente sul sito ufficiale della scuola o del Comune (date, orari, estratto, link alla pagina e provenienza), con chip «Open day» e filtro «Solo con open day in programma». Sono estratti automatici: verifica sulla pagina. Se non si trova nulla lo dice, con la data del controllo.
 - Il pulsante di ricerca web è ora «Cerca altre informazioni (non ufficiali)».
