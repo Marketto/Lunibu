@@ -2,7 +2,7 @@
 export const PAPPA_TEXT = {
   it: {
     tab: 'Pappa',
-    modes: { piatto: 'Piatto', scelta: 'Due piatti', svezzamento: 'Svezzamento' },
+    modes: { piatto: 'Piatto', scelta: 'Due piatti', svezzamento: 'Svezzamento', sicurezza: 'Sicurezza' },
     meals: { colazione: 'Colazione', pranzo: 'Pranzo', merenda: 'Merenda' },
     groups: { cereali: 'Cereali', proteine: 'Proteine', verdura: 'Verdura', pane: 'Pane', frutta: 'Frutta', latte: 'Latte e yogurt', 'cereali|verdura': 'Cereali o verdura' },
     status: { ok: 'ok', low: 'poco', high: 'troppo', no: 'non adatto', nodata: 'senza dati' },
@@ -59,7 +59,7 @@ export const PAPPA_TEXT = {
   },
   ru: {
     tab: 'Еда',
-    modes: { piatto: 'Тарелка', scelta: 'Две тарелки', svezzamento: 'Прикорм' },
+    modes: { piatto: 'Тарелка', scelta: 'Две тарелки', svezzamento: 'Прикорм', sicurezza: 'Безопасность' },
     meals: { colazione: 'Завтрак', pranzo: 'Обед', merenda: 'Перекус' },
     groups: { cereali: 'Злаки', proteine: 'Белки', verdura: 'Овощи', pane: 'Хлеб', frutta: 'Фрукты', latte: 'Молоко и йогурт', 'cereali|verdura': 'Злаки или овощи' },
     status: { ok: 'норма', low: 'мало', high: 'много', no: 'не подходит', nodata: 'нет данных' },
@@ -114,7 +114,7 @@ export const PAPPA_TEXT = {
   },
   en: {
     tab: 'Meals',
-    modes: { piatto: 'Plate', scelta: 'Two plates', svezzamento: 'Weaning' },
+    modes: { piatto: 'Plate', scelta: 'Two plates', svezzamento: 'Weaning', sicurezza: 'Safety' },
     meals: { colazione: 'Breakfast', pranzo: 'Lunch', merenda: 'Snack' },
     groups: { cereali: 'Grains', proteine: 'Protein', verdura: 'Vegetables', pane: 'Bread', frutta: 'Fruit', latte: 'Milk and yogurt', 'cereali|verdura': 'Grains or vegetables' },
     status: { ok: 'ok', low: 'too little', high: 'too much', no: 'not suitable', nodata: 'no data' },

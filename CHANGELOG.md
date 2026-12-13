@@ -1,5 +1,8 @@
 # Novità di Lunibù
 
+## 1.26.1 — 13 dicembre 2026
+- Pappa: la vista «Svezzamento» mostra solo le indicazioni ancora valide per l'età. Dopo i 24 mesi diventa «Sicurezza» (soffocamento, prime volte e segni di reazione); il riquadro «Non prima dei 12 mesi» e il calendario degli alimenti nuovi compaiono solo quando servono.
+
 ## 1.26.0 — 13 dicembre 2026
 - Diario, nuova scheda «Pappa»:
   - Piatto: scegli pasto (colazione, pranzo, merenda) e alimenti, regoli i grammi e ogni alimento dice se è nella porzione della fonte per l'età (ok, poco, troppo, non adatto). Il piatto si riempie per gruppi; quando c'è la composizione indicata dalla fonte arriva Luna a festeggiare, e il riquadro «Per completare» suggerisce cosa aggiungere. Porzioni da Regione Piemonte 2024 (pranzo) ed Emilia-Romagna 2023 (colazione e merenda), per fascia d'età: il peso non è usato.

@@ -10,6 +10,8 @@ import TEXT from '../../content/pappa.json';
 import { barScale, evaluatePlate, foodsFor, mealsFor, tooEarly } from '../lib/meals.js';
 import { localDate, uid } from '../lib/util.js';
 
+// Lo svezzamento si chiude intorno ai 12 mesi (PA1 p. 23): dopo i 24 mesi la vista mostra solo sicurezza e «prime volte».
+const WEAN_UNTIL = 24;
 const FOODS = Object.fromEntries(DATA.foods.map((f) => [f.id, f]));
 const GROUP_COLOR = { cereali: '#f3c97a', proteine: '#f1a3a0', verdura: '#9fd0a8', pane: '#e2b98c', frutta: '#f5a7c3', latte: '#a9c7ee', 'cereali|verdura': '#c9d68c' };
 const tx = (x, lang) => (x ? x[lang] || x.it : '');
@@ -271,7 +273,9 @@ function WeanView({ lang, kid, months, log, setLog, removeLog }) {
   const [planDay, setPlanDay] = useState(null);
   const [planFood, setPlanFood] = useState('');
   const areas = Object.keys(s.areas);
-  const items = TEXT.weaning;
+  // solo le voci la cui fascia della fonte non è ancora finita: a 2 anni e mezzo restano le indicazioni di sicurezza
+  const items = TEXT.weaning.filter((x) => months < x.to);
+  const weaning = months < WEAN_UNTIL;
   const days = [...Array(14)].map((_, i) => { const d = new Date(); d.setDate(d.getDate() + i); return localDate(d); });
   const plans = Object.fromEntries(log.filter((x) => x.kind === 'plan').map((x) => [x.date, x]));
   const firsts = log.filter((x) => x.kind === 'first').slice().reverse();
@@ -288,14 +292,17 @@ function WeanView({ lang, kid, months, log, setLog, removeLog }) {
   };
   return (
     <div className="pp-d">
-      {months >= 12 && <p className="small muted">{s.older}</p>}
-      <section className={`pp-no12 ${months < 12 ? 'urgent' : ''}`}>
-        <h3>⛔ {s.notBefore12}</h3>
-        <ul>{TEXT.notBefore12.map((x, i) => <li key={i}>{tx(x, lang)} <Refs ids={x.src} /></li>)}</ul>
-      </section>
+      {months >= 12 && weaning && <p className="small muted">{s.older}</p>}
+      {months < 12 && (
+        <section className="pp-no12 urgent">
+          <h3>⛔ {s.notBefore12}</h3>
+          <ul>{TEXT.notBefore12.map((x, i) => <li key={i}>{tx(x, lang)} <Refs ids={x.src} /></li>)}</ul>
+        </section>
+      )}
       <div className="pp-timeline">
         {areas.map((a) => {
           const list = items.filter((x) => x.area === a).sort((p, q) => p.from - q.from);
+          if (!list.length) return null;
           return (
             <section key={a} className="pp-area">
               <h3>{s.areas[a]}</h3>
@@ -315,7 +322,7 @@ function WeanView({ lang, kid, months, log, setLog, removeLog }) {
         })}
       </div>
 
-      <section className="pp-week">
+      {weaning && <section className="pp-week">
         <h3>{s.week}</h3>
         <p className="small muted">{s.weekHint}</p>
         <div className="pp-days">
@@ -332,7 +339,7 @@ function WeanView({ lang, kid, months, log, setLog, removeLog }) {
             <button type="button" className="btn" onClick={savePlan}>OK</button>
           </div>
         )}
-      </section>
+      </section>}
 
       <section className="pp-firsts">
         <h3>{s.firsts}</h3>
@@ -377,7 +384,7 @@ export default function Pappa({ lang, kid, months, meals = [], setMeals }) {
         {modes.map((m) => (
           <button key={m} role="tab" aria-selected={mode === m} className={mode === m ? 'on' : ''} onClick={() => setMode(m)}>
             {mode === m && <motion.i layoutId="pp-mode" className="seg-pill" transition={spring} />}
-            <span>{s.modes[m]}</span>
+            <span>{m === 'svezzamento' && months >= WEAN_UNTIL ? s.modes.sicurezza : s.modes[m]}</span>
           </button>
         ))}
       </div>
