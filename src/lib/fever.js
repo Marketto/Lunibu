@@ -68,7 +68,7 @@ export function ageWarnings({ birth, at, value = null, feelsHot = false, history
   return out;
 }
 
-const isFeverReading = (r) => (typeof r.value === 'number' && r.value >= FEVER_C) || r.feelsHot === true;
+export const isFeverReading = (r) => (typeof r.value === 'number' && r.value >= FEVER_C) || r.feelsHot === true;
 
 /**
  * Giorni di febbre continua fino ad `current.at`.

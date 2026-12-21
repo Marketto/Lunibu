@@ -35,8 +35,9 @@ describe('dati del giro', () => {
     expect(v.since).toBe('1.18.0');
     expect(v.target).toBe('diary-vax');
   });
-  it('il passo di pratiche e scuole appare dalla 1.19.0, il tema dalla 1.20.0', () => {
-    expect(TOUR.find((x) => x.id === 'scuole').since).toBe('1.19.0');
+  it('il passo del report per la pediatra appare dalla 1.27.0 (sostituisce «scuole»), il tema dalla 1.20.0', () => {
+    expect(TOUR.find((x) => x.id === 'report')).toMatchObject({ since: '1.27.0', target: 'diary-temp' });
+    expect(TOUR.find((x) => x.id === 'scuole')).toBeUndefined();
     expect(TOUR.find((x) => x.id === 'tema').since).toBe('1.20.0');
   });
   it('target valido', () => { for (const s of TOUR) expect(TOUR_TARGETS).toContain(s.target); });

@@ -75,7 +75,7 @@ export default function Diary({ lang, kids, active, setActive, growth, meds, set
         </>
       )}
       {tab === 'meds' && <Meds lang={lang} kid={kid} months={months} meds={meds} setMeds={setMeds} growth={growth} medPlans={medPlans} setMedPlans={setMedPlans} temps={temps} />}
-      {tab === 'temp' && <Fever lang={lang} kid={kid} temps={temps} setTemps={setTemps} meds={meds} onExport={() => downloadCsv({ kid, lang, meds, growth, temps, vaccines })} />}
+      {tab === 'temp' && <Fever lang={lang} kid={kid} temps={temps} setTemps={setTemps} meds={meds} growth={growth} onExport={(range) => downloadCsv({ kid, lang, meds, growth, temps, vaccines, range })} />}
       {tab === 'vax' && <Vaccines lang={lang} kid={kid} vaccines={vaccines} setVaccines={setVaccines} onExport={() => downloadCsv({ kid, lang, meds, growth, temps, vaccines })} />}
       {tab === 'pappa' && <Suspense fallback={null}><Pappa lang={lang} kid={kid} months={months} meals={meals} setMeals={setMeals} /></Suspense>}
       {tab === 'miles' && <Milestones lang={lang} kid={kid} milestones={milestones} setMilestones={setMilestones} />}

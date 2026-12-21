@@ -14,6 +14,7 @@ import { clearPrefs, loadRawPrefs, loadReminder, saveRawPrefs, saveReminder } fr
 import { uid, nowLocal } from '../lib/util.js';
 import { showNotification, downloadIcs } from '../lib/reminders.js';
 import SOURCES from '../../content/sources.json';
+import FeverReport from './diary/FeverReport.jsx';
 
 const parseVal = (v) => { const n = parseFloat(String(v ?? '').replace(',', '.')); return isFinite(n) ? Math.round(n * 10) / 10 : null; };
 const validVal = (n) => n != null && n >= TEMP_MIN && n <= TEMP_MAX;
@@ -76,18 +77,20 @@ function CheckItem({ checked, onChange, children }) {
 }
 
 /* ---------- grafico ---------- */
-function FeverChart({ readings, doses, days, s, lang }) {
-  const W = 340, Hh = 200, P = { l: 30, r: 10, t: 16, b: 26 };
-  const end = Date.now(), start = end - days * 86400000;
+export function FeverChart({ readings, doses, days, s, lang, from, to, wide = false }) {
+  const W = wide ? 680 : 340, Hh = wide ? 240 : 200, P = { l: 30, r: 10, t: 16, b: 26 };
+  // periodo: ultimi `days` giorni, oppure [from, to] per il report (con un po' di margine ai lati)
+  const pad = from ? Math.max(3600000, (new Date(to) - new Date(from)) * 0.04) : 0;
+  const end = to ? new Date(to).getTime() + pad : Date.now(), start = from ? new Date(from).getTime() - pad : end - days * 86400000;
   const pts = readings.filter((r) => r.t >= start && r.t <= end);
-  if (pts.length < 2) return <p className="small muted">{s.chartEmpty}</p>;
+  if (pts.length < (from ? 1 : 2)) return <p className="small muted">{s.chartEmpty}</p>;
   const vs = pts.map((p) => p.value);
   const yMin = Math.min(36, Math.floor(Math.min(...vs) - 0.5)), yMax = Math.max(39, Math.ceil(Math.max(...vs) + 0.5));
   const x = (t) => P.l + ((t - start) / (end - start)) * (W - P.l - P.r);
   const y = (v) => Hh - P.b - ((v - yMin) / (yMax - yMin)) * (Hh - P.t - P.b);
   const ticks = []; for (let v = Math.ceil(yMin); v <= yMax; v += 1) ticks.push(v);
   const marks = doses.filter((d) => d.t >= start && d.t <= end);
-  const fmtT = (t) => new Date(t).toLocaleDateString(LOCALE[lang], { day: '2-digit', month: '2-digit' });
+  const fmtT = (t) => (from ? new Date(t).toLocaleString(LOCALE[lang], { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) : new Date(t).toLocaleDateString(LOCALE[lang], { day: '2-digit', month: '2-digit' }));
   const label = `${s.chart}: ${pts.map((p) => `${dec(p.value, lang)} °C ${when(new Date(p.t).toISOString(), lang)}`).join('; ')}`;
   return (
     <svg className="growth-chart fever-chart" viewBox={`0 0 ${W} ${Hh}`} role="img" aria-label={label}>
@@ -209,7 +212,7 @@ function Prefs({ raw, setRaw, s, lang }) {
 }
 
 /* ---------- scheda ---------- */
-export default function Fever({ lang, kid, temps, setTemps, meds, onExport }) {
+export default function Fever({ lang, kid, temps, setTemps, meds, growth = [], onExport }) {
   const s = FEVER_TEXT[lang];
   const [form, setForm] = useState(null);
   const [saved, setSaved] = useState(null); // { rec, plan } dopo il salvataggio
@@ -352,7 +355,7 @@ export default function Fever({ lang, kid, temps, setTemps, meds, onExport }) {
       </ul>
 
       <Prefs raw={rawPrefs} setRaw={setRawPrefs} s={s} lang={lang} />
-      {mine.length > 0 && <button className="btn ghost wide" onClick={onExport}>⤓ {s.export}</button>}
+      {(mine.length > 0 || kidDoses.length > 0) && <FeverReport lang={lang} kid={kid} temps={temps} meds={meds} growth={growth} s={s} onCsv={onExport} />}
       <details className="diary-sources">
         <summary>{s.sources} ({FEVER_SOURCES.length})</summary>
         <ol>{FEVER_SOURCES.filter((id) => SOURCES[id]).map((id) => <li key={id}><a href={SOURCES[id].url} target="_blank" rel="noreferrer">{SOURCES[id].label}</a> <small>[{id}]</small></li>)}</ol>

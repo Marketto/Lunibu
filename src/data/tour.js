@@ -2,7 +2,7 @@
 // target: valore di data-tour="…" sull'elemento reale da evidenziare. Testi brevi (≤ 60 caratteri).
 // Gli id della 1.13.0 restano invariati: chi li ha già visti non li rivede. Il passo «bimbi» (profili) è stato sostituito da «luoghi»:
 // il giro è al massimo di 14 passi; dalla 1.26.0 il passo «temperatura» lascia il posto a «pappa» e profili/condivisione sono già nel passo «abbina».
-export const TOUR_TARGETS = ['search', 'nav-giochi', 'nav-suoni', 'nav-diario', 'nav-bimbi', 'nav-luoghi', 'footer', 'recall', 'lang', 'diary-pappa', 'diary-vax', 'sync', 'theme'];
+export const TOUR_TARGETS = ['search', 'nav-giochi', 'nav-suoni', 'nav-diario', 'diary-temp', 'nav-luoghi', 'footer', 'recall', 'lang', 'diary-pappa', 'diary-vax', 'sync', 'theme'];
 export const TOUR = [
   { id: 'domande', since: '1.13.0', target: 'search', icon: '🔎',
     it: { text: 'Cerca una domanda: risposte per età, con fonti' },
@@ -48,10 +48,10 @@ export const TOUR = [
     it: { text: 'Abbina con un QR; chiave cifrata, sblocco biometrico' },
     ru: { text: 'Связь по QR; ключ зашифрован, биометрия' },
     en: { text: 'Pair with a QR; key encrypted, biometric unlock' } },
-  { id: 'scuole', since: '1.19.0', target: 'nav-bimbi', icon: '🏫',
-    it: { text: 'Pratiche per età, nidi e scuole anche su mappa' },
-    ru: { text: 'Дела по возрасту, ясли и сады, и на карте' },
-    en: { text: 'Tasks by age, nurseries and schools on a map' } },
+  { id: 'report', since: '1.27.0', target: 'diary-temp', icon: '📄',
+    it: { text: 'Nuovo: report di temperatura e medicine per la pediatra' },
+    ru: { text: 'Новое: отчёт о температуре и лекарствах для педиатра' },
+    en: { text: 'New: temperature and medicine report for the pediatrician' } },
   { id: 'tema', since: '1.20.0', target: 'theme', icon: '🌙',
     it: { text: 'Nuovo: tema scuro e ad alto contrasto' },
     ru: { text: 'Новое: тёмная и контрастная темы' },

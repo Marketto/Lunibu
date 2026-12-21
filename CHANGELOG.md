@@ -1,5 +1,10 @@
 # Novità di Lunibù
 
+## 1.27.0 — 21 dicembre 2026
+- Diario → Temperatura: nuovo «Report per la pediatra». Si sceglie il periodo («Ultimo periodo», ultime 24 ore, 3 o 7 giorni, oppure date a scelta) e si ottiene una pagina da stampare o salvare in PDF con grafico, tabella delle temperature e delle medicine, ultimo peso registrato; c'è anche il CSV del solo periodo.
+- «Ultimo periodo» parte dall'ultima febbre (≥ 38 °C o «sembra caldo») o medicina e va all'indietro fino alla prima finestra di 24 ore senza febbre né medicine.
+- Il giro delle funzioni presenta il report al posto del passo su pratiche e scuole.
+
 ## 1.26.3 — 13 dicembre 2026
 - «Condividi Lunibù» ora è anche in Home, come card sotto «Installa» (il QR code si apre a richiesta).
 - La versione dell'app è in cima alla pagina Bimbi, sotto il titolo.
