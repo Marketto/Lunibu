@@ -1,5 +1,9 @@
 # Novità di Lunibù
 
+## 1.27.1 — 23 dicembre 2026
+- Temperatura: il grafico scorre in orizzontale su tutta la storia (24 ore, 3 o 7 giorni = larghezza visibile; si apre sulla parte più recente, con l'asse dei gradi fisso).
+- Elenco delle misure più compatto (una riga per misura) e scorrevole per conto suo; gli avvisi non urgenti si aprono a richiesta, quelli urgenti restano visibili.
+
 ## 1.27.0 — 21 dicembre 2026
 - Diario → Temperatura: nuovo «Report per la pediatra». Si sceglie il periodo («Ultimo periodo», ultime 24 ore, 3 o 7 giorni, oppure date a scelta) e si ottiene una pagina da stampare o salvare in PDF con grafico, tabella delle temperature e delle medicine, ultimo peso registrato; c'è anche il CSV del solo periodo.
 - «Ultimo periodo» parte dall'ultima febbre (≥ 38 °C o «sembra caldo») o medicina e va all'indietro fino alla prima finestra di 24 ore senza febbre né medicine.

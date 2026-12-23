@@ -1151,3 +1151,22 @@ input[type=checkbox]:focus-visible { outline: 3px solid var(--lav-d); outline-of
   .fr-small, .fever-report footer { font-size: 9pt; color: #444; }
   .fever-report footer { margin-top: 16px; border-top: 1px solid #bbb; padding-top: 6px; }
 }
+
+/* ---------- Temperatura: grafico scorrevole e lista compatta ---------- */
+.fever-scroll-wrap { display: flex; align-items: stretch; margin-top: 6px; }
+.fever-axis { flex: none; }
+.fever-scroll { flex: 1; min-width: 0; overflow-x: auto; overscroll-behavior-x: contain; scroll-behavior: smooth; -webkit-overflow-scrolling: touch; border-radius: 12px; }
+.fever-scroll:focus-visible { outline: 2px solid var(--accent); }
+.fever-scroll .fever-chart { display: block; max-width: none; }
+.fever-chart .grid.day { stroke: var(--line); stroke-width: 1.4; }
+.fever-list { max-height: min(46vh, 420px); overflow-y: auto; overscroll-behavior: contain; gap: 6px; padding: 4px 2px; border-radius: 18px; }
+.fever-list > li { padding: 8px 12px; border-radius: 14px; box-shadow: none; border: 1px solid var(--hair); }
+.fever-list > li.hi { border-left: 4px solid #c5543b; }
+.fl-row { display: flex; align-items: baseline; gap: 10px; }
+.fl-val { flex: none; min-width: 64px; font-variant-numeric: tabular-nums; }
+.fl-meta { flex: 1; min-width: 0; color: var(--ink-soft); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fever-list .fever-note { margin-top: 2px; color: var(--ink-soft); }
+.fever-list .link-btn { padding: 2px 6px; }
+.fl-warn summary { cursor: pointer; color: var(--ink-soft); margin-top: 4px; list-style: none; }
+.fl-warn summary::-webkit-details-marker { display: none; }
+.fever-list .fever-warn { margin-top: 6px; }

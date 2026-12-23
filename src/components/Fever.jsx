@@ -1,6 +1,6 @@
 // Diario → Temperatura. Registro + "Come sta?" + promemoria facoltativi (scelte personali dell'utente).
 // La logica è in src/lib/fever.js; i testi verificati in src/lib/feverText.js.
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Refs, tap } from './Common.jsx';
 import { Character } from './Characters.jsx';
@@ -109,6 +109,60 @@ export function FeverChart({ readings, doses, days, s, lang, from, to, wide = fa
       <text x={P.l} y={Hh - 7} className="axis">{fmtT(start)}</text>
       <text x={W - P.r} y={Hh - 7} className="axis" textAnchor="end">{fmtT(end)}</text>
     </svg>
+  );
+}
+
+
+/* Grafico scorrevole: tutta la storia in orizzontale; l'intervallo scelto (24 ore, 3 o 7 giorni) è la larghezza visibile.
+   L'asse dei gradi resta fisso a sinistra; all'apertura si vede la parte più recente. */
+function ScrollFeverChart({ readings, doses, days, s, lang }) {
+  const box = useRef(null);
+  const [vw, setVw] = useState(320);
+  useLayoutEffect(() => {
+    const el = box.current; if (!el) return undefined;
+    const ro = new ResizeObserver(() => setVw(el.clientWidth || 320)); ro.observe(el); setVw(el.clientWidth || 320);
+    return () => ro.disconnect();
+  }, []);
+  const AX = 28, Hh = 200, P = { t: 18, b: 30 };
+  const end = Date.now();
+  const first = Math.min(end - days * 86400000, ...readings.map((r) => r.t), ...doses.map((d) => d.t));
+  const start = first - 3600000;
+  const pxPerMs = (vw - AX) / (days * 86400000);
+  const W = Math.max(vw - AX, Math.round((end - start) * pxPerMs) + 12);
+  useLayoutEffect(() => { const el = box.current; if (el) el.scrollLeft = el.scrollWidth; }, [W, days]);
+  if (readings.length < 2) return <p className="small muted">{s.chartEmpty}</p>;
+  const vs = readings.map((p) => p.value);
+  const yMin = Math.min(36, Math.floor(Math.min(...vs) - 0.5)), yMax = Math.max(39, Math.ceil(Math.max(...vs) + 0.5));
+  const x = (t) => 6 + (t - start) * pxPerMs;
+  const y = (v) => Hh - P.b - ((v - yMin) / (yMax - yMin)) * (Hh - P.t - P.b);
+  const ticks = []; for (let v = Math.ceil(yMin); v <= yMax; v += 1) ticks.push(v);
+  // una tacca per giorno (a mezzanotte) e, sotto i 3 giorni, ogni 6 ore
+  const step = days <= 1 ? 6 : days <= 3 ? 12 : 24;
+  const marks = []; const d0 = new Date(start); d0.setMinutes(0, 0, 0); d0.setHours(Math.ceil(d0.getHours() / step) * step);
+  for (let t = d0.getTime(); t <= end; t += step * 3600000) marks.push(t);
+  const fmt = (t) => { const d = new Date(t); return d.getHours() === 0 ? d.toLocaleDateString(LOCALE[lang], { day: '2-digit', month: '2-digit' }) : `${pad2(d.getHours())}:00`; };
+  const label = `${s.chart}: ${readings.map((p) => `${dec(p.value, lang)} °C ${when(new Date(p.t).toISOString(), lang)}`).join('; ')}`;
+  return (
+    <div className="fever-scroll-wrap">
+      <svg className="fever-axis" width={AX} height={Hh} aria-hidden="true">
+        {ticks.map((v) => <text key={v} x={AX - 4} y={y(v) + 3} className="axis" textAnchor="end">{v}</text>)}
+      </svg>
+      <div className="fever-scroll" ref={box} tabIndex={0} aria-label={s.chart}>
+        <svg className="growth-chart fever-chart" width={W} height={Hh} style={{ width: W, height: Hh }} viewBox={`0 0 ${W} ${Hh}`} role="img" aria-label={label}>
+          {ticks.map((v) => <line key={v} x1={0} x2={W} y1={y(v)} y2={y(v)} className="grid" />)}
+          {marks.map((t) => <g key={t}><line x1={x(t)} x2={x(t)} y1={P.t} y2={Hh - P.b} className={new Date(t).getHours() === 0 ? 'grid day' : 'grid'} /><text x={x(t)} y={Hh - 10} className="axis" textAnchor="middle">{fmt(t)}</text></g>)}
+          <line x1={0} x2={W} y1={y(FEVER_C)} y2={y(FEVER_C)} className="fever-line" />
+          {doses.map((d) => (
+            <g key={d.id}>
+              <line x1={x(d.t)} x2={x(d.t)} y1={P.t} y2={Hh - P.b} className="dose-mark" />
+              <text x={x(d.t)} y={P.t - 5} className="dose-letter" textAnchor="middle">{d.active === 'ibuprofene' ? 'I' : 'P'}</text>
+            </g>
+          ))}
+          <path d={readings.map((p, i) => `${i ? 'L' : 'M'}${x(p.t).toFixed(1)},${y(p.value).toFixed(1)}`).join('')} className="kid-line" />
+          {readings.map((p) => <circle key={p.id} cx={x(p.t)} cy={y(p.value)} r={5} className={`kid-pt ${p.value >= FEVER_C ? 'warn' : ''}`}><title>{`${dec(p.value, lang)} °C · ${when(new Date(p.t).toISOString(), lang)}`}</title></circle>)}
+        </svg>
+      </div>
+    </div>
   );
 }
 
@@ -326,30 +380,31 @@ export default function Fever({ lang, kid, temps, setTemps, meds, growth = [], o
           <div className="seg small" role="radiogroup" aria-label={s.chart}>
             {RANGES.map((d) => <button key={d} role="radio" aria-checked={days === d} className={days === d ? 'on' : ''} onClick={() => setDays(d)}><span>{s.range(d)}</span></button>)}
           </div>
-          <FeverChart readings={readings} doses={kidDoses} days={days} s={s} lang={lang} />
+          <ScrollFeverChart readings={readings} doses={kidDoses} days={days} s={s} lang={lang} />
           {kidDoses.length > 0 && <p className="small muted">{s.chartDoses} <Refs ids={['M10']} /></p>}
           {dosesShown && <Block k="d" s={s} className="small muted" />}
         </div>
       )}
 
-      <ul className="diary-list">
+      <ul className="diary-list fever-list" tabIndex={mine.length > 4 ? 0 : undefined} aria-label={s.chart}>
         {!mine.length && <li className="empty"><Character name="sun" size={56} /> {s.none}</li>}
         {[...mine].reverse().map((t) => {
           const warn = ageWarnings({ birth: kid.birth, at: t.at, value: t.value, feelsHot: t.feelsHot, history: history(t.id).filter((h) => h.at < t.at) });
+          const hi = (t.value != null && t.value >= FEVER_C) || t.feelsHot;
           return (
-            <motion.li key={t.id} layout initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }}>
-              <div className="dl-head">
-                <strong>{t.value != null ? `${dec(t.value, lang)} °C` : s.hot}</strong>
-                <span className="muted small">{when(t.at, lang)}</span>
+            <li key={t.id} className={hi ? 'hi' : ''}>
+              <div className="fl-row">
+                <strong className="fl-val">{t.value != null ? `${dec(t.value, lang)} °C` : s.hot}</strong>
+                <span className="fl-meta small">{when(t.at, lang)}{t.site ? ` · ${s.sites[t.site]}` : ''}{t.feelsHot && t.value != null ? ` · ${s.hot}` : ''}</span>
                 <button className="link-btn" onClick={() => { setTemps(temps.filter((x) => x.id !== t.id)); if (saved?.rec.id === t.id) setSaved(null); }} aria-label={s.del}>✕</button>
               </div>
-              <div className="dl-vals">
-                {t.site && <span className="chip">{s.sites[t.site]}</span>}
-                {t.feelsHot && t.value != null && <span className="chip">{s.hot}</span>}
-              </div>
               {t.note && <p className="small fever-note">{t.note}</p>}
-              <Warnings list={warn} s={s} onlyAlerts />
-            </motion.li>
+              {/* lista compatta: gli avvisi della misura si aprono a richiesta */}
+              <Warnings list={warn.filter((w) => w.strict)} s={s} onlyAlerts />
+              {warn.some((w) => !w.strict && w.kind !== 'b4') && (
+                <details className="fl-warn"><summary className="small">ℹ️ {s.warnShort}</summary><Warnings list={warn.filter((w) => !w.strict)} s={s} onlyAlerts /></details>
+              )}
+            </li>
           );
         })}
       </ul>
