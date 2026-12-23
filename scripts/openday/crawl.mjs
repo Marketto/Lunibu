@@ -4,6 +4,7 @@
 // Input: public/data/places/<regione>.json (PLACES_DIR). Output: <OPENDAY_OUT>/<regione>-openday.json + report.json.
 // Env: OPENDAY_BUDGET_MIN (300), OPENDAY_REGIONS (es. 12,03), OPENDAY_FIRST (12), OPENDAY_CACHE (.cache/openday),
 //      OPENDAY_OUT (.cache/openday-out), OPENDAY_SCHOOLS (solo prove: lista di id), OPENDAY_TODAY (solo prove), OPENDAY_LIMIT_SCHOOLS (solo prove).
+import { PUBLIC_SOURCES, crawlPublic } from './public.mjs';
 import { mkdirSync, writeFileSync, readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { createHash } from 'node:crypto';
@@ -194,6 +195,24 @@ export function attachEvents(group, rawEvents, { today, fetched, registeredUrl, 
   return out;
 }
 
+/** Client per le fonti degli enti: rispetta robots.txt di ogni host (cache per host) e l'intervallo tra richieste. */
+async function publicGetter(fetchImpl, minIntervalMs) {
+  const hosts = new Map();
+  return async (url) => {
+    const origin = new URL(url).origin;
+    let h = hosts.get(origin);
+    if (!h) {
+      const client = makeHostClient({ fetchImpl, minIntervalMs: Math.max(minIntervalMs, 2000) });
+      let robots = ALLOW_ALL;
+      try { const r = await client.get(origin + '/robots.txt', { accept: 'text/plain,*/*;q=0.1' }); if (r.ok) { robots = parseRobots(decodeText(r.buf)); client.setDelay(robots.delay); } } catch { /* senza robots.txt leggibile si procede con prudenza */ }
+      h = { client, robots }; hosts.set(origin, h);
+    }
+    const u = new URL(url);
+    if (!h.robots.allowed(u.pathname + u.search)) return { ok: false, status: 'robots', buf: Buffer.alloc(0), url };
+    return h.client.get(url);
+  };
+}
+
 /** Esegue i task con al massimo `n` in parallelo. */
 export async function pool(items, n, fn) {
   let i = 0;
@@ -249,6 +268,23 @@ export async function run(opts = {}) {
       for (const e of g.entities) checked[e.id] = c.fetched;
       Object.assign(items, attachEvents(g, c.events || [], { today, fetched: c.fetched, registeredUrl: g.url, finalUrl: c.finalUrl }));
     });
+    // elenchi degli enti (Comuni, Municipi): si aggiungono agli eventi trovati sui siti delle strutture
+    // (nei test con fetch finto si attivano solo se richiesto: opts.public)
+    const usePublic = opts.public ?? (!opts.fetchImpl && env.OPENDAY_PUBLIC !== '0');
+    if (usePublic && PUBLIC_SOURCES.some((x) => x.region === code) && Date.now() - started <= budgetMs) {
+      try {
+        const pub = await crawlPublic(region, { code, today, get: await publicGetter(fetchImpl, minIntervalMs), pdfLines, log });
+        rep.public = pub.report;
+        for (const [id, evs] of Object.entries(pub.items)) {
+          checked[id] = today;
+          for (const ev of evs) {
+            (items[id] ||= []);
+            if (!items[id].some((x) => x.dates.join() === ev.dates.join() && x.url === ev.url)) items[id].push(ev);
+          }
+          items[id].sort((a, b) => a.dates[0].localeCompare(b.dates[0]) || a.url.localeCompare(b.url));
+        }
+      } catch (e) { rep.public = { error: e.message }; log(`[openday] fonti pubbliche ${code}: ${e.message}`); }
+    }
     const ids = Object.keys(items);
     rep.schoolsWithEvents = ids.length; rep.events = ids.reduce((n, id) => n + items[id].length, 0);
     for (const id of ids.slice(0, 3)) samples.push({ region: code, id, ...items[id][0] });

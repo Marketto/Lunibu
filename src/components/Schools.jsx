@@ -43,7 +43,7 @@ function OpenDay({ p, od, lang, s, today }) {
           <p><strong>{e.dates.map(day).join(' · ')}</strong>{e.times?.length ? ` — ${s.odTimes}: ${e.times.join(', ')}` : ''}{isPastEvent(e, today) ? ` (${s.odPast})` : ''}</p>
           <blockquote className="small">«{e.text}»</blockquote>
           <p className="small">
-            <span className={`src ${e.official ? 'src-off' : 'src-mine'}`}>{e.official ? s.odOfficial(e.source) : s.odUnofficial}</span>{' '}
+            <span className={`src ${e.official ? 'src-off' : 'src-mine'}`}>{e.official ? s.odOfficial(e.source, e.ente) : s.odUnofficial}</span>{' '}
             <span className="muted">{s.odAuto}</span>
             {e.istituto && <> <span className="muted">{s.odInstitute}</span></>}
             {e.comune && <> <span className="muted">{s.odComune}</span></>}

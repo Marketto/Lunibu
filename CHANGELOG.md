@@ -1,5 +1,8 @@
 # Novità di Lunibù
 
+## 1.28.2 — 24 dicembre 2026
+- Open day: oltre ai siti delle singole strutture, la raccolta settimanale legge anche le comunicazioni degli enti. Prima fonte: Roma Capitale, avvisi «Open day» di ogni Municipio per scuole dell'infanzia capitoline e nidi (pagina e PDF allegati), abbinati alle strutture per nome. Nell'app compaiono come «Ufficiale — comunicazione di Roma Capitale».
+
 ## 1.28.1 — 23 dicembre 2026
 - Temperatura: il questionario «Come sta?» è ora dentro la registrazione della misura, al posto del campo di testo; il risultato si salva insieme alla misura. La nota libera resta disponibile in «Aggiungi una nota».
 
