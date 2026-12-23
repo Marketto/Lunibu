@@ -16,6 +16,7 @@ import { showNotification, downloadIcs } from '../lib/reminders.js';
 import SOURCES from '../../content/sources.json';
 import FeverReport from './diary/FeverReport.jsx';
 import FeverCheck from './diary/FeverCheck.jsx';
+import { levelOf } from '../lib/feverCheck.js';
 
 const parseVal = (v) => { const n = parseFloat(String(v ?? '').replace(',', '.')); return isFinite(n) ? Math.round(n * 10) / 10 : null; };
 const validVal = (n) => n != null && n >= TEMP_MIN && n <= TEMP_MAX;
@@ -301,7 +302,7 @@ export default function Fever({ lang, kid, temps, setTemps, meds, growth = [], o
 
   const save = () => {
     if (!ready || !atISO) return;
-    const rec = { id: form.id || uid(), kidId: kid.id, at: atISO, value: hasVal ? v : null, feelsHot: !!form.feelsHot, ...(hasVal ? { site: form.site } : {}), ...(form.note.trim() ? { note: form.note.trim().slice(0, 500) } : {}) };
+    const rec = { id: form.id || uid(), kidId: kid.id, at: atISO, value: hasVal ? v : null, feelsHot: !!form.feelsHot, ...(hasVal ? { site: form.site } : {}), ...(form.note.trim() ? { note: form.note.trim().slice(0, 500) } : {}), ...(form.check ? { check: { ...form.check, level: levelOf(form.check.items, draftWarn) } } : {}) };
     setTemps([...temps.filter((t) => t.id !== rec.id), rec]);
     const rs = [...readings.filter((r) => r.id !== rec.id), ...(rec.value != null ? [{ id: rec.id, t: new Date(rec.at).getTime(), value: rec.value }] : [])].map((r) => ({ at: new Date(r.t).toISOString(), value: r.value }));
     const plan = rec.value != null ? reminderPlan({ readings: rs, meds, kidId: kid.id, prefs }) : null;
@@ -356,8 +357,13 @@ export default function Fever({ lang, kid, temps, setTemps, meds, growth = [], o
             <label className="field"><span>{s.date}</span>
               <input type="datetime-local" value={form.at} min={`${kid.birth}T00:00`} max={nowLocal()} onChange={(e) => setForm({ ...form, at: e.target.value })} /></label>
             <Warnings list={draftWarn} s={s} />
-            <label className="field"><span>{s.note}</span>
-              <textarea rows={2} maxLength={500} value={form.note} placeholder={s.notePh} onChange={(e) => setForm({ ...form, note: e.target.value })} /></label>
+            {/* «Come sta?»: questionario facoltativo dentro la registrazione; la nota libera resta, chiusa */}
+            <FeverCheck lang={lang} s={s} months={completedMonths(kid.birth, atISO || new Date().toISOString())} warn={draftWarn} embedded
+              onChange={(check) => setForm((f) => ({ ...f, check }))} />
+            <details className="fl-note" open={!!form.note}>
+              <summary className="small">✎ {s.note}</summary>
+              <textarea rows={2} maxLength={500} value={form.note} placeholder={s.notePh} aria-label={s.note} onChange={(e) => setForm({ ...form, note: e.target.value })} />
+            </details>
             <div className="row">
               <button className="btn ghost" onClick={() => setForm(null)}>{s.cancel}</button>
               <motion.button className="btn primary" onClick={save} disabled={!ready || !atISO} {...tap}>{s.save}</motion.button>
@@ -371,8 +377,6 @@ export default function Fever({ lang, kid, temps, setTemps, meds, growth = [], o
       {saved && !form && (
         <div className="fever-saved">
           <Warnings list={saved.warn} s={s} />
-          <FeverCheck key={saved.rec.id} lang={lang} s={s} months={completedMonths(kid.birth, saved.rec.at)} warn={saved.warn}
-            onDone={(check) => setTemps(temps.map((t) => (t.id === saved.rec.id ? { ...t, check } : t)))} />
           {saved.plan && <ReminderPrompt key={saved.rec.id} plan={saved.plan} s={s} lang={lang} hours={prefs.windowH} prefs={prefs} onAccept={setReminder} onDecline={() => setSaved({ ...saved, plan: null })} />}
         </div>
       )}

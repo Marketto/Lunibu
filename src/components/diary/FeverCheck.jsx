@@ -51,7 +51,7 @@ const UI = {
   }
 };
 
-export default function FeverCheck({ lang, s, months, warn = [], onDone }) {
+export default function FeverCheck({ lang, s, months, warn = [], onChange, embedded = false }) {
   const u = UI[lang];
   const [answers, setAnswers] = useState({});
   const [sel, setSel] = useState([]);
@@ -67,19 +67,19 @@ export default function FeverCheck({ lang, s, months, warn = [], onDone }) {
     const next = { ...keep, [qid]: ids };
     setAnswers(next); setSel([]);
     const r = evaluateCheck(next, months, warn);
-    if (r.done) onDone?.({ level: r.level, items: r.items });
+    onChange?.(r.done ? { level: r.level, items: r.items } : null);
   };
   const reds = ev.items.filter((k) => k[0] === 'r');
   if (closed) return null;
   const q = ev.next;
   return (
-    <section className="fever-check" aria-label={u.title}>
+    <section className={`fever-check ${embedded ? 'embedded' : ''}`} aria-label={u.title}>
       <h3>{u.title}</h3>
       {ev.questions.filter((x) => answers[x.id]).map((x) => (
         <div key={x.id} className="fc-done">
           <span className="fc-q">{u.q[x.id]}</span>
           <span className="fc-a">{answers[x.id].length ? answers[x.id].map((id) => label(x, x.opts.find((o) => o.id === id)).split(/[,;:]/)[0]).join(' · ') : u.none}</span>
-          <button className="link-btn small" onClick={() => { const at = ev.questions.findIndex((y) => y.id === x.id); setAnswers(Object.fromEntries(Object.entries(answers).filter(([k]) => ev.questions.findIndex((y) => y.id === k) < at))); setSel([]); }}>{u.change}</button>
+          <button className="link-btn small" onClick={() => { const at = ev.questions.findIndex((y) => y.id === x.id); setAnswers(Object.fromEntries(Object.entries(answers).filter(([k]) => ev.questions.findIndex((y) => y.id === k) < at))); setSel([]); onChange?.(null); }}>{u.change}</button>
         </div>
       ))}
       {reds.length > 0 && q && (
@@ -105,7 +105,7 @@ export default function FeverCheck({ lang, s, months, warn = [], onDone }) {
                 </motion.button>
               )))}
             {q.multi && <button type="button" className="btn primary wide" onClick={() => answer(q.id, sel)}>{u.confirm}</button>}
-            <button type="button" className="link-btn small fc-skip" onClick={() => setClosed(true)}>{u.skip}</button>
+            {!embedded && <button type="button" className="link-btn small fc-skip" onClick={() => setClosed(true)}>{u.skip}</button>}
           </motion.div>
         ) : (
           <motion.div key="res" className={`fever-result ${{ g: 'green', a: 'amber', r: 'red' }[ev.level]} fc-res`} initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }}>
@@ -115,7 +115,7 @@ export default function FeverCheck({ lang, s, months, warn = [], onDone }) {
             {ev.level === 'a' && <p className="small">{s.amberNote} <Refs ids={['M1', 'M10']} /></p>}
             {ev.level === 'r' && <a className="btn danger fever-112" href="tel:112">📞 {s.call112}</a>}
             <p className="small muted">{u.notDiag}</p>
-            <button type="button" className="link-btn small" onClick={() => { setAnswers({}); setSel([]); }}>{u.again}</button>
+            <button type="button" className="link-btn small" onClick={() => { setAnswers({}); setSel([]); onChange?.(null); }}>{u.again}</button>
           </motion.div>
         )}
       </AnimatePresence>

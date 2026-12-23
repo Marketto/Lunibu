@@ -1,5 +1,8 @@
 # Novità di Lunibù
 
+## 1.28.1 — 23 dicembre 2026
+- Temperatura: il questionario «Come sta?» è ora dentro la registrazione della misura, al posto del campo di testo; il risultato si salva insieme alla misura. La nota libera resta disponibile in «Aggiungi una nota».
+
 ## 1.28.0 — 23 dicembre 2026
 - Temperatura: dopo aver registrato una misura compare il questionario facoltativo «Come sta?». Si parte da «dorme o è sveglio?», poi al massimo altre 2–3 domande: una scelta su come sta da sveglio e un unico elenco a scelta multipla (pelle e respiro, bere e pipì, altro) da confermare anche senza selezioni; la prova del bicchiere compare solo se ci sono macchie. Le voci sono quelle verificate del semaforo NICE e delle liste NHS/AAP, solo raggruppate.
 - Un segnale rosso mostra subito il pulsante per il 112; alla fine si vede a quale elenco (verde, giallo, rosso) corrispondono le risposte. Febbre da 5 giorni, età e temperatura arrivano dal diario, non si chiedono.

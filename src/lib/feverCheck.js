@@ -56,9 +56,13 @@ export function evaluateCheck(answers, months, warn = []) {
   }
   const uniq = [...new Set(items)];
   const next = qs.find((q) => !answers[q.id]) || null;
-  // gli avvisi automatici (sotto i 3 mesi, 3-6 mesi con 39 °C, febbre da 5 giorni) chiedono un parere medico:
-  // portano almeno al giallo; il rosso viene solo dalle voci rosse
-  const alert = warn.some((w) => w.strict || w.kind === 'b3');
-  const level = uniq.some((k) => k[0] === 'r') ? 'r' : uniq.some((k) => k[0] === 'a') || alert ? 'a' : 'g';
+  const level = levelOf(uniq, warn);
   return { ctx, questions: qs, items: uniq, next, level, done: !next };
+}
+
+/** Gli avvisi automatici (sotto i 3 mesi, 3-6 mesi con 39 °C, febbre da 5 giorni) chiedono un parere medico:
+ *  portano almeno al giallo; il rosso viene solo dalle voci rosse. */
+export function levelOf(items, warn = []) {
+  const alert = warn.some((w) => w.strict || w.kind === 'b3');
+  return items.some((k) => k[0] === 'r') ? 'r' : items.some((k) => k[0] === 'a') || alert ? 'a' : 'g';
 }

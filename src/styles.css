@@ -1192,3 +1192,6 @@ input[type=checkbox]:focus-visible { outline: 3px solid var(--lav-d); outline-of
 .fc-alert, .fc-res { margin-top: 10px; }
 .fc-sofar { margin: 8px 2px 0; font-weight: 700; }
 .fc-sofar.g { color: #2f8a5b; } .fc-sofar.a { color: #9a6400; } .fc-sofar.r { color: #c5543b; }
+.fever-check.embedded { margin: 12px 0 8px; padding: 12px; box-shadow: none; border: 1.5px solid var(--hair); }
+.fl-note summary { cursor: pointer; color: var(--ink-soft); margin: 4px 0; }
+.fl-note textarea { width: 100%; margin-top: 6px; font: inherit; resize: vertical; padding: 12px 14px; border-radius: 16px; border: 2px solid var(--mist-2); background: var(--paper); color: var(--ink); }
