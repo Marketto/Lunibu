@@ -1,5 +1,10 @@
 # Novità di Lunibù
 
+## 1.28.0 — 23 dicembre 2026
+- Temperatura: dopo aver registrato una misura compare il questionario facoltativo «Come sta?». Si parte da «dorme o è sveglio?», poi al massimo altre 2–3 domande: una scelta su come sta da sveglio e un unico elenco a scelta multipla (pelle e respiro, bere e pipì, altro) da confermare anche senza selezioni; la prova del bicchiere compare solo se ci sono macchie. Le voci sono quelle verificate del semaforo NICE e delle liste NHS/AAP, solo raggruppate.
+- Un segnale rosso mostra subito il pulsante per il 112; alla fine si vede a quale elenco (verde, giallo, rosso) corrispondono le risposte. Febbre da 5 giorni, età e temperatura arrivano dal diario, non si chiedono.
+- Il risultato resta sulla misura (pallino colorato nell'elenco e nel report per la pediatra). Gli elenchi completi verde/giallo/rosso sono ora chiusi in «Liste informative sulla febbre».
+
 ## 1.27.1 — 23 dicembre 2026
 - Temperatura: il grafico scorre in orizzontale su tutta la storia (24 ore, 3 o 7 giorni = larghezza visibile; si apre sulla parte più recente, con l'asse dei gradi fisso).
 - Elenco delle misure più compatto (una riga per misura) e scorrevole per conto suo; gli avvisi non urgenti si aprono a richiesta, quelli urgenti restano visibili.

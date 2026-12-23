@@ -15,6 +15,7 @@ import { uid, nowLocal } from '../lib/util.js';
 import { showNotification, downloadIcs } from '../lib/reminders.js';
 import SOURCES from '../../content/sources.json';
 import FeverReport from './diary/FeverReport.jsx';
+import FeverCheck from './diary/FeverCheck.jsx';
 
 const parseVal = (v) => { const n = parseFloat(String(v ?? '').replace(',', '.')); return isFinite(n) ? Math.round(n * 10) / 10 : null; };
 const validVal = (n) => n != null && n >= TEMP_MIN && n <= TEMP_MAX;
@@ -331,7 +332,8 @@ export default function Fever({ lang, kid, temps, setTemps, meds, growth = [], o
         <Block k="g" s={s} />
       </details>
 
-      {!saved && <ReadingLists s={s} months={kidMonths} header={header} night={night} />}
+      {/* elenchi completi verde/giallo/rosso: chiusi, si aprono a richiesta (di notte «Dorme» resta aperto dentro) */}
+      <details className="ga fever-lists"><summary>🚦 {s.how}</summary><ReadingLists s={s} months={kidMonths} header={header} night={night} /></details>
 
       <ReminderBanner reminder={reminder} setReminder={setReminder} s={s} lang={lang} />
 
@@ -369,7 +371,8 @@ export default function Fever({ lang, kid, temps, setTemps, meds, growth = [], o
       {saved && !form && (
         <div className="fever-saved">
           <Warnings list={saved.warn} s={s} />
-          <ReadingLists s={s} months={completedMonths(kid.birth, saved.rec.at)} header={checklistHeader(kid.birth, saved.rec.at)} night={night} />
+          <FeverCheck key={saved.rec.id} lang={lang} s={s} months={completedMonths(kid.birth, saved.rec.at)} warn={saved.warn}
+            onDone={(check) => setTemps(temps.map((t) => (t.id === saved.rec.id ? { ...t, check } : t)))} />
           {saved.plan && <ReminderPrompt key={saved.rec.id} plan={saved.plan} s={s} lang={lang} hours={prefs.windowH} prefs={prefs} onAccept={setReminder} onDecline={() => setSaved({ ...saved, plan: null })} />}
         </div>
       )}
@@ -394,6 +397,7 @@ export default function Fever({ lang, kid, temps, setTemps, meds, growth = [], o
           return (
             <li key={t.id} className={hi ? 'hi' : ''}>
               <div className="fl-row">
+                {t.check && <i className={`fc-dot ${t.check.level}`} title={s[{ g: 'greenTitle', a: 'amberTitle', r: 'redTitle' }[t.check.level]]} aria-label={s[{ g: 'greenTitle', a: 'amberTitle', r: 'redTitle' }[t.check.level]]} />}
                 <strong className="fl-val">{t.value != null ? `${dec(t.value, lang)} °C` : s.hot}</strong>
                 <span className="fl-meta small">{when(t.at, lang)}{t.site ? ` · ${s.sites[t.site]}` : ''}{t.feelsHot && t.value != null ? ` · ${s.hot}` : ''}</span>
                 <button className="link-btn" onClick={() => { setTemps(temps.filter((x) => x.id !== t.id)); if (saved?.rec.id === t.id) setSaved(null); }} aria-label={s.del}>✕</button>

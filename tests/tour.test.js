@@ -35,8 +35,8 @@ describe('dati del giro', () => {
     expect(v.since).toBe('1.18.0');
     expect(v.target).toBe('diary-vax');
   });
-  it('il passo del report per la pediatra appare dalla 1.27.0 (sostituisce «scuole»), il tema dalla 1.20.0', () => {
-    expect(TOUR.find((x) => x.id === 'report')).toMatchObject({ since: '1.27.0', target: 'diary-temp' });
+  it('il passo «Come sta?» e report appare dalla 1.28.0 (sostituisce «scuole»), il tema dalla 1.20.0', () => {
+    expect(TOUR.find((x) => x.id === 'comesta')).toMatchObject({ since: '1.28.0', target: 'diary-temp' });
     expect(TOUR.find((x) => x.id === 'scuole')).toBeUndefined();
     expect(TOUR.find((x) => x.id === 'tema').since).toBe('1.20.0');
   });

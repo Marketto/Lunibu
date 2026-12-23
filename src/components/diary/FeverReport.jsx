@@ -22,7 +22,7 @@ const TEXT = {
     cols: { at: 'Data e ora', t: '°C', site: 'Sede', hot: 'Sembra caldo', note: 'Nota', name: 'Medicina', route: 'Via', amount: 'Quantità', mg: 'mg' },
     yes: 'sì', noTemps: 'Nessuna temperatura nel periodo.', noMeds: 'Nessuna medicina nel periodo.', made: (d) => `Creato con Lunibù il ${d}`,
     foot: 'Dati inseriti dai genitori nell\'app Lunibù. Non è un documento clinico e non sostituisce la valutazione del pediatra.',
-    chartNote: 'P = paracetamolo, I = ibuprofene. Linea tratteggiata: 38 °C.'
+    chartNote: 'P = paracetamolo, I = ibuprofene. Linea tratteggiata: 38 °C.', check: 'Elenco corrispondente'
   },
   ru: {
     open: 'Отчёт для педиатра', title: 'Дневник температуры и лекарств',
@@ -34,7 +34,7 @@ const TEXT = {
     cols: { at: 'Дата и время', t: '°C', site: 'Место', hot: 'Кажется горячим', note: 'Заметка', name: 'Лекарство', route: 'Путь', amount: 'Количество', mg: 'мг' },
     yes: 'да', noTemps: 'Нет измерений за период.', noMeds: 'Нет лекарств за период.', made: (d) => `Создано в Lunibù ${d}`,
     foot: 'Данные внесены родителями в приложение Lunibù. Это не медицинский документ и он не заменяет осмотр педиатра.',
-    chartNote: 'P = парацетамол, I = ибупрофен. Пунктир: 38 °C.'
+    chartNote: 'P = парацетамол, I = ибупрофен. Пунктир: 38 °C.', check: 'Соответствует списку'
   },
   en: {
     open: 'Report for the pediatrician', title: 'Temperature and medicine diary',
@@ -46,7 +46,7 @@ const TEXT = {
     cols: { at: 'Date and time', t: '°C', site: 'Site', hot: 'Feels hot', note: 'Note', name: 'Medicine', route: 'Route', amount: 'Amount', mg: 'mg' },
     yes: 'yes', noTemps: 'No temperatures in this period.', noMeds: 'No medicines in this period.', made: (d) => `Made with Lunibù on ${d}`,
     foot: 'Data entered by the parents in the Lunibù app. This is not a clinical document and does not replace the pediatrician\'s assessment.',
-    chartNote: 'P = paracetamol, I = ibuprofen. Dashed line: 38 °C.'
+    chartNote: 'P = paracetamol, I = ibuprofen. Dashed line: 38 °C.', check: 'Matching list'
   }
 };
 
@@ -98,7 +98,7 @@ export default function FeverReport({ lang, kid, temps, meds, growth, s: fs, onC
           <table>
             <thead><tr><th>{t.cols.at}</th><th>{t.cols.t}</th><th>{t.cols.site}</th><th>{t.cols.hot}</th><th>{t.cols.note}</th></tr></thead>
             <tbody>{data.temps.map((x) => (
-              <tr key={x.id} className={(x.value >= 38 || x.feelsHot) ? 'hi' : ''}><td>{fmt(x.at, lang)}</td><td>{x.value != null ? dec(x.value, lang) : '–'}</td><td>{x.site ? fs.sites[x.site] : ''}</td><td>{x.feelsHot ? t.yes : ''}</td><td>{x.note || ''}</td></tr>
+              <tr key={x.id} className={(x.value >= 38 || x.feelsHot) ? 'hi' : ''}><td>{fmt(x.at, lang)}</td><td>{x.value != null ? dec(x.value, lang) : '–'}</td><td>{x.site ? fs.sites[x.site] : ''}</td><td>{x.feelsHot ? t.yes : ''}</td><td>{[x.check ? `${t.check}: ${fs[{ g: 'greenTitle', a: 'amberTitle', r: 'redTitle' }[x.check.level]]}` : '', x.note || ''].filter(Boolean).join(' · ')}</td></tr>
             ))}</tbody>
           </table>
         ) : <p>{t.noTemps}</p>}
