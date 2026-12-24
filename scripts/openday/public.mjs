@@ -82,9 +82,12 @@ export async function crawlPublic(region, { code, today, get, pdfLines, log = ()
     const entities = src.entities(region);
     if (!entities.length) continue;
     const seen = new Set();
+    let fails = 0;
     for (const list of src.lists) {
+      // sito irraggiungibile (p.es. connessioni rifiutate dal runner): dopo 3 errori di fila si lascia stare questa fonte
+      if (fails >= 3) { report.errors.push(`${src.ente}: sito non raggiungibile, fonte saltata`); break; }
       let r;
-      try { r = await get(list.url); } catch (e) { report.errors.push(`${list.url}: ${e.message}`); continue; }
+      try { r = await get(list.url); fails = 0; } catch (e) { fails++; report.errors.push(`${list.url}: ${e.message}${e.cause?.code ? ` (${e.cause.code})` : ''}`); continue; }
       if (!r.ok) { report.errors.push(`${list.url}: HTTP ${r.status}`); continue; }
       report.lists++;
       const notices = openDayLinks(new TextDecoder().decode(r.buf), r.url || list.url).filter((x) => !seen.has(x.url)).slice(0, src.maxItemsPerList);

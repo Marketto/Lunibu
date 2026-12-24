@@ -51,4 +51,12 @@ describe('open day dagli elenchi degli enti', () => {
     expect(r.items.S1[0]).toMatchObject({ dates: ['2027-01-16'], source: 'ente', ente: 'Roma Capitale', official: true, url: 'https://www.comune.roma.it/web-resources/cms/documents/od.pdf' });
     expect(r.report.pdfs).toBe(1);
   });
+  it('sito irraggiungibile: dopo 3 errori di fila la fonte si salta', async () => {
+    let n = 0;
+    const get = async () => { n++; throw Object.assign(new Error('fetch failed'), { cause: { code: 'UND_ERR_CONNECT_TIMEOUT' } }); };
+    const region = { schools: [{ id: 'S1', name: 'GABBIANELLA', comune: 'Roma', istat: '058091', gestione: 'comunale' }], nidi: [] };
+    const r = await crawlPublic(region, { code: '12', today: TODAY, get, pdfLines: async () => [] });
+    expect(n).toBe(3);
+    expect(r.report.errors.at(-1)).toMatch(/non raggiungibile/);
+  });
 });
