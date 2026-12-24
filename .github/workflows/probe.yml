@@ -1,0 +1,29 @@
+name: Probe fonte
+# Diagnostica manuale: prova a scaricare un URL dal runner (stato HTTP, TLS, causa dell'errore). Non salva nulla.
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: 'URL da provare'
+        required: true
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch
+        env:
+          URL: ${{ github.event.inputs.url }}
+        run: |
+          node -e "
+          const u=process.env.URL;
+          (async()=>{for(const ua of ['LunibuOpenDay/1.0 (+https://github.com/Marketto/Lunibu)','Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36']){
+            try{const r=await fetch(u,{headers:{'user-agent':ua},signal:AbortSignal.timeout(20000)});const t=await r.text();console.log(ua.slice(0,20),r.status,r.headers.get('content-type'),t.length);console.log(t.slice(0,300).replace(/\s+/g,' '));
+              const links=[...t.matchAll(/href=\"([^\"]*(contentId|\.pdf|documents)[^\"]*)\"[^>]*>([^<]{0,90})/gi)].slice(0,25).map(m=>m[1]+' | '+m[3].trim());console.log(links.join('\n'));}
+            catch(e){console.log(ua.slice(0,20),'ERR',e.message,e.cause&&(e.cause.code||e.cause.message))}}})()"
+          curl -sS -m 20 -o /dev/null -w 'curl %{http_code} %{remote_ip} %{ssl_verify_result}\n' "$URL" || true
